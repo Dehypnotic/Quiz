@@ -1,7 +1,7 @@
 [
   {
     "id": "lit-nor-1",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev skuespillet «Et dukkehjem»?",
     "options": [
@@ -15,7 +15,7 @@
   },
   {
     "id": "lit-kri-1",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter politietterforskeren i Jo Nesbøs kriminalromaner?",
     "options": [
@@ -28,22 +28,8 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": "lit-myt-1",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter hammeren til tordenguden Tor i norrøn mytologi?",
-    "options": [
-      "Gungne",
-      "Mjølner",
-      "Gram",
-      "Sleipner"
-    ],
-    "answerToken": "bGl0LW15dC0xOjE=",
-    "addedAt": "2026-11-25"
-  },
-  {
     "id": "lit-kun-1",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte det verdenskjente bildet «Skrik»?",
     "options": [
@@ -57,7 +43,7 @@
   },
   {
     "id": "lit-nor-2",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev romanen «Sult» fra 1890?",
     "options": [
@@ -71,7 +57,7 @@
   },
   {
     "id": "lit-nor-3",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter vant Nobelprisen i litteratur i 2023?",
     "options": [
@@ -85,7 +71,7 @@
   },
   {
     "id": "lit-nor-4",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev middelaldertrilogien «Kristin Lavransdatter»?",
     "options": [
@@ -99,7 +85,7 @@
   },
   {
     "id": "lit-nor-5",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hva heter hovedpersonen i Henrik Ibsens skuespill som starter med «Peer, du lyver!»?",
     "options": [
@@ -113,7 +99,7 @@
   },
   {
     "id": "lit-nor-6",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev barnebøkene om «Kardemomme by» og «Dyrene i Hakkebakkeskogen»?",
     "options": [
@@ -127,7 +113,7 @@
   },
   {
     "id": "lit-nor-7",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Sofies verden», en internasjonal bestselger om filosofiens historie?",
     "options": [
@@ -141,7 +127,7 @@
   },
   {
     "id": "lit-nor-8",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «Naiv. Super.» og bøkene om «Kurt»?",
     "options": [
@@ -155,7 +141,7 @@
   },
   {
     "id": "lit-nor-9",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Beatles» og «Halvbroren»?",
     "options": [
@@ -169,7 +155,7 @@
   },
   {
     "id": "lit-nor-10",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev bokserien «Min kamp» i seks bind?",
     "options": [
@@ -183,7 +169,7 @@
   },
   {
     "id": "lit-nor-11",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Ja, vi elsker dette landet»?",
     "options": [
@@ -197,7 +183,7 @@
   },
   {
     "id": "lit-nor-12",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skapte «Teskjekjerringa»?",
     "options": [
@@ -211,7 +197,7 @@
   },
   {
     "id": "lit-nor-13",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev bøkene om «Mormor og de åtte ungene» og «Knerten»?",
     "options": [
@@ -225,7 +211,7 @@
   },
   {
     "id": "lit-nor-14",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Bienes historie» (2015), som ble en stor internasjonal suksess?",
     "options": [
@@ -239,7 +225,7 @@
   },
   {
     "id": "lit-nor-15",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «De usynlige» om familien på øya Barrøy på Helgelandskysten?",
     "options": [
@@ -253,7 +239,7 @@
   },
   {
     "id": "lit-nor-16",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Ut og stjæle hester»?",
     "options": [
@@ -267,7 +253,7 @@
   },
   {
     "id": "lit-nor-17",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Amtmandens Døtre» i 1854, regnet som Norges første tendensroman?",
     "options": [
@@ -281,7 +267,7 @@
   },
   {
     "id": "lit-nor-18",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilke to nordmenn samlet inn og ga ut «Norske Folkeeventyr» på 1840-tallet?",
     "options": [
@@ -295,7 +281,7 @@
   },
   {
     "id": "lit-nor-19",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Elling»-bøkene («Utsikt til paradiset», «Brødre i blodet»)?",
     "options": [
@@ -309,7 +295,7 @@
   },
   {
     "id": "lit-nor-20",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev diktet «Du må ikke sove» i 1936?",
     "options": [
@@ -323,7 +309,7 @@
   },
   {
     "id": "lit-nor-21",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Dinas bok»?",
     "options": [
@@ -337,7 +323,7 @@
   },
   {
     "id": "lit-nor-22",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev dokumentarboken «Bokhandleren i Kabul»?",
     "options": [
@@ -351,7 +337,7 @@
   },
   {
     "id": "lit-nor-23",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev barneboken «Vaffelhjarte»?",
     "options": [
@@ -365,7 +351,7 @@
   },
   {
     "id": "lit-nor-24",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Vildanden» og «Hedda Gabler»?",
     "options": [
@@ -379,7 +365,7 @@
   },
   {
     "id": "lit-nor-25",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Markens grøde», som ga forfatteren Nobelprisen i litteratur i 1920?",
     "options": [
@@ -393,7 +379,7 @@
   },
   {
     "id": "lit-kri-2",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skapte den belgiske detektiven Hercule Poirot?",
     "options": [
@@ -407,7 +393,7 @@
   },
   {
     "id": "lit-kri-3",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den berømte detektiven i Baker Street 221B i London?",
     "options": [
@@ -421,7 +407,7 @@
   },
   {
     "id": "lit-kri-4",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev bøkene om privatdetektiven Varg Veum fra Bergen?",
     "options": [
@@ -435,7 +421,7 @@
   },
   {
     "id": "lit-kri-5",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Da Vinci-koden»?",
     "options": [
@@ -449,7 +435,7 @@
   },
   {
     "id": "lit-kri-6",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skapte den svenske politimannen Kurt Wallander?",
     "options": [
@@ -463,7 +449,7 @@
   },
   {
     "id": "lit-kri-7",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter hackeren og hovedpersonen sammen med Mikael Blomkvist i Stieg Larssons Millennium-trilogi?",
     "options": [
@@ -477,7 +463,7 @@
   },
   {
     "id": "lit-kri-8",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skriver bøkene om politietterforskeren William Wisting i Larvik?",
     "options": [
@@ -491,7 +477,7 @@
   },
   {
     "id": "lit-kri-9",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Snømannen» og «Panserhjerte»?",
     "options": [
@@ -505,7 +491,7 @@
   },
   {
     "id": "lit-kri-10",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den gamle damen som løser mordgåter i Agatha Christies bøker?",
     "options": [
@@ -519,7 +505,7 @@
   },
   {
     "id": "lit-kri-11",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev bøkene om Konrad Sejer?",
     "options": [
@@ -533,7 +519,7 @@
   },
   {
     "id": "lit-kri-12",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Mord på Orientekspressen»?",
     "options": [
@@ -547,7 +533,7 @@
   },
   {
     "id": "lit-kri-13",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den britiske hemmelige agenten skapt av Ian Fleming?",
     "options": [
@@ -561,7 +547,7 @@
   },
   {
     "id": "lit-kri-14",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev spionromanen «Spionen som kom inn fra kulden»?",
     "options": [
@@ -575,7 +561,7 @@
   },
   {
     "id": "lit-kri-15",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skriver bøkene om etterforskeren Cato Isaksen?",
     "options": [
@@ -589,7 +575,7 @@
   },
   {
     "id": "lit-kri-16",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Ondskapens hotell» (The Shining) og «It»?",
     "options": [
@@ -603,7 +589,7 @@
   },
   {
     "id": "lit-kri-17",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Nattsvermeren» (The Silence of the Lambs)?",
     "options": [
@@ -617,7 +603,7 @@
   },
   {
     "id": "lit-kri-18",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skapte den svenske politikarakteren Martin Beck (sammen med Per Wahlöö)?",
     "options": [
@@ -631,7 +617,7 @@
   },
   {
     "id": "lit-kri-19",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den tidligere militærpolitimannen som er hovedpersonen i Lee Childs spenningsbøker?",
     "options": [
@@ -645,7 +631,7 @@
   },
   {
     "id": "lit-kri-20",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev den norske krimboken «Sirkelens ende» med arkeologen Bjørn Beltø?",
     "options": [
@@ -659,7 +645,7 @@
   },
   {
     "id": "lit-kri-21",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem er Sherlock Holmes’ trofaste venn og medhjelper?",
     "options": [
@@ -673,7 +659,7 @@
   },
   {
     "id": "lit-kri-22",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvilken norsk tidligere justisminister har skrevet en rekke krimbøker om Hanne Wilhelmsen?",
     "options": [
@@ -687,7 +673,7 @@
   },
   {
     "id": "lit-kri-23",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvilket svensk forfatterekteskap står bak pseudonymet «Lars Kepler»?",
     "options": [
@@ -701,7 +687,7 @@
   },
   {
     "id": "lit-kri-24",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Flink pike» (Gone Girl)?",
     "options": [
@@ -715,7 +701,7 @@
   },
   {
     "id": "lit-kri-25",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvilken årstid er tradisjonelt høysesong for krimbøker og krimserier i Norge?",
     "options": [
@@ -728,344 +714,8 @@
     "answerToken": "bGl0LWtyaS0yNTox"
   },
   {
-    "id": "lit-myt-2",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er den øverste guden i norrøn mytologi, som har to ravner kalt Hugin og Munin?",
-    "options": [
-      "Tor",
-      "Odin",
-      "Loke",
-      "Frøy"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yOjE="
-  },
-  {
-    "id": "lit-myt-3",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den åttebeinte hesten til Odin?",
-    "options": [
-      "Sleipner",
-      "Gullfakse",
-      "Rimfakse",
-      "Grane"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zOjA="
-  },
-  {
-    "id": "lit-myt-4",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er den øverste guden (himmel- og tordenguden) i gresk mytologi?",
-    "options": [
-      "Poseidon",
-      "Zevs",
-      "Hades",
-      "Apollon"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00OjE="
-  },
-  {
-    "id": "lit-myt-5",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter verdens tre (verdenstreet) i norrøn mytologi?",
-    "options": [
-      "Valhall",
-      "Yggdrasil",
-      "Bifrost",
-      "Midgard"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01OjE="
-  },
-  {
-    "id": "lit-myt-6",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er havets gud i gresk mytologi, ofte avbildet med en trefork?",
-    "options": [
-      "Zevs",
-      "Poseidon",
-      "Hades",
-      "Hermes"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02OjE="
-  },
-  {
-    "id": "lit-myt-7",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den hellige boken i islam?",
-    "options": [
-      "Toraen",
-      "Koranen",
-      "Vedaene",
-      "Bibelen"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC03OjE="
-  },
-  {
-    "id": "lit-myt-8",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter verdens ende og det store slaget mellom gudene og jotnene i norrøn mytologi?",
-    "options": [
-      "Valhall",
-      "Ragnarok",
-      "Åsgard",
-      "Ginnungagap"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC04OjE="
-  },
-  {
-    "id": "lit-myt-9",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er kjærlighetens og skjønnhetens gudinne i gresk mytologi?",
-    "options": [
-      "Athene",
-      "Afrodite",
-      "Hera",
-      "Artemis"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC05OjE="
-  },
-  {
-    "id": "lit-myt-10",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken religion er størst i verden målt i antall tilhengere?",
-    "options": [
-      "Islam",
-      "Kristendommen",
-      "Hinduismen",
-      "Buddhismen"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xMDox"
-  },
-  {
-    "id": "lit-myt-11",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter regnbuebroen som forbinder menneskenes verden (Midgard) med gudenes verden (Åsgard)?",
-    "options": [
-      "Bifrost",
-      "Gjallarbru",
-      "Mimes brønn",
-      "Utgard"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xMTow"
-  },
-  {
-    "id": "lit-myt-12",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem var den greske helten som bare hadde ett sårbart punkt på kroppen – hælen sin?",
-    "options": [
-      "Odyssevs",
-      "Akilles",
-      "Herkules",
-      "Persevs"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xMjox"
-  },
-  {
-    "id": "lit-myt-13",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den hellige byen som både jøder, kristne og muslimer regner som sentral?",
-    "options": [
-      "Mekka",
-      "Jerusalem",
-      "Roma",
-      "Betlehem"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xMzox"
-  },
-  {
-    "id": "lit-myt-14",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er den listige guden i norrøn mytologi som ofte skaper problemer for æsene?",
-    "options": [
-      "Balder",
-      "Loke",
-      "Heimdall",
-      "Tyr"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xNDox"
-  },
-  {
-    "id": "lit-myt-15",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilket fabeldyr i gresk mytologi hadde slanger som hår og gjorde folk til stein hvis de så på henne?",
-    "options": [
-      "Sfinksen",
-      "Medusa",
-      "Harpyen",
-      "Kimæren"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xNTox"
-  },
-  {
-    "id": "lit-myt-16",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem regnes som grunnleggeren av buddhismen?",
-    "options": [
-      "Konfucius",
-      "Siddhartha Gautama (Buddha)",
-      "Laozi",
-      "Mahavira"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xNjox"
-  },
-  {
-    "id": "lit-myt-17",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter gildehallen i Åsgard der falne krigere (einherjene) kommer etter døden?",
-    "options": [
-      "Folkvang",
-      "Valhall",
-      "Helheim",
-      "Niflheim"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xNzox"
-  },
-  {
-    "id": "lit-myt-18",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er den romerske motparten til den greske kjærlighetsgudinnen Afrodite?",
-    "options": [
-      "Juno",
-      "Venus",
-      "Minerva",
-      "Diana"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xODox"
-  },
-  {
-    "id": "lit-myt-19",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den jødiske lysfesten som feires i november eller desember med å tenne en åttearmet lysestake?",
-    "options": [
-      "Pesach",
-      "Hanukka",
-      "Jom Kippur",
-      "Purim"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0xOTox"
-  },
-  {
-    "id": "lit-myt-20",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den enorme ulven i norrøn mytologi som biter av hånden til guden Tyr?",
-    "options": [
-      "Garm",
-      "Fenrisulven",
-      "Skoll",
-      "Hati"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yMDox"
-  },
-  {
-    "id": "lit-myt-21",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem åpnet en forbudt krukke (ofte kalt en eske) som slapp alle verdens ulykker ut?",
-    "options": [
-      "Helena",
-      "Pandora",
-      "Kassandra",
-      "Andromeda"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yMTox"
-  },
-  {
-    "id": "lit-myt-22",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvor mange bud inneholder De ti bud i Bibelen?",
-    "options": [
-      "8",
-      "10",
-      "12",
-      "14"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yMjox"
-  },
-  {
-    "id": "lit-myt-23",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er dødsrikets gud i gresk mytologi?",
-    "options": [
-      "Poseidon",
-      "Hades",
-      "Ares",
-      "Hefaistos"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yMzox"
-  },
-  {
-    "id": "lit-myt-24",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken høytid feirer muslimer ved avslutningen av fastemåneden ramadan?",
-    "options": [
-      "Eid al-Fitr",
-      "Diwali",
-      "Nowruz",
-      "Ashura"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yNDow"
-  },
-  {
-    "id": "lit-myt-25",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem var den første mannen og den første kvinnen i norrøn mytologi?",
-    "options": [
-      "Adam og Eva",
-      "Ask og Embla",
-      "Odin og Frigg",
-      "Frøy og Frøya"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yNTox"
-  },
-  {
     "id": "lit-kun-2",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Mona Lisa» og «Nattverden»?",
     "options": [
@@ -1079,7 +729,7 @@
   },
   {
     "id": "lit-kun-3",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Stjernenatt» (The Starry Night) og «Solsikker»?",
     "options": [
@@ -1093,7 +743,7 @@
   },
   {
     "id": "lit-kun-4",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk billedhugger laget skulpturene i Vigelandsparken i Oslo?",
     "options": [
@@ -1107,7 +757,7 @@
   },
   {
     "id": "lit-kun-5",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte taket i Det sixtinske kapell i Vatikanet og laget statuen «David»?",
     "options": [
@@ -1121,7 +771,7 @@
   },
   {
     "id": "lit-kun-6",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken spansk kunstner var en av grunnleggerne av kubismen og malte «Guernica»?",
     "options": [
@@ -1135,7 +785,7 @@
   },
   {
     "id": "lit-kun-7",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Vinternatt i Rondane»?",
     "options": [
@@ -1149,7 +799,7 @@
   },
   {
     "id": "lit-kun-8",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilket norsk arkitektkontor tegnet Operahuset i Oslo?",
     "options": [
@@ -1163,7 +813,7 @@
   },
   {
     "id": "lit-kun-9",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem er den franske impresjonisten som er berømt for sine malerier av vannliljer?",
     "options": [
@@ -1177,7 +827,7 @@
   },
   {
     "id": "lit-kun-10",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken surrealistisk maler er kjent for «smeltende klokker» i bildet «Minnenes utholdenhet»?",
     "options": [
@@ -1191,7 +841,7 @@
   },
   {
     "id": "lit-kun-11",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Pike med perleøredobb»?",
     "options": [
@@ -1205,7 +855,7 @@
   },
   {
     "id": "lit-kun-12",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem laget de berømte eventyrtegningene av nøkken, trollet og Pesta?",
     "options": [
@@ -1219,7 +869,7 @@
   },
   {
     "id": "lit-kun-13",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken amerikansk popkunstner laget berømte bilder av Campbell’s suppebokser og Marilyn Monroe?",
     "options": [
@@ -1233,7 +883,7 @@
   },
   {
     "id": "lit-kun-14",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem er den anonyme britiske gatekunstneren bak «Girl with Balloon»?",
     "options": [
@@ -1247,7 +897,7 @@
   },
   {
     "id": "lit-kun-15",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilke to norske kunstnere malte det berømte bildet «Brudeferd i Hardanger» i 1848?",
     "options": [
@@ -1261,7 +911,7 @@
   },
   {
     "id": "lit-kun-16",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken meksikansk kunstner er verdenskjent for sine selvportretter med kraftige øyenbryn?",
     "options": [
@@ -1275,7 +925,7 @@
   },
   {
     "id": "lit-kun-17",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken arkitekturstil kjennetegnes av spissbuer, strebebuer og høye katedraler som Notre-Dame?",
     "options": [
@@ -1289,7 +939,7 @@
   },
   {
     "id": "lit-kun-18",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Nattevakten» i 1642?",
     "options": [
@@ -1303,7 +953,7 @@
   },
   {
     "id": "lit-kun-19",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den enorme granittsøylen med sammenfiltrede menneskekropper midt i Vigelandsparken?",
     "options": [
@@ -1317,7 +967,7 @@
   },
   {
     "id": "lit-kun-20",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Albertine i politilægens venteværelse»?",
     "options": [
@@ -1331,7 +981,7 @@
   },
   {
     "id": "lit-kun-21",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner har laget de kjente illustrasjonene til «Snøhesten» og mange barnebøker, kjent for sin fargerike stil?",
     "options": [
@@ -1345,7 +995,7 @@
   },
   {
     "id": "lit-kun-22",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem laget bronseskulpturen «Tenkeren» (Le Penseur)?",
     "options": [
@@ -1359,7 +1009,7 @@
   },
   {
     "id": "lit-kun-23",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner sto bak prosjektet «Roseborg» / «Roseslottet» på Frognerseteren?",
     "options": [
@@ -1373,7 +1023,7 @@
   },
   {
     "id": "lit-kun-24",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den kjente norske stavkirken i Lærdal fra rundt år 1180?",
     "options": [
@@ -1387,7 +1037,7 @@
   },
   {
     "id": "lit-kun-25",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Kysset» (The Kiss) i gull og sterke mønstre i Wien rundt 1908?",
     "options": [
@@ -1401,7 +1051,7 @@
   },
   {
     "id": "lit-nor-26",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Gift» og «Skipper Worse»?",
     "options": [
@@ -1415,7 +1065,7 @@
   },
   {
     "id": "lit-nor-27",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev romanen «Pan» og «Victoria»?",
     "options": [
@@ -1429,7 +1079,7 @@
   },
   {
     "id": "lit-nor-28",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Fuglane» og «Is-slottet» på nynorsk?",
     "options": [
@@ -1443,7 +1093,7 @@
   },
   {
     "id": "lit-nor-29",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Appelsinpiken» og «Kabalmysteriet»?",
     "options": [
@@ -1457,7 +1107,7 @@
   },
   {
     "id": "lit-nor-30",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Genanse og verdighet» og «Gymnaslærer Pedersens beretning»?",
     "options": [
@@ -1471,7 +1121,7 @@
   },
   {
     "id": "lit-nor-31",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «Arv og miljø» (2016)?",
     "options": [
@@ -1485,7 +1135,7 @@
   },
   {
     "id": "lit-nor-32",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Full spredning» og «Nei og atter nei»?",
     "options": [
@@ -1499,7 +1149,7 @@
   },
   {
     "id": "lit-nor-33",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «En sjøens helt»-serien om norske krigsseilere?",
     "options": [
@@ -1513,7 +1163,7 @@
   },
   {
     "id": "lit-nor-34",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Mengele Zoo»?",
     "options": [
@@ -1527,7 +1177,7 @@
   },
   {
     "id": "lit-nor-35",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Hellemyrsfolket»?",
     "options": [
@@ -1541,7 +1191,7 @@
   },
   {
     "id": "lit-nor-36",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Alberte»-trilogien?",
     "options": [
@@ -1555,7 +1205,7 @@
   },
   {
     "id": "lit-nor-37",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «En flyktning krysser sitt spor», der Janteloven ble formulert?",
     "options": [
@@ -1569,7 +1219,7 @@
   },
   {
     "id": "lit-nor-38",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Sangen om den røde rubin» og «Lasso rundt fru Luna»?",
     "options": [
@@ -1583,7 +1233,7 @@
   },
   {
     "id": "lit-nor-39",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Haiene» og «Stillheten»?",
     "options": [
@@ -1597,7 +1247,7 @@
   },
   {
     "id": "lit-nor-40",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Lillelord»?",
     "options": [
@@ -1611,7 +1261,7 @@
   },
   {
     "id": "lit-nor-41",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Fugletribunalet»?",
     "options": [
@@ -1625,7 +1275,7 @@
   },
   {
     "id": "lit-nor-42",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Karius og Baktus»?",
     "options": [
@@ -1639,7 +1289,7 @@
   },
   {
     "id": "lit-nor-43",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev barneboken «Doktor Proktors prompepulver»?",
     "options": [
@@ -1653,7 +1303,7 @@
   },
   {
     "id": "lit-nor-44",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Til ungdommen» («Kringsatt av fiender»)?",
     "options": [
@@ -1667,7 +1317,7 @@
   },
   {
     "id": "lit-nor-45",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «De fire store» – hvilke fire forfattere regnes som «De fire store» i norsk litteratur?",
     "options": [
@@ -1681,7 +1331,7 @@
   },
   {
     "id": "lit-nor-46",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Synnøve Solbakken» og «En glad gutt»?",
     "options": [
@@ -1695,7 +1345,7 @@
   },
   {
     "id": "lit-nor-47",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Familien på Gilje»?",
     "options": [
@@ -1709,7 +1359,7 @@
   },
   {
     "id": "lit-nor-48",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Morgon og kveld» og «Septologien»?",
     "options": [
@@ -1723,7 +1373,7 @@
   },
   {
     "id": "lit-nor-49",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev diktsamlingen «Det er den draumen»?",
     "options": [
@@ -1737,7 +1387,7 @@
   },
   {
     "id": "lit-nor-50",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Julekveldsvisa» og «Du skal få en dag i mårå»?",
     "options": [
@@ -1751,7 +1401,7 @@
   },
   {
     "id": "lit-kri-26",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Og så var det ingen» (Ten Little Niggers / And Then There Were None)?",
     "options": [
@@ -1765,7 +1415,7 @@
   },
   {
     "id": "lit-kri-27",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Hunden fra Baskerville»?",
     "options": [
@@ -1779,7 +1429,7 @@
   },
   {
     "id": "lit-kri-28",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den kvinnelige journalisten som samarbeider med etterforskeren i Camilla Läckbergs bøker fra Fjällbacka?",
     "options": [
@@ -1793,7 +1443,7 @@
   },
   {
     "id": "lit-kri-29",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev bøkene om den danske politimannen Carl Mørck og «Avdeling Q»?",
     "options": [
@@ -1807,7 +1457,7 @@
   },
   {
     "id": "lit-kri-30",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Piken på toget» (The Girl on the Train)?",
     "options": [
@@ -1821,7 +1471,7 @@
   },
   {
     "id": "lit-kri-31",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter detektiven i Raymond Chandlers klassiske krimbøker (blant annet «Den lange søvnen»)?",
     "options": [
@@ -1835,7 +1485,7 @@
   },
   {
     "id": "lit-kri-32",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Engler og demoner» og «Inferno» med Robert Langdon?",
     "options": [
@@ -1849,7 +1499,7 @@
   },
   {
     "id": "lit-kri-33",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den norske krimforfatteren som skriver om etterforskeren K2 (Kolbjørn Kristiansen) i Oslo på 1960- og 70-tallet?",
     "options": [
@@ -1863,7 +1513,7 @@
   },
   {
     "id": "lit-kri-34",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Dracula» (1897)?",
     "options": [
@@ -1877,7 +1527,7 @@
   },
   {
     "id": "lit-kri-35",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Frankenstein» (1818)?",
     "options": [
@@ -1891,7 +1541,7 @@
   },
   {
     "id": "lit-kri-36",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Firmaets mann» (The Firm) og flere andre juridiske thrillere?",
     "options": [
@@ -1905,7 +1555,7 @@
   },
   {
     "id": "lit-kri-37",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den norske krimforfatteren som skrev «De dødes tjern» under pseudonymet Bernhard Borge?",
     "options": [
@@ -1919,7 +1569,7 @@
   },
   {
     "id": "lit-kri-38",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Jakten på Rød Oktober» med CIA-analytikeren Jack Ryan?",
     "options": [
@@ -1933,7 +1583,7 @@
   },
   {
     "id": "lit-kri-39",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skapte agenten Jason Bourne i «Hvem var Jason Bourne?»?",
     "options": [
@@ -1947,7 +1597,7 @@
   },
   {
     "id": "lit-kri-40",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev den svenske krimboken «Nobels testamente» med journalisten Annika Bengtzon?",
     "options": [
@@ -1961,7 +1611,7 @@
   },
   {
     "id": "lit-kri-41",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Det henger en engel alene i skogen» (under pseudonymet Samuel Bjørk)?",
     "options": [
@@ -1975,7 +1625,7 @@
   },
   {
     "id": "lit-kri-42",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den franske politidetektiven som røyker pipe i Georges Simenons bøker?",
     "options": [
@@ -1989,7 +1639,7 @@
   },
   {
     "id": "lit-kri-43",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Rosens navn», en middelalderkrim lagt til et italiensk kloster?",
     "options": [
@@ -2003,7 +1653,7 @@
   },
   {
     "id": "lit-kri-44",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Sjakalen» (The Day of the Jackal)?",
     "options": [
@@ -2017,7 +1667,7 @@
   },
   {
     "id": "lit-kri-45",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev spenningsboken «Ørnen har landet» og «Kanonene på Navarone» (Alistair MacLean skrev Navarone – hvem skrev «Ørnen har landet»)?",
     "options": [
@@ -2031,7 +1681,7 @@
   },
   {
     "id": "lit-kri-46",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev krimbøkene «Tysteren» og «Heks» om Anton Brekke?",
     "options": [
@@ -2045,7 +1695,7 @@
   },
   {
     "id": "lit-kri-47",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Den talentfulle mr. Ripley»?",
     "options": [
@@ -2059,7 +1709,7 @@
   },
   {
     "id": "lit-kri-48",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Psycho» (1959), som Alfred Hitchcock filmatiserte året etter?",
     "options": [
@@ -2073,7 +1723,7 @@
   },
   {
     "id": "lit-kri-49",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev spenningsromanen «Jurassic Park»?",
     "options": [
@@ -2087,7 +1737,7 @@
   },
   {
     "id": "lit-kri-50",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev spenningsboken «Nålen» (Eye of the Needle)?",
     "options": [
@@ -2100,358 +1750,8 @@
     "answerToken": "bGl0LWtyaS01MDox"
   },
   {
-    "id": "lit-myt-26",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den enorme sjøormen som ligger rundt hele verden i norrøn mytologi?",
-    "options": [
-      "Nidhogg",
-      "Midgardsormen",
-      "Fenrisulven",
-      "Fåvne"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yNjox"
-  },
-  {
-    "id": "lit-myt-27",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er visdommens og krigskunstens gudinne i gresk mytologi (som byen Athen er oppkalt etter)?",
-    "options": [
-      "Hera",
-      "Athene",
-      "Artemis",
-      "Afrodite"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yNzox"
-  },
-  {
-    "id": "lit-myt-28",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den hellige boken i jødedommen (de fem Mosebøkene)?",
-    "options": [
-      "Koranen",
-      "Toraen",
-      "Vedaene",
-      "Tripitaka"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yODox"
-  },
-  {
-    "id": "lit-myt-29",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er gudinnen for kjærlighet og fruktbarhet i norrøn mytologi (av vanenes ætt)?",
-    "options": [
-      "Frigg",
-      "Frøya",
-      "Idunn",
-      "Siv"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0yOTox"
-  },
-  {
-    "id": "lit-myt-30",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den trehodede hunden som vokter inngangen til dødsriket i gresk mytologi?",
-    "options": [
-      "Minotauros",
-      "Kerberos",
-      "Hydra",
-      "Kentaur"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zMDox"
-  },
-  {
-    "id": "lit-myt-31",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvor mange disipler hadde Jesus nærmest seg (de tolv apostlene)?",
-    "options": [
-      "10",
-      "12",
-      "14",
-      "7"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zMTox"
-  },
-  {
-    "id": "lit-myt-32",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den norrøne guden som vokter Bifrost og kan høre gresset gro?",
-    "options": [
-      "Tyr",
-      "Heimdall",
-      "Balder",
-      "Brage"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zMjox"
-  },
-  {
-    "id": "lit-myt-33",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem var den greske helten som måtte utføre tolv storverk (blant annet å drepe den nemeiske løven)?",
-    "options": [
-      "Akilles",
-      "Herkules (Herakles)",
-      "Thesevs",
-      "Jason"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zMzox"
-  },
-  {
-    "id": "lit-myt-34",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den viktigste pilegrimsbyen i islam (dit muslimer vender seg i bønn)?",
-    "options": [
-      "Medina",
-      "Mekka",
-      "Jerusalem",
-      "Damaskus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zNDox"
-  },
-  {
-    "id": "lit-myt-35",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er den romerske motparten til den greske guden Zevs?",
-    "options": [
-      "Mars",
-      "Jupiter",
-      "Neptun",
-      "Saturn"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zNTox"
-  },
-  {
-    "id": "lit-myt-36",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter de gylne eplene i norrøn mytologi som holder gudene evig unge, og hvem vokter dem?",
-    "options": [
-      "Frøya",
-      "Idunn",
-      "Skade",
-      "Nanna"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zNjox"
-  },
-  {
-    "id": "lit-myt-37",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken elv i India regnes som hellig i hinduismen?",
-    "options": [
-      "Indus",
-      "Ganges",
-      "Brahmaputra",
-      "Yamuna"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zNzox"
-  },
-  {
-    "id": "lit-myt-38",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er budbringeren blant de greske gudene, kjent for sine bevingede sandaler?",
-    "options": [
-      "Apollon",
-      "Hermes",
-      "Ares",
-      "Dionysos"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zODox"
-  },
-  {
-    "id": "lit-myt-39",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den største lysfesten i hinduismen?",
-    "options": [
-      "Holi",
-      "Diwali",
-      "Pongal",
-      "Navratri"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC0zOTox"
-  },
-  {
-    "id": "lit-myt-40",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken ukedag er oppkalt etter den norrøne guden Tor?",
-    "options": [
-      "Tirsdag",
-      "Torsdag",
-      "Onsdag",
-      "Fredag"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00MDox"
-  },
-  {
-    "id": "lit-myt-41",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem fløy for nær solen med vinger festet med voks, slik at voksen smeltet og han falt i havet?",
-    "options": [
-      "Daidalos",
-      "Ikaros",
-      "Persevs",
-      "Bellerofon"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00MTox"
-  },
-  {
-    "id": "lit-myt-42",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den katolske kirkens øverste leder, som bor i Vatikanet?",
-    "options": [
-      "Erkebiskopen",
-      "Paven",
-      "Kardinalen",
-      "Patriarken"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00Mjox"
-  },
-  {
-    "id": "lit-myt-43",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den vakre og gode guden i norrøn mytologi som ble drept av en pil laget av misteltein?",
-    "options": [
-      "Hod",
-      "Balder",
-      "Frøy",
-      "Forsete"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00Mzox"
-  },
-  {
-    "id": "lit-myt-44",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem var den greske kongen av Itaka som brukte ti år på å komme seg hjem etter Trojakrigen?",
-    "options": [
-      "Agamemnon",
-      "Odyssevs",
-      "Menelaos",
-      "Akhilles"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00NDox"
-  },
-  {
-    "id": "lit-myt-45",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den egyptiske solguden med falkehode?",
-    "options": [
-      "Anubis",
-      "Ra (eller Horus)",
-      "Osiris",
-      "Set"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00NTox"
-  },
-  {
-    "id": "lit-myt-46",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken ukedag er oppkalt etter Odin?",
-    "options": [
-      "Tirsdag",
-      "Onsdag",
-      "Torsdag",
-      "Fredag"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00Njox"
-  },
-  {
-    "id": "lit-myt-47",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter fabeldyret i gresk mytologi som er halvt menneske og halvt hest?",
-    "options": [
-      "Minotauros",
-      "Kentaur",
-      "Satyr",
-      "Pegasus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00Nzox"
-  },
-  {
-    "id": "lit-myt-48",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken reformasjon på 1500-tallet ble startet av Martin Luther i Tyskland?",
-    "options": [
-      "Motreformasjonen",
-      "Den protestantiske reformasjonen",
-      "Den franske revolusjonen",
-      "Opplysningstiden"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00ODox"
-  },
-  {
-    "id": "lit-myt-49",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den bevingede hesten i gresk mytologi?",
-    "options": [
-      "Sleipner",
-      "Pegasus",
-      "Bukefalos",
-      "Chiron"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC00OTox"
-  },
-  {
-    "id": "lit-myt-50",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvor mange dager varer fasten før påske i kristen tradisjon (fra askeonsdag til påskeaften, unntatt søndagene)?",
-    "options": [
-      "30 dager",
-      "40 dager",
-      "50 dager",
-      "14 dager"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01MDox"
-  },
-  {
     "id": "lit-kun-26",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner malte «Syk pike» og «Madonna»?",
     "options": [
@@ -2465,7 +1765,7 @@
   },
   {
     "id": "lit-kun-27",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den lille, sinte gutteskulpturen av bronse i Vigelandsparken?",
     "options": [
@@ -2479,7 +1779,7 @@
   },
   {
     "id": "lit-kun-28",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken belgisk surrealist malte en pipe med teksten «Ceci n’est pas une pipe» (Dette er ikke en pipe)?",
     "options": [
@@ -2493,7 +1793,7 @@
   },
   {
     "id": "lit-kun-29",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Venus’ fødsel» i renessansen?",
     "options": [
@@ -2507,7 +1807,7 @@
   },
   {
     "id": "lit-kun-30",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner er berømt for sine fargesterke malerier fra Jølster i Sunnfjord?",
     "options": [
@@ -2521,7 +1821,7 @@
   },
   {
     "id": "lit-kun-31",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den danske arkitekten som tegnet Operahuset i Sydney?",
     "options": [
@@ -2535,7 +1835,7 @@
   },
   {
     "id": "lit-kun-32",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Dansetimen» og var kjent for sine mange malerier av ballettdansere?",
     "options": [
@@ -2549,7 +1849,7 @@
   },
   {
     "id": "lit-kun-33",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner regnes som «norsk malerkunsts far» og malte «Fra Stalheim»?",
     "options": [
@@ -2563,7 +1863,7 @@
   },
   {
     "id": "lit-kun-34",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter det nye Munchmuseet i Bjørvika i Oslo (åpnet i 2021) ofte kalt i arkitekturen på grunn av toppen som lener seg?",
     "options": [
@@ -2577,7 +1877,7 @@
   },
   {
     "id": "lit-kun-35",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Skolen i Athen» i Vatikanet?",
     "options": [
@@ -2591,7 +1891,7 @@
   },
   {
     "id": "lit-kun-36",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken stilretning i arkitektur og kunst rundt 1900 er kjent for organiske, bølgete linjer (som i Ålesund)?",
     "options": [
@@ -2605,7 +1905,7 @@
   },
   {
     "id": "lit-kun-37",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Soft City» og «Hariton Pushwagner»-verkene?",
     "options": [
@@ -2619,7 +1919,7 @@
   },
   {
     "id": "lit-kun-38",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken amerikansk kunstner malte «Nighthawks» (fire personer på en diner om natten)?",
     "options": [
@@ -2633,7 +1933,7 @@
   },
   {
     "id": "lit-kun-39",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem var kjent for «dryppmalerier» (action painting) der han helte maling på lerret på gulvet?",
     "options": [
@@ -2647,7 +1947,7 @@
   },
   {
     "id": "lit-kun-40",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken nederlandsk kunstner er kjent for abstrakte bilder med svarte linjer og firkanter i rødt, gult og blått?",
     "options": [
@@ -2661,7 +1961,7 @@
   },
   {
     "id": "lit-kun-41",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den norske kunstneren som maler i klassisk stil inspirert av Rembrandt (blant annet «Skumring»)?",
     "options": [
@@ -2675,7 +1975,7 @@
   },
   {
     "id": "lit-kun-42",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken bygning i Oslo fra 1950 er kjent for sine to høye tårn i rød teglstein ved fjorden?",
     "options": [
@@ -2689,7 +1989,7 @@
   },
   {
     "id": "lit-kun-43",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem tegnet det berømte Guggenheim-museet i Bilbao i Spania (dekket av titanplater)?",
     "options": [
@@ -2703,7 +2003,7 @@
   },
   {
     "id": "lit-kun-44",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken kunstner er kjent for sine «umulige» trapper og optiske illusjoner (som «Relativity»)?",
     "options": [
@@ -2717,7 +2017,7 @@
   },
   {
     "id": "lit-kun-45",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte det kjente bildet «Blå interiør» i 1883?",
     "options": [
@@ -2731,7 +2031,7 @@
   },
   {
     "id": "lit-kun-46",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva kalles den arkitekturstilen i Norge på 1930-tallet som fokuserte på rene linjer, flate tak og funksjon (f.eks. Ekebergrestauranten)?",
     "options": [
@@ -2745,7 +2045,7 @@
   },
   {
     "id": "lit-kun-47",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Solsikker» (Sunflowers) i Arles i 1888?",
     "options": [
@@ -2759,7 +2059,7 @@
   },
   {
     "id": "lit-kun-48",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken spansk arkitekt tegnet både Sagrada Família og Park Güell i Barcelona?",
     "options": [
@@ -2773,7 +2073,7 @@
   },
   {
     "id": "lit-kun-49",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem laget den store skulpturen av en elg i blankt stål («Storelgen») i Østerdalen?",
     "options": [
@@ -2787,7 +2087,7 @@
   },
   {
     "id": "lit-kun-50",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter det nye Nasjonalmuseet i Oslo som åpnet i 2022 ved Aker Brygge?",
     "options": [
@@ -2801,7 +2101,7 @@
   },
   {
     "id": "lit-nor-51",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Folk og røvere i Kardemomme by»?",
     "options": [
@@ -2815,7 +2115,7 @@
   },
   {
     "id": "lit-nor-52",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Pelle Politibil» (bøkene)?",
     "options": [
@@ -2829,7 +2129,7 @@
   },
   {
     "id": "lit-nor-53",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Bukkene Bruse på badeland»?",
     "options": [
@@ -2843,7 +2143,7 @@
   },
   {
     "id": "lit-nor-54",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Jernvognen» (regnet som en av de første store norske kriminalromanene, 1909)?",
     "options": [
@@ -2857,7 +2157,7 @@
   },
   {
     "id": "lit-nor-55",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Gengangere» og «Byggmester Solness»?",
     "options": [
@@ -2871,7 +2171,7 @@
   },
   {
     "id": "lit-nor-56",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Kompani Orheim» og «Mannen som elsket Yngve»?",
     "options": [
@@ -2885,7 +2185,7 @@
   },
   {
     "id": "lit-nor-57",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «De gales hus»?",
     "options": [
@@ -2899,7 +2199,7 @@
   },
   {
     "id": "lit-nor-58",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Skammens stein» / «To søstre»?",
     "options": [
@@ -2913,7 +2213,7 @@
   },
   {
     "id": "lit-nor-59",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Sovjetistan» og «Grensen»?",
     "options": [
@@ -2927,7 +2227,7 @@
   },
   {
     "id": "lit-nor-60",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Hvite niggere» (1986)?",
     "options": [
@@ -2941,7 +2241,7 @@
   },
   {
     "id": "lit-nor-61",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Forføreren» (den første boken i Jonas Wergeland-trilogien)?",
     "options": [
@@ -2955,7 +2255,7 @@
   },
   {
     "id": "lit-nor-62",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Tante Ulrikkes vei» (2017)?",
     "options": [
@@ -2969,7 +2269,7 @@
   },
   {
     "id": "lit-nor-63",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Da vi var yngre» (2023), som fikk Bokhandlerprisen?",
     "options": [
@@ -2983,7 +2283,7 @@
   },
   {
     "id": "lit-nor-64",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Søsterklokkene» og «Hel ved»?",
     "options": [
@@ -2997,7 +2297,7 @@
   },
   {
     "id": "lit-nor-65",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Slåttekar i himmelen»?",
     "options": [
@@ -3011,7 +2311,7 @@
   },
   {
     "id": "lit-nor-66",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «De urolige»?",
     "options": [
@@ -3025,7 +2325,7 @@
   },
   {
     "id": "lit-nor-67",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Min skyld» (2021), som vant Bokhandlerprisen?",
     "options": [
@@ -3039,7 +2339,7 @@
   },
   {
     "id": "lit-nor-68",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Kranes konditori»?",
     "options": [
@@ -3053,7 +2353,7 @@
   },
   {
     "id": "lit-nor-69",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Juvikfolket»?",
     "options": [
@@ -3067,7 +2367,7 @@
   },
   {
     "id": "lit-nor-70",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Den siste viking» om lofotfiskerne?",
     "options": [
@@ -3081,7 +2381,7 @@
   },
   {
     "id": "lit-nor-71",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Pelle og Proffen»-bøkene («Døden på Oslo S», «Giftige løgner»)?",
     "options": [
@@ -3095,7 +2395,7 @@
   },
   {
     "id": "lit-nor-72",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Markus og Diana»-bøkene?",
     "options": [
@@ -3109,7 +2409,7 @@
   },
   {
     "id": "lit-nor-73",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Gubben og katten» (svensk, men svært populær i Norge)?",
     "options": [
@@ -3123,7 +2423,7 @@
   },
   {
     "id": "lit-nor-74",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev bøkene om «Albert Åberg»?",
     "options": [
@@ -3137,7 +2437,7 @@
   },
   {
     "id": "lit-nor-75",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Tonje Glimmerdal»?",
     "options": [
@@ -3151,7 +2451,7 @@
   },
   {
     "id": "lit-kri-51",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Døden på Nilen»?",
     "options": [
@@ -3165,7 +2465,7 @@
   },
   {
     "id": "lit-kri-52",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Rødstrupe» og «Sorgenfri»?",
     "options": [
@@ -3179,7 +2479,7 @@
   },
   {
     "id": "lit-kri-53",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem er etterforskeren i Anne Holts bøker som er tidligere politibetjent og lesbisk?",
     "options": [
@@ -3193,7 +2493,7 @@
   },
   {
     "id": "lit-kri-54",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Hypnotisøren» (under pseudonymet Lars Kepler)?",
     "options": [
@@ -3207,7 +2507,7 @@
   },
   {
     "id": "lit-kri-55",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Jenta i isen» (Robert Bryndza) eller «Kastanjemannen»?",
     "options": [
@@ -3221,7 +2521,7 @@
   },
   {
     "id": "lit-kri-56",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Et studie i rødt» (den aller første boken om Sherlock Holmes)?",
     "options": [
@@ -3235,7 +2535,7 @@
   },
   {
     "id": "lit-kri-57",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Morderen uten ansikt» (den første boken om Kurt Wallander)?",
     "options": [
@@ -3249,7 +2549,7 @@
   },
   {
     "id": "lit-kri-58",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Isprinsessen» og «Predikanten» fra Fjällbacka?",
     "options": [
@@ -3263,7 +2563,7 @@
   },
   {
     "id": "lit-kri-59",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Jakthundene» og «Hulemannen» om William Wisting?",
     "options": [
@@ -3277,7 +2577,7 @@
   },
   {
     "id": "lit-kri-60",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Skumringstimen» eller «Den tause pasienten» (The Silent Patient)?",
     "options": [
@@ -3291,7 +2591,7 @@
   },
   {
     "id": "lit-kri-61",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Mannen som ikke var morder» (om Sebastian Bergman)?",
     "options": [
@@ -3305,7 +2605,7 @@
   },
   {
     "id": "lit-kri-62",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Torsdagsmordklubben» (The Thursday Murder Club)?",
     "options": [
@@ -3319,7 +2619,7 @@
   },
   {
     "id": "lit-kri-63",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvilken berømt forfatter skriver krimbøkene om Cormoran Strike under pseudonymet Robert Galbraith?",
     "options": [
@@ -3333,7 +2633,7 @@
   },
   {
     "id": "lit-kri-64",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Misery» og «Carrie»?",
     "options": [
@@ -3347,7 +2647,7 @@
   },
   {
     "id": "lit-kri-65",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Elskede Poona» om Konrad Sejer?",
     "options": [
@@ -3361,7 +2661,7 @@
   },
   {
     "id": "lit-kri-66",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den fiktive byen der Varg Veum jobber som privatdetektiv?",
     "options": [
@@ -3375,7 +2675,7 @@
   },
   {
     "id": "lit-kri-67",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Kvinnen i buret» (den første boken om Avdeling Q)?",
     "options": [
@@ -3389,7 +2689,7 @@
   },
   {
     "id": "lit-kri-68",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Bitre blomster» (den første boken om Varg Veum, 1977)?",
     "options": [
@@ -3403,7 +2703,7 @@
   },
   {
     "id": "lit-kri-69",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Slangebæreren» (den første boken om Cato Isaksen)?",
     "options": [
@@ -3417,7 +2717,7 @@
   },
   {
     "id": "lit-kri-70",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Flaggermusmannen» (den aller første boken om Harry Hole, som foregår i Australia)?",
     "options": [
@@ -3431,7 +2731,7 @@
   },
   {
     "id": "lit-kri-71",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Malteserfalken» med privatdetektiven Sam Spade?",
     "options": [
@@ -3445,7 +2745,7 @@
   },
   {
     "id": "lit-kri-72",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Mordet på Roger Ackroyd»?",
     "options": [
@@ -3459,7 +2759,7 @@
   },
   {
     "id": "lit-kri-73",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Dr. Jekyll og Mr. Hyde»?",
     "options": [
@@ -3473,7 +2773,7 @@
   },
   {
     "id": "lit-kri-74",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Ravnen» og «Mordene i Rue Morgue» (ofte kalt verdens første detektivhistorie)?",
     "options": [
@@ -3487,7 +2787,7 @@
   },
   {
     "id": "lit-kri-75",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Jenta som lekte med ilden»?",
     "options": [
@@ -3500,358 +2800,8 @@
     "answerToken": "bGl0LWtyaS03NTox"
   },
   {
-    "id": "lit-myt-51",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er krigens gud i norrøn mytologi (som tirsdag er oppkalt etter)?",
-    "options": [
-      "Tor",
-      "Tyr",
-      "Odin",
-      "Heimdall"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01MTox"
-  },
-  {
-    "id": "lit-myt-52",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter gudinnen for ekteskap og familie i gresk mytologi, som er gift med Zevs?",
-    "options": [
-      "Athene",
-      "Hera",
-      "Afrodite",
-      "Demeter"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01Mjox"
-  },
-  {
-    "id": "lit-myt-53",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken ukedag er oppkalt etter den norrøne gudinnen Frigg (eller Frøya)?",
-    "options": [
-      "Torsdag",
-      "Fredag",
-      "Lørdag",
-      "Søndag"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01Mzox"
-  },
-  {
-    "id": "lit-myt-54",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den greske guden for vin og fest?",
-    "options": [
-      "Apollon",
-      "Dionysos",
-      "Hermes",
-      "Hefaistos"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01NDox"
-  },
-  {
-    "id": "lit-myt-55",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter dødsriket i norrøn mytologi, styrt av Lokis datter?",
-    "options": [
-      "Valhall",
-      "Helheim",
-      "Åsgard",
-      "Jotunheim"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01NTox"
-  },
-  {
-    "id": "lit-myt-56",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem var den første profeten i islam (grunnleggeren)?",
-    "options": [
-      "Abraham",
-      "Muhammed",
-      "Moses",
-      "Jesus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01Njox"
-  },
-  {
-    "id": "lit-myt-57",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter de kvinnelige krigsvesenene i norrøn mytologi som henter falne krigere til Valhall?",
-    "options": [
-      "Nornene",
-      "Valkyrjene",
-      "Alvene",
-      "Jotnene"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01Nzox"
-  },
-  {
-    "id": "lit-myt-58",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den enøyde kjempen i gresk mytologi som Odyssevs lurte?",
-    "options": [
-      "Minotauros",
-      "Kyklopen (Polyfemos)",
-      "Kerberos",
-      "Hydra"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01ODox"
-  },
-  {
-    "id": "lit-myt-59",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den hellige byen for sikher i India, der Det gylne tempelet ligger?",
-    "options": [
-      "Varanasi",
-      "Amritsar",
-      "Delhi",
-      "Jaipur"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC01OTox"
-  },
-  {
-    "id": "lit-myt-60",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er solens, musikkens og spådomskunstens gud i gresk mytologi?",
-    "options": [
-      "Hermes",
-      "Apollon",
-      "Ares",
-      "Poseidon"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02MDox"
-  },
-  {
-    "id": "lit-myt-61",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den romerske guden for kjærlighet (ofte avbildet som en liten gutt med pil og bue)?",
-    "options": [
-      "Mars",
-      "Cupido (Amor)",
-      "Merkur",
-      "Bacchus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02MTox"
-  },
-  {
-    "id": "lit-myt-62",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken religion har «Karma» og «Reinkarnasjon» (gjenfødelse) som sentrale begreper (sammen med buddhismen)?",
-    "options": [
-      "Kristendommen",
-      "Hinduismen",
-      "Islam",
-      "Jødedommen"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02Mjox"
-  },
-  {
-    "id": "lit-myt-63",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter brønnen under Yggdrasil der Odin ofret det ene øyet sitt for å få visdom?",
-    "options": [
-      "Urds brønn",
-      "Mimes brønn",
-      "Hvergelme",
-      "Gjallar"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02Mzox"
-  },
-  {
-    "id": "lit-myt-64",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter uhyret i gresk mytologi som var halvt menneske og halvt okse, og bodde i Labyrinten på Kreta?",
-    "options": [
-      "Kentaur",
-      "Minotauros",
-      "Sfinks",
-      "Satyr"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02NDox"
-  },
-  {
-    "id": "lit-myt-65",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken høytid i kristendommen feires til minne om Jesu oppstandelse?",
-    "options": [
-      "Jul",
-      "Påske",
-      "Pinse",
-      "Kristi himmelfartsdag"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02NTox"
-  },
-  {
-    "id": "lit-myt-66",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter de tre skjebnegudinnene i norrøn mytologi (Urd, Verdande og Skuld)?",
-    "options": [
-      "Valkyrjene",
-      "Nornene",
-      "Disene",
-      "Åsynjene"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02Njox"
-  },
-  {
-    "id": "lit-myt-67",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er jaktens og månens gudinne i gresk mytologi?",
-    "options": [
-      "Hera",
-      "Artemis",
-      "Athene",
-      "Hestia"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02Nzox"
-  },
-  {
-    "id": "lit-myt-68",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den fastende måneden i islam?",
-    "options": [
-      "Shawwal",
-      "Ramadan",
-      "Muharram",
-      "Dhul-Hijjah"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02ODox"
-  },
-  {
-    "id": "lit-myt-69",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter skipet i norrøn mytologi som er laget av døde menns negler og skal seile under Ragnarok?",
-    "options": [
-      "Skibladner",
-      "Naglfar",
-      "Ormen Lange",
-      "Ringhorne"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC02OTox"
-  },
-  {
-    "id": "lit-myt-70",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter fjellet i Hellas der de tolv olympiske gudene bodde?",
-    "options": [
-      "Parnassos",
-      "Olympen",
-      "Ida",
-      "Athos"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC03MDox"
-  },
-  {
-    "id": "lit-myt-71",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem var den første mannen og kvinnen i Bibelen?",
-    "options": [
-      "Abraham og Sara",
-      "Adam og Eva",
-      "Noah og Naama",
-      "Isak og Rebekka"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC03MTox"
-  },
-  {
-    "id": "lit-myt-72",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den egyptiske guden for balsamering og de døde, ofte avbildet med sjakalhode?",
-    "options": [
-      "Ra",
-      "Anubis",
-      "Horus",
-      "Thot"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC03Mjox"
-  },
-  {
-    "id": "lit-myt-73",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den greske gudinnen for jordbruk og årstider?",
-    "options": [
-      "Artemis",
-      "Demeter",
-      "Persefone",
-      "Hera"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC03Mzox"
-  },
-  {
-    "id": "lit-myt-74",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den store fuglen i mytologien som brenner opp og gjenoppstår fra sin egen aske?",
-    "options": [
-      "Griff",
-      "Føniks",
-      "Roc",
-      "Harpie"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC03NDox"
-  },
-  {
-    "id": "lit-myt-75",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter kirkesamfunnet som flest nordmenn tilhører?",
-    "options": [
-      "Den katolske kirke",
-      "Den norske kirke (luthersk)",
-      "Pinsebevegelsen",
-      "Metodistkirken"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dC03NTox"
-  },
-  {
     "id": "lit-kun-51",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Guernica» i 1937 som en protest mot bombingen under den spanske borgerkrigen?",
     "options": [
@@ -3865,7 +2815,7 @@
   },
   {
     "id": "lit-kun-52",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den berømte skulpturen av en naken kvinne (eller gudinne) uten armer som står i Louvre?",
     "options": [
@@ -3879,7 +2829,7 @@
   },
   {
     "id": "lit-kun-53",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Vannliljer» i hagen sin i Giverny?",
     "options": [
@@ -3893,7 +2843,7 @@
   },
   {
     "id": "lit-kun-54",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner malte «Fra Jølster» og «St. Hansbål ved Jølstravatnet»?",
     "options": [
@@ -3907,7 +2857,7 @@
   },
   {
     "id": "lit-kun-55",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem tegnet «Fallingwater», det berømte huset bygget over en foss i Pennsylvania?",
     "options": [
@@ -3921,7 +2871,7 @@
   },
   {
     "id": "lit-kun-56",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken kunstner er kjent for å ha kuttet av seg deler av sitt eget øre?",
     "options": [
@@ -3935,7 +2885,7 @@
   },
   {
     "id": "lit-kun-57",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den berømte parken i Oslo med over 200 skulpturer av én og samme kunstner?",
     "options": [
@@ -3949,7 +2899,7 @@
   },
   {
     "id": "lit-kun-58",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Frokost i det grønne» (1863)?",
     "options": [
@@ -3963,7 +2913,7 @@
   },
   {
     "id": "lit-kun-59",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken stilretning i kunsten fra 1900-tallet er kjent for å bryte opp motiver i geometriske former (blant annet Picasso og Braque)?",
     "options": [
@@ -3977,7 +2927,7 @@
   },
   {
     "id": "lit-kun-60",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den kjente norske skulpturparken i Oslo som fokuserer på kvinnelige motiver og samtidskunst?",
     "options": [
@@ -3991,7 +2941,7 @@
   },
   {
     "id": "lit-kun-61",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Las Meninas» (Hoffdamene) i Spania på 1600-tallet?",
     "options": [
@@ -4005,7 +2955,7 @@
   },
   {
     "id": "lit-kun-62",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken dansk arkitektgruppe står bak bygninger som «8-tallet» og VM-husene i København (ledet av Bjarke Ingels)?",
     "options": [
@@ -4019,7 +2969,7 @@
   },
   {
     "id": "lit-kun-63",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem laget den kjente skulpturen «Ballonghund» (Balloon Dog) i blankt stål?",
     "options": [
@@ -4033,7 +2983,7 @@
   },
   {
     "id": "lit-kun-64",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner malte «Nøkken» og «Soria Moria slott»?",
     "options": [
@@ -4047,7 +2997,7 @@
   },
   {
     "id": "lit-kun-65",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter det kjente kunstmuseet på Høvikodden i Bærum?",
     "options": [
@@ -4061,7 +3011,7 @@
   },
   {
     "id": "lit-kun-66",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Skapelsen av Adam» i taket på Det sixtinske kapell?",
     "options": [
@@ -4075,7 +3025,7 @@
   },
   {
     "id": "lit-kun-67",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter det kjente museet og skulpturparken på Jevnaker med den vridde bygningen «The Twist»?",
     "options": [
@@ -4089,7 +3039,7 @@
   },
   {
     "id": "lit-kun-68",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Den store bølgen ved Kanagawa» (et berømt japansk tresnitt)?",
     "options": [
@@ -4103,7 +3053,7 @@
   },
   {
     "id": "lit-kun-69",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner sto bak den store utsmykningen i Oslo rådhus («Arbeid, administrasjon, fest»)?",
     "options": [
@@ -4117,7 +3067,7 @@
   },
   {
     "id": "lit-kun-70",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den kjente kunstneren som pakket inn hele Riksdagen i Berlin og Triumfbuen i Paris i stoff?",
     "options": [
@@ -4131,7 +3081,7 @@
   },
   {
     "id": "lit-kun-71",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken dansk-islandsk kunstner laget den gigantiske kunstige solen («The Weather Project») i Tate Modern?",
     "options": [
@@ -4145,7 +3095,7 @@
   },
   {
     "id": "lit-kun-72",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Melkepiken» (The Milkmaid)?",
     "options": [
@@ -4159,7 +3109,7 @@
   },
   {
     "id": "lit-kun-73",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk arkitekt tegnet Det kongelige slott i Oslo?",
     "options": [
@@ -4173,7 +3123,7 @@
   },
   {
     "id": "lit-kun-74",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva heter den kjente maleteknikken der man maler med vannoppløselige farger på vått papir?",
     "options": [
@@ -4187,7 +3137,7 @@
   },
   {
     "id": "lit-kun-75",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Livets dans» og «Pikene på broen»?",
     "options": [
@@ -4201,7 +3151,7 @@
   },
   {
     "id": "lit-norsk-76",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev romanen «Tante Ulrikkes vei» fra 2017?",
     "options": [
@@ -4215,7 +3165,7 @@
   },
   {
     "id": "lit-norsk-77",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «Hør her’a!» som kom ut i 2020?",
     "options": [
@@ -4229,7 +3179,7 @@
   },
   {
     "id": "lit-norsk-78",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev den kjente romanen «Naiv. Super.» fra 1996?",
     "options": [
@@ -4243,7 +3193,7 @@
   },
   {
     "id": "lit-norsk-79",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter fikk Nordisk råds litteraturpris for «Ut og stjæle hester»?",
     "options": [
@@ -4257,7 +3207,7 @@
   },
   {
     "id": "lit-norsk-80",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev skuespillet «Vildanden» fra 1884?",
     "options": [
@@ -4271,7 +3221,7 @@
   },
   {
     "id": "lit-norsk-81",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «De usynlige» om livet på Barrøy?",
     "options": [
@@ -4285,7 +3235,7 @@
   },
   {
     "id": "lit-norsk-82",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Søsterklokkene», første bok i Hekne-trilogien?",
     "options": [
@@ -4299,7 +3249,7 @@
   },
   {
     "id": "lit-norsk-83",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter mottok Nobelprisen i litteratur i 2023?",
     "options": [
@@ -4313,7 +3263,7 @@
   },
   {
     "id": "lit-norsk-84",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Arv og miljø» fra 2016?",
     "options": [
@@ -4327,7 +3277,7 @@
   },
   {
     "id": "lit-norsk-85",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «Beatles» om fire gutter i Oslo på 1960-tallet?",
     "options": [
@@ -4341,7 +3291,7 @@
   },
   {
     "id": "lit-norsk-86",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skapte karakteren Elling i en serie romaner?",
     "options": [
@@ -4355,7 +3305,7 @@
   },
   {
     "id": "lit-norsk-87",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Mannen som elsket Yngve»?",
     "options": [
@@ -4369,7 +3319,7 @@
   },
   {
     "id": "lit-norsk-88",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «Full spredning» om en fastlege i krise?",
     "options": [
@@ -4383,7 +3333,7 @@
   },
   {
     "id": "lit-norsk-89",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Fugletribunalet» som også ble satt opp som teaterstykke?",
     "options": [
@@ -4397,7 +3347,7 @@
   },
   {
     "id": "lit-norsk-90",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Sofies verden», en roman om filosofiens historie?",
     "options": [
@@ -4411,7 +3361,7 @@
   },
   {
     "id": "lit-norsk-91",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «Dina»-bøkene, der den første heter «Dinas bok»?",
     "options": [
@@ -4425,7 +3375,7 @@
   },
   {
     "id": "lit-norsk-92",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev barnebøkene om «Albert Åberg»?",
     "options": [
@@ -4439,7 +3389,7 @@
   },
   {
     "id": "lit-norsk-93",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev bøkene om «Mormor og de åtte ungene»?",
     "options": [
@@ -4453,7 +3403,7 @@
   },
   {
     "id": "lit-norsk-94",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Karius og Baktus» og «Folk og røvere i Kardemomme by»?",
     "options": [
@@ -4467,7 +3417,7 @@
   },
   {
     "id": "lit-norsk-95",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk dikter skrev «Du må ikke sove»?",
     "options": [
@@ -4481,7 +3431,7 @@
   },
   {
     "id": "lit-norsk-96",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Til ungdommen» (Kringsatt av fiender)?",
     "options": [
@@ -4495,7 +3445,7 @@
   },
   {
     "id": "lit-norsk-97",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev romanen «Amtmandens Døtre» fra 1854–55?",
     "options": [
@@ -4509,7 +3459,7 @@
   },
   {
     "id": "lit-norsk-98",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev romanen «Kransen», første bind i «Kristin Lavransdatter»?",
     "options": [
@@ -4523,7 +3473,7 @@
   },
   {
     "id": "lit-norsk-99",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvem skrev «Genanse og verdighet»?",
     "options": [
@@ -4537,7 +3487,7 @@
   },
   {
     "id": "lit-norsk-100",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Norsk litteratur",
     "question": "Hvilken norsk forfatter skrev «Da vi var yngre» fra 2023?",
     "options": [
@@ -4551,7 +3501,7 @@
   },
   {
     "id": "lit-krim-76",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den kvinnelige etterforskeren i Karin Fossums bøker?",
     "options": [
@@ -4565,7 +3515,7 @@
   },
   {
     "id": "lit-krim-77",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem har skapt den norske privatdetektiven Varg Veum?",
     "options": [
@@ -4579,7 +3529,7 @@
   },
   {
     "id": "lit-krim-78",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "I hvilken norsk by holder privatdetektiven Varg Veum til?",
     "options": [
@@ -4593,7 +3543,7 @@
   },
   {
     "id": "lit-krim-79",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter etterforskeren i Anne Holts tidlige krimromaner, blant annet «Blind gudinne»?",
     "options": [
@@ -4607,7 +3557,7 @@
   },
   {
     "id": "lit-krim-80",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem har skrevet bøkene om politietterforsker William Wisting?",
     "options": [
@@ -4621,7 +3571,7 @@
   },
   {
     "id": "lit-krim-81",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skapte etterforskeren Cato Isaksen?",
     "options": [
@@ -4635,7 +3585,7 @@
   },
   {
     "id": "lit-krim-82",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Snømannen» med Harry Hole i hovedrollen?",
     "options": [
@@ -4649,7 +3599,7 @@
   },
   {
     "id": "lit-krim-83",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den svenske etterforskeren i Henning Mankells krimbøker?",
     "options": [
@@ -4663,7 +3613,7 @@
   },
   {
     "id": "lit-krim-84",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter forfatterduoen bak psevdonymet Lars Kepler?",
     "options": [
@@ -4677,7 +3627,7 @@
   },
   {
     "id": "lit-krim-85",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den danske etterforskeren i Jussi Adler-Olsens serie om Avdeling Q?",
     "options": [
@@ -4691,7 +3641,7 @@
   },
   {
     "id": "lit-krim-86",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Menn som hater kvinner»?",
     "options": [
@@ -4705,7 +3655,7 @@
   },
   {
     "id": "lit-krim-87",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter hackeren som spiller en sentral rolle i Stieg Larssons Millennium-trilogi?",
     "options": [
@@ -4719,7 +3669,7 @@
   },
   {
     "id": "lit-krim-88",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvilken svensk krimforfatter har lagt mange av sine bøker til kystbyen Fjällbacka?",
     "options": [
@@ -4733,7 +3683,7 @@
   },
   {
     "id": "lit-krim-89",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev krimromanen «Mord på Orientekspressen»?",
     "options": [
@@ -4747,7 +3697,7 @@
   },
   {
     "id": "lit-krim-90",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den eldre amatørdetektiven som bor i landsbyen St. Mary Mead i Agatha Christies bøker?",
     "options": [
@@ -4761,7 +3711,7 @@
   },
   {
     "id": "lit-krim-91",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter Sherlock Holmes’ trofaste venn og biograf?",
     "options": [
@@ -4775,7 +3725,7 @@
   },
   {
     "id": "lit-krim-92",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvilken forfatter skrev thrilleren «Engler og demoner»?",
     "options": [
@@ -4789,7 +3739,7 @@
   },
   {
     "id": "lit-krim-93",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter symbolforskeren som er hovedperson i «Da Vinci-koden»?",
     "options": [
@@ -4803,7 +3753,7 @@
   },
   {
     "id": "lit-krim-94",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skapte actionhelten Jack Reacher?",
     "options": [
@@ -4817,7 +3767,7 @@
   },
   {
     "id": "lit-krim-95",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hva heter den kannibalistiske psykiateren i Thomas Harris’ bøker?",
     "options": [
@@ -4831,7 +3781,7 @@
   },
   {
     "id": "lit-krim-96",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Ondskapens hotell» (The Shining)?",
     "options": [
@@ -4845,7 +3795,7 @@
   },
   {
     "id": "lit-krim-97",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev spionromanen «Tinker, Tailor, Soldier, Spy»?",
     "options": [
@@ -4859,7 +3809,7 @@
   },
   {
     "id": "lit-krim-98",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skapte den britiske agenten James Bond?",
     "options": [
@@ -4873,7 +3823,7 @@
   },
   {
     "id": "lit-krim-99",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvilken norsk forfatter skrev «De dødes tjern» under psevdonymet Bernhard Borge?",
     "options": [
@@ -4887,7 +3837,7 @@
   },
   {
     "id": "lit-krim-100",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Krim & spenning",
     "question": "Hvem skrev «Jernvognen» fra 1909 under psevdonymet Stein Riverton?",
     "options": [
@@ -4900,358 +3850,8 @@
     "answerToken": "bGl0LWtyaW0tMTAwOjI="
   },
   {
-    "id": "lit-myte-76",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter ravnene til Odin i norrøn mytologi?",
-    "options": [
-      "Gere og Freke",
-      "Tanngrisnir og Tanngnjost",
-      "Hugin og Munin",
-      "Skinfakse og Rimfakse"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzY6Mg=="
-  },
-  {
-    "id": "lit-myte-77",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter Tors hammer i norrøn mytologi?",
-    "options": [
-      "Gram",
-      "Draupner",
-      "Gungnir",
-      "Mjølner"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzc6Mw=="
-  },
-  {
-    "id": "lit-myte-78",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter verdenstreet i norrøn mytologi?",
-    "options": [
-      "Midgard",
-      "Bifrost",
-      "Yggdrasil",
-      "Valhall"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzg6Mg=="
-  },
-  {
-    "id": "lit-myte-79",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter regnbuebroen som forbinder menneskenes verden med gudenes verden i norrøn mytologi?",
-    "options": [
-      "Gjallarbrua",
-      "Bifrost",
-      "Asgard",
-      "Yggdrasil"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzk6MQ=="
-  },
-  {
-    "id": "lit-myte-80",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken norrøn gud vokter Bifrost og kan høre gresset gro?",
-    "options": [
-      "Brage",
-      "Heimdall",
-      "Ty",
-      "Balder"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODA6MQ=="
-  },
-  {
-    "id": "lit-myte-81",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter Odins åttebeinte hest?",
-    "options": [
-      "Svadilfare",
-      "Grane",
-      "Gullfakse",
-      "Sleipner"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODE6Mw=="
-  },
-  {
-    "id": "lit-myte-82",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken gudinne i norrøn mytologi rår over de døde i dødsriket Helheim?",
-    "options": [
-      "Frigg",
-      "Hel",
-      "Frøya",
-      "Idunn"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODI6MQ=="
-  },
-  {
-    "id": "lit-myte-83",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er gudinnen for kjærlighet og fruktbarhet i gresk mytologi?",
-    "options": [
-      "Artemis",
-      "Hera",
-      "Atene",
-      "Afrodite"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODM6Mw=="
-  },
-  {
-    "id": "lit-myte-84",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter gudenes konge og tordengud i gresk mytologi?",
-    "options": [
-      "Poseidon",
-      "Apollon",
-      "Hades",
-      "Zevs"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODQ6Mw=="
-  },
-  {
-    "id": "lit-myte-85",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem er havets gud i gresk mytologi?",
-    "options": [
-      "Zevs",
-      "Hermes",
-      "Poseidon",
-      "Hades"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODU6Mg=="
-  },
-  {
-    "id": "lit-myte-86",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter fergemannen som frakter de døde over elven Styx i gresk mytologi?",
-    "options": [
-      "Hermes",
-      "Hades",
-      "Kharon",
-      "Thanatos"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODY6Mg=="
-  },
-  {
-    "id": "lit-myte-87",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilket fabeldyr i gresk mytologi var halvt menneske og halvt okse og bodde i en labyrint på Kreta?",
-    "options": [
-      "Satyr",
-      "Minotauros",
-      "Kentaur",
-      "Pegasus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODc6MQ=="
-  },
-  {
-    "id": "lit-myte-88",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem fløy for nær solen med vinger laget av fjær og voks?",
-    "options": [
-      "Ikaros",
-      "Persevs",
-      "Thesevs",
-      "Daidalos"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODg6MA=="
-  },
-  {
-    "id": "lit-myte-89",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den egyptiske solguden?",
-    "options": [
-      "Ra",
-      "Anubis",
-      "Horus",
-      "Osiris"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODk6MA=="
-  },
-  {
-    "id": "lit-myte-90",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken egyptisk gud blir ofte avbildet med sjakalhode?",
-    "options": [
-      "Set",
-      "Tot",
-      "Anubis",
-      "Horus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTA6Mg=="
-  },
-  {
-    "id": "lit-myte-91",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den hellige skriften i islam?",
-    "options": [
-      "Toraen",
-      "Koranen",
-      "Bibelen",
-      "Vedaene"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTE6MQ=="
-  },
-  {
-    "id": "lit-myte-92",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter fastemåneden i islam?",
-    "options": [
-      "Muharram",
-      "Ramadan",
-      "Eid al-fitr",
-      "Hajj"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTI6MQ=="
-  },
-  {
-    "id": "lit-myte-93",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den jødiske lysfesten som feires i åtte dager?",
-    "options": [
-      "Jom kippur",
-      "Purim",
-      "Pesach",
-      "Hanukka"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTM6Mw=="
-  },
-  {
-    "id": "lit-myte-94",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem grunnla buddhismen?",
-    "options": [
-      "Laozi",
-      "Konfutse",
-      "Guru Nanak",
-      "Siddhartha Gautama"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTQ6Mw=="
-  },
-  {
-    "id": "lit-myte-95",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvilken elv regnes som spesielt hellig innen hinduismen?",
-    "options": [
-      "Indus",
-      "Ganges",
-      "Nilen",
-      "Brahmaputra"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTU6MQ=="
-  },
-  {
-    "id": "lit-myte-96",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter den katolske kirkens øverste leder?",
-    "options": [
-      "Paven",
-      "Patriarken",
-      "Erkebiskopen",
-      "Kardinalen"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTY6MA=="
-  },
-  {
-    "id": "lit-myte-97",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter de tolv nærmeste følgesvennene til Jesus i Det nye testamentet?",
-    "options": [
-      "Fariseerne",
-      "Patriarkene",
-      "Disiplene",
-      "Profetene"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTc6Mg=="
-  },
-  {
-    "id": "lit-myte-98",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem bygget ifølge Bibelen en ark for å overleve storflommen?",
-    "options": [
-      "Abraham",
-      "Noah",
-      "Moses",
-      "David"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTg6MQ=="
-  },
-  {
-    "id": "lit-myte-99",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hvem slo ihjel kjempen Goliat med en slynge og en stein ifølge Det gamle testamentet?",
-    "options": [
-      "Salomo",
-      "Josva",
-      "Samson",
-      "David"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTk6Mw=="
-  },
-  {
-    "id": "lit-myte-100",
-    "category": "Litteratur, Kunst & Myter",
-    "subcategory": "Mytologi & religion",
-    "question": "Hva heter det japanske nasjonale trossystemet som legger vekt på ånder i naturen (kami)?",
-    "options": [
-      "Taoisme",
-      "Konfutsianisme",
-      "Zen-buddhisme",
-      "Shintoisme"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtMTAwOjM="
-  },
-  {
     "id": "lit-kunst-76",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Mona Lisa»?",
     "options": [
@@ -5265,7 +3865,7 @@
   },
   {
     "id": "lit-kunst-77",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte taket i Det sixtinske kapell i Vatikanet?",
     "options": [
@@ -5279,7 +3879,7 @@
   },
   {
     "id": "lit-kunst-78",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Stjernenatt» (The Starry Night) i 1889?",
     "options": [
@@ -5293,7 +3893,7 @@
   },
   {
     "id": "lit-kunst-79",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken kunstner er kjent for å ha malt «Vannliljer» og regnes som en hovedskikkelse i impresjonismen?",
     "options": [
@@ -5307,7 +3907,7 @@
   },
   {
     "id": "lit-kunst-80",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Guernica» som reaksjon på bombingen av en spansk by i 1937?",
     "options": [
@@ -5321,7 +3921,7 @@
   },
   {
     "id": "lit-kunst-81",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken spansk surrealist er berømt for maleriet med smeltende klokker («Minnenes utholdenhet»)?",
     "options": [
@@ -5335,7 +3935,7 @@
   },
   {
     "id": "lit-kunst-82",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Skrik»?",
     "options": [
@@ -5349,7 +3949,7 @@
   },
   {
     "id": "lit-kunst-83",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Fra Stalheim» i 1842?",
     "options": [
@@ -5363,7 +3963,7 @@
   },
   {
     "id": "lit-kunst-84",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Brudeferd i Hardanger» sammen med Hans Gude?",
     "options": [
@@ -5377,7 +3977,7 @@
   },
   {
     "id": "lit-kunst-85",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk billedhugger skapte Vigelandsparken i Oslo?",
     "options": [
@@ -5391,7 +3991,7 @@
   },
   {
     "id": "lit-kunst-86",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Melkepiken» rundt 1658?",
     "options": [
@@ -5405,7 +4005,7 @@
   },
   {
     "id": "lit-kunst-87",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken nederlandsk maler er kjent for sine mange selvportretter og «Anatomileksjonen»?",
     "options": [
@@ -5419,7 +4019,7 @@
   },
   {
     "id": "lit-kunst-88",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken amerikansk popkunstner er kjent for trykk av Campbell’s suppebokser og Marilyn Monroe?",
     "options": [
@@ -5433,7 +4033,7 @@
   },
   {
     "id": "lit-kunst-89",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem er den anonyme britiske gatekunstneren bak blant annet «Girl with Balloon»?",
     "options": [
@@ -5447,7 +4047,7 @@
   },
   {
     "id": "lit-kunst-90",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken arkitekt tegnet den uferdige kirken Sagrada Família i Barcelona?",
     "options": [
@@ -5461,7 +4061,7 @@
   },
   {
     "id": "lit-kunst-91",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilket arkitektkontor tegnet Operahuset i Oslo?",
     "options": [
@@ -5475,7 +4075,7 @@
   },
   {
     "id": "lit-kunst-92",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken dansk arkitekt tegnet Operahuset i Sydney?",
     "options": [
@@ -5489,7 +4089,7 @@
   },
   {
     "id": "lit-kunst-93",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hva kalles den arkitektoniske stilen fra middelalderen som kjennetegnes av spissbuer, strebepilarer og store glassmalerier?",
     "options": [
@@ -5503,7 +4103,7 @@
   },
   {
     "id": "lit-kunst-94",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken tysk design- og arkitekturskole fra mellomkrigstiden hadde stor innflytelse på funksjonalismen?",
     "options": [
@@ -5517,7 +4117,7 @@
   },
   {
     "id": "lit-kunst-95",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner er kjent for å ha malt «Syk pike» og «Madonna»?",
     "options": [
@@ -5531,7 +4131,7 @@
   },
   {
     "id": "lit-kunst-96",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem malte «Albertine i politilegens venteværelse»?",
     "options": [
@@ -5545,7 +4145,7 @@
   },
   {
     "id": "lit-kunst-97",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk kunstner er kjent for eventyrtegninger av troll, nøkken og Svartedauden?",
     "options": [
@@ -5559,7 +4159,7 @@
   },
   {
     "id": "lit-kunst-98",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvem laget bronseskulpturen «Kysset»?",
     "options": [
@@ -5573,7 +4173,7 @@
   },
   {
     "id": "lit-kunst-99",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilken norsk arkitekt tegnet Oslo rådhus sammen med Arnstein Arneberg?",
     "options": [
@@ -5587,7 +4187,7 @@
   },
   {
     "id": "lit-kunst-100",
-    "category": "Litteratur, Kunst & Myter",
+    "category": "Litteratur & Kunst",
     "subcategory": "Kunst & arkitektur",
     "question": "Hvilket kjent kunstmuseum i Bilbao i Spania er tegnet av Frank Gehry og kledd i titan?",
     "options": [

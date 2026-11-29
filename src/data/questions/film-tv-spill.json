@@ -6998,5 +6998,1405 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "ZnR2LWdhbS0xMDA6MQ=="
+  },
+  {
+    "id": "spo-bre-1",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange ruter er det på et standard sjakkbrett?",
+    "options": [
+      "48",
+      "56",
+      "64",
+      "72"
+    ],
+    "answerToken": "c3BvLWJyZS0xOjI=",
+    "addedAt": "2026-11-25"
+  },
+  {
+    "id": "spo-bre-2",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvem er den norske sjakkspilleren som har vært verdensmester i klassisk sjakk, hurtigsjakk og lynsjakk?",
+    "options": [
+      "Aryan Tari",
+      "Magnus Carlsen",
+      "Simen Agdestein",
+      "Jon Ludvig Hammer"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yOjE="
+  },
+  {
+    "id": "spo-bre-3",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange kort er det i en vanlig kortstokk (uten jokere)?",
+    "options": [
+      "48",
+      "52",
+      "54",
+      "56"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zOjE="
+  },
+  {
+    "id": "spo-bre-4",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket brettspill går ut på å kjøpe gater, bygge hus og hoteller, og slå motstanderne konkurs?",
+    "options": [
+      "Risk",
+      "Monopol",
+      "Catan",
+      "Cluedo"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00OjE="
+  },
+  {
+    "id": "spo-bre-5",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet der man skal legge ord av bokstavbrikker på et brett for å få poeng?",
+    "options": [
+      "Boggle",
+      "Scrabble",
+      "Alias",
+      "Wordle"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01OjE="
+  },
+  {
+    "id": "spo-bre-6",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter den høyeste poengsummen på ett enkelt kast med én pil i dart (trippel 20)?",
+    "options": [
+      "40",
+      "50",
+      "60",
+      "100"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02OjI="
+  },
+  {
+    "id": "spo-bre-7",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange kjegler står på banen i bowling?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS03OjI="
+  },
+  {
+    "id": "spo-bre-8",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken sjakkbrikke kan bare flyttes diagonalt?",
+    "options": [
+      "Tårn",
+      "Løper",
+      "Springer",
+      "Bonde"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS04OjE="
+  },
+  {
+    "id": "spo-bre-9",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter terningspillet der målet er å få fem like terninger («Yatzy»)?",
+    "options": [
+      "Ludo",
+      "Yatzy",
+      "Backgammon",
+      "Craps"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS05OjE="
+  },
+  {
+    "id": "spo-bre-10",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket kortspill går ut på å rope navnet på spillet når man bare har ett kort igjen på hånden?",
+    "options": [
+      "Vri åtter",
+      "UNO",
+      "Idiot",
+      "Poker"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xMDox"
+  },
+  {
+    "id": "spo-bre-11",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter den beste mulige hånden i vanlig poker (10, knekt, dame, konge, ess i samme farge)?",
+    "options": [
+      "Straight Flush",
+      "Royal Flush",
+      "Four of a Kind",
+      "Full House"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xMTox"
+  },
+  {
+    "id": "spo-bre-12",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket brettspill handler om å løse et mord i et herskapshus ved å finne gjerningsperson, våpen og rom?",
+    "options": [
+      "Risk",
+      "Cluedo",
+      "Ticket to Ride",
+      "Pandemic"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xMjox"
+  },
+  {
+    "id": "spo-bre-13",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange ruter har en standard Rubiks kube på hver side?",
+    "options": [
+      "4 (2x2)",
+      "9 (3x3)",
+      "16 (4x4)",
+      "25 (5x5)"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xMzox"
+  },
+  {
+    "id": "spo-bre-14",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet der man bygger togruter mellom byer på et kart?",
+    "options": [
+      "Catan",
+      "Ticket to Ride",
+      "Carcassonne",
+      "Risk"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xNDox"
+  },
+  {
+    "id": "spo-bre-15",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket tall er alltid på motsatt side av 6 på en vanlig sekssidet terning?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xNTow"
+  },
+  {
+    "id": "spo-bre-16",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske spillet der du skal fjerne treklosser fra et tårn uten at det velter?",
+    "options": [
+      "Mikado",
+      "Jenga",
+      "Twister",
+      "Domino"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xNjox"
+  },
+  {
+    "id": "spo-bre-17",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken farge har den siste kulen som vanligvis skal senkes i biljard (8-ball)?",
+    "options": [
+      "Hvit",
+      "Svart",
+      "Rød",
+      "Blå"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xNzox"
+  },
+  {
+    "id": "spo-bre-18",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet der man skal forklare ord for lagkameraten uten å bruke selve ordet?",
+    "options": [
+      "Pictionary",
+      "Alias",
+      "Trivial Pursuit",
+      "Bezzerwizzer"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xODox"
+  },
+  {
+    "id": "spo-bre-19",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva kalles det i bowling når man slår ned alle 10 kjeglene på første kast?",
+    "options": [
+      "Spare",
+      "Strike",
+      "Split",
+      "Turkey"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0xOTox"
+  },
+  {
+    "id": "spo-bre-20",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket brettspill har ressurser som tre, murstein, sau, hvete og malm?",
+    "options": [
+      "Monopol",
+      "Catan (Settlers)",
+      "Risk",
+      "Carcassonne"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yMDox"
+  },
+  {
+    "id": "spo-bre-21",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva kalles det i sjakk når kongen står i sjakk og ikke kan komme seg unna?",
+    "options": [
+      "Patt",
+      "Sjakk matt",
+      "Rokade",
+      "Remis"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yMTox"
+  },
+  {
+    "id": "spo-bre-22",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilke fire farger (symboler) finnes i en vanlig kortstokk?",
+    "options": [
+      "Hjerter, ruter, kløver og spar",
+      "Hjerter, stjerne, kløver og spar",
+      "Rød, blå, grønn og gul",
+      "Krone, mynt, sverd og beger"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yMjow"
+  },
+  {
+    "id": "spo-bre-23",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske brettspillet der man skal erobre verden med armeer?",
+    "options": [
+      "Stratego",
+      "Risk",
+      "Axis & Allies",
+      "Diplomacy"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yMzox"
+  },
+  {
+    "id": "spo-bre-24",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det kjente norske brettspillet der man skal svare på spørsmål for å samle seks ulike fargede kakestykker?",
+    "options": [
+      "Bezzerwizzer",
+      "Trivial Pursuit",
+      "TP",
+      "Geni"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yNDox"
+  },
+  {
+    "id": "spo-bre-25",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken sjakkbrikke er den eneste som kan hoppe over andre brikker?",
+    "options": [
+      "Dronning",
+      "Springer (hest)",
+      "Tårn",
+      "Løper"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yNTox"
+  },
+  {
+    "id": "spo-bre-26",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter brettspillet der fire spillere skal få sine fire brikker trygt inn i mål rundt et korsformet brett?",
+    "options": [
+      "Kinasjakk",
+      "Ludo",
+      "Stigespillet",
+      "Monopol"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yNjox"
+  },
+  {
+    "id": "spo-bre-27",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange brikker starter hver spiller med i vanlig sjakk?",
+    "options": [
+      "12",
+      "16",
+      "18",
+      "20"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yNzox"
+  },
+  {
+    "id": "spo-bre-28",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket kortspill går ut på å få summen nærmest mulig 21 uten å gå over?",
+    "options": [
+      "Poker",
+      "Blackjack (21)",
+      "Bridge",
+      "Baccarat"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yODox"
+  },
+  {
+    "id": "spo-bre-29",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet der man legger fliser med veier, byer og klostre og plasserer små trefigurer («meeples») på dem?",
+    "options": [
+      "Catan",
+      "Carcassonne",
+      "Azul",
+      "Splendor"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0yOTox"
+  },
+  {
+    "id": "spo-bre-30",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket tall er i midten («Bullseye») på en dartskive, og hvor mange poeng gir innerste blink?",
+    "options": [
+      "25 poeng",
+      "50 poeng",
+      "60 poeng",
+      "100 poeng"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zMDox"
+  },
+  {
+    "id": "spo-bre-31",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske kortspillet for fire spillere i makkerpar der man melder stikk og trumf (populært som turneringsspill)?",
+    "options": [
+      "Whist",
+      "Bridge",
+      "Canasta",
+      "Hjerter"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zMTox"
+  },
+  {
+    "id": "spo-bre-32",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket brettspill går ut på at spillerne samarbeider om å stoppe fire dødelige sykdommer fra å spre seg i verden?",
+    "options": [
+      "Risk",
+      "Pandemic",
+      "Terraforming Mars",
+      "Gloomhaven"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zMjox"
+  },
+  {
+    "id": "spo-bre-33",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva kalles det i sjakk når ingen av spillerne kan vinne, eller spillet ender uten vinner?",
+    "options": [
+      "Sjakk matt",
+      "Remis (uavgjort)",
+      "Rokade",
+      "En passant"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zMzox"
+  },
+  {
+    "id": "spo-bre-34",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket kort er vanligvis det høyeste i en kortstokk (i spill som poker og bridge)?",
+    "options": [
+      "Konge",
+      "Ess",
+      "Dame",
+      "Joker"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zNDox"
+  },
+  {
+    "id": "spo-bre-35",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det populære selskapsspillet der to lag konkurrerer om å finne sine hemmelige ord ved hjelp av ett-ords-hint fra en «spymaster»?",
+    "options": [
+      "Alias",
+      "Codenames",
+      "Dixit",
+      "Taboo"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zNTox"
+  },
+  {
+    "id": "spo-bre-36",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket spill spilles på et brett med 15x15 ruter (eller 19x19), der man bruker svarte og hvite steiner for å omringe områder (gammelt asiatisk spill)?",
+    "options": [
+      "Shogi",
+      "Go",
+      "Backgammon",
+      "Othello"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zNjox"
+  },
+  {
+    "id": "spo-bre-37",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det enkle terningspillet der du kaster to terninger og målet i stigespillet er å komme til rute... ja, hva heter spillet med stiger og slanger?",
+    "options": [
+      "Ludo",
+      "Stigespillet",
+      "Yatzy",
+      "Kinasjakk"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zNzox"
+  },
+  {
+    "id": "spo-bre-38",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange brikker er det på et vanlig backgammon-brett for hver spiller?",
+    "options": [
+      "12",
+      "15",
+      "18",
+      "24"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zODox"
+  },
+  {
+    "id": "spo-bre-39",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter kortspillet der man skal bli kvitt alle kortene ved å legge på samme farge eller verdi, og åttere lar deg skifte farge?",
+    "options": [
+      "Krig",
+      "Vri åtter",
+      "Svarteper",
+      "Casino"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS0zOTox"
+  },
+  {
+    "id": "spo-bre-40",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken sjakkbrikke har lov til å gå så langt den vil både rett frem, bakover, til sidene og diagonalt?",
+    "options": [
+      "Konge",
+      "Dronning",
+      "Tårn",
+      "Løper"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00MDox"
+  },
+  {
+    "id": "spo-bre-41",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske spillet der du skal gjette motstanderens hemmelige flåte på et rutenett («B4 – Treff!»)?",
+    "options": [
+      "Stratego",
+      "Battleship (Senke skip)",
+      "Risk",
+      "Mastermind"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00MTox"
+  },
+  {
+    "id": "spo-bre-42",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket spill går ut på å dekode en hemmelig fargekombinasjon av fire pinner på færrest mulig forsøk?",
+    "options": [
+      "Sudoku",
+      "Mastermind",
+      "Minesveiper",
+      "Wordle"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00Mjox"
+  },
+  {
+    "id": "spo-bre-43",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det japanske tallpuslespillet der du skal fylle ut et 9x9-rutenett med tallene 1 til 9?",
+    "options": [
+      "Kakuro",
+      "Sudoku",
+      "Nonogram",
+      "KenKen"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00Mzox"
+  },
+  {
+    "id": "spo-bre-44",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket kortspill for én person går ut på å sortere alle kortene i fire bunker fra ess til konge?",
+    "options": [
+      "Krig",
+      "Kabal (Solitaire)",
+      "Idiot",
+      "Poker"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00NDox"
+  },
+  {
+    "id": "spo-bre-45",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det populære ordspillet på nett (kjøpt av New York Times) der du har 6 forsøk på å gjette et ord på 5 bokstaver?",
+    "options": [
+      "Scrabble",
+      "Wordle",
+      "Crossword",
+      "Boggle"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00NTox"
+  },
+  {
+    "id": "spo-bre-46",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket brettspill har et brett formet som en sekskantet stjerne der man flytter klinkekuler over til motsatt spiss?",
+    "options": [
+      "Ludo",
+      "Kinasjakk",
+      "Dam",
+      "Halma"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00Njox"
+  },
+  {
+    "id": "spo-bre-47",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva kalles det i Yatzy når man får 5 like terninger på ett kast (verdt 50 poeng)?",
+    "options": [
+      "Fullt hus",
+      "Yatzy",
+      "Stor straight",
+      "Sjanse"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00Nzox"
+  },
+  {
+    "id": "spo-bre-48",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket selskapsspill går ut på å tegne et ord så raskt at laget ditt klarer å gjette det?",
+    "options": [
+      "Alias",
+      "Pictionary",
+      "Charades",
+      "Taboo"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00ODox"
+  },
+  {
+    "id": "spo-bre-49",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet med runde, flate brikker (som er hvite på én side og svarte på den andre) der du snur motstanderens brikker?",
+    "options": [
+      "Go",
+      "Othello (Reversi)",
+      "Dam",
+      "Backgammon"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS00OTox"
+  },
+  {
+    "id": "spo-bre-50",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange prikker er det til sammen på én vanlig sekssidet terning (1+2+3+4+5+6)?",
+    "options": [
+      "18",
+      "21",
+      "24",
+      "20"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01MDox"
+  },
+  {
+    "id": "spo-bre-51",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter den kjente norske sjakkspilleren som var Magnus Carlsens trener og selv stormester?",
+    "options": [
+      "Aryan Tari",
+      "Simen Agdestein",
+      "Jon Ludvig Hammer",
+      "Johan-Sebastian Christiansen"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01MTox"
+  },
+  {
+    "id": "spo-bre-52",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange kort får hver spiller utdelt på hånden i starten av en runde Texas Hold’em poker?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01Mjox"
+  },
+  {
+    "id": "spo-bre-53",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det populære brettspillet der man samler vakre fargede fliser for å dekorere veggene i det kongelige palasset i Évora?",
+    "options": [
+      "Splendor",
+      "Azul",
+      "Ticket to Ride",
+      "7 Wonders"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01Mzox"
+  },
+  {
+    "id": "spo-bre-54",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken farge har kulen i snooker som gir flest poeng (7 poeng)?",
+    "options": [
+      "Blå",
+      "Svart",
+      "Rosa",
+      "Brun"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01NDox"
+  },
+  {
+    "id": "spo-bre-55",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva kalles det i sjakk når kongen og et tårn flyttes samtidig i ett spesielt trekk?",
+    "options": [
+      "En passant",
+      "Rokade",
+      "Patt",
+      "Gaffel"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01NTox"
+  },
+  {
+    "id": "spo-bre-56",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket spill går ut på å plassere kroppsdeler (hender og føtter) på fargede sirkler på en matte på gulvet?",
+    "options": [
+      "Jenga",
+      "Twister",
+      "Charades",
+      "Uno"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01Njox"
+  },
+  {
+    "id": "spo-bre-57",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange poeng er en «Spare» verdt i bowling (grunnpoeng for å ha slått ned alle 10 kjeglene på to kast, før bonus)?",
+    "options": [
+      "5 poeng",
+      "10 poeng",
+      "15 poeng",
+      "20 poeng"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01Nzox"
+  },
+  {
+    "id": "spo-bre-58",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det kjente norske brettspillet fra 1980- og 90-tallet der man svarer på kunnskapsspørsmål (et norsk alternativ til Trivial Pursuit)?",
+    "options": [
+      "Alias",
+      "Geni",
+      "Kokkelimonke",
+      "Ryktet går"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01ODox"
+  },
+  {
+    "id": "spo-bre-59",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket kortspill går ut på å unngå å sitte igjen med det ene kortet som ikke har noe par (ofte spar dame eller en spesiell figur)?",
+    "options": [
+      "Vri åtter",
+      "Svarteper",
+      "Krig",
+      "Hopp i havet"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS01OTox"
+  },
+  {
+    "id": "spo-bre-60",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet der du skal finne ord i et rutenett av 4x4 terninger med bokstaver på tid?",
+    "options": [
+      "Scrabble",
+      "Boggle",
+      "Wordfeud",
+      "Kryssord"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02MDox"
+  },
+  {
+    "id": "spo-bre-61",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket populært mobilspill fra et norsk selskap (Bertheussen IT) lar deg spille Scrabble-lignende ordspill mot venner?",
+    "options": [
+      "Words With Friends",
+      "Wordfeud",
+      "Wordle",
+      "Ruzzle"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02MTox"
+  },
+  {
+    "id": "spo-bre-62",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske selskapsspillet der du får et kort med et rart ord eller spørsmål og skal dikte opp en troverdig forklaring for å lure de andre?",
+    "options": [
+      "Alias",
+      "Kokkelimonke",
+      "Bezzerwizzer",
+      "Hint"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02Mjox"
+  },
+  {
+    "id": "spo-bre-63",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange brikker har man på brettet i et vanlig spill med «Domino» (dobbelt-seks-sett)?",
+    "options": [
+      "24",
+      "28",
+      "32",
+      "36"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02Mzox"
+  },
+  {
+    "id": "spo-bre-64",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter den dyreste gaten på det norske Monopol-brettet (mørkeblå)?",
+    "options": [
+      "Karl Johans gate",
+      "Rådhusplassen",
+      "Slottsplassen",
+      "Bygdøy Allé"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02NDox"
+  },
+  {
+    "id": "spo-bre-65",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket brettspill handler om å finne ut hvem i rommet som er varulver (eller mafia) om natten, og stemme dem ut om dagen?",
+    "options": [
+      "Cluedo",
+      "Mafia / Varulv (Werewolf)",
+      "Risk",
+      "Codenames"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02NTox"
+  },
+  {
+    "id": "spo-bre-66",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det kjente spillet der man får et bilde eller en setning og skal tegne og gjette i ringer («Hvisking» med tegning)?",
+    "options": [
+      "Pictionary",
+      "Ryktet går (Telestrations)",
+      "Alias",
+      "Dixit"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02Njox"
+  },
+  {
+    "id": "spo-bre-67",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken sjakkbrikke kan bare flyttes ett felt av gangen (i alle retninger)?",
+    "options": [
+      "Dronning",
+      "Konge",
+      "Bonde",
+      "Løper"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02Nzox"
+  },
+  {
+    "id": "spo-bre-68",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter den kjente norske TV- og brettspillserien der man svarer på spørsmål og kan stjele poeng fra andre med en «Bezzerwizzer»-brikke?",
+    "options": [
+      "Geni",
+      "Bezzerwizzer",
+      "Trivial Pursuit",
+      "Smart10"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02ODox"
+  },
+  {
+    "id": "spo-bre-69",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva er maksimum poengsum man kan oppnå i én serie (ett spill) i bowling?",
+    "options": [
+      "200",
+      "300",
+      "250",
+      "400"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS02OTox"
+  },
+  {
+    "id": "spo-bre-70",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det populære kortspillet der du spør motspillerne «Har du noen...» for å samle fire like?",
+    "options": [
+      "Vri åtter",
+      "Hopp i havet (Go Fish)",
+      "Krig",
+      "Idiot"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS03MDox"
+  },
+  {
+    "id": "spo-bre-71",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket brettspill har drømmeaktige, kunstneriske kort der man skal gi et hint uten at det er for lett eller for vanskelig?",
+    "options": [
+      "Codenames",
+      "Dixit",
+      "Mysterium",
+      "Azul"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS03MTox"
+  },
+  {
+    "id": "spo-bre-72",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet der man skal gjette hvilken person motstanderen har valgt ved å stille ja/nei-spørsmål og vippe ned luker?",
+    "options": [
+      "Mastermind",
+      "Hvem der? (Guess Who?)",
+      "Cluedo",
+      "Battleship"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS03Mjox"
+  },
+  {
+    "id": "spo-bre-73",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange terninger bruker man i Yatzy?",
+    "options": [
+      "4",
+      "5 (6 i Maxi Yatzy)",
+      "6",
+      "3"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS03Mzox"
+  },
+  {
+    "id": "spo-bre-74",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det kjente spillet der man legger fargede pinner i en haug og skal plukke opp én og én uten at de andre beveger seg?",
+    "options": [
+      "Jenga",
+      "Mikado",
+      "Domino",
+      "Kinasjakk"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS03NDox"
+  },
+  {
+    "id": "spo-bre-75",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket kompakt spørrespill har en rund boks med 10 luker der alle får svare på det samme spørsmålet rundt bordet?",
+    "options": [
+      "Trivial Pursuit",
+      "Smart10",
+      "Bezzerwizzer",
+      "Hint"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZS03NTox"
+  },
+  {
+    "id": "spo-brett-76",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange ruter er det på et vanlig sjakkbrett?",
+    "options": [
+      "81",
+      "64",
+      "100",
+      "49"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTc2OjE="
+  },
+  {
+    "id": "spo-brett-77",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken sjakkbrikke kan bare flytte diagonalt?",
+    "options": [
+      "Løper",
+      "Tårn",
+      "Bonde",
+      "Springer"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTc3OjA="
+  },
+  {
+    "id": "spo-brett-78",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange kort er det i en standard kortstokk uten jokere?",
+    "options": [
+      "56",
+      "48",
+      "54",
+      "52"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTc4OjM="
+  },
+  {
+    "id": "spo-brett-79",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske brettspillet der målet er å kjøpe gater, bygge hus og hoteller og slå motstanderne konkurs?",
+    "options": [
+      "Risk",
+      "Catan",
+      "Ludo",
+      "Monopol"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTc5OjM="
+  },
+  {
+    "id": "spo-brett-80",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter terningspillet der man kaster fem terninger og prøver å få kombinasjoner som «liten straight», «hus» og fem like?",
+    "options": [
+      "Yatzy",
+      "Craps",
+      "Ludo",
+      "Backgammon"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTgwOjA="
+  },
+  {
+    "id": "spo-brett-81",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket ordspill går ut på å legge bokstavbrikker på et brett for å danne ord og få poeng?",
+    "options": [
+      "Alias",
+      "Boggle",
+      "Scrabble",
+      "Wordfeud"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTgxOjI="
+  },
+  {
+    "id": "spo-brett-82",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilken norsk sjakkspiller ble verdensmester i klassisk sjakk første gang i 2013?",
+    "options": [
+      "Jon Ludvig Hammer",
+      "Simen Agdestein",
+      "Magnus Carlsen",
+      "Aryan Tari"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTgyOjI="
+  },
+  {
+    "id": "spo-brett-83",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter verdensstrategispillet der spillerne kjemper om å erobre territorier og kontinenter på et verdenskart?",
+    "options": [
+      "Catan",
+      "Carcassonne",
+      "Risk",
+      "Ticket to Ride"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTgzOjI="
+  },
+  {
+    "id": "spo-brett-84",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter kortspillet der målet er å komme nærmest mulig 21 poeng uten å gå over?",
+    "options": [
+      "Poker",
+      "Blackjack",
+      "Bridge",
+      "Baccarat"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTg0OjE="
+  },
+  {
+    "id": "spo-brett-85",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det populære brettspillet fra 1995 der spillerne samler ressurser som tre, murstein, sau, hvete og malm på en øy?",
+    "options": [
+      "Carcassonne",
+      "Agricola",
+      "Terraforming Mars",
+      "Catan (Settlers)"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTg1OjM="
+  },
+  {
+    "id": "spo-brett-86",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "I spillet Ludo, hva må du vanligvis kaste med terningen for å få en brikke ut fra startområdet?",
+    "options": [
+      "5",
+      "3",
+      "1",
+      "6"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTg2OjM="
+  },
+  {
+    "id": "spo-brett-87",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva kalles det i poker når man har fem kort i samme farge (sort), men ikke i rekkefølge?",
+    "options": [
+      "Fire like",
+      "Fullt hus",
+      "Straight",
+      "Flush"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTg3OjM="
+  },
+  {
+    "id": "spo-brett-88",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske spørrespillet med runde brikker der man skal samle seks «kakebiter» i ulike farger?",
+    "options": [
+      "TP",
+      "Trivial Pursuit",
+      "Cranium",
+      "Bezzerwizzer"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTg4OjE="
+  },
+  {
+    "id": "spo-brett-89",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det fargerike kortspillet der man må rope navnet på spillet når man bare har ett kort igjen?",
+    "options": [
+      "Uno",
+      "Vri-åtter",
+      "Idiot",
+      "Hopp i havet"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTg5OjA="
+  },
+  {
+    "id": "spo-brett-90",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter brettspillet der man bygger togruter mellom byer ved hjelp av fargede togkort?",
+    "options": [
+      "7 Wonders",
+      "Pandemic",
+      "Ticket to Ride",
+      "Azul"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTkwOjI="
+  },
+  {
+    "id": "spo-brett-91",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det eldgamle kinesiske strategispillet som spilles med svarte og hvite steiner på et 19x19-rutenett?",
+    "options": [
+      "Shogi",
+      "Xiangqi",
+      "Go",
+      "Mahjong"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTkxOjI="
+  },
+  {
+    "id": "spo-brett-92",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det norske kortspillet der man ikke vil sitte igjen med spar dame til slutt?",
+    "options": [
+      "Amerikaner",
+      "Vri-åtter",
+      "Krig",
+      "Svarteper (eller Hjerter)"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTkyOjM="
+  },
+  {
+    "id": "spo-brett-93",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvor mange farger har en standard 3x3 Rubiks kube?",
+    "options": [
+      "9",
+      "4",
+      "8",
+      "6"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTkzOjM="
+  },
+  {
+    "id": "spo-brett-94",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter samarbeidsbrettspillet der spillerne jobber sammen for å stoppe fire dødelige sykdommer fra å spre seg i verden?",
+    "options": [
+      "Risk",
+      "Spirit Island",
+      "Gloomhaven",
+      "Pandemic"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTk0OjM="
+  },
+  {
+    "id": "spo-brett-95",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hvilket år ble «Den forsvunne diamanten» (Afrikan tähti), kjent i hele Norden, lansert?",
+    "options": [
+      "1951",
+      "1970",
+      "1982",
+      "1935"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTk1OjA="
+  },
+  {
+    "id": "spo-brett-96",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det populære partyspillet der man skal forklare ord for lagkameraten uten å bruke selve ordet?",
+    "options": [
+      "Dixit",
+      "Codenames",
+      "Pictionary",
+      "Alias"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTk2OjM="
+  },
+  {
+    "id": "spo-brett-97",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "I sjakk, hva heter trekket der kongen og et tårn flyttes samtidig?",
+    "options": [
+      "Rokade",
+      "Binding",
+      "Gaffel",
+      "En passant"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTk3OjA="
+  },
+  {
+    "id": "spo-brett-98",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det klassiske detektivbrettspillet der man skal finne ut hvem som begikk mordet, med hvilket våpen og i hvilket rom?",
+    "options": [
+      "Mysterium",
+      "Scotland Yard",
+      "Cluedo",
+      "Secret Hitler"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTk4OjI="
+  },
+  {
+    "id": "spo-brett-99",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter spillet der man stabler treklosser i et tårn og trekker ut én og én kloss uten at tårnet velter?",
+    "options": [
+      "Mikado",
+      "Jenga",
+      "Domino",
+      "Kubb"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTk5OjE="
+  },
+  {
+    "id": "spo-brett-100",
+    "category": "Film, TV & Spill",
+    "subcategory": "Brettspill, kort & trivia",
+    "question": "Hva heter det norske kastespillet med trepinner og en «konge» i midten som ofte spilles på gresset om sommeren?",
+    "options": [
+      "Petanque",
+      "Kubb",
+      "Krokket",
+      "Boccia"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "c3BvLWJyZXR0LTEwMDox"
   }
 ]

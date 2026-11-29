@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "lit-myt-1",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter hammeren til tordenguden Tor i norrøn mytologi?",
+    "options": [
+      "Gungne",
+      "Mjølner",
+      "Gram",
+      "Sleipner"
+    ],
+    "answerToken": "bGl0LW15dC0xOjE=",
+    "addedAt": "2026-11-25"
+  },
+  {
+    "id": "lit-myt-2",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er den øverste guden i norrøn mytologi, som har to ravner kalt Hugin og Munin?",
+    "options": [
+      "Tor",
+      "Odin",
+      "Loke",
+      "Frøy"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yOjE="
+  },
+  {
+    "id": "lit-myt-3",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den åttebeinte hesten til Odin?",
+    "options": [
+      "Sleipner",
+      "Gullfakse",
+      "Rimfakse",
+      "Grane"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zOjA="
+  },
+  {
+    "id": "lit-myt-4",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er den øverste guden (himmel- og tordenguden) i gresk mytologi?",
+    "options": [
+      "Poseidon",
+      "Zevs",
+      "Hades",
+      "Apollon"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00OjE="
+  },
+  {
+    "id": "lit-myt-5",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter verdens tre (verdenstreet) i norrøn mytologi?",
+    "options": [
+      "Valhall",
+      "Yggdrasil",
+      "Bifrost",
+      "Midgard"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01OjE="
+  },
+  {
+    "id": "lit-myt-6",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er havets gud i gresk mytologi, ofte avbildet med en trefork?",
+    "options": [
+      "Zevs",
+      "Poseidon",
+      "Hades",
+      "Hermes"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02OjE="
+  },
+  {
+    "id": "lit-myt-7",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den hellige boken i islam?",
+    "options": [
+      "Toraen",
+      "Koranen",
+      "Vedaene",
+      "Bibelen"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC03OjE="
+  },
+  {
+    "id": "lit-myt-8",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter verdens ende og det store slaget mellom gudene og jotnene i norrøn mytologi?",
+    "options": [
+      "Valhall",
+      "Ragnarok",
+      "Åsgard",
+      "Ginnungagap"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC04OjE="
+  },
+  {
+    "id": "lit-myt-9",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er kjærlighetens og skjønnhetens gudinne i gresk mytologi?",
+    "options": [
+      "Athene",
+      "Afrodite",
+      "Hera",
+      "Artemis"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC05OjE="
+  },
+  {
+    "id": "lit-myt-10",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken religion er størst i verden målt i antall tilhengere?",
+    "options": [
+      "Islam",
+      "Kristendommen",
+      "Hinduismen",
+      "Buddhismen"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xMDox"
+  },
+  {
+    "id": "lit-myt-11",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter regnbuebroen som forbinder menneskenes verden (Midgard) med gudenes verden (Åsgard)?",
+    "options": [
+      "Bifrost",
+      "Gjallarbru",
+      "Mimes brønn",
+      "Utgard"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xMTow"
+  },
+  {
+    "id": "lit-myt-12",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem var den greske helten som bare hadde ett sårbart punkt på kroppen – hælen sin?",
+    "options": [
+      "Odyssevs",
+      "Akilles",
+      "Herkules",
+      "Persevs"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xMjox"
+  },
+  {
+    "id": "lit-myt-13",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den hellige byen som både jøder, kristne og muslimer regner som sentral?",
+    "options": [
+      "Mekka",
+      "Jerusalem",
+      "Roma",
+      "Betlehem"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xMzox"
+  },
+  {
+    "id": "lit-myt-14",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er den listige guden i norrøn mytologi som ofte skaper problemer for æsene?",
+    "options": [
+      "Balder",
+      "Loke",
+      "Heimdall",
+      "Tyr"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xNDox"
+  },
+  {
+    "id": "lit-myt-15",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilket fabeldyr i gresk mytologi hadde slanger som hår og gjorde folk til stein hvis de så på henne?",
+    "options": [
+      "Sfinksen",
+      "Medusa",
+      "Harpyen",
+      "Kimæren"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xNTox"
+  },
+  {
+    "id": "lit-myt-16",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem regnes som grunnleggeren av buddhismen?",
+    "options": [
+      "Konfucius",
+      "Siddhartha Gautama (Buddha)",
+      "Laozi",
+      "Mahavira"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xNjox"
+  },
+  {
+    "id": "lit-myt-17",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter gildehallen i Åsgard der falne krigere (einherjene) kommer etter døden?",
+    "options": [
+      "Folkvang",
+      "Valhall",
+      "Helheim",
+      "Niflheim"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xNzox"
+  },
+  {
+    "id": "lit-myt-18",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er den romerske motparten til den greske kjærlighetsgudinnen Afrodite?",
+    "options": [
+      "Juno",
+      "Venus",
+      "Minerva",
+      "Diana"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xODox"
+  },
+  {
+    "id": "lit-myt-19",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den jødiske lysfesten som feires i november eller desember med å tenne en åttearmet lysestake?",
+    "options": [
+      "Pesach",
+      "Hanukka",
+      "Jom Kippur",
+      "Purim"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0xOTox"
+  },
+  {
+    "id": "lit-myt-20",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den enorme ulven i norrøn mytologi som biter av hånden til guden Tyr?",
+    "options": [
+      "Garm",
+      "Fenrisulven",
+      "Skoll",
+      "Hati"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yMDox"
+  },
+  {
+    "id": "lit-myt-21",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem åpnet en forbudt krukke (ofte kalt en eske) som slapp alle verdens ulykker ut?",
+    "options": [
+      "Helena",
+      "Pandora",
+      "Kassandra",
+      "Andromeda"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yMTox"
+  },
+  {
+    "id": "lit-myt-22",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvor mange bud inneholder De ti bud i Bibelen?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yMjox"
+  },
+  {
+    "id": "lit-myt-23",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er dødsrikets gud i gresk mytologi?",
+    "options": [
+      "Poseidon",
+      "Hades",
+      "Ares",
+      "Hefaistos"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yMzox"
+  },
+  {
+    "id": "lit-myt-24",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken høytid feirer muslimer ved avslutningen av fastemåneden ramadan?",
+    "options": [
+      "Eid al-Fitr",
+      "Diwali",
+      "Nowruz",
+      "Ashura"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yNDow"
+  },
+  {
+    "id": "lit-myt-25",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem var den første mannen og den første kvinnen i norrøn mytologi?",
+    "options": [
+      "Adam og Eva",
+      "Ask og Embla",
+      "Odin og Frigg",
+      "Frøy og Frøya"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yNTox"
+  },
+  {
+    "id": "lit-myt-26",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den enorme sjøormen som ligger rundt hele verden i norrøn mytologi?",
+    "options": [
+      "Nidhogg",
+      "Midgardsormen",
+      "Fenrisulven",
+      "Fåvne"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yNjox"
+  },
+  {
+    "id": "lit-myt-27",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er visdommens og krigskunstens gudinne i gresk mytologi (som byen Athen er oppkalt etter)?",
+    "options": [
+      "Hera",
+      "Athene",
+      "Artemis",
+      "Afrodite"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yNzox"
+  },
+  {
+    "id": "lit-myt-28",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den hellige boken i jødedommen (de fem Mosebøkene)?",
+    "options": [
+      "Koranen",
+      "Toraen",
+      "Vedaene",
+      "Tripitaka"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yODox"
+  },
+  {
+    "id": "lit-myt-29",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er gudinnen for kjærlighet og fruktbarhet i norrøn mytologi (av vanenes ætt)?",
+    "options": [
+      "Frigg",
+      "Frøya",
+      "Idunn",
+      "Siv"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0yOTox"
+  },
+  {
+    "id": "lit-myt-30",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den trehodede hunden som vokter inngangen til dødsriket i gresk mytologi?",
+    "options": [
+      "Minotauros",
+      "Kerberos",
+      "Hydra",
+      "Kentaur"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zMDox"
+  },
+  {
+    "id": "lit-myt-31",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvor mange disipler hadde Jesus nærmest seg (de tolv apostlene)?",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "7"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zMTox"
+  },
+  {
+    "id": "lit-myt-32",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den norrøne guden som vokter Bifrost og kan høre gresset gro?",
+    "options": [
+      "Tyr",
+      "Heimdall",
+      "Balder",
+      "Brage"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zMjox"
+  },
+  {
+    "id": "lit-myt-33",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem var den greske helten som måtte utføre tolv storverk (blant annet å drepe den nemeiske løven)?",
+    "options": [
+      "Akilles",
+      "Herkules (Herakles)",
+      "Thesevs",
+      "Jason"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zMzox"
+  },
+  {
+    "id": "lit-myt-34",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den viktigste pilegrimsbyen i islam (dit muslimer vender seg i bønn)?",
+    "options": [
+      "Medina",
+      "Mekka",
+      "Jerusalem",
+      "Damaskus"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zNDox"
+  },
+  {
+    "id": "lit-myt-35",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er den romerske motparten til den greske guden Zevs?",
+    "options": [
+      "Mars",
+      "Jupiter",
+      "Neptun",
+      "Saturn"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zNTox"
+  },
+  {
+    "id": "lit-myt-36",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter de gylne eplene i norrøn mytologi som holder gudene evig unge, og hvem vokter dem?",
+    "options": [
+      "Frøya",
+      "Idunn",
+      "Skade",
+      "Nanna"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zNjox"
+  },
+  {
+    "id": "lit-myt-37",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken elv i India regnes som hellig i hinduismen?",
+    "options": [
+      "Indus",
+      "Ganges",
+      "Brahmaputra",
+      "Yamuna"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zNzox"
+  },
+  {
+    "id": "lit-myt-38",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er budbringeren blant de greske gudene, kjent for sine bevingede sandaler?",
+    "options": [
+      "Apollon",
+      "Hermes",
+      "Ares",
+      "Dionysos"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zODox"
+  },
+  {
+    "id": "lit-myt-39",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den største lysfesten i hinduismen?",
+    "options": [
+      "Holi",
+      "Diwali",
+      "Pongal",
+      "Navratri"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC0zOTox"
+  },
+  {
+    "id": "lit-myt-40",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken ukedag er oppkalt etter den norrøne guden Tor?",
+    "options": [
+      "Tirsdag",
+      "Torsdag",
+      "Onsdag",
+      "Fredag"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00MDox"
+  },
+  {
+    "id": "lit-myt-41",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem fløy for nær solen med vinger festet med voks, slik at voksen smeltet og han falt i havet?",
+    "options": [
+      "Daidalos",
+      "Ikaros",
+      "Persevs",
+      "Bellerofon"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00MTox"
+  },
+  {
+    "id": "lit-myt-42",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den katolske kirkens øverste leder, som bor i Vatikanet?",
+    "options": [
+      "Erkebiskopen",
+      "Paven",
+      "Kardinalen",
+      "Patriarken"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00Mjox"
+  },
+  {
+    "id": "lit-myt-43",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den vakre og gode guden i norrøn mytologi som ble drept av en pil laget av misteltein?",
+    "options": [
+      "Hod",
+      "Balder",
+      "Frøy",
+      "Forsete"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00Mzox"
+  },
+  {
+    "id": "lit-myt-44",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem var den greske kongen av Itaka som brukte ti år på å komme seg hjem etter Trojakrigen?",
+    "options": [
+      "Agamemnon",
+      "Odyssevs",
+      "Menelaos",
+      "Akhilles"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00NDox"
+  },
+  {
+    "id": "lit-myt-45",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den egyptiske solguden med falkehode?",
+    "options": [
+      "Anubis",
+      "Ra (eller Horus)",
+      "Osiris",
+      "Set"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00NTox"
+  },
+  {
+    "id": "lit-myt-46",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken ukedag er oppkalt etter Odin?",
+    "options": [
+      "Tirsdag",
+      "Onsdag",
+      "Torsdag",
+      "Fredag"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00Njox"
+  },
+  {
+    "id": "lit-myt-47",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter fabeldyret i gresk mytologi som er halvt menneske og halvt hest?",
+    "options": [
+      "Minotauros",
+      "Kentaur",
+      "Satyr",
+      "Pegasus"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00Nzox"
+  },
+  {
+    "id": "lit-myt-48",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken reformasjon på 1500-tallet ble startet av Martin Luther i Tyskland?",
+    "options": [
+      "Motreformasjonen",
+      "Den protestantiske reformasjonen",
+      "Den franske revolusjonen",
+      "Opplysningstiden"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00ODox"
+  },
+  {
+    "id": "lit-myt-49",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den bevingede hesten i gresk mytologi?",
+    "options": [
+      "Sleipner",
+      "Pegasus",
+      "Bukefalos",
+      "Chiron"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC00OTox"
+  },
+  {
+    "id": "lit-myt-50",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvor mange dager varer fasten før påske i kristen tradisjon (fra askeonsdag til påskeaften, unntatt søndagene)?",
+    "options": [
+      "30 dager",
+      "40 dager",
+      "50 dager",
+      "14 dager"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01MDox"
+  },
+  {
+    "id": "lit-myt-51",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er krigens gud i norrøn mytologi (som tirsdag er oppkalt etter)?",
+    "options": [
+      "Tor",
+      "Tyr",
+      "Odin",
+      "Heimdall"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01MTox"
+  },
+  {
+    "id": "lit-myt-52",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter gudinnen for ekteskap og familie i gresk mytologi, som er gift med Zevs?",
+    "options": [
+      "Athene",
+      "Hera",
+      "Afrodite",
+      "Demeter"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01Mjox"
+  },
+  {
+    "id": "lit-myt-53",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken ukedag er oppkalt etter den norrøne gudinnen Frigg (eller Frøya)?",
+    "options": [
+      "Torsdag",
+      "Fredag",
+      "Lørdag",
+      "Søndag"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01Mzox"
+  },
+  {
+    "id": "lit-myt-54",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den greske guden for vin og fest?",
+    "options": [
+      "Apollon",
+      "Dionysos",
+      "Hermes",
+      "Hefaistos"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01NDox"
+  },
+  {
+    "id": "lit-myt-55",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter dødsriket i norrøn mytologi, styrt av Lokis datter?",
+    "options": [
+      "Valhall",
+      "Helheim",
+      "Åsgard",
+      "Jotunheim"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01NTox"
+  },
+  {
+    "id": "lit-myt-56",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem var den første profeten i islam (grunnleggeren)?",
+    "options": [
+      "Abraham",
+      "Muhammed",
+      "Moses",
+      "Jesus"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01Njox"
+  },
+  {
+    "id": "lit-myt-57",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter de kvinnelige krigsvesenene i norrøn mytologi som henter falne krigere til Valhall?",
+    "options": [
+      "Nornene",
+      "Valkyrjene",
+      "Alvene",
+      "Jotnene"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01Nzox"
+  },
+  {
+    "id": "lit-myt-58",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den enøyde kjempen i gresk mytologi som Odyssevs lurte?",
+    "options": [
+      "Minotauros",
+      "Kyklopen (Polyfemos)",
+      "Kerberos",
+      "Hydra"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01ODox"
+  },
+  {
+    "id": "lit-myt-59",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den hellige byen for sikher i India, der Det gylne tempelet ligger?",
+    "options": [
+      "Varanasi",
+      "Amritsar",
+      "Delhi",
+      "Jaipur"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC01OTox"
+  },
+  {
+    "id": "lit-myt-60",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er solens, musikkens og spådomskunstens gud i gresk mytologi?",
+    "options": [
+      "Hermes",
+      "Apollon",
+      "Ares",
+      "Poseidon"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02MDox"
+  },
+  {
+    "id": "lit-myt-61",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den romerske guden for kjærlighet (ofte avbildet som en liten gutt med pil og bue)?",
+    "options": [
+      "Mars",
+      "Cupido (Amor)",
+      "Merkur",
+      "Bacchus"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02MTox"
+  },
+  {
+    "id": "lit-myt-62",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken religion har «Karma» og «Reinkarnasjon» (gjenfødelse) som sentrale begreper (sammen med buddhismen)?",
+    "options": [
+      "Kristendommen",
+      "Hinduismen",
+      "Islam",
+      "Jødedommen"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02Mjox"
+  },
+  {
+    "id": "lit-myt-63",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter brønnen under Yggdrasil der Odin ofret det ene øyet sitt for å få visdom?",
+    "options": [
+      "Urds brønn",
+      "Mimes brønn",
+      "Hvergelme",
+      "Gjallar"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02Mzox"
+  },
+  {
+    "id": "lit-myt-64",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter uhyret i gresk mytologi som var halvt menneske og halvt okse, og bodde i Labyrinten på Kreta?",
+    "options": [
+      "Kentaur",
+      "Minotauros",
+      "Sfinks",
+      "Satyr"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02NDox"
+  },
+  {
+    "id": "lit-myt-65",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken høytid i kristendommen feires til minne om Jesu oppstandelse?",
+    "options": [
+      "Jul",
+      "Påske",
+      "Pinse",
+      "Kristi himmelfartsdag"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02NTox"
+  },
+  {
+    "id": "lit-myt-66",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter de tre skjebnegudinnene i norrøn mytologi (Urd, Verdande og Skuld)?",
+    "options": [
+      "Valkyrjene",
+      "Nornene",
+      "Disene",
+      "Åsynjene"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02Njox"
+  },
+  {
+    "id": "lit-myt-67",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er jaktens og månens gudinne i gresk mytologi?",
+    "options": [
+      "Hera",
+      "Artemis",
+      "Athene",
+      "Hestia"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02Nzox"
+  },
+  {
+    "id": "lit-myt-68",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den fastende måneden i islam?",
+    "options": [
+      "Shawwal",
+      "Ramadan",
+      "Muharram",
+      "Dhul-Hijjah"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02ODox"
+  },
+  {
+    "id": "lit-myt-69",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter skipet i norrøn mytologi som er laget av døde menns negler og skal seile under Ragnarok?",
+    "options": [
+      "Skibladner",
+      "Naglfar",
+      "Ormen Lange",
+      "Ringhorne"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC02OTox"
+  },
+  {
+    "id": "lit-myt-70",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter fjellet i Hellas der de tolv olympiske gudene bodde?",
+    "options": [
+      "Parnassos",
+      "Olympen",
+      "Ida",
+      "Athos"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC03MDox"
+  },
+  {
+    "id": "lit-myt-71",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem var den første mannen og kvinnen i Bibelen?",
+    "options": [
+      "Abraham og Sara",
+      "Adam og Eva",
+      "Noah og Naama",
+      "Isak og Rebekka"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC03MTox"
+  },
+  {
+    "id": "lit-myt-72",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den egyptiske guden for balsamering og de døde, ofte avbildet med sjakalhode?",
+    "options": [
+      "Ra",
+      "Anubis",
+      "Horus",
+      "Thot"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC03Mjox"
+  },
+  {
+    "id": "lit-myt-73",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den greske gudinnen for jordbruk og årstider?",
+    "options": [
+      "Artemis",
+      "Demeter",
+      "Persefone",
+      "Hera"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC03Mzox"
+  },
+  {
+    "id": "lit-myt-74",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den store fuglen i mytologien som brenner opp og gjenoppstår fra sin egen aske?",
+    "options": [
+      "Griff",
+      "Føniks",
+      "Roc",
+      "Harpie"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC03NDox"
+  },
+  {
+    "id": "lit-myt-75",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter kirkesamfunnet som flest nordmenn tilhører?",
+    "options": [
+      "Den katolske kirke",
+      "Den norske kirke (luthersk)",
+      "Pinsebevegelsen",
+      "Metodistkirken"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dC03NTox"
+  },
+  {
+    "id": "lit-myte-76",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter ravnene til Odin i norrøn mytologi?",
+    "options": [
+      "Gere og Freke",
+      "Tanngrisnir og Tanngnjost",
+      "Hugin og Munin",
+      "Skinfakse og Rimfakse"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtNzY6Mg=="
+  },
+  {
+    "id": "lit-myte-77",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter Tors hammer i norrøn mytologi?",
+    "options": [
+      "Gram",
+      "Draupner",
+      "Gungnir",
+      "Mjølner"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtNzc6Mw=="
+  },
+  {
+    "id": "lit-myte-78",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter verdenstreet i norrøn mytologi?",
+    "options": [
+      "Midgard",
+      "Bifrost",
+      "Yggdrasil",
+      "Valhall"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtNzg6Mg=="
+  },
+  {
+    "id": "lit-myte-79",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter regnbuebroen som forbinder menneskenes verden med gudenes verden i norrøn mytologi?",
+    "options": [
+      "Gjallarbrua",
+      "Bifrost",
+      "Asgard",
+      "Yggdrasil"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtNzk6MQ=="
+  },
+  {
+    "id": "lit-myte-80",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken norrøn gud vokter Bifrost og kan høre gresset gro?",
+    "options": [
+      "Brage",
+      "Heimdall",
+      "Ty",
+      "Balder"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODA6MQ=="
+  },
+  {
+    "id": "lit-myte-81",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter Odins åttebeinte hest?",
+    "options": [
+      "Svadilfare",
+      "Grane",
+      "Gullfakse",
+      "Sleipner"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODE6Mw=="
+  },
+  {
+    "id": "lit-myte-82",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken gudinne i norrøn mytologi rår over de døde i dødsriket Helheim?",
+    "options": [
+      "Frigg",
+      "Hel",
+      "Frøya",
+      "Idunn"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODI6MQ=="
+  },
+  {
+    "id": "lit-myte-83",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er gudinnen for kjærlighet og fruktbarhet i gresk mytologi?",
+    "options": [
+      "Artemis",
+      "Hera",
+      "Atene",
+      "Afrodite"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODM6Mw=="
+  },
+  {
+    "id": "lit-myte-84",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter gudenes konge og tordengud i gresk mytologi?",
+    "options": [
+      "Poseidon",
+      "Apollon",
+      "Hades",
+      "Zevs"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODQ6Mw=="
+  },
+  {
+    "id": "lit-myte-85",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem er havets gud i gresk mytologi?",
+    "options": [
+      "Zevs",
+      "Hermes",
+      "Poseidon",
+      "Hades"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODU6Mg=="
+  },
+  {
+    "id": "lit-myte-86",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter fergemannen som frakter de døde over elven Styx i gresk mytologi?",
+    "options": [
+      "Hermes",
+      "Hades",
+      "Kharon",
+      "Thanatos"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODY6Mg=="
+  },
+  {
+    "id": "lit-myte-87",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilket fabeldyr i gresk mytologi var halvt menneske og halvt okse og bodde i en labyrint på Kreta?",
+    "options": [
+      "Satyr",
+      "Minotauros",
+      "Kentaur",
+      "Pegasus"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODc6MQ=="
+  },
+  {
+    "id": "lit-myte-88",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem fløy for nær solen med vinger laget av fjær og voks?",
+    "options": [
+      "Ikaros",
+      "Persevs",
+      "Thesevs",
+      "Daidalos"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODg6MA=="
+  },
+  {
+    "id": "lit-myte-89",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den egyptiske solguden?",
+    "options": [
+      "Ra",
+      "Anubis",
+      "Horus",
+      "Osiris"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtODk6MA=="
+  },
+  {
+    "id": "lit-myte-90",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken egyptisk gud blir ofte avbildet med sjakalhode?",
+    "options": [
+      "Set",
+      "Tot",
+      "Anubis",
+      "Horus"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTA6Mg=="
+  },
+  {
+    "id": "lit-myte-91",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den hellige skriften i islam?",
+    "options": [
+      "Toraen",
+      "Koranen",
+      "Bibelen",
+      "Vedaene"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTE6MQ=="
+  },
+  {
+    "id": "lit-myte-92",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter fastemåneden i islam?",
+    "options": [
+      "Muharram",
+      "Ramadan",
+      "Eid al-fitr",
+      "Hajj"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTI6MQ=="
+  },
+  {
+    "id": "lit-myte-93",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den jødiske lysfesten som feires i åtte dager?",
+    "options": [
+      "Jom kippur",
+      "Purim",
+      "Pesach",
+      "Hanukka"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTM6Mw=="
+  },
+  {
+    "id": "lit-myte-94",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem grunnla buddhismen?",
+    "options": [
+      "Laozi",
+      "Konfutse",
+      "Guru Nanak",
+      "Siddhartha Gautama"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTQ6Mw=="
+  },
+  {
+    "id": "lit-myte-95",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvilken elv regnes som spesielt hellig innen hinduismen?",
+    "options": [
+      "Indus",
+      "Ganges",
+      "Nilen",
+      "Brahmaputra"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTU6MQ=="
+  },
+  {
+    "id": "lit-myte-96",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter den katolske kirkens øverste leder?",
+    "options": [
+      "Paven",
+      "Patriarken",
+      "Erkebiskopen",
+      "Kardinalen"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTY6MA=="
+  },
+  {
+    "id": "lit-myte-97",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter de tolv nærmeste følgesvennene til Jesus i Det nye testamentet?",
+    "options": [
+      "Fariseerne",
+      "Patriarkene",
+      "Disiplene",
+      "Profetene"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTc6Mg=="
+  },
+  {
+    "id": "lit-myte-98",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem bygget ifølge Bibelen en ark for å overleve storflommen?",
+    "options": [
+      "Abraham",
+      "Noah",
+      "Moses",
+      "David"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTg6MQ=="
+  },
+  {
+    "id": "lit-myte-99",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hvem slo ihjel kjempen Goliat med en slynge og en stein ifølge Det gamle testamentet?",
+    "options": [
+      "Salomo",
+      "Josva",
+      "Samson",
+      "David"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtOTk6Mw=="
+  },
+  {
+    "id": "lit-myte-100",
+    "category": "Mytologi & religion",
+    "subcategory": "Generelt",
+    "question": "Hva heter det japanske nasjonale trossystemet som legger vekt på ånder i naturen (kami)?",
+    "options": [
+      "Taoisme",
+      "Konfutsianisme",
+      "Zen-buddhisme",
+      "Shintoisme"
+    ],
+    "addedAt": "2026-11-25",
+    "answerToken": "bGl0LW15dGUtMTAwOjM="
+  }
+]

@@ -1,7 +1,7 @@
 [
   {
     "id": "spo-vin-1",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "I hvilket år ble de olympiske vinterleker arrangert på Lillehammer?",
     "options": [
@@ -15,7 +15,7 @@
   },
   {
     "id": "spo-som-1",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk friidrettsutøver tok OL-gull på 400 meter hekk i Tokyo i 2021?",
     "options": [
@@ -29,7 +29,7 @@
   },
   {
     "id": "spo-fot-1",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land vant herrenes fotball-VM i 2022?",
     "options": [
@@ -42,22 +42,8 @@
     "addedAt": "2026-11-25"
   },
   {
-    "id": "spo-bre-1",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange ruter er det på et standard sjakkbrett?",
-    "options": [
-      "48",
-      "56",
-      "64",
-      "72"
-    ],
-    "answerToken": "c3BvLWJyZS0xOjI=",
-    "addedAt": "2026-11-25"
-  },
-  {
     "id": "spo-vin-2",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsløper har vunnet flest OL-gull i historien (8 gull)?",
     "options": [
@@ -71,7 +57,7 @@
   },
   {
     "id": "spo-vin-3",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skiskytter kalles «Kongen av skiskyting» etter 8 OL-gull og 20 VM-gull?",
     "options": [
@@ -85,7 +71,7 @@
   },
   {
     "id": "spo-vin-4",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket kjent skirenn går fra Rena til Lillehammer over fjellet med sekk på ryggen?",
     "options": [
@@ -99,7 +85,7 @@
   },
   {
     "id": "spo-vin-5",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den berømte hoppbakken i Oslo?",
     "options": [
@@ -113,7 +99,7 @@
   },
   {
     "id": "spo-vin-6",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk alpinist vant utfor-gull i OL i både 1994 og 2006 (og totalt 4 OL-gull)?",
     "options": [
@@ -127,7 +113,7 @@
   },
   {
     "id": "spo-vin-7",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor mange kilometer er det svenske klassikerrennet Vasaloppet?",
     "options": [
@@ -141,7 +127,7 @@
   },
   {
     "id": "spo-vin-8",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skøyteløper vant tre OL-gull på hjemmebane under Lillehammer-OL i 1994?",
     "options": [
@@ -155,7 +141,7 @@
   },
   {
     "id": "spo-vin-9",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken idrett kalles ofte «sjakk på is» der man bruker koster og tunge steiner?",
     "options": [
@@ -169,7 +155,7 @@
   },
   {
     "id": "spo-vin-10",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor ligger verdens største skiflygingsbakke i Norge?",
     "options": [
@@ -183,7 +169,7 @@
   },
   {
     "id": "spo-vin-11",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsstjerne fra Dalsbygda vant VM-gull og OL-gull, og er kjent for «Duracell-kanin»-ryktet?",
     "options": [
@@ -197,7 +183,7 @@
   },
   {
     "id": "spo-vin-12",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter etappeløpet i langrenn som arrangeres rundt nyttår i Mellom-Europa?",
     "options": [
@@ -211,7 +197,7 @@
   },
   {
     "id": "spo-vin-13",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket år ble Vinter-OL arrangert i Oslo?",
     "options": [
@@ -225,7 +211,7 @@
   },
   {
     "id": "spo-vin-14",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk ishockeyspiller har spilt flest kamper i NHL og for New York Rangers?",
     "options": [
@@ -239,7 +225,7 @@
   },
   {
     "id": "spo-vin-15",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk kunstløper vant 3 OL-gull på 1920- og 1930-tallet og ble filmstjerne i Hollywood?",
     "options": [
@@ -253,7 +239,7 @@
   },
   {
     "id": "spo-vin-16",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske langrennsløperen som har dominert sprint og vunnet Tour de Ski flere ganger på 2020-tallet?",
     "options": [
@@ -267,7 +253,7 @@
   },
   {
     "id": "spo-vin-17",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilke to øvelser inngår i «kombinert»?",
     "options": [
@@ -281,7 +267,7 @@
   },
   {
     "id": "spo-vin-18",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor mange skudd er det i hver serie på standplass i skiskyting?",
     "options": [
@@ -295,7 +281,7 @@
   },
   {
     "id": "spo-vin-19",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skihopper er kjent for å ha flest verdenscupseire gjennom tidene for kvinner, eller vant OL-gull i 2018?",
     "options": [
@@ -309,7 +295,7 @@
   },
   {
     "id": "spo-vin-20",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken by arrangerte Vinter-OL i 2022?",
     "options": [
@@ -323,7 +309,7 @@
   },
   {
     "id": "spo-vin-21",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske alpinisten som vant 2 OL-gull i 2014 og 2018 (blant annet utfor i 2018)?",
     "options": [
@@ -337,7 +323,7 @@
   },
   {
     "id": "spo-vin-22",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsløper sa «Barneskirenn!» etter å ha spurtslått konkurrentene?",
     "options": [
@@ -351,7 +337,7 @@
   },
   {
     "id": "spo-vin-23",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket norsk curlinglag ble kjent for sine fargerike klovnebukser i OL 2010?",
     "options": [
@@ -365,7 +351,7 @@
   },
   {
     "id": "spo-vin-24",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket land arrangerer Vinter-OL i 2026 (Milano-Cortina)?",
     "options": [
@@ -379,7 +365,7 @@
   },
   {
     "id": "spo-vin-25",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken skistil bruker man når man går i oppkjørte spor uten å skøyte?",
     "options": [
@@ -393,7 +379,7 @@
   },
   {
     "id": "spo-som-2",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvem har verdensrekorden på 100 meter sprint for menn (9,58 sekunder)?",
     "options": [
@@ -407,7 +393,7 @@
   },
   {
     "id": "spo-som-3",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk friidrettsutøver tok OL-gull på 1500 meter i Tokyo 2021 og 5000 meter i Paris 2024?",
     "options": [
@@ -421,7 +407,7 @@
   },
   {
     "id": "spo-som-4",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken by arrangerte Sommer-OL i 2024?",
     "options": [
@@ -435,7 +421,7 @@
   },
   {
     "id": "spo-som-5",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor langt er et maratonløp?",
     "options": [
@@ -449,7 +435,7 @@
   },
   {
     "id": "spo-som-6",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk tennisspiller har vært i flere Grand Slam-finaler (blant annet Roland-Garros og US Open)?",
     "options": [
@@ -463,7 +449,7 @@
   },
   {
     "id": "spo-som-7",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket norsk sandvolleyballpar tok OL-gull i Tokyo i 2021?",
     "options": [
@@ -477,7 +463,7 @@
   },
   {
     "id": "spo-som-8",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken amerikansk svømmer har vunnet flest OL-medaljer i historien (28 medaljer, hvorav 23 gull)?",
     "options": [
@@ -491,7 +477,7 @@
   },
   {
     "id": "spo-som-9",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter verdens mest kjente sykkelritt, som går gjennom Frankrike hver sommer?",
     "options": [
@@ -505,7 +491,7 @@
   },
   {
     "id": "spo-som-10",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk golfspiller vant FedEx Cup i 2023 og har flere PGA-seire?",
     "options": [
@@ -519,7 +505,7 @@
   },
   {
     "id": "spo-som-11",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket norsk landslag har vunnet OL-gull i 2008, 2012 og 2024?",
     "options": [
@@ -533,7 +519,7 @@
   },
   {
     "id": "spo-som-12",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange ringer er det i det olympiske flagget?",
     "options": [
@@ -547,7 +533,7 @@
   },
   {
     "id": "spo-som-13",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken tennisturnering spilles på gress i London?",
     "options": [
@@ -561,7 +547,7 @@
   },
   {
     "id": "spo-som-14",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvem er den svenske stavhopperen som har satt verdensrekord over 6,20 meter en rekke ganger?",
     "options": [
@@ -575,7 +561,7 @@
   },
   {
     "id": "spo-som-15",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk løper vant New York Marathon ni ganger mellom 1978 og 1988?",
     "options": [
@@ -589,7 +575,7 @@
   },
   {
     "id": "spo-som-16",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken idrett konkurrerer man i når man bruker «spyd», «diskos» og «slegge»?",
     "options": [
@@ -603,7 +589,7 @@
   },
   {
     "id": "spo-som-17",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk spydkaster vant OL-gull i Sydney i 2000?",
     "options": [
@@ -617,7 +603,7 @@
   },
   {
     "id": "spo-som-18",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk vektløfter tok historisk OL-gull i Paris 2024?",
     "options": [
@@ -631,7 +617,7 @@
   },
   {
     "id": "spo-som-19",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den berømte amerikanske turneren som har vunnet flest VM- og OL-medaljer i turn?",
     "options": [
@@ -645,7 +631,7 @@
   },
   {
     "id": "spo-som-20",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk syklist vant grønn poengtrøye i Tour de France to ganger (2005 og 2009)?",
     "options": [
@@ -659,7 +645,7 @@
   },
   {
     "id": "spo-som-21",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange spillere er det på banen samtidig for ett lag i håndball?",
     "options": [
@@ -673,7 +659,7 @@
   },
   {
     "id": "spo-som-22",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken by arrangerer Sommer-OL i 2028?",
     "options": [
@@ -687,7 +673,7 @@
   },
   {
     "id": "spo-som-23",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk roer vant OL-gull i singlesculler i både 2004 og 2008?",
     "options": [
@@ -701,7 +687,7 @@
   },
   {
     "id": "spo-som-24",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter de tre disiplinene i triatlon?",
     "options": [
@@ -715,7 +701,7 @@
   },
   {
     "id": "spo-som-25",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk tikjemper tok OL-gull i Paris 2024?",
     "options": [
@@ -729,7 +715,7 @@
   },
   {
     "id": "spo-fot-2",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk spiss spiller for Manchester City og har satt scoringsrekord i Premier League?",
     "options": [
@@ -743,7 +729,7 @@
   },
   {
     "id": "spo-fot-3",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken klubb er Martin Ødegaard kaptein for?",
     "options": [
@@ -757,7 +743,7 @@
   },
   {
     "id": "spo-fot-4",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land har vunnet herrenes fotball-VM flest ganger (5 ganger)?",
     "options": [
@@ -771,7 +757,7 @@
   },
   {
     "id": "spo-fot-5",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvor mange spillere er det på banen for ett fotballag (inkludert keeper)?",
     "options": [
@@ -785,7 +771,7 @@
   },
   {
     "id": "spo-fot-6",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb vant Eliteserien 13 ganger på rad mellom 1992 og 2004?",
     "options": [
@@ -799,7 +785,7 @@
   },
   {
     "id": "spo-fot-7",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvem er den argentinske superstjernen som vant Gullballen (Ballon d’Or) åtte ganger?",
     "options": [
@@ -813,7 +799,7 @@
   },
   {
     "id": "spo-fot-8",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket norsk kvinnelandslag vant OL-gull i fotball i år 2000?",
     "options": [
@@ -827,7 +813,7 @@
   },
   {
     "id": "spo-fot-9",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter hjemmebanen til det norske herrelandslaget i fotball?",
     "options": [
@@ -841,7 +827,7 @@
   },
   {
     "id": "spo-fot-10",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk kvinnelig fotballspiller vant den aller første Gullballen for kvinner i 2018?",
     "options": [
@@ -855,7 +841,7 @@
   },
   {
     "id": "spo-fot-11",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken engelsk klubb kalles «The Red Devils» og spiller på Old Trafford?",
     "options": [
@@ -869,7 +855,7 @@
   },
   {
     "id": "spo-fot-12",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land vant herrenes EM i fotball i 2024?",
     "options": [
@@ -883,7 +869,7 @@
   },
   {
     "id": "spo-fot-13",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den øverste divisjonen i norsk herrefotball?",
     "options": [
@@ -897,7 +883,7 @@
   },
   {
     "id": "spo-fot-14",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk fotballtrener trente Manchester United fra 2018 til 2021?",
     "options": [
@@ -911,7 +897,7 @@
   },
   {
     "id": "spo-fot-15",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken klubb har vunnet UEFA Champions League flest ganger?",
     "options": [
@@ -925,7 +911,7 @@
   },
   {
     "id": "spo-fot-16",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvor lenge varer en vanlig fotballkamp (to omganger uten tilleggstid)?",
     "options": [
@@ -939,7 +925,7 @@
   },
   {
     "id": "spo-fot-17",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb fra Nord-Norge har vunnet Eliteserien flere ganger på 2020-tallet?",
     "options": [
@@ -953,7 +939,7 @@
   },
   {
     "id": "spo-fot-18",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva skjer hvis en spiller får to gule kort i samme fotballkamp?",
     "options": [
@@ -967,7 +953,7 @@
   },
   {
     "id": "spo-fot-19",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken portugisisk stjerne har flest landslagsmål i herrefotball?",
     "options": [
@@ -981,7 +967,7 @@
   },
   {
     "id": "spo-fot-20",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket år deltok det norske herrelandslaget sist i et fotball-VM (før 2026)?",
     "options": [
@@ -995,7 +981,7 @@
   },
   {
     "id": "spo-fot-21",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den franske stjernespissen som vant VM i 2018 og scoret hat-trick i finalen i 2022?",
     "options": [
@@ -1009,7 +995,7 @@
   },
   {
     "id": "spo-fot-22",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken engelsk klubb har sangen «You’ll Never Walk Alone» som sin kjente hymne?",
     "options": [
@@ -1023,7 +1009,7 @@
   },
   {
     "id": "spo-fot-23",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva kalles det når én spiller scorer tre mål i samme fotballkamp?",
     "options": [
@@ -1037,7 +1023,7 @@
   },
   {
     "id": "spo-fot-24",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk fotballtrener ledet Norge til VM i 1994 og 1998?",
     "options": [
@@ -1051,7 +1037,7 @@
   },
   {
     "id": "spo-fot-25",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken avstand er det fra straffemerket til mållinjen i fotball?",
     "options": [
@@ -1064,344 +1050,8 @@
     "answerToken": "c3BvLWZvdC0yNTox"
   },
   {
-    "id": "spo-bre-2",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvem er den norske sjakkspilleren som har vært verdensmester i klassisk sjakk, hurtigsjakk og lynsjakk?",
-    "options": [
-      "Aryan Tari",
-      "Magnus Carlsen",
-      "Simen Agdestein",
-      "Jon Ludvig Hammer"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yOjE="
-  },
-  {
-    "id": "spo-bre-3",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange kort er det i en vanlig kortstokk (uten jokere)?",
-    "options": [
-      "48",
-      "52",
-      "54",
-      "56"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zOjE="
-  },
-  {
-    "id": "spo-bre-4",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket brettspill går ut på å kjøpe gater, bygge hus og hoteller, og slå motstanderne konkurs?",
-    "options": [
-      "Risk",
-      "Monopol",
-      "Catan",
-      "Cluedo"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00OjE="
-  },
-  {
-    "id": "spo-bre-5",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet der man skal legge ord av bokstavbrikker på et brett for å få poeng?",
-    "options": [
-      "Boggle",
-      "Scrabble",
-      "Alias",
-      "Wordle"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01OjE="
-  },
-  {
-    "id": "spo-bre-6",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter den høyeste poengsummen på ett enkelt kast med én pil i dart (trippel 20)?",
-    "options": [
-      "40",
-      "50",
-      "60",
-      "100"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02OjI="
-  },
-  {
-    "id": "spo-bre-7",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange kjegler står på banen i bowling?",
-    "options": [
-      "8",
-      "9",
-      "10",
-      "12"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS03OjI="
-  },
-  {
-    "id": "spo-bre-8",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken sjakkbrikke kan bare flyttes diagonalt?",
-    "options": [
-      "Tårn",
-      "Løper",
-      "Springer",
-      "Bonde"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS04OjE="
-  },
-  {
-    "id": "spo-bre-9",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter terningspillet der målet er å få fem like terninger («Yatzy»)?",
-    "options": [
-      "Ludo",
-      "Yatzy",
-      "Backgammon",
-      "Craps"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS05OjE="
-  },
-  {
-    "id": "spo-bre-10",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket kortspill går ut på å rope navnet på spillet når man bare har ett kort igjen på hånden?",
-    "options": [
-      "Vri åtter",
-      "UNO",
-      "Idiot",
-      "Poker"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xMDox"
-  },
-  {
-    "id": "spo-bre-11",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter den beste mulige hånden i vanlig poker (10, knekt, dame, konge, ess i samme farge)?",
-    "options": [
-      "Straight Flush",
-      "Royal Flush",
-      "Four of a Kind",
-      "Full House"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xMTox"
-  },
-  {
-    "id": "spo-bre-12",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket brettspill handler om å løse et mord i et herskapshus ved å finne gjerningsperson, våpen og rom?",
-    "options": [
-      "Risk",
-      "Cluedo",
-      "Ticket to Ride",
-      "Pandemic"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xMjox"
-  },
-  {
-    "id": "spo-bre-13",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange ruter har en standard Rubiks kube på hver side?",
-    "options": [
-      "4 (2x2)",
-      "9 (3x3)",
-      "16 (4x4)",
-      "25 (5x5)"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xMzox"
-  },
-  {
-    "id": "spo-bre-14",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet der man bygger togruter mellom byer på et kart?",
-    "options": [
-      "Catan",
-      "Ticket to Ride",
-      "Carcassonne",
-      "Risk"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xNDox"
-  },
-  {
-    "id": "spo-bre-15",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket tall er alltid på motsatt side av 6 på en vanlig sekssidet terning?",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xNTow"
-  },
-  {
-    "id": "spo-bre-16",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske spillet der du skal fjerne treklosser fra et tårn uten at det velter?",
-    "options": [
-      "Mikado",
-      "Jenga",
-      "Twister",
-      "Domino"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xNjox"
-  },
-  {
-    "id": "spo-bre-17",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken farge har den siste kulen som vanligvis skal senkes i biljard (8-ball)?",
-    "options": [
-      "Hvit",
-      "Svart",
-      "Rød",
-      "Blå"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xNzox"
-  },
-  {
-    "id": "spo-bre-18",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet der man skal forklare ord for lagkameraten uten å bruke selve ordet?",
-    "options": [
-      "Pictionary",
-      "Alias",
-      "Trivial Pursuit",
-      "Bezzerwizzer"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xODox"
-  },
-  {
-    "id": "spo-bre-19",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva kalles det i bowling når man slår ned alle 10 kjeglene på første kast?",
-    "options": [
-      "Spare",
-      "Strike",
-      "Split",
-      "Turkey"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0xOTox"
-  },
-  {
-    "id": "spo-bre-20",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket brettspill har ressurser som tre, murstein, sau, hvete og malm?",
-    "options": [
-      "Monopol",
-      "Catan (Settlers)",
-      "Risk",
-      "Carcassonne"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yMDox"
-  },
-  {
-    "id": "spo-bre-21",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva kalles det i sjakk når kongen står i sjakk og ikke kan komme seg unna?",
-    "options": [
-      "Patt",
-      "Sjakk matt",
-      "Rokade",
-      "Remis"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yMTox"
-  },
-  {
-    "id": "spo-bre-22",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilke fire farger (symboler) finnes i en vanlig kortstokk?",
-    "options": [
-      "Hjerter, ruter, kløver og spar",
-      "Hjerter, stjerne, kløver og spar",
-      "Rød, blå, grønn og gul",
-      "Krone, mynt, sverd og beger"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yMjow"
-  },
-  {
-    "id": "spo-bre-23",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske brettspillet der man skal erobre verden med armeer?",
-    "options": [
-      "Stratego",
-      "Risk",
-      "Axis & Allies",
-      "Diplomacy"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yMzox"
-  },
-  {
-    "id": "spo-bre-24",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det kjente norske brettspillet der man skal svare på spørsmål for å samle seks ulike fargede kakestykker?",
-    "options": [
-      "Bezzerwizzer",
-      "Trivial Pursuit",
-      "TP",
-      "Geni"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yNDox"
-  },
-  {
-    "id": "spo-bre-25",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken sjakkbrikke er den eneste som kan hoppe over andre brikker?",
-    "options": [
-      "Dronning",
-      "Springer (hest)",
-      "Tårn",
-      "Løper"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yNTox"
-  },
-  {
     "id": "spo-vin-26",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skiskytterbror til Johannes Thingnes Bø har vunnet flere OL- og VM-gull?",
     "options": [
@@ -1415,7 +1065,7 @@
   },
   {
     "id": "spo-vin-27",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den kjente alpindestinasjonen i Østerrike der Hahnenkamm-rennet (Kitzbühel) arrangeres?",
     "options": [
@@ -1429,7 +1079,7 @@
   },
   {
     "id": "spo-vin-28",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvem vant den tysk-østerrikske hoppuka for Norge i 2022/2023?",
     "options": [
@@ -1443,7 +1093,7 @@
   },
   {
     "id": "spo-vin-29",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket land har vunnet flest gullmedaljer i Vinter-OL gjennom tidene?",
     "options": [
@@ -1457,7 +1107,7 @@
   },
   {
     "id": "spo-vin-30",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske skiskytteren som vant verdenscupen sammenlagt for kvinner i 2020/2021 og tok OL-gull i 2022?",
     "options": [
@@ -1471,7 +1121,7 @@
   },
   {
     "id": "spo-vin-31",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk by arrangerte VM på ski i 2025?",
     "options": [
@@ -1485,7 +1135,7 @@
   },
   {
     "id": "spo-vin-32",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den kjente amerikanske alpinisten som har vunnet flest verdenscupseire i historien?",
     "options": [
@@ -1499,7 +1149,7 @@
   },
   {
     "id": "spo-vin-33",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken øvelse i alpint er den raskeste (med fart opptil 140–150 km/t)?",
     "options": [
@@ -1513,7 +1163,7 @@
   },
   {
     "id": "spo-vin-34",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor mange etapper er det i en vanlig langrennsstafett i OL og VM?",
     "options": [
@@ -1527,7 +1177,7 @@
   },
   {
     "id": "spo-vin-35",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skøyteløper kalles «Hjallis» og vant tre OL-gull i Oslo i 1952?",
     "options": [
@@ -1541,7 +1191,7 @@
   },
   {
     "id": "spo-vin-36",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske snowboardkjøreren som vant OL-sølv i slopestyle i 2014 og gull i X Games flere ganger?",
     "options": [
@@ -1555,7 +1205,7 @@
   },
   {
     "id": "spo-vin-37",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket land vant ishockey-gull for menn i Vinter-OL 2022?",
     "options": [
@@ -1569,7 +1219,7 @@
   },
   {
     "id": "spo-vin-38",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter det kjente skirennet på ski mellom Sälen og Mora i Sverige?",
     "options": [
@@ -1583,7 +1233,7 @@
   },
   {
     "id": "spo-vin-39",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk kombinertløper har dominert verdenscupen og vunnet over 60 verdenscupseire?",
     "options": [
@@ -1597,7 +1247,7 @@
   },
   {
     "id": "spo-vin-40",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva kalles straffen i skiskyting når man bommer på en blink i sprint eller jaktstart?",
     "options": [
@@ -1611,7 +1261,7 @@
   },
   {
     "id": "spo-vin-41",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk alpinist har vunnet verdenscupen i slalåm og storslalåm og har over 30 verdenscupseire?",
     "options": [
@@ -1625,7 +1275,7 @@
   },
   {
     "id": "spo-vin-42",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor mange minutter varer én periode i ishockey?",
     "options": [
@@ -1639,7 +1289,7 @@
   },
   {
     "id": "spo-vin-43",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvem var den første skihopperen som hoppet over 250 meter i skiflyging (i Vikersund 2015)?",
     "options": [
@@ -1653,7 +1303,7 @@
   },
   {
     "id": "spo-vin-44",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske langrennsløperen som vant 8 OL-gull (før Marit Bjørgen tok rekorden)?",
     "options": [
@@ -1667,7 +1317,7 @@
   },
   {
     "id": "spo-vin-45",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken by i Sør-Korea arrangerte Vinter-OL i 2018?",
     "options": [
@@ -1681,7 +1331,7 @@
   },
   {
     "id": "spo-vin-46",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva er høyeste mulige stilkarakter fra én dommer i skihopp?",
     "options": [
@@ -1695,7 +1345,7 @@
   },
   {
     "id": "spo-vin-47",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skøyteløper tok gull på 5000 meter i OL 2022?",
     "options": [
@@ -1709,7 +1359,7 @@
   },
   {
     "id": "spo-vin-48",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk freeskikjører tok OL-gull i big air i Beijing 2022?",
     "options": [
@@ -1723,7 +1373,7 @@
   },
   {
     "id": "spo-vin-49",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den årlige skifestivalen i Holmenkollen i mars?",
     "options": [
@@ -1737,7 +1387,7 @@
   },
   {
     "id": "spo-vin-50",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket dyr er maskoten til Lillehammer-OL 1994 (sammen med Kristin)?",
     "options": [
@@ -1751,7 +1401,7 @@
   },
   {
     "id": "spo-som-26",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk syklist vant fire etapper i Tour de France og har vunnet Milano–Sanremo og Flandern rundt?",
     "options": [
@@ -1765,7 +1415,7 @@
   },
   {
     "id": "spo-som-27",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange poeng gir én scoring i basketball fra utenfor trepoengslinjen?",
     "options": [
@@ -1779,7 +1429,7 @@
   },
   {
     "id": "spo-som-28",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken spansk tennisspiller er kjent som «Gruskongen» etter å ha vunnet Roland-Garros hele 14 ganger?",
     "options": [
@@ -1793,7 +1443,7 @@
   },
   {
     "id": "spo-som-29",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk spydkaster tok OL-gull i både 2004 og 2008?",
     "options": [
@@ -1807,7 +1457,7 @@
   },
   {
     "id": "spo-som-30",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den øverste basketball-ligaen i USA?",
     "options": [
@@ -1821,7 +1471,7 @@
   },
   {
     "id": "spo-som-31",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken by arrangerte Sommer-OL i 2012?",
     "options": [
@@ -1835,7 +1485,7 @@
   },
   {
     "id": "spo-som-32",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva kalles det i golf når man bruker ett slag under par på et hull?",
     "options": [
@@ -1849,7 +1499,7 @@
   },
   {
     "id": "spo-som-33",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk svømmer tok VM-gull på 100 meter bryst i 2011 og OL-sølv i 2008?",
     "options": [
@@ -1863,7 +1513,7 @@
   },
   {
     "id": "spo-som-34",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange hull er det på en standard golfbane?",
     "options": [
@@ -1877,7 +1527,7 @@
   },
   {
     "id": "spo-som-35",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken nederlandsk Formel 1-fører har vunnet verdensmesterskapet flere ganger på rad på 2020-tallet for Red Bull?",
     "options": [
@@ -1891,7 +1541,7 @@
   },
   {
     "id": "spo-som-36",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den norske bryteren som tok OL-bronse i Tokyo 2021?",
     "options": [
@@ -1905,7 +1555,7 @@
   },
   {
     "id": "spo-som-37",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken farge har ledertrøya i Tour de France?",
     "options": [
@@ -1919,7 +1569,7 @@
   },
   {
     "id": "spo-som-38",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den serbiske tennisspilleren som har vunnet flest Grand Slam-titler for menn (24 titler)?",
     "options": [
@@ -1933,7 +1583,7 @@
   },
   {
     "id": "spo-som-39",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange spillere er det på et volleyballag på banen samtidig?",
     "options": [
@@ -1947,7 +1597,7 @@
   },
   {
     "id": "spo-som-40",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk padler tok to OL-gull i kajakk i 1996 og 2000?",
     "options": [
@@ -1961,7 +1611,7 @@
   },
   {
     "id": "spo-som-41",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva kalles det i tennis når stillingen er 40–40?",
     "options": [
@@ -1975,7 +1625,7 @@
   },
   {
     "id": "spo-som-42",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken britisk Formel 1-fører har vunnet sju verdensmesterskap (delt rekord med Michael Schumacher)?",
     "options": [
@@ -1989,7 +1639,7 @@
   },
   {
     "id": "spo-som-43",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk langdistanseløper vant VM-gull på 10 000 meter i 1987 og satte verdensrekorder på 5000 m, 10 000 m og maraton?",
     "options": [
@@ -2003,7 +1653,7 @@
   },
   {
     "id": "spo-som-44",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor langt er et standard svømmebasseng i OL (langbane)?",
     "options": [
@@ -2017,7 +1667,7 @@
   },
   {
     "id": "spo-som-45",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk håndballmålvakt har spilt over 300 landskamper og vunnet alt som kan vinnes med Håndballjentene?",
     "options": [
@@ -2031,7 +1681,7 @@
   },
   {
     "id": "spo-som-46",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den årlige friidrettsgallaen på Bislett stadion i Oslo?",
     "options": [
@@ -2045,7 +1695,7 @@
   },
   {
     "id": "spo-som-47",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange minutter varer en vanlig håndballkamp (to omganger)?",
     "options": [
@@ -2059,7 +1709,7 @@
   },
   {
     "id": "spo-som-48",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken amerikansk basketballspiller er kjent som «Air Jordan» og vant seks NBA-mesterskap med Chicago Bulls?",
     "options": [
@@ -2073,7 +1723,7 @@
   },
   {
     "id": "spo-som-49",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket land arrangerte Sommer-OL i 2016?",
     "options": [
@@ -2087,7 +1737,7 @@
   },
   {
     "id": "spo-som-50",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva kalles det i friidrett når man hopper høyde med ryggen mot listen?",
     "options": [
@@ -2101,7 +1751,7 @@
   },
   {
     "id": "spo-fot-26",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken engelsk klubb spiller hjemmekampene sine på Anfield?",
     "options": [
@@ -2115,7 +1765,7 @@
   },
   {
     "id": "spo-fot-27",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk kvinnelig fotballspiller har spilt i Barcelona og vunnet Champions League flere ganger?",
     "options": [
@@ -2129,7 +1779,7 @@
   },
   {
     "id": "spo-fot-28",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land vant kvinnenes fotball-VM i 2023?",
     "options": [
@@ -2143,7 +1793,7 @@
   },
   {
     "id": "spo-fot-29",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvem er den norske spissen i Atlético Madrid (tidligere Villarreal og RB Leipzig)?",
     "options": [
@@ -2157,7 +1807,7 @@
   },
   {
     "id": "spo-fot-30",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken by kommer fotballklubbene AC Milan og Inter fra?",
     "options": [
@@ -2171,7 +1821,7 @@
   },
   {
     "id": "spo-fot-31",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den norske cupfinalen i fotball for menn og kvinner, som spilles på Ullevaal?",
     "options": [
@@ -2185,7 +1835,7 @@
   },
   {
     "id": "spo-fot-32",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken brasiliansk fotballspiller er den eneste som har vunnet VM tre ganger som spiller?",
     "options": [
@@ -2199,7 +1849,7 @@
   },
   {
     "id": "spo-fot-33",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken klubb i Premier League har kallenavnet «The Gunners»?",
     "options": [
@@ -2213,7 +1863,7 @@
   },
   {
     "id": "spo-fot-34",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvem er nåværende landslagssjef for det norske herrelandslaget i fotball (ansatt i 2020)?",
     "options": [
@@ -2227,7 +1877,7 @@
   },
   {
     "id": "spo-fot-35",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken tysk klubb spiller hjemmekampene sine på Allianz Arena og har vunnet Bundesliga flest ganger?",
     "options": [
@@ -2241,7 +1891,7 @@
   },
   {
     "id": "spo-fot-36",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvor mange minutter er det i én ekstraomgang i fotball?",
     "options": [
@@ -2255,7 +1905,7 @@
   },
   {
     "id": "spo-fot-37",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb vant Eliteserien i 2022 (under trener Erling Moe)?",
     "options": [
@@ -2269,7 +1919,7 @@
   },
   {
     "id": "spo-fot-38",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den spanske klubben som spiller på Camp Nou?",
     "options": [
@@ -2283,7 +1933,7 @@
   },
   {
     "id": "spo-fot-39",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land arrangerer herrenes fotball-VM i 2026 (sammen med to naboland)?",
     "options": [
@@ -2297,7 +1947,7 @@
   },
   {
     "id": "spo-fot-40",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva kalles det når en keeper redder et skudd og ballen går ut over egen mållinje (slik at motstanderen får innkast/hjørnespark)?",
     "options": [
@@ -2311,7 +1961,7 @@
   },
   {
     "id": "spo-fot-41",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk fotballspiller spilte for Liverpool i 7 år (2001–2008) og er kjent for sitt kraftige venstrebein?",
     "options": [
@@ -2325,7 +1975,7 @@
   },
   {
     "id": "spo-fot-42",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken klubb fra Bergen spiller i røde drakter på Brann Stadion?",
     "options": [
@@ -2339,7 +1989,7 @@
   },
   {
     "id": "spo-fot-43",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den engelske fotballtreneren (tidligere spiller) som ledet Manchester City til «The Treble» i 2023?",
     "options": [
@@ -2353,7 +2003,7 @@
   },
   {
     "id": "spo-fot-44",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket år vant det norske kvinnelandslaget VM i fotball (i Sverige)?",
     "options": [
@@ -2367,7 +2017,7 @@
   },
   {
     "id": "spo-fot-45",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva står «VAR» for i moderne fotball?",
     "options": [
@@ -2381,7 +2031,7 @@
   },
   {
     "id": "spo-fot-46",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk keeper spilte lenge i Tottenham og landslaget på 1990-tallet?",
     "options": [
@@ -2395,7 +2045,7 @@
   },
   {
     "id": "spo-fot-47",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land har vunnet herrenes EM i fotball tre ganger?",
     "options": [
@@ -2409,7 +2059,7 @@
   },
   {
     "id": "spo-fot-48",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva kalles regelen som hindrer angripere i å stå bak motstanderens forsvar og vente på ballen?",
     "options": [
@@ -2423,7 +2073,7 @@
   },
   {
     "id": "spo-fot-49",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb spiller på Lerkendal stadion?",
     "options": [
@@ -2437,7 +2087,7 @@
   },
   {
     "id": "spo-fot-50",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvem scoret det berømte målet mot Brasil i VM i 1998 (seiersmålet på straffe på overtid)?",
     "options": [
@@ -2450,358 +2100,8 @@
     "answerToken": "c3BvLWZvdC01MDox"
   },
   {
-    "id": "spo-bre-26",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter brettspillet der fire spillere skal få sine fire brikker trygt inn i mål rundt et korsformet brett?",
-    "options": [
-      "Kinasjakk",
-      "Ludo",
-      "Stigespillet",
-      "Monopol"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yNjox"
-  },
-  {
-    "id": "spo-bre-27",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange brikker starter hver spiller med i vanlig sjakk?",
-    "options": [
-      "12",
-      "16",
-      "18",
-      "20"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yNzox"
-  },
-  {
-    "id": "spo-bre-28",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket kortspill går ut på å få summen nærmest mulig 21 uten å gå over?",
-    "options": [
-      "Poker",
-      "Blackjack (21)",
-      "Bridge",
-      "Baccarat"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yODox"
-  },
-  {
-    "id": "spo-bre-29",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet der man legger fliser med veier, byer og klostre og plasserer små trefigurer («meeples») på dem?",
-    "options": [
-      "Catan",
-      "Carcassonne",
-      "Azul",
-      "Splendor"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0yOTox"
-  },
-  {
-    "id": "spo-bre-30",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket tall er i midten («Bullseye») på en dartskive, og hvor mange poeng gir innerste blink?",
-    "options": [
-      "25 poeng",
-      "50 poeng",
-      "60 poeng",
-      "100 poeng"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zMDox"
-  },
-  {
-    "id": "spo-bre-31",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske kortspillet for fire spillere i makkerpar der man melder stikk og trumf (populært som turneringsspill)?",
-    "options": [
-      "Whist",
-      "Bridge",
-      "Canasta",
-      "Hjerter"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zMTox"
-  },
-  {
-    "id": "spo-bre-32",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket brettspill går ut på at spillerne samarbeider om å stoppe fire dødelige sykdommer fra å spre seg i verden?",
-    "options": [
-      "Risk",
-      "Pandemic",
-      "Terraforming Mars",
-      "Gloomhaven"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zMjox"
-  },
-  {
-    "id": "spo-bre-33",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva kalles det i sjakk når ingen av spillerne kan vinne, eller spillet ender uten vinner?",
-    "options": [
-      "Sjakk matt",
-      "Remis (uavgjort)",
-      "Rokade",
-      "En passant"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zMzox"
-  },
-  {
-    "id": "spo-bre-34",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket kort er vanligvis det høyeste i en kortstokk (i spill som poker og bridge)?",
-    "options": [
-      "Konge",
-      "Ess",
-      "Dame",
-      "Joker"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zNDox"
-  },
-  {
-    "id": "spo-bre-35",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det populære selskapsspillet der to lag konkurrerer om å finne sine hemmelige ord ved hjelp av ett-ords-hint fra en «spymaster»?",
-    "options": [
-      "Alias",
-      "Codenames",
-      "Dixit",
-      "Taboo"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zNTox"
-  },
-  {
-    "id": "spo-bre-36",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket spill spilles på et brett med 15x15 ruter (eller 19x19), der man bruker svarte og hvite steiner for å omringe områder (gammelt asiatisk spill)?",
-    "options": [
-      "Shogi",
-      "Go",
-      "Backgammon",
-      "Othello"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zNjox"
-  },
-  {
-    "id": "spo-bre-37",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det enkle terningspillet der du kaster to terninger og målet i stigespillet er å komme til rute... ja, hva heter spillet med stiger og slanger?",
-    "options": [
-      "Ludo",
-      "Stigespillet",
-      "Yatzy",
-      "Kinasjakk"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zNzox"
-  },
-  {
-    "id": "spo-bre-38",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange brikker er det på et vanlig backgammon-brett for hver spiller?",
-    "options": [
-      "12",
-      "15",
-      "18",
-      "24"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zODox"
-  },
-  {
-    "id": "spo-bre-39",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter kortspillet der man skal bli kvitt alle kortene ved å legge på samme farge eller verdi, og åttere lar deg skifte farge?",
-    "options": [
-      "Krig",
-      "Vri åtter",
-      "Svarteper",
-      "Casino"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS0zOTox"
-  },
-  {
-    "id": "spo-bre-40",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken sjakkbrikke har lov til å gå så langt den vil både rett frem, bakover, til sidene og diagonalt?",
-    "options": [
-      "Konge",
-      "Dronning",
-      "Tårn",
-      "Løper"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00MDox"
-  },
-  {
-    "id": "spo-bre-41",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske spillet der du skal gjette motstanderens hemmelige flåte på et rutenett («B4 – Treff!»)?",
-    "options": [
-      "Stratego",
-      "Battleship (Senke skip)",
-      "Risk",
-      "Mastermind"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00MTox"
-  },
-  {
-    "id": "spo-bre-42",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket spill går ut på å dekode en hemmelig fargekombinasjon av fire pinner på færrest mulig forsøk?",
-    "options": [
-      "Sudoku",
-      "Mastermind",
-      "Minesveiper",
-      "Wordle"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00Mjox"
-  },
-  {
-    "id": "spo-bre-43",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det japanske tallpuslespillet der du skal fylle ut et 9x9-rutenett med tallene 1 til 9?",
-    "options": [
-      "Kakuro",
-      "Sudoku",
-      "Nonogram",
-      "KenKen"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00Mzox"
-  },
-  {
-    "id": "spo-bre-44",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket kortspill for én person går ut på å sortere alle kortene i fire bunker fra ess til konge?",
-    "options": [
-      "Krig",
-      "Kabal (Solitaire)",
-      "Idiot",
-      "Poker"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00NDox"
-  },
-  {
-    "id": "spo-bre-45",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det populære ordspillet på nett (kjøpt av New York Times) der du har 6 forsøk på å gjette et ord på 5 bokstaver?",
-    "options": [
-      "Scrabble",
-      "Wordle",
-      "Crossword",
-      "Boggle"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00NTox"
-  },
-  {
-    "id": "spo-bre-46",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket brettspill har et brett formet som en sekskantet stjerne der man flytter klinkekuler over til motsatt spiss?",
-    "options": [
-      "Ludo",
-      "Kinasjakk",
-      "Dam",
-      "Halma"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00Njox"
-  },
-  {
-    "id": "spo-bre-47",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva kalles det i Yatzy når man får 5 like terninger på ett kast (verdt 50 poeng)?",
-    "options": [
-      "Fullt hus",
-      "Yatzy",
-      "Stor straight",
-      "Sjanse"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00Nzox"
-  },
-  {
-    "id": "spo-bre-48",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket selskapsspill går ut på å tegne et ord så raskt at laget ditt klarer å gjette det?",
-    "options": [
-      "Alias",
-      "Pictionary",
-      "Charades",
-      "Taboo"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00ODox"
-  },
-  {
-    "id": "spo-bre-49",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet med runde, flate brikker (som er hvite på én side og svarte på den andre) der du snur motstanderens brikker?",
-    "options": [
-      "Go",
-      "Othello (Reversi)",
-      "Dam",
-      "Backgammon"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS00OTox"
-  },
-  {
-    "id": "spo-bre-50",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange prikker er det til sammen på én vanlig sekssidet terning (1+2+3+4+5+6)?",
-    "options": [
-      "18",
-      "21",
-      "24",
-      "20"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01MDox"
-  },
-  {
     "id": "spo-vin-51",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skiskytter vant hele 5 gullmedaljer under Vinter-OL i Beijing 2022?",
     "options": [
@@ -2815,7 +2115,7 @@
   },
   {
     "id": "spo-vin-52",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske langrennsløperen som tok tre OL-gull i Beijing 2022 (inkludert 15 km klassisk og 50 km/30 km)?",
     "options": [
@@ -2829,7 +2129,7 @@
   },
   {
     "id": "spo-vin-53",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk alpinist vant OL-gull i Super-G i Pyeongchang 2018 (og sølv i 2014)?",
     "options": [
@@ -2843,7 +2143,7 @@
   },
   {
     "id": "spo-vin-54",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den kjente hoppturneringen som arrangeres i fire norske bakker (Oslo, Lillehammer, Trondheim, Vikersund) i mars?",
     "options": [
@@ -2857,7 +2157,7 @@
   },
   {
     "id": "spo-vin-55",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket land har vunnet flest VM-gull i ishockey for menn gjennom tidene (sammen med Russland/Sovjet)?",
     "options": [
@@ -2871,7 +2171,7 @@
   },
   {
     "id": "spo-vin-56",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske skøyteløperen som vant OL-gull på 500 meter i Pyeongchang 2018?",
     "options": [
@@ -2885,7 +2185,7 @@
   },
   {
     "id": "spo-vin-57",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsløper er kjent for å ha vunnet «Kongens pokal» og 50 km i Holmenkollen flere ganger (fra 1990-tallet, inkludert OL-gull i 1994 på 30 km)?",
     "options": [
@@ -2899,7 +2199,7 @@
   },
   {
     "id": "spo-vin-58",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva kalles det når en skihopper lander med begge skiene parallelt og uten telemarknedslag?",
     "options": [
@@ -2913,7 +2213,7 @@
   },
   {
     "id": "spo-vin-59",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk kvinnelig skiskytter vant verdenscupen sammenlagt i 2021/2022 og tok tre OL-gull i Beijing?",
     "options": [
@@ -2927,7 +2227,7 @@
   },
   {
     "id": "spo-vin-60",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den svenske langrennsstjernen som vant 3 OL-gull i 1984 og 1988, kjent for «Gunde»-navnet?",
     "options": [
@@ -2941,7 +2241,7 @@
   },
   {
     "id": "spo-vin-61",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk by arrangerte VM på ski i 2011?",
     "options": [
@@ -2955,7 +2255,7 @@
   },
   {
     "id": "spo-vin-62",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske skihopperen som vant gull i normalbakke i OL i Beijing 2022 (eller stor bakke)?",
     "options": [
@@ -2969,7 +2269,7 @@
   },
   {
     "id": "spo-vin-63",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor mange utøvere er det på isen samtidig for ett lag i curling?",
     "options": [
@@ -2983,7 +2283,7 @@
   },
   {
     "id": "spo-vin-64",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken øvelse i skiskyting er den lengste for menn (20 km) og kvinner (15 km), der hvert bom gir ett tilleggsminutt?",
     "options": [
@@ -2997,7 +2297,7 @@
   },
   {
     "id": "spo-vin-65",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske alpinisten som har vunnet verdenscupen i utfor og Super-G, og som er forlovet med Mikaela Shiffrin?",
     "options": [
@@ -3011,7 +2311,7 @@
   },
   {
     "id": "spo-vin-66",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket år ble første verdensmesterskap på ski (Nordiske grener) arrangert?",
     "options": [
@@ -3025,7 +2325,7 @@
   },
   {
     "id": "spo-vin-67",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den svenske skøyteløperen som tok 2 OL-gull i Beijing 2022 på 5000 m og 10 000 m?",
     "options": [
@@ -3039,7 +2339,7 @@
   },
   {
     "id": "spo-vin-68",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsløper tok OL-gull på 30 km skiathlon i Pyeongchang 2018 etter fall i starten?",
     "options": [
@@ -3053,7 +2353,7 @@
   },
   {
     "id": "spo-vin-69",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter Norges mest kjente skifabrikk som lager langrennsski (fra Gjøvik/Biri)?",
     "options": [
@@ -3067,7 +2367,7 @@
   },
   {
     "id": "spo-vin-70",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken idrett konkurrerer man i når man kjører ned en islagt bane på en liten kjelke liggende på ryggen med beina først?",
     "options": [
@@ -3081,7 +2381,7 @@
   },
   {
     "id": "spo-vin-71",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den østerrikske skihopperen som satte verdensrekord på 253,5 meter i Vikersund i 2017?",
     "options": [
@@ -3095,7 +2395,7 @@
   },
   {
     "id": "spo-vin-72",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skiskytter tok OL-gull på normaldistansen i Sotsji 2014 og hadde kallenavnet «Tora»?",
     "options": [
@@ -3109,7 +2409,7 @@
   },
   {
     "id": "spo-vin-73",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "I hvilken norsk by ligger «Granåsen» skisenter?",
     "options": [
@@ -3123,7 +2423,7 @@
   },
   {
     "id": "spo-vin-74",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken farge har startnummeret til den som leder verdenscupen sammenlagt i langrenn og skiskyting?",
     "options": [
@@ -3137,7 +2437,7 @@
   },
   {
     "id": "spo-vin-75",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor mange ganger har Norge arrangert Vinter-OL?",
     "options": [
@@ -3151,7 +2451,7 @@
   },
   {
     "id": "spo-som-51",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk friidrettsutøver tok EM-sølv på 400 meter og løp på 44-tallet i 2023?",
     "options": [
@@ -3165,7 +2465,7 @@
   },
   {
     "id": "spo-som-52",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den sveitsiske tennisspilleren som vant 20 Grand Slam-titler og la opp i 2022?",
     "options": [
@@ -3179,7 +2479,7 @@
   },
   {
     "id": "spo-som-53",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket land har vunnet flest gullmedaljer i Sommer-OL gjennom tidene?",
     "options": [
@@ -3193,7 +2493,7 @@
   },
   {
     "id": "spo-som-54",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den kjente sykkelklassikeren som avsluttes inne på velodromen i Roubaix i Frankrike (kjent for sine brosteinspartier)?",
     "options": [
@@ -3207,7 +2507,7 @@
   },
   {
     "id": "spo-som-55",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk kvinnelig syklist vant VM i terrengsykling og tok OL-gull i Athen 2004?",
     "options": [
@@ -3221,7 +2521,7 @@
   },
   {
     "id": "spo-som-56",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange sett må man vinne for å vinne en herrekamp i en Grand Slam-turnering i tennis?",
     "options": [
@@ -3235,7 +2535,7 @@
   },
   {
     "id": "spo-som-57",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den kjente bokseren som kalte seg «The Greatest» og vant OL-gull i 1960 under navnet Cassius Clay?",
     "options": [
@@ -3249,7 +2549,7 @@
   },
   {
     "id": "spo-som-58",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk bokser var verdensmester i weltervekt i alle de fire store forbundene samtidig («The First Lady»)?",
     "options": [
@@ -3263,7 +2563,7 @@
   },
   {
     "id": "spo-som-59",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter verdens største årlige maratonløp (over 50 000 deltakere)?",
     "options": [
@@ -3277,7 +2577,7 @@
   },
   {
     "id": "spo-som-60",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken øvelse i friidrett har en lengde på 110 meter for menn og 100 meter for kvinner?",
     "options": [
@@ -3291,7 +2591,7 @@
   },
   {
     "id": "spo-som-61",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket år ble Sommer-OL arrangert i Tokyo (utsatt med ett år på grunn av pandemien)?",
     "options": [
@@ -3305,7 +2605,7 @@
   },
   {
     "id": "spo-som-62",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den kjente italienske Formel 1-stallen med røde biler og en steilende hest i logoen?",
     "options": [
@@ -3319,7 +2619,7 @@
   },
   {
     "id": "spo-som-63",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk svømmer har vunnet EM-gull og deltatt i flere OL på 400 m, 800 m og 1500 m fri?",
     "options": [
@@ -3333,7 +2633,7 @@
   },
   {
     "id": "spo-som-64",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange poeng får man i basketball for et vanlig straffekast?",
     "options": [
@@ -3347,7 +2647,7 @@
   },
   {
     "id": "spo-som-65",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk langdistanseløper vant EM-gull i terrengløp tre år på rad og tok flere EM-medaljer på bane?",
     "options": [
@@ -3361,7 +2661,7 @@
   },
   {
     "id": "spo-som-66",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den kjente golfturneringen som spilles hvert år på Augusta National i Georgia i USA (vinneren får en grønn jakke)?",
     "options": [
@@ -3375,7 +2675,7 @@
   },
   {
     "id": "spo-som-67",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken amerikansk golfspiller har vunnet 15 Major-titler og 82 PGA-turneringer?",
     "options": [
@@ -3389,7 +2689,7 @@
   },
   {
     "id": "spo-som-68",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange etapper består Tour de France vanligvis av?",
     "options": [
@@ -3403,7 +2703,7 @@
   },
   {
     "id": "spo-som-69",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket norsk lag vant VM-gull i håndball for kvinner i 2021?",
     "options": [
@@ -3417,7 +2717,7 @@
   },
   {
     "id": "spo-som-70",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvem var landslagssjef for de norske håndballjentene fra 2009 til 2024?",
     "options": [
@@ -3431,7 +2731,7 @@
   },
   {
     "id": "spo-som-71",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den kjente sykkel- og løpekonkurransen der man sykler fra Trondheim til Oslo?",
     "options": [
@@ -3445,7 +2745,7 @@
   },
   {
     "id": "spo-som-72",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken idrett konkurrerer man i når man bruker «fole», «kårde» eller «sabel»?",
     "options": [
@@ -3459,7 +2759,7 @@
   },
   {
     "id": "spo-som-73",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange meter er det i én runde på en standard løpebane utendørs?",
     "options": [
@@ -3473,7 +2773,7 @@
   },
   {
     "id": "spo-som-74",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk håndballspiller har vunnet flere kåringer som verdens beste håndballspiller og spilt på strek?",
     "options": [
@@ -3487,7 +2787,7 @@
   },
   {
     "id": "spo-som-75",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken by arrangerer Sommer-OL i 2032?",
     "options": [
@@ -3501,7 +2801,7 @@
   },
   {
     "id": "spo-fot-51",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken engelsk klubb spiller i blå drakter på Stamford Bridge?",
     "options": [
@@ -3515,7 +2815,7 @@
   },
   {
     "id": "spo-fot-52",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land har vunnet kvinnenes fotball-VM flest ganger (4 ganger)?",
     "options": [
@@ -3529,7 +2829,7 @@
   },
   {
     "id": "spo-fot-53",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk fotballspiller har scoret flest mål for det norske herrelandslaget (slo Jørgen Juves rekord i 2024)?",
     "options": [
@@ -3543,7 +2843,7 @@
   },
   {
     "id": "spo-fot-54",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken by kommer klubbene Real Madrid og Atlético Madrid fra?",
     "options": [
@@ -3557,7 +2857,7 @@
   },
   {
     "id": "spo-fot-55",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land arrangerte herrenes fotball-VM i 2022?",
     "options": [
@@ -3571,7 +2871,7 @@
   },
   {
     "id": "spo-fot-56",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den engelske klubben fra Nord-London som har en hane på en ball i logoen sin?",
     "options": [
@@ -3585,7 +2885,7 @@
   },
   {
     "id": "spo-fot-57",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb fra Stavanger spiller på SR-Bank Arena (Viking Stadion)?",
     "options": [
@@ -3599,7 +2899,7 @@
   },
   {
     "id": "spo-fot-58",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvem var den karismatiske tyske treneren for Liverpool fra 2015 til 2024?",
     "options": [
@@ -3613,7 +2913,7 @@
   },
   {
     "id": "spo-fot-59",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket landslag har kallenavnet «The Three Lions»?",
     "options": [
@@ -3627,7 +2927,7 @@
   },
   {
     "id": "spo-fot-60",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den kjente norske fotballspilleren som spilte for Aston Villa, Lyon og Valencia på 2000-tallet?",
     "options": [
@@ -3641,7 +2941,7 @@
   },
   {
     "id": "spo-fot-61",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken italiensk klubb fra Torino spiller i svart- og hvitstripete drakter og kalles «Den gamle dame»?",
     "options": [
@@ -3655,7 +2955,7 @@
   },
   {
     "id": "spo-fot-62",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvor mange lag deltar i den norske Eliteserien?",
     "options": [
@@ -3669,7 +2969,7 @@
   },
   {
     "id": "spo-fot-63",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken spansk midtbanespiller (fra Manchester City) vant Gullballen i 2024?",
     "options": [
@@ -3683,7 +2983,7 @@
   },
   {
     "id": "spo-fot-64",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den øverste divisjonen i norsk kvinnefotball?",
     "options": [
@@ -3697,7 +2997,7 @@
   },
   {
     "id": "spo-fot-65",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb fra Oslo har kallenavnet «Enga»?",
     "options": [
@@ -3711,7 +3011,7 @@
   },
   {
     "id": "spo-fot-66",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket år vant England sitt eneste VM-gull i herrefotball (på hjemmebane)?",
     "options": [
@@ -3725,7 +3025,7 @@
   },
   {
     "id": "spo-fot-67",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den kjente argentinske fotballspilleren som scoret med «Guds hånd» mot England i VM 1986?",
     "options": [
@@ -3739,7 +3039,7 @@
   },
   {
     "id": "spo-fot-68",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken engelsk klubb vant Premier League sensasjonelt i 2015/2016-sesongen med Claudio Ranieri som trener?",
     "options": [
@@ -3753,7 +3053,7 @@
   },
   {
     "id": "spo-fot-69",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den kjente svenske spissen som har spilt for Ajax, Juventus, Inter, Barcelona, Milan, PSG og Manchester United?",
     "options": [
@@ -3767,7 +3067,7 @@
   },
   {
     "id": "spo-fot-70",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvor mange bytter er vanligvis tillatt per lag i en ordinær fotballkamp i dag (etter regelendringen)?",
     "options": [
@@ -3781,7 +3081,7 @@
   },
   {
     "id": "spo-fot-71",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb fra Lillestrøm spiller i gule og svarte drakter på Åråsen stadion?",
     "options": [
@@ -3795,7 +3095,7 @@
   },
   {
     "id": "spo-fot-72",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den franske klubben som har dominert fransk fotball og spiller på Parc des Princes?",
     "options": [
@@ -3809,7 +3109,7 @@
   },
   {
     "id": "spo-fot-73",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken tysk klubb spiller på Westfalenstadion (Signal Iduna Park), kjent for «Den gule veggen»?",
     "options": [
@@ -3823,7 +3123,7 @@
   },
   {
     "id": "spo-fot-74",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter det årlige oppgjøret mellom Real Madrid og FC Barcelona?",
     "options": [
@@ -3837,7 +3137,7 @@
   },
   {
     "id": "spo-fot-75",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk fotballspiller spiller på midtbanen for Chelsea (kvinner) og det norske landslaget?",
     "options": [
@@ -3850,358 +3150,8 @@
     "answerToken": "c3BvLWZvdC03NTox"
   },
   {
-    "id": "spo-bre-51",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter den kjente norske sjakkspilleren som var Magnus Carlsens trener og selv stormester?",
-    "options": [
-      "Aryan Tari",
-      "Simen Agdestein",
-      "Jon Ludvig Hammer",
-      "Johan-Sebastian Christiansen"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01MTox"
-  },
-  {
-    "id": "spo-bre-52",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange kort får hver spiller utdelt på hånden i starten av en runde Texas Hold’em poker?",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "5"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01Mjox"
-  },
-  {
-    "id": "spo-bre-53",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det populære brettspillet der man samler vakre fargede fliser for å dekorere veggene i det kongelige palasset i Évora?",
-    "options": [
-      "Splendor",
-      "Azul",
-      "Ticket to Ride",
-      "7 Wonders"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01Mzox"
-  },
-  {
-    "id": "spo-bre-54",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken farge har kulen i snooker som gir flest poeng (7 poeng)?",
-    "options": [
-      "Blå",
-      "Svart",
-      "Rosa",
-      "Brun"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01NDox"
-  },
-  {
-    "id": "spo-bre-55",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva kalles det i sjakk når kongen og et tårn flyttes samtidig i ett spesielt trekk?",
-    "options": [
-      "En passant",
-      "Rokade",
-      "Patt",
-      "Gaffel"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01NTox"
-  },
-  {
-    "id": "spo-bre-56",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket spill går ut på å plassere kroppsdeler (hender og føtter) på fargede sirkler på en matte på gulvet?",
-    "options": [
-      "Jenga",
-      "Twister",
-      "Charades",
-      "Uno"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01Njox"
-  },
-  {
-    "id": "spo-bre-57",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange poeng er en «Spare» verdt i bowling (grunnpoeng for å ha slått ned alle 10 kjeglene på to kast, før bonus)?",
-    "options": [
-      "5 poeng",
-      "10 poeng",
-      "15 poeng",
-      "20 poeng"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01Nzox"
-  },
-  {
-    "id": "spo-bre-58",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det kjente norske brettspillet fra 1980- og 90-tallet der man svarer på kunnskapsspørsmål (et norsk alternativ til Trivial Pursuit)?",
-    "options": [
-      "Alias",
-      "Geni",
-      "Kokkelimonke",
-      "Ryktet går"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01ODox"
-  },
-  {
-    "id": "spo-bre-59",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket kortspill går ut på å unngå å sitte igjen med det ene kortet som ikke har noe par (ofte spar dame eller en spesiell figur)?",
-    "options": [
-      "Vri åtter",
-      "Svarteper",
-      "Krig",
-      "Hopp i havet"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS01OTox"
-  },
-  {
-    "id": "spo-bre-60",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet der du skal finne ord i et rutenett av 4x4 terninger med bokstaver på tid?",
-    "options": [
-      "Scrabble",
-      "Boggle",
-      "Wordfeud",
-      "Kryssord"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02MDox"
-  },
-  {
-    "id": "spo-bre-61",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket populært mobilspill fra et norsk selskap (Bertheussen IT) lar deg spille Scrabble-lignende ordspill mot venner?",
-    "options": [
-      "Words With Friends",
-      "Wordfeud",
-      "Wordle",
-      "Ruzzle"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02MTox"
-  },
-  {
-    "id": "spo-bre-62",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske selskapsspillet der du får et kort med et rart ord eller spørsmål og skal dikte opp en troverdig forklaring for å lure de andre?",
-    "options": [
-      "Alias",
-      "Kokkelimonke",
-      "Bezzerwizzer",
-      "Hint"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02Mjox"
-  },
-  {
-    "id": "spo-bre-63",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange brikker har man på brettet i et vanlig spill med «Domino» (dobbelt-seks-sett)?",
-    "options": [
-      "24",
-      "28",
-      "32",
-      "36"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02Mzox"
-  },
-  {
-    "id": "spo-bre-64",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter den dyreste gaten på det norske Monopol-brettet (mørkeblå)?",
-    "options": [
-      "Karl Johans gate",
-      "Rådhusplassen",
-      "Slottsplassen",
-      "Bygdøy Allé"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02NDox"
-  },
-  {
-    "id": "spo-bre-65",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket brettspill handler om å finne ut hvem i rommet som er varulver (eller mafia) om natten, og stemme dem ut om dagen?",
-    "options": [
-      "Cluedo",
-      "Mafia / Varulv (Werewolf)",
-      "Risk",
-      "Codenames"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02NTox"
-  },
-  {
-    "id": "spo-bre-66",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det kjente spillet der man får et bilde eller en setning og skal tegne og gjette i ringer («Hvisking» med tegning)?",
-    "options": [
-      "Pictionary",
-      "Ryktet går (Telestrations)",
-      "Alias",
-      "Dixit"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02Njox"
-  },
-  {
-    "id": "spo-bre-67",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken sjakkbrikke kan bare flyttes ett felt av gangen (i alle retninger)?",
-    "options": [
-      "Dronning",
-      "Konge",
-      "Bonde",
-      "Løper"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02Nzox"
-  },
-  {
-    "id": "spo-bre-68",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter den kjente norske TV- og brettspillserien der man svarer på spørsmål og kan stjele poeng fra andre med en «Bezzerwizzer»-brikke?",
-    "options": [
-      "Geni",
-      "Bezzerwizzer",
-      "Trivial Pursuit",
-      "Smart10"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02ODox"
-  },
-  {
-    "id": "spo-bre-69",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva er maksimum poengsum man kan oppnå i én serie (ett spill) i bowling?",
-    "options": [
-      "200",
-      "300",
-      "250",
-      "400"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS02OTox"
-  },
-  {
-    "id": "spo-bre-70",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det populære kortspillet der du spør motspillerne «Har du noen...» for å samle fire like?",
-    "options": [
-      "Vri åtter",
-      "Hopp i havet (Go Fish)",
-      "Krig",
-      "Idiot"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS03MDox"
-  },
-  {
-    "id": "spo-bre-71",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket brettspill har drømmeaktige, kunstneriske kort der man skal gi et hint uten at det er for lett eller for vanskelig?",
-    "options": [
-      "Codenames",
-      "Dixit",
-      "Mysterium",
-      "Azul"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS03MTox"
-  },
-  {
-    "id": "spo-bre-72",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet der man skal gjette hvilken person motstanderen har valgt ved å stille ja/nei-spørsmål og vippe ned luker?",
-    "options": [
-      "Mastermind",
-      "Hvem der? (Guess Who?)",
-      "Cluedo",
-      "Battleship"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS03Mjox"
-  },
-  {
-    "id": "spo-bre-73",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange terninger bruker man i Yatzy?",
-    "options": [
-      "4",
-      "5 (6 i Maxi Yatzy)",
-      "6",
-      "3"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS03Mzox"
-  },
-  {
-    "id": "spo-bre-74",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det kjente spillet der man legger fargede pinner i en haug og skal plukke opp én og én uten at de andre beveger seg?",
-    "options": [
-      "Jenga",
-      "Mikado",
-      "Domino",
-      "Kinasjakk"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS03NDox"
-  },
-  {
-    "id": "spo-bre-75",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket kompakt spørrespill har en rund boks med 10 luker der alle får svare på det samme spørsmålet rundt bordet?",
-    "options": [
-      "Trivial Pursuit",
-      "Smart10",
-      "Bezzerwizzer",
-      "Hint"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZS03NTox"
-  },
-  {
     "id": "spo-vinter-76",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsløper har vunnet flest OL-gull i vinter-OL (8 gull, delt rekord med Bjørndalen og Dæhlie)?",
     "options": [
@@ -4215,7 +3165,7 @@
   },
   {
     "id": "spo-vinter-77",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skiskytter har vunnet flest verdenscupseire gjennom tidene på herresiden?",
     "options": [
@@ -4229,7 +3179,7 @@
   },
   {
     "id": "spo-vinter-78",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken øvelse i skiskyting har fire skytinger med ett tilleggsminutt per bom?",
     "options": [
@@ -4243,7 +3193,7 @@
   },
   {
     "id": "spo-vinter-79",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den kjente norske skøytearenaen på Hamar som er formet som et vikingskip?",
     "options": [
@@ -4257,7 +3207,7 @@
   },
   {
     "id": "spo-vinter-80",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk alpinist vant OL-gull i utfor i 2018 i Pyeongchang?",
     "options": [
@@ -4271,7 +3221,7 @@
   },
   {
     "id": "spo-vinter-81",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvem vant tre OL-gull på skøyter på hjemmebane under Lillehammer-OL i 1994?",
     "options": [
@@ -4285,7 +3235,7 @@
   },
   {
     "id": "spo-vinter-82",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk kombinertløper har dominert verdenscupen og vunnet flere VM-gull på 2020-tallet?",
     "options": [
@@ -4299,7 +3249,7 @@
   },
   {
     "id": "spo-vinter-83",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den årlige hoppuka som arrangeres i Tyskland og Østerrike rundt nyttår?",
     "options": [
@@ -4313,7 +3263,7 @@
   },
   {
     "id": "spo-vinter-84",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsløper vant «Tour de Ski» for første gang i 2019?",
     "options": [
@@ -4327,7 +3277,7 @@
   },
   {
     "id": "spo-vinter-85",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter verdens største skiflygingsbakke i Norge?",
     "options": [
@@ -4341,7 +3291,7 @@
   },
   {
     "id": "spo-vinter-86",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken svensk alpinist vant 86 verdenscupseire i slalåm og storslalåm på 1970- og 80-tallet?",
     "options": [
@@ -4355,7 +3305,7 @@
   },
   {
     "id": "spo-vinter-87",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skihopper vant OL-gull i normalbakke i 2018?",
     "options": [
@@ -4369,7 +3319,7 @@
   },
   {
     "id": "spo-vinter-88",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den klassiske norske langrennskonkurransen som går mellom Rena og Lillehammer?",
     "options": [
@@ -4383,7 +3333,7 @@
   },
   {
     "id": "spo-vinter-89",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvor mange kilometer er det svenske Vasaloppet?",
     "options": [
@@ -4397,7 +3347,7 @@
   },
   {
     "id": "spo-vinter-90",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken idrett kombinerer langrenn og skihopping?",
     "options": [
@@ -4411,7 +3361,7 @@
   },
   {
     "id": "spo-vinter-91",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvem vant OL-gull i curling for Norge i Salt Lake City i 2002?",
     "options": [
@@ -4425,7 +3375,7 @@
   },
   {
     "id": "spo-vinter-92",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk snøbrettkjører tok OL-sølv i slopestyle i 2014 og er kjent for «Kork»-triks?",
     "options": [
@@ -4439,7 +3389,7 @@
   },
   {
     "id": "spo-vinter-93",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket år ble vinter-OL arrangert på Lillehammer?",
     "options": [
@@ -4453,7 +3403,7 @@
   },
   {
     "id": "spo-vinter-94",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skøyteløper tok tre OL-gull under vinter-OL i Oslo i 1952?",
     "options": [
@@ -4467,7 +3417,7 @@
   },
   {
     "id": "spo-vinter-95",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken øvelse i alpint er den raskeste og har færrest porter?",
     "options": [
@@ -4481,7 +3431,7 @@
   },
   {
     "id": "spo-vinter-96",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk skiskytter vant fem OL-gull under vinter-OL i Beijing 2022 (inkludert stafett)?",
     "options": [
@@ -4495,7 +3445,7 @@
   },
   {
     "id": "spo-vinter-97",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den norske kulekjøreren som tok OL-gull i 1998 og 2002?",
     "options": [
@@ -4509,7 +3459,7 @@
   },
   {
     "id": "spo-vinter-98",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilket lag vant ishockeyturneringen for menn i vinter-OL i Beijing 2022?",
     "options": [
@@ -4523,7 +3473,7 @@
   },
   {
     "id": "spo-vinter-99",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hva heter den årlige skifestivalen i Oslo som arrangeres i Holmenkollen?",
     "options": [
@@ -4537,7 +3487,7 @@
   },
   {
     "id": "spo-vinter-100",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Vintersport",
     "question": "Hvilken norsk langrennsløper har kallenavnet «Kongen av sprint»?",
     "options": [
@@ -4551,7 +3501,7 @@
   },
   {
     "id": "spo-sommer-76",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk friidrettsutøver tok OL-gull på 400 meter hekk i Tokyo i 2021 og satte verdensrekord?",
     "options": [
@@ -4565,7 +3515,7 @@
   },
   {
     "id": "spo-sommer-77",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken distanse vant Jakob Ingebrigtsen OL-gull på i Paris 2024?",
     "options": [
@@ -4579,7 +3529,7 @@
   },
   {
     "id": "spo-sommer-78",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk sandvolleyballduo tok OL-gull i Tokyo 2021?",
     "options": [
@@ -4593,7 +3543,7 @@
   },
   {
     "id": "spo-sommer-79",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvem har verdensrekorden på 100 meter og 200 meter løp for menn?",
     "options": [
@@ -4607,7 +3557,7 @@
   },
   {
     "id": "spo-sommer-80",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor langt er et halvmaratonløp?",
     "options": [
@@ -4621,7 +3571,7 @@
   },
   {
     "id": "spo-sommer-81",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk tennisspiller har nådd flere Grand Slam-finaler i single for menn?",
     "options": [
@@ -4635,7 +3585,7 @@
   },
   {
     "id": "spo-sommer-82",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk golfspiller vant FedEx Cup i 2023?",
     "options": [
@@ -4649,7 +3599,7 @@
   },
   {
     "id": "spo-sommer-83",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken svømmer har vunnet flest OL-medaljer gjennom tidene (28 medaljer, hvorav 23 gull)?",
     "options": [
@@ -4663,7 +3613,7 @@
   },
   {
     "id": "spo-sommer-84",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk roer tok to OL-gull i singlesculler (2004 og 2008)?",
     "options": [
@@ -4677,7 +3627,7 @@
   },
   {
     "id": "spo-sommer-85",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk spydkaster tok OL-gull i 2004 og 2008?",
     "options": [
@@ -4691,7 +3641,7 @@
   },
   {
     "id": "spo-sommer-86",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken farge har ledertrøyen i sykkelrittet Tour de France?",
     "options": [
@@ -4705,7 +3655,7 @@
   },
   {
     "id": "spo-sommer-87",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk syklist har vunnet flest etapper i Tour de France (10 etappeseire)?",
     "options": [
@@ -4719,7 +3669,7 @@
   },
   {
     "id": "spo-sommer-88",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket land har vunnet flest OL-gull i håndball for kvinner på 2000-tallet (inkludert 2008, 2012 og 2024)?",
     "options": [
@@ -4733,7 +3683,7 @@
   },
   {
     "id": "spo-sommer-89",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken svensk stavhopper har satt verdensrekord en rekke ganger på 2020-tallet?",
     "options": [
@@ -4747,7 +3697,7 @@
   },
   {
     "id": "spo-sommer-90",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken by arrangerte sommer-OL i 2012?",
     "options": [
@@ -4761,7 +3711,7 @@
   },
   {
     "id": "spo-sommer-91",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk tikjemper tok OL-sølv i Paris 2024?",
     "options": [
@@ -4775,7 +3725,7 @@
   },
   {
     "id": "spo-sommer-92",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk triatlet tok OL-gull i Tokyo 2021?",
     "options": [
@@ -4789,7 +3739,7 @@
   },
   {
     "id": "spo-sommer-93",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter den største og mest prestisjefylte tennisturneringen som spilles på gress i London?",
     "options": [
@@ -4803,7 +3753,7 @@
   },
   {
     "id": "spo-sommer-94",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk padler tok fire OL-medaljer (hvorav to gull) i kajakk på 1990- og 2000-tallet?",
     "options": [
@@ -4817,7 +3767,7 @@
   },
   {
     "id": "spo-sommer-95",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken nederlandsk Formel 1-fører vant verdensmesterskapet fire år på rad fra 2021 til 2024?",
     "options": [
@@ -4831,7 +3781,7 @@
   },
   {
     "id": "spo-sommer-96",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken norsk kvinnelig fotballspiller vant Gullballen (Ballon d’Or Féminin) i 2018?",
     "options": [
@@ -4845,7 +3795,7 @@
   },
   {
     "id": "spo-sommer-97",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvor mange minutter varer en ordinær håndballkamp for seniorer?",
     "options": [
@@ -4859,7 +3809,7 @@
   },
   {
     "id": "spo-sommer-98",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilken amerikansk turner har vunnet flest VM- og OL-medaljer i turn gjennom tidene?",
     "options": [
@@ -4873,7 +3823,7 @@
   },
   {
     "id": "spo-sommer-99",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hva heter Norges største friidrettsstevne som arrangeres på Bislett stadion hver sommer?",
     "options": [
@@ -4887,7 +3837,7 @@
   },
   {
     "id": "spo-sommer-100",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Sommersport",
     "question": "Hvilket år arrangeres neste sommer-OL i Los Angeles?",
     "options": [
@@ -4901,7 +3851,7 @@
   },
   {
     "id": "spo-fot-76",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land vant fotball-VM for menn i 2022 i Qatar?",
     "options": [
@@ -4915,7 +3865,7 @@
   },
   {
     "id": "spo-fot-77",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk spiss scoret 36 mål i sin første Premier League-sesong for Manchester City i 2022/23?",
     "options": [
@@ -4929,7 +3879,7 @@
   },
   {
     "id": "spo-fot-78",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk fotballspiller er kaptein for både Arsenal og det norske herrelandslaget?",
     "options": [
@@ -4943,7 +3893,7 @@
   },
   {
     "id": "spo-fot-79",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken klubb har vunnet flest seriemesterskap i Norge (Eliteserien/Hovedserien)?",
     "options": [
@@ -4957,7 +3907,7 @@
   },
   {
     "id": "spo-fot-80",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken klubb har vunnet Champions League (tidligere Serievinnercupen) flest ganger?",
     "options": [
@@ -4971,7 +3921,7 @@
   },
   {
     "id": "spo-fot-81",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land har vunnet fotball-VM for menn flest ganger (5 ganger)?",
     "options": [
@@ -4985,7 +3935,7 @@
   },
   {
     "id": "spo-fot-82",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land vant fotball-EM for menn i 2024?",
     "options": [
@@ -4999,7 +3949,7 @@
   },
   {
     "id": "spo-fot-83",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvem har vunnet Gullballen (Ballon d’Or) flest ganger (8 ganger)?",
     "options": [
@@ -5013,7 +3963,7 @@
   },
   {
     "id": "spo-fot-84",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket år var Norges herrelandslag sist med i et fotball-VM?",
     "options": [
@@ -5027,7 +3977,7 @@
   },
   {
     "id": "spo-fot-85",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvem var trener for det norske herrelandslaget under VM i 1994 og 1998?",
     "options": [
@@ -5041,7 +3991,7 @@
   },
   {
     "id": "spo-fot-86",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk klubb vant sitt første seriegull i Eliteserien i 2020 og har siden vunnet flere?",
     "options": [
@@ -5055,7 +4005,7 @@
   },
   {
     "id": "spo-fot-87",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter hjemmebanen til Liverpool FC?",
     "options": [
@@ -5069,7 +4019,7 @@
   },
   {
     "id": "spo-fot-88",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter hjemmebanen til Manchester United?",
     "options": [
@@ -5083,7 +4033,7 @@
   },
   {
     "id": "spo-fot-89",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken norsk spiller scoret seiersmålet for Manchester United i Champions League-finalen i 1999?",
     "options": [
@@ -5097,7 +4047,7 @@
   },
   {
     "id": "spo-fot-90",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilket land vant fotball-VM for kvinner i 2023?",
     "options": [
@@ -5111,7 +4061,7 @@
   },
   {
     "id": "spo-fot-91",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvor mange minutter varer en ordinær fotballkamp (uten tilleggstid eller ekstraomganger)?",
     "options": [
@@ -5125,7 +4075,7 @@
   },
   {
     "id": "spo-fot-92",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvor mange gule kort i samme kamp gir rødt kort i fotball?",
     "options": [
@@ -5139,7 +4089,7 @@
   },
   {
     "id": "spo-fot-93",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken spansk klubb spiller på stadionet Camp Nou?",
     "options": [
@@ -5153,7 +4103,7 @@
   },
   {
     "id": "spo-fot-94",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken by kommer fotballklubben Juventus fra?",
     "options": [
@@ -5167,7 +4117,7 @@
   },
   {
     "id": "spo-fot-95",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter den norske cupfinalen som spilles på Ullevaal Stadion hver høst?",
     "options": [
@@ -5181,7 +4131,7 @@
   },
   {
     "id": "spo-fot-96",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken engelsk klubb har kallenavnet «The Gunners»?",
     "options": [
@@ -5195,7 +4145,7 @@
   },
   {
     "id": "spo-fot-97",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken tysk klubb har vunnet Bundesliga desidert flest ganger?",
     "options": [
@@ -5209,7 +4159,7 @@
   },
   {
     "id": "spo-fot-98",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilken fransk stjernespiller scoret hat-trick i VM-finalen i 2022?",
     "options": [
@@ -5223,7 +4173,7 @@
   },
   {
     "id": "spo-fot-99",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hvilke tre land skal arrangere fotball-VM for menn i 2026?",
     "options": [
@@ -5237,7 +4187,7 @@
   },
   {
     "id": "spo-fot-100",
-    "category": "Sport & Fritid",
+    "category": "Sport",
     "subcategory": "Fotball",
     "question": "Hva heter Norges landslagssjef for herrelandslaget som tok over i 2020?",
     "options": [
@@ -5248,355 +4198,5 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "c3BvLWZvdC0xMDA6MQ=="
-  },
-  {
-    "id": "spo-brett-76",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange ruter er det på et vanlig sjakkbrett?",
-    "options": [
-      "81",
-      "64",
-      "100",
-      "49"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTc2OjE="
-  },
-  {
-    "id": "spo-brett-77",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken sjakkbrikke kan bare flytte diagonalt?",
-    "options": [
-      "Løper",
-      "Tårn",
-      "Bonde",
-      "Springer"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTc3OjA="
-  },
-  {
-    "id": "spo-brett-78",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange kort er det i en standard kortstokk uten jokere?",
-    "options": [
-      "56",
-      "48",
-      "54",
-      "52"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTc4OjM="
-  },
-  {
-    "id": "spo-brett-79",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske brettspillet der målet er å kjøpe gater, bygge hus og hoteller og slå motstanderne konkurs?",
-    "options": [
-      "Risk",
-      "Catan",
-      "Ludo",
-      "Monopol"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTc5OjM="
-  },
-  {
-    "id": "spo-brett-80",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter terningspillet der man kaster fem terninger og prøver å få kombinasjoner som «liten straight», «hus» og fem like?",
-    "options": [
-      "Yatzy",
-      "Craps",
-      "Ludo",
-      "Backgammon"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTgwOjA="
-  },
-  {
-    "id": "spo-brett-81",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket ordspill går ut på å legge bokstavbrikker på et brett for å danne ord og få poeng?",
-    "options": [
-      "Alias",
-      "Boggle",
-      "Scrabble",
-      "Wordfeud"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTgxOjI="
-  },
-  {
-    "id": "spo-brett-82",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilken norsk sjakkspiller ble verdensmester i klassisk sjakk første gang i 2013?",
-    "options": [
-      "Jon Ludvig Hammer",
-      "Simen Agdestein",
-      "Magnus Carlsen",
-      "Aryan Tari"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTgyOjI="
-  },
-  {
-    "id": "spo-brett-83",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter verdensstrategispillet der spillerne kjemper om å erobre territorier og kontinenter på et verdenskart?",
-    "options": [
-      "Catan",
-      "Carcassonne",
-      "Risk",
-      "Ticket to Ride"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTgzOjI="
-  },
-  {
-    "id": "spo-brett-84",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter kortspillet der målet er å komme nærmest mulig 21 poeng uten å gå over?",
-    "options": [
-      "Poker",
-      "Blackjack",
-      "Bridge",
-      "Baccarat"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTg0OjE="
-  },
-  {
-    "id": "spo-brett-85",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det populære brettspillet fra 1995 der spillerne samler ressurser som tre, murstein, sau, hvete og malm på en øy?",
-    "options": [
-      "Carcassonne",
-      "Agricola",
-      "Terraforming Mars",
-      "Catan (Settlers)"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTg1OjM="
-  },
-  {
-    "id": "spo-brett-86",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "I spillet Ludo, hva må du vanligvis kaste med terningen for å få en brikke ut fra startområdet?",
-    "options": [
-      "5",
-      "3",
-      "1",
-      "6"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTg2OjM="
-  },
-  {
-    "id": "spo-brett-87",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva kalles det i poker når man har fem kort i samme farge (sort), men ikke i rekkefølge?",
-    "options": [
-      "Fire like",
-      "Fullt hus",
-      "Straight",
-      "Flush"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTg3OjM="
-  },
-  {
-    "id": "spo-brett-88",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske spørrespillet med runde brikker der man skal samle seks «kakebiter» i ulike farger?",
-    "options": [
-      "TP",
-      "Trivial Pursuit",
-      "Cranium",
-      "Bezzerwizzer"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTg4OjE="
-  },
-  {
-    "id": "spo-brett-89",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det fargerike kortspillet der man må rope navnet på spillet når man bare har ett kort igjen?",
-    "options": [
-      "Uno",
-      "Vri-åtter",
-      "Idiot",
-      "Hopp i havet"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTg5OjA="
-  },
-  {
-    "id": "spo-brett-90",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter brettspillet der man bygger togruter mellom byer ved hjelp av fargede togkort?",
-    "options": [
-      "7 Wonders",
-      "Pandemic",
-      "Ticket to Ride",
-      "Azul"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTkwOjI="
-  },
-  {
-    "id": "spo-brett-91",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det eldgamle kinesiske strategispillet som spilles med svarte og hvite steiner på et 19x19-rutenett?",
-    "options": [
-      "Shogi",
-      "Xiangqi",
-      "Go",
-      "Mahjong"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTkxOjI="
-  },
-  {
-    "id": "spo-brett-92",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det norske kortspillet der man ikke vil sitte igjen med spar dame til slutt?",
-    "options": [
-      "Amerikaner",
-      "Vri-åtter",
-      "Krig",
-      "Svarteper (eller Hjerter)"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTkyOjM="
-  },
-  {
-    "id": "spo-brett-93",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvor mange farger har en standard 3x3 Rubiks kube?",
-    "options": [
-      "9",
-      "4",
-      "8",
-      "6"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTkzOjM="
-  },
-  {
-    "id": "spo-brett-94",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter samarbeidsbrettspillet der spillerne jobber sammen for å stoppe fire dødelige sykdommer fra å spre seg i verden?",
-    "options": [
-      "Risk",
-      "Spirit Island",
-      "Gloomhaven",
-      "Pandemic"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTk0OjM="
-  },
-  {
-    "id": "spo-brett-95",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hvilket år ble «Den forsvunne diamanten» (Afrikan tähti), kjent i hele Norden, lansert?",
-    "options": [
-      "1951",
-      "1970",
-      "1982",
-      "1935"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTk1OjA="
-  },
-  {
-    "id": "spo-brett-96",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det populære partyspillet der man skal forklare ord for lagkameraten uten å bruke selve ordet?",
-    "options": [
-      "Dixit",
-      "Codenames",
-      "Pictionary",
-      "Alias"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTk2OjM="
-  },
-  {
-    "id": "spo-brett-97",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "I sjakk, hva heter trekket der kongen og et tårn flyttes samtidig?",
-    "options": [
-      "Rokade",
-      "Binding",
-      "Gaffel",
-      "En passant"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTk3OjA="
-  },
-  {
-    "id": "spo-brett-98",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det klassiske detektivbrettspillet der man skal finne ut hvem som begikk mordet, med hvilket våpen og i hvilket rom?",
-    "options": [
-      "Mysterium",
-      "Scotland Yard",
-      "Cluedo",
-      "Secret Hitler"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTk4OjI="
-  },
-  {
-    "id": "spo-brett-99",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter spillet der man stabler treklosser i et tårn og trekker ut én og én kloss uten at tårnet velter?",
-    "options": [
-      "Mikado",
-      "Jenga",
-      "Domino",
-      "Kubb"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTk5OjE="
-  },
-  {
-    "id": "spo-brett-100",
-    "category": "Sport & Fritid",
-    "subcategory": "Brettspill, kort & trivia",
-    "question": "Hva heter det norske kastespillet med trepinner og en «konge» i midten som ofte spilles på gresset om sommeren?",
-    "options": [
-      "Petanque",
-      "Kubb",
-      "Krokket",
-      "Boccia"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "c3BvLWJyZXR0LTEwMDox"
   }
 ]
