@@ -6998,5 +6998,2805 @@
     ],
     "addedAt": "2026-11-29",
     "answerToken": "dml0LXRlay03ODoz"
+  },
+  {
+    "id": "vit-pla-1",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles prosessen der planter bruker sollys, vann og karbondioksid til å lage sukker og oksygen?",
+    "options": [
+      "Fotosyntese",
+      "Spiring",
+      "Celleånding",
+      "Fordampning"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xOjA="
+  },
+  {
+    "id": "vit-pla-2",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter det grønne fargestoffet i planter som fanger opp sollyset til fotosyntesen?",
+    "options": [
+      "Karoten",
+      "Klorofyll",
+      "Melanin",
+      "Hemoglobin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yOjE="
+  },
+  {
+    "id": "vit-pla-3",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken gul skogsopp er en av Norges mest populære og lettgjenkjennelige matsopper (ofte kalt «skogens gull»)?",
+    "options": [
+      "Fluesopp",
+      "Piggsvinsopp",
+      "Kantarell",
+      "Steinsopp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zOjI="
+  },
+  {
+    "id": "vit-pla-4",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken svært giftig sopp i norsk natur er rød med hvite prikker?",
+    "options": [
+      "Hvit fluesopp",
+      "Rød fluesopp",
+      "Traktkantarell",
+      "Spiss giftslørsopp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00OjE="
+  },
+  {
+    "id": "vit-pla-5",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket bartre i Norge er det eneste som feller nålene sine om høsten?",
+    "options": [
+      "Furu",
+      "Lerk",
+      "Einer",
+      "Gran"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01OjE="
+  },
+  {
+    "id": "vit-pla-6",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter blomsten som alltid snur seg mot solen når den er ung, og gir oss både olje og spiselige frø?",
+    "options": [
+      "Solsikke",
+      "Valmue",
+      "Raps",
+      "Løvetann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02OjA="
+  },
+  {
+    "id": "vit-pla-7",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vårblomst i Norge har knallgule blomster som senere blir til hvite «fnuggkuler» man kan blåse på?",
+    "options": [
+      "Hestehov",
+      "Smørblomst",
+      "Hvitveis",
+      "Løvetann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03OjM="
+  },
+  {
+    "id": "vit-pla-8",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken tidlig vårblomst i Norge kommer frem før bladene sine (bare med en gul blomst på en skjellkledd stilk)?",
+    "options": [
+      "Hestehov (leirfivel)",
+      "Hvitveis",
+      "Liljekonvall",
+      "Blåveis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04OjA="
+  },
+  {
+    "id": "vit-pla-9",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vårblomst i Norge er hvit, har klokkeformede blomster på en bueformet stilk og er svært giftig?",
+    "options": [
+      "Snøklokke",
+      "Hvitveis",
+      "Liljekonvall",
+      "Prestekrage"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05OjI="
+  },
+  {
+    "id": "vit-pla-10",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles en plante som lever i to år eller mer og kommer tilbake år etter år i hagen?",
+    "options": [
+      "Staude (flerårig plante)",
+      "Løkplante",
+      "Sukkulenter",
+      "Ettårig sommerblomst"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xMDow"
+  },
+  {
+    "id": "vit-pla-11",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket land er verdensberømt for sine enorme tulipanåkre og tulipanløker?",
+    "options": [
+      "Belgia",
+      "Nederland",
+      "Tyrkia",
+      "Danmark"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xMTox"
+  },
+  {
+    "id": "vit-pla-12",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket tre har hvit bark med svarte striper og får «rakler» om våren (som gir mange nordmenn pollenallergi)?",
+    "options": [
+      "Asp",
+      "Or",
+      "Bjørk",
+      "Selje"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xMjoy"
+  },
+  {
+    "id": "vit-pla-13",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket norsk løvtre er kjent for sine flikete blader og frukten «eikenøtt»?",
+    "options": [
+      "Lønn",
+      "Ask",
+      "Eik",
+      "Bøk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xMzoy"
+  },
+  {
+    "id": "vit-pla-14",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det når insekter som bier og humler flytter blomsterstøv fra én blomst til en annen slik at det blir frukt og frø?",
+    "options": [
+      "Pollinering (bestøvning)",
+      "Gjødsling",
+      "Kompostering",
+      "Beskjæring"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xNDow"
+  },
+  {
+    "id": "vit-pla-15",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken plante i hagen har brennhår på bladene som svir på huden, men kan brukes til suppe og te?",
+    "options": [
+      "Brennesle",
+      "Løvetann",
+      "Skvallerkål",
+      "Tistel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xNTow"
+  },
+  {
+    "id": "vit-pla-16",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter Norges farligste og mest dødelige giftsopp (hvit hatt, hvite skiver og slire nederst)?",
+    "options": [
+      "Hvit fluesopp",
+      "Sjampinjong",
+      "Steinsopp",
+      "Rød fluesopp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xNjow"
+  },
+  {
+    "id": "vit-pla-17",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket treslag er det mest vanlig å bruke til juletre i Norge (sammen med edelgran)?",
+    "options": [
+      "Einer",
+      "Vanlig gran",
+      "Furu",
+      "Lerk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xNzox"
+  },
+  {
+    "id": "vit-pla-18",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken av disse plantevekstene er egentlig en sopp, og vokser som en blanding av sopp og alge/blågrønnbakterie på steiner og trær?",
+    "options": [
+      "Lav (f.eks. reinlav)",
+      "Bregne",
+      "Mose",
+      "Siv"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xODow"
+  },
+  {
+    "id": "vit-pla-19",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det når man legger matavfall, gress og løv i en haug eller beholder slik at det brytes ned til næringsrik jord?",
+    "options": [
+      "Drivhusdyrking",
+      "Kompostering",
+      "Hydroponi",
+      "Drenering"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xOTox"
+  },
+  {
+    "id": "vit-pla-20",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken krydderplante er kjent for sine lilla blomster og beroligende duft, og vokser mye i Provence i Frankrike?",
+    "options": [
+      "Lavendel",
+      "Rosmarin",
+      "Timian",
+      "Basilikum"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yMDow"
+  },
+  {
+    "id": "vit-pla-21",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken knollplante bruker man mye i hagen til å plante om høsten for å få fargerike blomster tidlig om våren (f.eks. påskeliljer og krokus)?",
+    "options": [
+      "Stikling",
+      "Frøplante",
+      "Blomsterløk",
+      "Kaktus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yMToy"
+  },
+  {
+    "id": "vit-pla-22",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den oransjerøde bærsorten med syrlig smak som vokser på myrer i Norge og kalles «fjellets gull»?",
+    "options": [
+      "Tyttebær",
+      "Tranebær",
+      "Molte",
+      "Krekling"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yMjoy"
+  },
+  {
+    "id": "vit-pla-23",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken kjent matsopp har et rørsvamp-lag (svampaktig underside) i stedet for skiver under hatten, og regnes som en stor delikatesse?",
+    "options": [
+      "Steinsopp (Karl Johan)",
+      "Matblekksopp",
+      "Kantarell",
+      "Sjampinjong"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yMzow"
+  },
+  {
+    "id": "vit-pla-24",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det grønne laget av bittesmå planter som ofte vokser på fuktig skogbunn, steiner og plener uten røtter?",
+    "options": [
+      "Bregne",
+      "Gress",
+      "Mose",
+      "Lyng"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yNDoy"
+  },
+  {
+    "id": "vit-pla-25",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter det når man kutter av en liten kvist fra en plante og setter den i vann eller jord for å lage en ny plante?",
+    "options": [
+      "Kloning",
+      "Stikling",
+      "Såing",
+      "Poding"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yNTox"
+  },
+  {
+    "id": "vit-vae-1",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket instrument brukes til å måle lufttrykk?",
+    "options": [
+      "Termometer",
+      "Barometer",
+      "Hygrometer",
+      "Anemometer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xOjE="
+  },
+  {
+    "id": "vit-vae-2",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket instrument brukes til å måle vindhastighet?",
+    "options": [
+      "Anemometer (vindmåler)",
+      "Hygrometer",
+      "Regnmåler",
+      "Barometer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yOjA="
+  },
+  {
+    "id": "vit-vae-3",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva måler et hygrometer?",
+    "options": [
+      "Nedbør",
+      "Lufttrykk",
+      "Luftfuktighet",
+      "Vindretning"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zOjI="
+  },
+  {
+    "id": "vit-vae-4",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken gass er den viktigste menneskeskapte drivhusgassen som bidrar til global oppvarming?",
+    "options": [
+      "Argon (Ar)",
+      "Oksygen (O₂)",
+      "Nitrogen (N₂)",
+      "Karbondioksid (CO₂)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00OjM="
+  },
+  {
+    "id": "vit-vae-5",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket lag i atmosfæren beskytter jorden mot skadelig ultrafiolett (UV) stråling fra solen?",
+    "options": [
+      "Ionosfæren",
+      "Eksosfæren",
+      "Troposfæren",
+      "Ozonlaget"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01OjM="
+  },
+  {
+    "id": "vit-vae-6",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvorfor kommer tordenbrakene alltid noen sekunder etter at vi ser lynet?",
+    "options": [
+      "Fordi lyset beveger seg mye raskere enn lyden",
+      "Fordi lyden må snu i atmosfæren",
+      "Fordi skyene demper lyset",
+      "Fordi torden skapes etter at lynet har sluknet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02OjA="
+  },
+  {
+    "id": "vit-vae-7",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Omtrent hvor mange sekunder tar det før tordenlyden når deg hvis lynet slo ned 1 kilometer unna?",
+    "options": [
+      "Omtrent 0,3 sekunder",
+      "Omtrent 10 sekunder",
+      "Omtrent 1 sekund",
+      "Omtrent 3 sekunder"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03OjM="
+  },
+  {
+    "id": "vit-vae-8",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter den varme havstrømmen som gjør at Norge har et mye mildere klima enn andre steder på samme breddegrad?",
+    "options": [
+      "Labradorstrømmen",
+      "El Niño",
+      "Humboldtstrømmen",
+      "Golfstrømmen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04OjM="
+  },
+  {
+    "id": "vit-vae-9",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles den store, mørke skytypen som gir tordenvær, styrtregn og hagl (ofte amboltformet på toppen)?",
+    "options": [
+      "Cirrus (fjærsky)",
+      "Cumulonimbus (bygesky)",
+      "Stratus (tåkesky)",
+      "Altocumulus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05OjE="
+  },
+  {
+    "id": "vit-vae-10",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket værfenomen oppstår når sollys brytes i og reflekteres av millioner av vanndråper i luften?",
+    "options": [
+      "Halo",
+      "Fata Morgana",
+      "Regnbue",
+      "Nordlys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xMDoy"
+  },
+  {
+    "id": "vit-vae-11",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva forårsaker nordlys (Aurora borealis)?",
+    "options": [
+      "Måneskinn gjennom iskrystaller",
+      "Lyn i stratosfæren",
+      "Refleksjon av sollys i isbreer",
+      "Ladede partikler fra solen som treffer gasser i jordens øvre atmosfære"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xMToz"
+  },
+  {
+    "id": "vit-vae-12",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles skalaen fra 0 til 12 som brukes til å beskrive vindstyrke (f.eks. stiv kuling, liten storm, orkan)?",
+    "options": [
+      "Kelvin-skalaen",
+      "Richters skala",
+      "Saffir-Simpson-skalaen",
+      "Beauforts skala"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xMjoz"
+  },
+  {
+    "id": "vit-vae-13",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Fra hvilken vindstyrke (i meter per sekund) regnes vinden som «orkan» i Norge?",
+    "options": [
+      "Over 32,6 m/s (Beaufort 12)",
+      "Over 20,0 m/s",
+      "Over 24,5 m/s",
+      "Over 45,0 m/s"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xMzow"
+  },
+  {
+    "id": "vit-vae-14",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter jordskjelv-bølgen i havet som kan oppstå etter undersjøiske jordskjelv eller vulkanutbrudd?",
+    "options": [
+      "Syklon",
+      "Tsunami",
+      "Malstrøm",
+      "Springflo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xNDox"
+  },
+  {
+    "id": "vit-vae-15",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter det norske nettstedet for værvarsel som drives av Meteorologisk institutt og NRK?",
+    "options": [
+      "Værvarsel.no",
+      "Storm",
+      "Pent.no",
+      "Yr (yr.no)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xNToz"
+  },
+  {
+    "id": "vit-vae-16",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når vann går direkte fra vanndamp til iskrystaller eller flytende vann på bakken en kald, klar natt uten skyer?",
+    "options": [
+      "Dugg / rim (frost)",
+      "Hagl",
+      "Underkjølt regn",
+      "Sludd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xNjow"
+  },
+  {
+    "id": "vit-vae-17",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken norsk by er kjent for å være Norges mest regnfulle storby (over 200 regndager i året)?",
+    "options": [
+      "Bergen",
+      "Ålesund",
+      "Stavanger",
+      "Tromsø"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xNzow"
+  },
+  {
+    "id": "vit-vae-18",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når temperaturen i et område med kaldt vann i Stillehavet blir uvanlig varm hvert 2.–7. år, noe som påvirker været i hele verden?",
+    "options": [
+      "La Niña",
+      "Monsun",
+      "Golfstrømmen",
+      "El Niño"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xODoz"
+  },
+  {
+    "id": "vit-vae-19",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva er det vanligste navnet på kraftige tropiske virvelstormer i Atlanterhavet og Karibia?",
+    "options": [
+      "Tyfon",
+      "Monsun",
+      "Tornado",
+      "Orkan (Hurricane)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xOToz"
+  },
+  {
+    "id": "vit-vae-20",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles kraftige tropiske virvelstormer i det nordvestlige Stillehavet (f.eks. ved Japan og Filippinene)?",
+    "options": [
+      "Fønvind",
+      "Tyfon",
+      "Tornado",
+      "Orkan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yMDox"
+  },
+  {
+    "id": "vit-vae-21",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles en varm og tørr vind som blåser nedover fjellsider på lesiden av en fjellkjede?",
+    "options": [
+      "Passatvind",
+      "Jetstrøm",
+      "Fønvind",
+      "Kuling"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yMToy"
+  },
+  {
+    "id": "vit-vae-22",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter verdens største aktive vulkan (i volum), som ligger på Hawaii?",
+    "options": [
+      "Mount Fuji",
+      "Vesuv",
+      "Etna",
+      "Mauna Loa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yMjoz"
+  },
+  {
+    "id": "vit-vae-23",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter vulkanen på Island som i 2010 hadde et utbrudd med en askesky som lammet flytrafikken i Europa?",
+    "options": [
+      "Eyjafjallajökull",
+      "Hekla",
+      "Katla",
+      "Bárðarbunga"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yMzow"
+  },
+  {
+    "id": "vit-vae-24",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles smeltet stein under jordoverflaten før den kommer ut av en vulkan?",
+    "options": [
+      "Lava",
+      "Magma (blir til lava når den når overflaten)",
+      "Basalt",
+      "Pimpstein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yNDox"
+  },
+  {
+    "id": "vit-vae-25",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken farge er øverst i en vanlig (primær) regnbue?",
+    "options": [
+      "Blå",
+      "Rød",
+      "Fiolett",
+      "Gul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yNTox"
+  },
+  {
+    "id": "vit-pla-26",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vanlig kjøkkenplante har knoller som vokser under jorden, og tilhører søtvierfamilien (samme familie som tomat)?",
+    "options": [
+      "Rødbete",
+      "Gulrot",
+      "Potet",
+      "Kålrot"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yNjoy"
+  },
+  {
+    "id": "vit-pla-27",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter Norges nasjonalblomst (kåret i 1935)?",
+    "options": [
+      "Røsslyng",
+      "Blåveis",
+      "Prestekrage",
+      "Bergfrue (sammen med røsslyng)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yNzoz"
+  },
+  {
+    "id": "vit-pla-28",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken liten, blå vårblomst vokser ofte i løvskog og blomstrer før trærne får blader?",
+    "options": [
+      "Blåklokke",
+      "Stemorsblomst",
+      "Forglemmegei",
+      "Blåveis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yODoz"
+  },
+  {
+    "id": "vit-pla-29",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket bartre i Norge er kjent for sine blåsvarte bær (kongler) som brukes til krydder i viltretter og gin?",
+    "options": [
+      "Einer",
+      "Barlind",
+      "Gran",
+      "Furu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0yOTow"
+  },
+  {
+    "id": "vit-pla-30",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket norsk bartre har røde, kjøttfulle frøkapper rundt et svært giftig frø (hele treet unntatt det røde skallet er dødelig giftig)?",
+    "options": [
+      "Lerk",
+      "Barlind",
+      "Gran",
+      "Einer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zMDox"
+  },
+  {
+    "id": "vit-pla-31",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det når et tre har årringer i stammen? Hvor mange år representerer vanligvis én lys og én mørk ring sammen?",
+    "options": [
+      "Et halvt år",
+      "Ti år",
+      "Fem år",
+      "Ett år"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zMToz"
+  },
+  {
+    "id": "vit-pla-32",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den kjente kjøttetende planten som klapper sammen bladene sine lynraskt når et insekt lander på den?",
+    "options": [
+      "Venusfluefanger",
+      "Kannebærer",
+      "Tettegras",
+      "Soldugg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zMjow"
+  },
+  {
+    "id": "vit-pla-33",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vanlig norsk insektetende plante vokser på myrer og fanger små insekter med klissete dråper på bladene?",
+    "options": [
+      "Myrull",
+      "Tyttebær",
+      "Krekling",
+      "Soldugg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zMzoz"
+  },
+  {
+    "id": "vit-pla-34",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det underjordiske nettverket av sopptråder som utgjør selve hoveddelen av en sopp?",
+    "options": [
+      "Stilk",
+      "Rotsystem",
+      "Spore",
+      "Mycel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zNDoz"
+  },
+  {
+    "id": "vit-pla-35",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvordan formerer sopp og bregner seg (i stedet for frø)?",
+    "options": [
+      "Med sporer",
+      "Med løk",
+      "Med nøtter",
+      "Med pollen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zNTow"
+  },
+  {
+    "id": "vit-pla-36",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken grønn plante er kjent som en seiglivet ugressplante i norske hager fordi røttene sprer seg raskt under jorden (ofte kalt «hanefot»)?",
+    "options": [
+      "Løvetann",
+      "Brennesle",
+      "Skvallerkål",
+      "Kløver"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zNjoy"
+  },
+  {
+    "id": "vit-pla-37",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det når man fjerner visne greiner eller topper på frukttrær og bærbusker om våren eller vinteren for å gi bedre vekst?",
+    "options": [
+      "Prikling",
+      "Luking",
+      "Beskjæring",
+      "Gjødsling"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zNzoy"
+  },
+  {
+    "id": "vit-pla-38",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken frukt vokser på et tre som tilhører rosefamilien, og finnes i norske sorter som Aroma, Gravenstein og Summerred?",
+    "options": [
+      "Plomme",
+      "Pære",
+      "Eple",
+      "Kirsebær"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zODoy"
+  },
+  {
+    "id": "vit-pla-39",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket av disse bærene vokser på en busk med torner?",
+    "options": [
+      "Stikkelsbær (og bjørnebær/bringebær)",
+      "Solbær",
+      "Rips",
+      "Blåbær"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0zOTow"
+  },
+  {
+    "id": "vit-pla-40",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den store, hvite eller gule blomsten som vokser på vannflaten med store runde flyteblader?",
+    "options": [
+      "Lotus",
+      "Siv",
+      "Bekkeblom",
+      "Nøkkerose (vannlilje)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00MDoz"
+  },
+  {
+    "id": "vit-pla-41",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket kjent prydtre fra Japan er berømt for sin rosa blomstring om våren («sakura»)?",
+    "options": [
+      "Magnolia",
+      "Syren",
+      "Blodlønn",
+      "Kirsebærtre (japansk prydkirsebær)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00MToz"
+  },
+  {
+    "id": "vit-pla-42",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken krydderurt har små runde blader, brukes mye i pesto sammen med pinjekjerner og parmesan, og tåler dårlig frost?",
+    "options": [
+      "Basilikum",
+      "Persille",
+      "Gressløk",
+      "Oregano"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00Mjow"
+  },
+  {
+    "id": "vit-pla-43",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken hageplante har store, fargerike blomsterstander som kan skifte farge fra rosa til blått avhengig av surhetsgraden (pH) i jorden?",
+    "options": [
+      "Hortensia",
+      "Rhododendron",
+      "Rose",
+      "Peon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00Mzow"
+  },
+  {
+    "id": "vit-pla-44",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det å fjerne uønskede planter (ugress) fra et blomsterbed eller en grønnsaksåker?",
+    "options": [
+      "Kalking",
+      "Harving",
+      "Luking",
+      "Vanningsarbeid"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00NDoy"
+  },
+  {
+    "id": "vit-pla-45",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken kaktus-lignende plante (egentlig en sukkulent) har tykke blader med kjølende gelé inni som brukes mot solbrenthet og små sår?",
+    "options": [
+      "Aloe vera",
+      "Jadeplante",
+      "Agave",
+      "Svigermors tunge"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00NTow"
+  },
+  {
+    "id": "vit-pla-46",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken populær høstsopp i Norge ligner litt på vanlig kantarell, men har gråbrun hatt, gul stilk og vokser ofte i store klynger i mosen?",
+    "options": [
+      "Traktkantarell",
+      "Fåresopp",
+      "Sjampinjong",
+      "Piggsopp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00Njow"
+  },
+  {
+    "id": "vit-pla-47",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken spiselig sopp har pigger under hatten i stedet for skiver eller rør?",
+    "options": [
+      "Rødskrubb",
+      "Blek piggsopp",
+      "Kantarell",
+      "Steinsopp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00Nzox"
+  },
+  {
+    "id": "vit-pla-48",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den enorme, tykkstammede tresorten på savannen i Afrika som ofte kalles «apebrødtreet»?",
+    "options": [
+      "Akasie",
+      "Mahogni",
+      "Eukalyptus",
+      "Baobab"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00ODoz"
+  },
+  {
+    "id": "vit-pla-49",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket næringsstoff i jorden (kjemisk symbol N) er spesielt viktig for at planter skal få grønne blader og vokse raskt?",
+    "options": [
+      "Jern",
+      "Nitrogen",
+      "Kalsium",
+      "Kalium"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS00OTox"
+  },
+  {
+    "id": "vit-pla-50",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det når et tre har blader som faller av hver høst i stedet for å være grønne hele året?",
+    "options": [
+      "Bartre",
+      "Dvergtre",
+      "Eviggrønt tre",
+      "Løvfellende tre"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01MDoz"
+  },
+  {
+    "id": "vit-vae-26",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når vann fordamper fra hav og innsjøer, stiger opp, kjøles ned til skyer og faller ned igjen som regn eller snø?",
+    "options": [
+      "Drivhuseffekten",
+      "Erosjon",
+      "Corioliseffekten",
+      "Vannets kretsløp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yNjoz"
+  },
+  {
+    "id": "vit-vae-27",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken vindretning har en «nordavind»?",
+    "options": [
+      "Den blåser fra nord mot sør",
+      "Den blåser fra sør mot nord",
+      "Den roterer mot nord",
+      "Den blåser fra øst"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yNzow"
+  },
+  {
+    "id": "vit-vae-28",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter skalaen som ofte brukes i nyheter for å beskrive styrken på et jordskjelv (sammen med momentmagnitudeskalaen)?",
+    "options": [
+      "Mohs skala",
+      "Celsiusskalaen",
+      "Beauforts skala",
+      "Richters skala"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yODoz"
+  },
+  {
+    "id": "vit-vae-29",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter det punktet på jordoverflaten som ligger rett over stedet der et jordskjelv starter?",
+    "options": [
+      "Episenter",
+      "Forkastning",
+      "Hyposenter",
+      "Krater"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0yOTow"
+  },
+  {
+    "id": "vit-vae-30",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles den store «ringen» rundt Stillehavet der størstedelen av verdens jordskjelv og vulkanutbrudd skjer?",
+    "options": [
+      "Alpebeltet",
+      "Ildringen (Ring of Fire)",
+      "Stillehavsryggen",
+      "Tektonikksirkelen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zMDox"
+  },
+  {
+    "id": "vit-vae-31",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter det laveste laget i jordens atmosfære, der nesten alt vær (skyer, regn og vind) foregår?",
+    "options": [
+      "Stratosfæren",
+      "Termosfæren",
+      "Mesosfæren",
+      "Troposfæren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zMToz"
+  },
+  {
+    "id": "vit-vae-32",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "I hvilket lag av atmosfæren flyr de fleste store passasjerflyene for å komme over det verste været (og hvor ozonlaget ligger)?",
+    "options": [
+      "Ionosfæren",
+      "Stratosfæren",
+      "Troposfæren",
+      "Eksosfæren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zMjox"
+  },
+  {
+    "id": "vit-vae-33",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles grensen der kald luft presser seg inn under varm luft og ofte gir raske byger og temperaturfall?",
+    "options": [
+      "Kaldfront",
+      "Varmfront",
+      "Okklusjon",
+      "Høytrykk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zMzow"
+  },
+  {
+    "id": "vit-vae-34",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva slags vær gir et kraftig høytrykk vanligvis om sommeren i Norge?",
+    "options": [
+      "Kraftig regn og kuling",
+      "Tett tåke hele uken",
+      "Klart, rolig og solrikt vær",
+      "Tordenvær og hagl"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zNDoy"
+  },
+  {
+    "id": "vit-vae-35",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles de tynne, hvite skyene høyt oppe på himmelen som består av iskrystaller og ser ut som fjær?",
+    "options": [
+      "Stratus",
+      "Cirrus (fjærskyer)",
+      "Nimbostratus",
+      "Cumulus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zNTox"
+  },
+  {
+    "id": "vit-vae-36",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles de hvite, bomullsaktige godværsskyene med flat bunn som ofte dukker opp på solfylte sommerdager?",
+    "options": [
+      "Cumulonimbus",
+      "Cirrus",
+      "Cumulus (haugskyer)",
+      "Stratus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zNjoy"
+  },
+  {
+    "id": "vit-vae-37",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken effekt gjør at vinder og havstrømmer avbøyes mot høyre på den nordlige halvkule på grunn av jordens rotasjon?",
+    "options": [
+      "Corioliseffekten",
+      "Drivhuseffekten",
+      "Albedo-effekten",
+      "Dopplereffekten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zNzow"
+  },
+  {
+    "id": "vit-vae-38",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva betyr begrepet «albedo» i klimaforskningen?",
+    "options": [
+      "Hvor tykt ozonlaget er",
+      "Hvor stor andel av sollyset en overflate (f.eks. hvit snø og is) reflekterer tilbake",
+      "Hvor mye varme havet lagrer",
+      "Hvor raskt isbreer smelter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zODox"
+  },
+  {
+    "id": "vit-vae-39",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter fjellet/vulkanen i Italia som hadde et voldsomt utbrudd i år 79 e.Kr. og begravde byene Pompeii og Herculaneum?",
+    "options": [
+      "Stromboli",
+      "Vesuv",
+      "Vulcano",
+      "Etna"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0zOTox"
+  },
+  {
+    "id": "vit-vae-40",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter Europas største og mest aktive vulkan, som ligger på Sicilia?",
+    "options": [
+      "Stromboli",
+      "Vesuv",
+      "Etna",
+      "Santorini"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00MDoy"
+  },
+  {
+    "id": "vit-vae-41",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles et ekstremt raskt, traktformet luftvirvel-uvær over land (særlig vanlig i Midtvesten i USA)?",
+    "options": [
+      "Syklon",
+      "Tyfon",
+      "Tornado",
+      "Monsun"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00MToy"
+  },
+  {
+    "id": "vit-vae-42",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva er forskjellen på sludd og hagl?",
+    "options": [
+      "Hagl er alltid større enn snøball",
+      "Sludd faller bare om sommeren",
+      "Det er ingen forskjell",
+      "Sludd er blanding av regn og snø, mens hagl er iskuler dannet i kraftige bygeskyer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00Mjoz"
+  },
+  {
+    "id": "vit-vae-43",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles fenomenet når regn er kaldere enn 0 °C, og fryser til blank is med én gang det treffer bakken eller bilruten?",
+    "options": [
+      "Rimfrost",
+      "Hagl",
+      "Underkjølt regn",
+      "Sludd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00Mzoy"
+  },
+  {
+    "id": "vit-vae-44",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles den sesongmessige vinden som bringer voldsomme regnmengder til India og Sørøst-Asia om sommeren?",
+    "options": [
+      "Mistral",
+      "Passatvind",
+      "Monsun",
+      "Fønvind"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00NDoy"
+  },
+  {
+    "id": "vit-vae-45",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken klimasone kjennetegnes av varme temperaturer året rundt og ingen egentlig vinter (mellom vendekretsene)?",
+    "options": [
+      "Polar sone",
+      "Subarktisk sone",
+      "Temperert sone",
+      "Tropisk sone"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00NToz"
+  },
+  {
+    "id": "vit-vae-46",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket organ eller etat i Norge har ansvaret for offisielle værvarsler og farevarsler?",
+    "options": [
+      "Miljødirektoratet",
+      "Kartverket",
+      "NVE",
+      "Meteorologisk institutt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00Njoz"
+  },
+  {
+    "id": "vit-vae-47",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles en varmekilde på Island eller i Yellowstone der kokende vann og damp med jevne mellomrom spruter høyt opp i luften?",
+    "options": [
+      "Vulkan",
+      "Kaldera",
+      "Fumarole",
+      "Geysir"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00Nzoz"
+  },
+  {
+    "id": "vit-vae-48",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter den viktigste internasjonale klimaavtalen fra 2015, der verdens land ble enige om å begrense global oppvarming til godt under 2 grader?",
+    "options": [
+      "Kyotoprotokollen",
+      "Parisavtalen",
+      "Rio-erklæringen",
+      "Montrealprotokollen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00ODox"
+  },
+  {
+    "id": "vit-vae-49",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter den kalde polarluften som noen ganger strømmer langt sørover om vinteren fordi jetstrømmen bukter seg?",
+    "options": [
+      "Passatvinden",
+      "Polarvirvelen (Polar Vortex)",
+      "Tundraeffekten",
+      "Golfstrømmen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS00OTox"
+  },
+  {
+    "id": "vit-vae-50",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter det når jordens overflate og fjell slites ned av vind, vann, is og frost over lang tid?",
+    "options": [
+      "Tektonikk",
+      "Subduksjon",
+      "Sedimentasjon",
+      "Erosjon (og forvitring)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01MDoz"
+  },
+  {
+    "id": "vit-pla-51",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken plante brukes til å lage lin (tekstiler) og linfrøolje?",
+    "options": [
+      "Bomull",
+      "Hamp",
+      "Jute",
+      "Lin (linplante)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01MToz"
+  },
+  {
+    "id": "vit-pla-52",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vanlig norsk hagebusk får lange klaser med knallrøde, syrlige bær som ofte brukes til gelé og saft?",
+    "options": [
+      "Hyllebær",
+      "Solbær",
+      "Stikkelsbær",
+      "Rips"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01Mjoz"
+  },
+  {
+    "id": "vit-pla-53",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket mørkelilla/svart bær vokser i hagebusker, er rikt på C-vitamin og gir en veldig karakteristisk sterk duft når man gnir på bladene?",
+    "options": [
+      "Solbær",
+      "Blåbær",
+      "Krekling",
+      "Bjørnebær"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01Mzow"
+  },
+  {
+    "id": "vit-pla-54",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den knallgule, trompetformede vårblomsten som ofte selges i potter til påske?",
+    "options": [
+      "Tulipan",
+      "Krokus",
+      "Påskelilje",
+      "Pinsellilje"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01NDoy"
+  },
+  {
+    "id": "vit-pla-55",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vanlig vårblomst i Norge har hvite blomster med seks kronblader og kommer rett etter snøsmeltingen i tepper i skogen?",
+    "options": [
+      "Liljekonvall",
+      "Gjøksyre",
+      "Hvitveis",
+      "Blåveis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01NToy"
+  },
+  {
+    "id": "vit-pla-56",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles de små åpningene på undersiden av blader som planten bruker til å ta opp CO₂ og slippe ut oksygen og vanndamp?",
+    "options": [
+      "Porer",
+      "Kloroplaster",
+      "Rottråder",
+      "Spalteåpninger (stomata)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01Njoz"
+  },
+  {
+    "id": "vit-pla-57",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken stor, frodig bladplante uten blomster var svært vanlig allerede i dinosaurenes tid og ruller ut bladene sine som «bispekrykker» om våren?",
+    "options": [
+      "Bregne",
+      "Siv",
+      "Snelle",
+      "Mose"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01Nzow"
+  },
+  {
+    "id": "vit-pla-58",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken norsk busk med lilla eller hvite blomster i tette klaser dufter sterkt i mai og juni, og er svært vanlig i gamle hager?",
+    "options": [
+      "Rhododendron",
+      "Jasmin",
+      "Syrin",
+      "Forsythia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01ODoy"
+  },
+  {
+    "id": "vit-pla-59",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det når man skjøter sammen en kvist (podekvist) fra ett frukttre på stammen/roten til et annet tre for å få bestemte eplesorter?",
+    "options": [
+      "Poding",
+      "Stikling",
+      "Beskjæring",
+      "Topping"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS01OTow"
+  },
+  {
+    "id": "vit-pla-60",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken grønnsak i kjøkkenhagen vokser som en lang, grønn eller hvit stengel som man skjærer rett over bakken på forsommeren?",
+    "options": [
+      "Rabarbra",
+      "Asparges",
+      "Selleri",
+      "Purre"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02MDox"
+  },
+  {
+    "id": "vit-pla-61",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken sur, rød-grønn stengelplante kommer tidlig på forsommeren i norske hager og brukes i grøt, suppe og pai (bladene er giftige)?",
+    "options": [
+      "Rabarbra",
+      "Asparges",
+      "Grønnkål",
+      "Løpstikke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02MTow"
+  },
+  {
+    "id": "vit-pla-62",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den enorme vannliljen fra Amazonas som har blader sterke nok til at et lite barn kan sitte på dem?",
+    "options": [
+      "Lotus",
+      "Victoria amazonica (kjempenøkkerose)",
+      "Vannhyasint",
+      "Papyrus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02Mjox"
+  },
+  {
+    "id": "vit-pla-63",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken berømt og kostbar sopp vokser under jorden ved røttene til eik og hassel, og blir ofte funnet med hjelp av trente hunder eller griser?",
+    "options": [
+      "Kantarell",
+      "Sjampinjong",
+      "Trøffel",
+      "Morkel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02Mzoy"
+  },
+  {
+    "id": "vit-pla-64",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket kjent antibiotikum ble oppdaget av Alexander Fleming i 1928 fra en muggsopp (Penicillium)?",
+    "options": [
+      "Penicillin",
+      "Morfin",
+      "Insulin",
+      "Aspirin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02NDow"
+  },
+  {
+    "id": "vit-pla-65",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva er gjær (som brukes til å heve brød og brygge øl) biologisk sett?",
+    "options": [
+      "Et virus",
+      "En encellet sopp",
+      "En alge",
+      "En bakterie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02NTox"
+  },
+  {
+    "id": "vit-pla-66",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken plante gir oss bomullsfibre til klær?",
+    "options": [
+      "Sisal",
+      "Bomullsplanten (frøhår fra bomullskapselen)",
+      "Bambus",
+      "Linplanten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02Njox"
+  },
+  {
+    "id": "vit-pla-67",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken plante fra Øst-Asia er verdens raskest voksende plante (enkelte arter kan vokse nesten én meter i døgnet)?",
+    "options": [
+      "Bambus",
+      "Solsikke",
+      "Kudzu",
+      "Eukalyptus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02Nzow"
+  },
+  {
+    "id": "vit-pla-68",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter klatreplanten som holder seg fast til husvegger og trær med små hefterøtter og er grønn hele vinteren?",
+    "options": [
+      "Eføy",
+      "Klematis",
+      "Kaprifol",
+      "Villvin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02ODow"
+  },
+  {
+    "id": "vit-pla-69",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken klatreplante er kjent for at bladene blir ildrøde om høsten på gamle murvegger?",
+    "options": [
+      "Rhododendron",
+      "Villvin (rådhusvillvin)",
+      "Humle",
+      "Eføy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS02OTox"
+  },
+  {
+    "id": "vit-pla-70",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket tre har vingeformede frukter som ofte kalles «neser» (man kan klistre dem på nesen som barn)?",
+    "options": [
+      "Ask",
+      "Lønn",
+      "Bjørk",
+      "Lind"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03MDox"
+  },
+  {
+    "id": "vit-pla-71",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den giftige, men vakre hageplanten med høye spir av blåfiolette blomster som ser ut som små hjelmer?",
+    "options": [
+      "Lupin",
+      "Aconitum (venusvogn / stormhatt)",
+      "Ridderspore",
+      "Revebjelle"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03MTox"
+  },
+  {
+    "id": "vit-pla-72",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken høy, villblomstrende plante med klokkeformede lilla/rosa blomster inneholder hjertemedisinen digitalis, men er svært giftig å spise?",
+    "options": [
+      "Geitrams",
+      "Revebjelle",
+      "Tiriltunge",
+      "Blåklokke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03Mjox"
+  },
+  {
+    "id": "vit-pla-73",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken høy plante med rosa-lilla blomsterspir dominerer norske veikanter midt på sommeren (og regnes som en «lyng»-type / pionerplante)?",
+    "options": [
+      "Lupin",
+      "Mjødurt",
+      "Røsslyng",
+      "Geitrams"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03Mzoz"
+  },
+  {
+    "id": "vit-pla-74",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken plante ble innført til Norge fra Nord-Amerika for å pynte veikanter og binde jord, men regnes nå som en uønsket fremmedart som fortrenger norske blomster?",
+    "options": [
+      "Geitrams",
+      "Rødkløver",
+      "Hagelupin",
+      "Prestekrage"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03NDoy"
+  },
+  {
+    "id": "vit-pla-75",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det å sette planter som er sådd inne (f.eks. tomater eller sommerblomster) over i større potter med mer plass før de plantes ut?",
+    "options": [
+      "Tynning",
+      "Beskjæring",
+      "Kompostering",
+      "Prikling (omplanting)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03NToz"
+  },
+  {
+    "id": "vit-vae-51",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles en stor, skålformet fordypning som dannes når en vulkan kollapser ned i sitt eget magmakammer etter et kjempeutbrudd?",
+    "options": [
+      "Kaldera",
+      "Geysir",
+      "Atoll",
+      "Krater"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01MTow"
+  },
+  {
+    "id": "vit-vae-52",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter jordens ytterste, faste skall (som er delt opp i tektoniske plater)?",
+    "options": [
+      "Ytre kjerne",
+      "Indre kjerne",
+      "Jordskorpen (litosfæren)",
+      "Mantelen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01Mjoy"
+  },
+  {
+    "id": "vit-vae-53",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når to kontinentalplater kolliderer og skyver opp høye fjellkjeder som Himalaya?",
+    "options": [
+      "Platetektonikk (kollisjonssone)",
+      "Erosjon",
+      "Forvitring",
+      "Sedimentasjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01Mzow"
+  },
+  {
+    "id": "vit-vae-54",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva er den viktigste årsaken til flo og fjære (tidevann) på jorden?",
+    "options": [
+      "Undervanns vulkaner",
+      "Jordens rotasjon alene",
+      "Vinden over verdenshavene",
+      "Månens (og delvis solens) tyngdekraft"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01NDoz"
+  },
+  {
+    "id": "vit-vae-55",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Når oppstår «springflo» (ekstra stor forskjell mellom flo og fjære)?",
+    "options": [
+      "Bare om vinteren",
+      "Når det blåser storm",
+      "Ved halvmåne",
+      "Ved fullmåne og nymåne, når sol, måne og jord står på linje"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01NToz"
+  },
+  {
+    "id": "vit-vae-56",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken temperatur måles vannets frysepunkt til på Fahrenheit-skalaen (brukt i USA)?",
+    "options": [
+      "212 °F",
+      "100 °F",
+      "0 °F",
+      "32 °F"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01Njoz"
+  },
+  {
+    "id": "vit-vae-57",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva er vannets kokepunkt på Fahrenheit-skalaen (ved normalt lufttrykk)?",
+    "options": [
+      "100 °F",
+      "180 °F",
+      "273 °F",
+      "212 °F"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01Nzoz"
+  },
+  {
+    "id": "vit-vae-58",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter den kraftigste målte temperaturen i Norge noensinne (+35,6 °C, satt i 1970)?",
+    "options": [
+      "Lillehammer",
+      "Kristiansand",
+      "Drammen",
+      "Nesbyen i Buskerud"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01ODoz"
+  },
+  {
+    "id": "vit-vae-59",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvor i Norge ble den laveste temperaturen noensinne målt (–51,4 °C på nyttårsaften 1885/1. januar 1886)?",
+    "options": [
+      "Kautokeino",
+      "Røros",
+      "Karasjok",
+      "Tynset"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS01OToy"
+  },
+  {
+    "id": "vit-vae-60",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når kald luft legger seg i bunnen av en dal eller et søkk om vinteren mens det er varmere høyere opp i fjellsiden?",
+    "options": [
+      "Fønvind",
+      "Kaldfront",
+      "Syklon",
+      "Inversjon (temperaturinversjon)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02MDoz"
+  },
+  {
+    "id": "vit-vae-61",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken farge har vanligvis lynet?",
+    "options": [
+      "Alltid knallgul",
+      "Grønn",
+      "Rød",
+      "Hvitblå / blåfiolett (fordi luften varmes til ekstremt høy temperatur)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02MToz"
+  },
+  {
+    "id": "vit-vae-62",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvor varm kan luften i et lynnedslag bli på et brøkdels sekund?",
+    "options": [
+      "Omtrent 1 000 °C",
+      "Opptil 30 000 °C (varmere enn solens overflate)",
+      "Omtrent 500 °C",
+      "Omtrent 3 000 °C"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02Mjox"
+  },
+  {
+    "id": "vit-vae-63",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles et snøskred som utløses når et lag med løs snø eller svakhet i snødekket gir etter og et helt flak glir ut?",
+    "options": [
+      "Flakskred",
+      "Løssnøskred",
+      "Isfall",
+      "Sørpeskred"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02Mzow"
+  },
+  {
+    "id": "vit-vae-64",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket ord brukes om jord som er frossen hele året (i minst to sammenhengende år), vanlig i Arktis og Sibir?",
+    "options": [
+      "Isbre",
+      "Morene",
+      "Permafrost",
+      "Tundra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02NDoy"
+  },
+  {
+    "id": "vit-vae-65",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles grus, stein og leire som en isbre skyver foran seg og legger igjen når den smelter?",
+    "options": [
+      "Gneis",
+      "Fjord",
+      "Delta",
+      "Morene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02NToz"
+  },
+  {
+    "id": "vit-vae-66",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket land har flest aktive vulkaner over havnivå i verden?",
+    "options": [
+      "Island",
+      "New Zealand",
+      "Italia",
+      "Indonesia (og USA/Japan)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02Njoz"
+  },
+  {
+    "id": "vit-vae-67",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles den internasjonale klimapanelet under FN som samler forskning om klimaendringer?",
+    "options": [
+      "IPCC (FNs klimapanel)",
+      "WHO",
+      "IEA",
+      "UNESCO"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02Nzow"
+  },
+  {
+    "id": "vit-vae-68",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva er forskjellen på «vær» og «klima»?",
+    "options": [
+      "Klima endrer seg fra time til time",
+      "Vær gjelder bare regn, klima gjelder temperatur",
+      "Vær er forholdene her og nå, mens klima er gjennomsnittlig vær over minst 30 år",
+      "Det er ingen forskjell"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02ODoy"
+  },
+  {
+    "id": "vit-vae-69",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles en ringformet lysende sirkel som noen ganger kan sees rundt solen eller månen når lyset brytes i høye iskrystall-skyer?",
+    "options": [
+      "Tåkebue",
+      "Halo",
+      "Regnbue",
+      "Nordlys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS02OTox"
+  },
+  {
+    "id": "vit-vae-70",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles en kraftig, lokal vind som ofte oppstår når det blåser kraftig over fjell og ned i trange vestlandsfjorder?",
+    "options": [
+      "Fallvind (kastevind)",
+      "Monsun",
+      "Bris",
+      "Passatvind"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03MDow"
+  },
+  {
+    "id": "vit-vae-71",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken værsituasjon har vi når et lavtrykk ikke flytter på seg, men blir liggende og gi regn dag etter dag?",
+    "options": [
+      "Høytrykksrygg",
+      "Stasjonært lavtrykk",
+      "Kaldfront",
+      "Tørrperiode"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03MTox"
+  },
+  {
+    "id": "vit-vae-72",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvor høy blir en vanlig bølge ute på åpent hav i en kraftig storm (signifikant bølgehøyde)?",
+    "options": [
+      "Omtrent 2 meter",
+      "Ofte 10–15 meter (enkelte monsterbølger kan nå 25–30 m)",
+      "Over 100 meter",
+      "Omtrent 50 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03Mjox"
+  },
+  {
+    "id": "vit-vae-73",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter verdens sterkeste tidevannsstrøm, som ligger like sørøst for Bodø i Nordland?",
+    "options": [
+      "Kuroshio",
+      "Golfstrømmen",
+      "Saltstraumen",
+      "Moskstraumen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03Mzoy"
+  },
+  {
+    "id": "vit-vae-74",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles et stort område med svært lite nedbør (under ca. 250 mm i året)?",
+    "options": [
+      "Taiga",
+      "Ørken",
+      "Pampas",
+      "Savanne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03NDox"
+  },
+  {
+    "id": "vit-vae-75",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilket land har verdens tørreste sted (Atacamaørkenen, der noen målestasjoner knapt har registrert regn på hundrevis av år)?",
+    "options": [
+      "Namibia",
+      "Chile",
+      "Egypt",
+      "Australia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03NTox"
+  },
+  {
+    "id": "vit-pla-76",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken fargerik hageblomst kalles også «Georgine» på norsk?",
+    "options": [
+      "Gladiolus",
+      "Peon",
+      "Krysantemum",
+      "Dahlia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03Njoz"
+  },
+  {
+    "id": "vit-pla-77",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken velduftende vår- og forsommerblomst har store, runde hoder av kronblader og finnes ofte i rosa, hvitt og dyprødt i gamle norske hager?",
+    "options": [
+      "Akeleie",
+      "Peon (bondepeon)",
+      "Tulipan",
+      "Iris"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03Nzox"
+  },
+  {
+    "id": "vit-pla-78",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vanlig stueplante er kjent for sine blanke grønne blader og hvite blomster med en gul «kolbe» i midten (og for å rense inneluften)?",
+    "options": [
+      "Monstera",
+      "Fredslilje",
+      "Orkidé",
+      "Gullranke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03ODox"
+  },
+  {
+    "id": "vit-pla-79",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken populær stueplante er kjent for sine store, grønne blader med naturlige hull og fliker?",
+    "options": [
+      "Fredslilje",
+      "Monstera (vindusblad)",
+      "Bregne",
+      "Fikus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS03OTox"
+  },
+  {
+    "id": "vit-pla-80",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den vanligste potteplanten til jul, med knallrøde (eller hvite) høyblader rundt små gule blomster?",
+    "options": [
+      "Asalea",
+      "Amaryllis",
+      "Julekaktus",
+      "Julestjerne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04MDoz"
+  },
+  {
+    "id": "vit-pla-81",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket treslag har verdens høyeste trær (over 115 meter høye, i California)?",
+    "options": [
+      "Eukalyptus",
+      "Douglasgran",
+      "Redwood (kystsequoia)",
+      "Eik"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04MToy"
+  },
+  {
+    "id": "vit-pla-82",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken høy gressplante dyrkes i tropiske strøk for å utvinne sukker fra saften i stengelen?",
+    "options": [
+      "Bambus",
+      "Hvete",
+      "Mais",
+      "Sukkerrør"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04Mjoz"
+  },
+  {
+    "id": "vit-pla-83",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken av disse er egentlig et botanisk tre som kan bli flere tusen år gammelt og lever i Midtøsten og Middelhavet (symbol på fred)?",
+    "options": [
+      "Oliventre",
+      "Fikentre",
+      "Mandeltre",
+      "Sypresse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04Mzow"
+  },
+  {
+    "id": "vit-pla-84",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter de små grønne insektene som ofte angriper roser og andre hageplanter ved å suge plantesaft, og som marihøner elsker å spise?",
+    "options": [
+      "Snegler",
+      "Trips",
+      "Bladlus",
+      "Spinnmidd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04NDoy"
+  },
+  {
+    "id": "vit-pla-85",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken snegleart fra Sør-Europa har blitt en beryktet skadegjører i norske hager og kalles ofte «mordersnegle»?",
+    "options": [
+      "Hagesnegle",
+      "Vinbergsnegle",
+      "Boasnegle",
+      "Brunskogsnegle"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04NToz"
+  },
+  {
+    "id": "vit-pla-86",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken vanlig kjøkkenurt har hule, grønne strå og smaker mildt av løk?",
+    "options": [
+      "Gressløk",
+      "Dill",
+      "Timian",
+      "Koriander"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04Njow"
+  },
+  {
+    "id": "vit-pla-87",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken krydderplante med blå eller lilla blomster har smale, nåleaktige blader og brukes mye til lam og poteter?",
+    "options": [
+      "Rosmarin",
+      "Salvie",
+      "Oregano",
+      "Mynte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04Nzow"
+  },
+  {
+    "id": "vit-pla-88",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det øverste, mørke og næringsrike laget i hagejorden der meitemark og planterøtter trives best?",
+    "options": [
+      "Leire",
+      "Sandgrus",
+      "Matjord (humus)",
+      "Grunnfjell"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04ODoy"
+  },
+  {
+    "id": "vit-pla-89",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvorfor kalker man ofte plenen eller jorden i norske hager?",
+    "options": [
+      "For å drepe meitemark",
+      "For å gjøre jorden surere for blåbær",
+      "For å farge gresset lysere",
+      "For å gjøre sur jord mindre sur (øke pH-verdien) og motvirke mose"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS04OToz"
+  },
+  {
+    "id": "vit-pla-90",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilke hageplanter foretrekker faktisk SUR jord (lav pH) og bør IKKE kalkes?",
+    "options": [
+      "Roser og epletrær",
+      "Plen og løvetann",
+      "Gulrot og kål",
+      "Rhododendron, blåbær og hortensia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05MDoz"
+  },
+  {
+    "id": "vit-pla-91",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken sopp regnes som en av verdens dyreste, og vokser vilt om våren med bikake-lignende hatt?",
+    "options": [
+      "Sjampinjong",
+      "Kantarell",
+      "Østerssopp",
+      "Morkel (spissmorkel)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05MToz"
+  },
+  {
+    "id": "vit-pla-92",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det nyttige samarbeidet mellom sopp og trærnes røtter i skogen, der soppen gir treet vann og mineraler og får sukker tilbake?",
+    "options": [
+      "Parasittisme",
+      "Mykorrhiza (sopprot)",
+      "Kompostering",
+      "Fotosyntese"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05Mjox"
+  },
+  {
+    "id": "vit-pla-93",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken frukt vokser på en klatreplante (ranke) og er en av hovedingrediensene i vin?",
+    "options": [
+      "Drue",
+      "Eple",
+      "Fersken",
+      "Plomme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05Mzow"
+  },
+  {
+    "id": "vit-pla-94",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken nøtt vokser egentlig under jorden som en belgplante (i slekt med erter og bønner), og er altså botanisk sett ikke en nøtt?",
+    "options": [
+      "Peanøtt",
+      "Hasselnøtt",
+      "Kastanje",
+      "Valnøtt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05NDow"
+  },
+  {
+    "id": "vit-pla-95",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken plante brukes til å lage naturlig gummi (lateks) fra sevjen i barken?",
+    "options": [
+      "Korkek",
+      "Olje-palme",
+      "Gummitre (Hevea brasiliensis)",
+      "Bambus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05NToy"
+  },
+  {
+    "id": "vit-pla-96",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva heter den kjente norske planten med gule blomster som i folkemedisinen ble brukt mot både sår og depresjon («Johannesurt»)?",
+    "options": [
+      "Smørblomst",
+      "Kongelys",
+      "Prikkperikum",
+      "Gullris"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05Njoy"
+  },
+  {
+    "id": "vit-pla-97",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilket kjent bær i norsk natur vokser på små busker i barskog, er rødt og syrlig og spises mye til vilt og kjøttkaker?",
+    "options": [
+      "Blåbær",
+      "Tyttebær",
+      "Krekling",
+      "Molte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05Nzox"
+  },
+  {
+    "id": "vit-pla-98",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvilken norsk busk har hvite blomster om våren og svarte bær om høsten, og brukes ofte til saft mot forkjølelse («hyllebærsaft»)?",
+    "options": [
+      "Hegg",
+      "Krossved",
+      "Svarthyll",
+      "Rogn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05ODoy"
+  },
+  {
+    "id": "vit-pla-99",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hva kalles det når et frø begynner å vokse og sender ut sin første lille rot og spire?",
+    "options": [
+      "Blomstring",
+      "Spiring",
+      "Pollinering",
+      "Visning"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS05OTox"
+  },
+  {
+    "id": "vit-pla-100",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Planter, sopp & hage",
+    "question": "Hvor mange kronblader har en vanlig hvit prestekrage omtrent?",
+    "options": [
+      "Alltid nøyaktig 6",
+      "Omtrent 15–30 hvite tungekroner rundt en gul midt",
+      "Alltid nøyaktig 4",
+      "Bare 2"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXBsYS0xMDA6MQ=="
+  },
+  {
+    "id": "vit-vae-76",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles stedet der et jordskjelv faktisk starter dypt nede i jordskorpen (rett under episenteret)?",
+    "options": [
+      "Episenter",
+      "Hyposenter (fokus)",
+      "Kaldera",
+      "Forkastning"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03Njox"
+  },
+  {
+    "id": "vit-vae-77",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken del av Norge har statistisk sett flest tordendager i året?",
+    "options": [
+      "Svalbard",
+      "Finnmarksvidda",
+      "Lofoten",
+      "Østlandet (særlig indre strøk om sommeren)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03Nzoz"
+  },
+  {
+    "id": "vit-vae-78",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter den kraftige, tørre og kalde vinden som blåser fra nord ned gjennom Rhônedalen mot Middelhavet i Frankrike?",
+    "options": [
+      "Sirocco",
+      "Monsun",
+      "Mistral",
+      "Fønvind"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03ODoy"
+  },
+  {
+    "id": "vit-vae-79",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når vannet i havet stiger på grunn av at isbreer smelter og varmt vann utvider seg?",
+    "options": [
+      "Erosjon",
+      "Havnivåstigning",
+      "Springflo",
+      "Tsunami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS03OTox"
+  },
+  {
+    "id": "vit-vae-80",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken gass i atmosfæren er den viktigste for å lage sur nedbør (sammen med nitrogenoksider)?",
+    "options": [
+      "Helium",
+      "Svoveldioksid (SO₂)",
+      "Metan",
+      "Oksygen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04MDox"
+  },
+  {
+    "id": "vit-vae-81",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter det verdensberømte stedet i Sør-Dakota/Wyoming eller California der temperaturen i juli 1913 ble målt til 56,7 °C (en av verdens høyeste målte)?",
+    "options": [
+      "Kuwait City",
+      "Alice Springs",
+      "Death Valley (Furnace Creek) i California",
+      "Sahara i Libya"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04MToy"
+  },
+  {
+    "id": "vit-vae-82",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvor på jorden er den laveste naturlige temperaturen noensinne målt (–89,2 °C ved Vostok-stasjonen i 1983)?",
+    "options": [
+      "Nordpolen",
+      "Grønland",
+      "Sibir (Ojmjakon)",
+      "Antarktis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04Mjoz"
+  },
+  {
+    "id": "vit-vae-83",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles de enorme elvene av is som sakte glir nedover daler og fjellsider (som Jostedalsbreen)?",
+    "options": [
+      "Isbreer",
+      "Tundra",
+      "Morener",
+      "Permafrost"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04Mzow"
+  },
+  {
+    "id": "vit-vae-84",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter Norges (og Fastlands-Europas) største isbre?",
+    "options": [
+      "Jostedalsbreen",
+      "Hardangerjøkulen",
+      "Folgefonna",
+      "Svartisen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04NDow"
+  },
+  {
+    "id": "vit-vae-85",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når store isblokker brekker av enden på en isbre og faller i havet (blir til isfjell)?",
+    "options": [
+      "Erosjon",
+      "Smelting",
+      "Sublimering",
+      "Kalving"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04NToz"
+  },
+  {
+    "id": "vit-vae-86",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Omtrent hvor stor del av et isfjell befinner seg under vannoverflaten?",
+    "options": [
+      "Omtrent 50 %",
+      "Omtrent 25 %",
+      "Omtrent 10 %",
+      "Omtrent 90 % (rundt ni tideler)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04Njoz"
+  },
+  {
+    "id": "vit-vae-87",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter det når et jordskred eller leirskred skjer brått i områder med marin leire i Norge (som i Gjerdrum i 2020)?",
+    "options": [
+      "Flakskred",
+      "Kvikkleireskred",
+      "Steinsprang",
+      "Sørpeskred"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04Nzox"
+  },
+  {
+    "id": "vit-vae-88",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva heter den internasjonale avtalen fra 1987 som forbød KFK-gasser og reddet ozonlaget?",
+    "options": [
+      "Parisavtalen",
+      "Montrealprotokollen",
+      "Baselkonvensjonen",
+      "Kyotoprotokollen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04ODox"
+  },
+  {
+    "id": "vit-vae-89",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva er navnet på den kalde, motsatte fasen av El Niño i Stillehavet, som ofte gir kaldere globale temperaturer?",
+    "options": [
+      "El Padre",
+      "La Niña",
+      "Monsun",
+      "Golfstrømmen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS04OTox"
+  },
+  {
+    "id": "vit-vae-90",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken årstid inntreffer vårjevndøgn på den nordlige halvkule (rundt 20. mars), da dag og natt er omtrent like lange over hele jorden?",
+    "options": [
+      "Sommeren",
+      "Høsten",
+      "Vinteren",
+      "Våren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05MDoz"
+  },
+  {
+    "id": "vit-vae-91",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken dato er vanligvis sommersolverv (årets lengste dag på den nordlige halvkule)?",
+    "options": [
+      "21. juli",
+      "1. juni",
+      "20. eller 21. juni",
+      "24. juni"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05MToy"
+  },
+  {
+    "id": "vit-vae-92",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når solen aldri går helt ned under horisonten om sommeren nord for polarsirkelen?",
+    "options": [
+      "Sommertid",
+      "Midnattssol",
+      "Mørketid",
+      "Polarlys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05Mjox"
+  },
+  {
+    "id": "vit-vae-93",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles den raske, smale luftstrømmen høyt oppe i atmosfæren (ca. 9–12 km høyde) som styrer lavtrykkene over Nord-Atlanteren?",
+    "options": [
+      "Jetstrømmen",
+      "Fønvinden",
+      "Solvinden",
+      "Passatvinden"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05Mzow"
+  },
+  {
+    "id": "vit-vae-94",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken farge har vanligvis farevarsel for «ekstremvær» i Norge (det høyeste farenivået hos Meteorologisk institutt)?",
+    "options": [
+      "Lilla",
+      "Rødt",
+      "Oransje",
+      "Gult"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05NDox"
+  },
+  {
+    "id": "vit-vae-95",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles det når vannmolekyler går direkte fra is/snø til vanndamp uten å smelte til flytende vann først?",
+    "options": [
+      "Kondensasjon",
+      "Sublimering",
+      "Fordampning",
+      "Frysing"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05NTox"
+  },
+  {
+    "id": "vit-vae-96",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken type sky ligger som et jevnt, grått teppe lavt over himmelen og kan gi yr eller tåke?",
+    "options": [
+      "Stratus (lagsly)",
+      "Cumulus",
+      "Cirrus",
+      "Cumulonimbus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05Njow"
+  },
+  {
+    "id": "vit-vae-97",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva kalles et lite, kortvarig lavtrykk som kan danne seg raskt over åpent hav om vinteren i Nord-Norge og gi brått uvær med snøfokk og kuling?",
+    "options": [
+      "Høytrykksrygg",
+      "Fønvind",
+      "Tropisk syklon",
+      "Polart lavtrykk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05Nzoz"
+  },
+  {
+    "id": "vit-vae-98",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva måles i enheten «hektopascal» (hPa) på værkartet?",
+    "options": [
+      "Vindstyrke",
+      "Nedbørmengde",
+      "Lufttrykk",
+      "Solstråling"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05ODoy"
+  },
+  {
+    "id": "vit-vae-99",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hva er normalt lufttrykk ved havnivå (standard atmosfæretrykk)?",
+    "options": [
+      "Omtrent 2 000 hPa",
+      "Omtrent 1 013 hPa",
+      "Omtrent 100 hPa",
+      "Omtrent 500 hPa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS05OTox"
+  },
+  {
+    "id": "vit-vae-100",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Vær, klima & naturkrefter",
+    "question": "Hvilken værrekord hadde Bergen i 2006/2007 (fra oktober til januar) da byen satte norsk rekord for antall dager på rad med nedbør?",
+    "options": [
+      "85 dager på rad med nedbør",
+      "42 dager på rad",
+      "150 dager på rad",
+      "30 dager på rad"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXZhZS0xMDA6MA=="
   }
 ]

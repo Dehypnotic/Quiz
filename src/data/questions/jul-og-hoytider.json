@@ -1,0 +1,5602 @@
+[
+  {
+    "id": "jul-nor-1",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dato feires selve julaften i Norge?",
+    "options": [
+      "25. desember",
+      "23. desember",
+      "24. desember",
+      "26. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xOjI="
+  },
+  {
+    "id": "jul-nor-2",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles kvelden den 23. desember i norsk juletradisjon?",
+    "options": [
+      "Tolfte dag jul",
+      "Tomasmesse",
+      "Skjærsaften",
+      "Lille julaften"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yOjM="
+  },
+  {
+    "id": "jul-nor-3",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva gjemmer man tradisjonelt i risgrøten på lille julaften eller julaften?",
+    "options": [
+      "En mynt",
+      "En hasselnøtt",
+      "En skåldet mandel",
+      "En rosinkjerne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zOjI="
+  },
+  {
+    "id": "jul-nor-4",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva er den vanligste premien til den som finner mandelen i julegrøten?",
+    "options": [
+      "En sjokoladeplate",
+      "En pepperkake",
+      "En marsipangris",
+      "En flaske julebrus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00OjI="
+  },
+  {
+    "id": "jul-nor-5",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvor mange ulike slag julekaker skal man tradisjonelt bake til jul i Norge?",
+    "options": [
+      "Tolv slag",
+      "Ni slag",
+      "Fem slag",
+      "Sju slag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01OjM="
+  },
+  {
+    "id": "jul-nor-6",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julemat lages av tørket og saltet fåre- eller lammeribbe som dampes over bjørkepinner?",
+    "options": [
+      "Svineribbe",
+      "Pinnekjøtt",
+      "Lutefisk",
+      "Medisterkake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02OjE="
+  },
+  {
+    "id": "jul-nor-7",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilket bær brukes tradisjonelt i den klassiske norske juledesserten multekrem?",
+    "options": [
+      "Tyttebær",
+      "Bringebær",
+      "Blåbær",
+      "Molte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03OjM="
+  },
+  {
+    "id": "jul-nor-8",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk by er kjent for å ha verdens største pepperkakeby hvert år i førjulstiden?",
+    "options": [
+      "Oslo",
+      "Trondheim",
+      "Stavanger",
+      "Bergen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04OjM="
+  },
+  {
+    "id": "jul-nor-9",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles tiden mellom julaften og nyttårsaften i Norge?",
+    "options": [
+      "Advent",
+      "Romjulen",
+      "Førjulstiden",
+      "Juleoktaven"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05OjE="
+  },
+  {
+    "id": "jul-nor-10",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dato er 20. dag jul (St. Knuts dag), som tradisjonelt markerer at julen er helt over i Norge?",
+    "options": [
+      "13. januar",
+      "6. januar",
+      "20. januar",
+      "1. januar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xMDow"
+  },
+  {
+    "id": "jul-nor-11",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvor mange lys er det i en tradisjonell adventsstake?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "7"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xMToy"
+  },
+  {
+    "id": "jul-nor-12",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken farge har adventslysene tradisjonelt i Norge?",
+    "options": [
+      "Grønne",
+      "Hvite",
+      "Lilla",
+      "Røde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xMjoy"
+  },
+  {
+    "id": "jul-nor-13",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvem sender Norge hvert år et stort juletre til på Trafalgar Square som takk for hjelpen under andre verdenskrig?",
+    "options": [
+      "Paris (Frankrike)",
+      "New York (USA)",
+      "London (Storbritannia)",
+      "København (Danmark)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xMzoy"
+  },
+  {
+    "id": "jul-nor-14",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den norske skikken der barn og voksne kler seg ut i romjulen og synger julesanger på dørene mot godteri?",
+    "options": [
+      "Å gå Lucia",
+      "Å gå julebukk",
+      "Knask eller knep",
+      "Julemarsj"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xNDox"
+  },
+  {
+    "id": "jul-nor-15",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilket treslag er det klart mest solgte juletreet i Norge?",
+    "options": [
+      "Eik",
+      "Bjørk",
+      "Nordmannsedelgran (edelgran) og vanlig gran",
+      "Furu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xNToy"
+  },
+  {
+    "id": "jul-nor-16",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva henger mange nordmenn ut i hagen til småfuglene ved juletider?",
+    "options": [
+      "Konglekrans",
+      "Julenek (havrenek)",
+      "Fuglebur",
+      "Eplekake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xNjox"
+  },
+  {
+    "id": "jul-nor-17",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julekake formes som en liten, rund ring med perlesukker på toppen?",
+    "options": [
+      "Sandkake",
+      "Krumkake",
+      "Berlinerkrans",
+      "Goro"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xNzoy"
+  },
+  {
+    "id": "jul-nor-18",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den tynne, sprø julekaken som stekes i et jern og rulles til et kremmerhus mens den er varm?",
+    "options": [
+      "Krumkake",
+      "Fattigmann",
+      "Smultring",
+      "Serinakake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xODow"
+  },
+  {
+    "id": "jul-nor-19",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter det norske brennevinet som ofte drikkes til fet julemat som ribbe og pinnekjøtt?",
+    "options": [
+      "Gin",
+      "Cognac",
+      "Juleakevitt",
+      "Whisky"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xOToy"
+  },
+  {
+    "id": "jul-nor-20",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken farge har vanligvis norsk julebrus på Sør- og Østlandet (f.eks. Hamar og Lillehammer vs. rød julebrus)?",
+    "options": [
+      "Grønn",
+      "Blå",
+      "Lilla",
+      "Rød eller brun"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yMDoz"
+  },
+  {
+    "id": "jul-nor-21",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvem har skrevet det kjente norske verset «På låven sitter nissen med sin julegrøt»?",
+    "options": [
+      "Thorbjørn Egner",
+      "Margrethe Munthe",
+      "Henrik Wergeland",
+      "Alf Prøysen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yMTox"
+  },
+  {
+    "id": "jul-nor-22",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den norske kaken som består av stekte småkaker rullet i smult og formet som en sløyfe/knute?",
+    "options": [
+      "Rosettbakkels",
+      "Kransekake",
+      "Fattigmann",
+      "Kokosmakron"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yMjoy"
+  },
+  {
+    "id": "jul-nor-23",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Når ringer kirkeklokkene «julen inn» på julaften i Norge?",
+    "options": [
+      "Klokken 24.00",
+      "Klokken 17.00",
+      "Klokken 12.00",
+      "Klokken 20.00"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yMzox"
+  },
+  {
+    "id": "jul-nor-24",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julekake er laget av deig som tres på et jern og stekes i varmt smult til den får et stjernemønster?",
+    "options": [
+      "Sirupssnipp",
+      "Rosettbakkels",
+      "Goro",
+      "Peppernøtt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yNDox"
+  },
+  {
+    "id": "jul-nor-25",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva het den før-kristne midtvinterfesten i Norden som ordet «jul» opprinnelig stammer fra?",
+    "options": [
+      "Olsok",
+      "Vinterdag",
+      "Jól (jol)",
+      "Blot"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yNToy"
+  },
+  {
+    "id": "jul-tv-1",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken tsjekkoslovakisk eventyrfilm fra 1973 vises på NRK hver julaften klokken 11?",
+    "options": [
+      "Reisen til Julestjernen",
+      "Snømannen",
+      "Snekker Andersen",
+      "Tre nøtter til Askepott"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTE6Mw=="
+  },
+  {
+    "id": "jul-tv-2",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem hadde alle de norske fortellerstemmene i «Tre nøtter til Askepott»?",
+    "options": [
+      "Henki Kolstad",
+      "Rolv Wesenlund",
+      "Harald Heide-Steen jr.",
+      "Knut Risan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTI6Mw=="
+  },
+  {
+    "id": "jul-tv-3",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den norske julefilmen fra 1976 med Hanne Krogh som Sonja?",
+    "options": [
+      "Snekker Andersen og Julenissen",
+      "Kamilla og tyven",
+      "Reisen til Julestjernen",
+      "Flåklypa Grand Prix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTM6Mg=="
+  },
+  {
+    "id": "jul-tv-4",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken klassisk sketsj med «Miss Sophie» og butleren «James» vises på NRK hver lille julaften?",
+    "options": [
+      "Tre nøtter til Askepott",
+      "Jul i Skomakergata",
+      "Grevinnen og hovmesteren",
+      "Donald Duck og vennene hans"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQ6Mg=="
+  },
+  {
+    "id": "jul-tv-5",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvor mange ganger snubler hovmesteren James i tigerskinnet i «Grevinnen og hovmesteren» (eller hvor mange usynlige gjester er det)?",
+    "options": [
+      "2 usynlige gjester",
+      "6 usynlige gjester",
+      "4 usynlige gjester",
+      "8 usynlige gjester"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTU6Mg=="
+  },
+  {
+    "id": "jul-tv-6",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spilte skomaker Jens Petrus Andersen i NRKs julekalender «Jul i Skomakergata»?",
+    "options": [
+      "Leif Juster",
+      "Rolv Wesenlund",
+      "Toralv Maurstad",
+      "Henki Kolstad"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTY6Mw=="
+  },
+  {
+    "id": "jul-tv-7",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva het tøffelen som var med i «Jul i Skomakergata» og snakket med Jens Petrus?",
+    "options": [
+      "Pelle",
+      "Laban",
+      "Tøfflus",
+      "Skoen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTc6Mg=="
+  },
+  {
+    "id": "jul-tv-8",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter gutten som blir glemt igjen hjemme av familien i julekomedien «Alene hjemme» (Home Alone)?",
+    "options": [
+      "Buddy Hobbs",
+      "Kevin McCallister",
+      "Buzz McCallister",
+      "Clark Griswold"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTg6MQ=="
+  },
+  {
+    "id": "jul-tv-9",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken by reiser familien til uten Kevin i den første «Alene hjemme»-filmen?",
+    "options": [
+      "New York",
+      "London",
+      "Paris",
+      "Miami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTk6Mg=="
+  },
+  {
+    "id": "jul-tv-10",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller hovedrollen som Buddy i julekomedien «Elf» fra 2003?",
+    "options": [
+      "Will Ferrell",
+      "Ben Stiller",
+      "Steve Carell",
+      "Jim Carrey"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTEwOjA="
+  },
+  {
+    "id": "jul-tv-11",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken britisk julefilm fra 2003 følger åtte ulike kjærlighetshistorier i London i ukene før jul, med Hugh Grant som statsminister?",
+    "options": [
+      "Love Actually",
+      "Notting Hill",
+      "Bridget Jones’s Diary",
+      "The Holiday"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTExOjA="
+  },
+  {
+    "id": "jul-tv-12",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den norske TV 2-julekalenderen fra 1994 om tre nisser som prøver å få tilbake nissekreftene sine?",
+    "options": [
+      "Jul i Blåfjell",
+      "Nissene på låven",
+      "The Julekalender",
+      "Snøfall"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTEyOjI="
+  },
+  {
+    "id": "jul-tv-13",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken humor-trio laget og spilte i «The Julekalender»?",
+    "options": [
+      "Travellin’ Strawberries",
+      "De Lillos",
+      "Lompelandslaget",
+      "KLM"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTEzOjA="
+  },
+  {
+    "id": "jul-tv-14",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken farge har luene til nissene i NRKs julekalender «Jul i Blåfjell»?",
+    "options": [
+      "Gul",
+      "Rød",
+      "Grønn",
+      "Blå"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTE0OjM="
+  },
+  {
+    "id": "jul-tv-15",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva het julekalenderen på NRK i 2016 der Selma leter etter sin ekte familie og havner i en magisk verden?",
+    "options": [
+      "Stjernestøv",
+      "Kristiania magiske tivolitheater",
+      "Julekongen",
+      "Snøfall"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTE1OjM="
+  },
+  {
+    "id": "jul-tv-16",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller hovedrollen som Asbjørn i Espen Eckbos parodi-julekalender «Nissene på låven»?",
+    "options": [
+      "Trond Fausa Aurvåg",
+      "Espen Eckbo",
+      "Atle Antonsen",
+      "Kristian Valen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTE2OjE="
+  },
+  {
+    "id": "jul-tv-17",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken actionfilm fra 1988 med Bruce Willis utspiller seg på julaften i skyskraperen Nakatomi Plaza?",
+    "options": [
+      "Gremlins",
+      "Die Hard",
+      "Batman Returns",
+      "Lethal Weapon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTE3OjE="
+  },
+  {
+    "id": "jul-tv-18",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller Clark Griswold i juleklassikeren «Hjelp, det er juleferie!» (National Lampoon’s Christmas Vacation)?",
+    "options": [
+      "Dan Aykroyd",
+      "John Candy",
+      "Chevy Chase",
+      "Bill Murray"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTE4OjI="
+  },
+  {
+    "id": "jul-tv-19",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter det grønne, gretne vesenet skapt av Dr. Seuss som prøver å stjele julen fra Whoville?",
+    "options": [
+      "Scrooge",
+      "Jack Skellington",
+      "Krampus",
+      "Grinchen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTE5OjM="
+  },
+  {
+    "id": "jul-tv-20",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller hovedrollen i den norske Netflix-serien «Hjem til jul», der Johanne har 24 dager på å finne en kjæreste?",
+    "options": [
+      "Ruby Dagnall",
+      "Ida Elise Broch",
+      "Kristine Kujath Thorp",
+      "Ine Marie Wilmann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTIwOjE="
+  },
+  {
+    "id": "jul-tv-21",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den populære Disney-sendingen som vises på NRK1 hver julaften klokken 14?",
+    "options": [
+      "Disneys julekavalkade",
+      "Mikkes julefeiring",
+      "Donald Duck og vennene hans",
+      "Snømannen og Donald"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTIxOjI="
+  },
+  {
+    "id": "jul-tv-22",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den gamle gjerrigknarken i Charles Dickens’ «Et juleeventyr» (A Christmas Carol) som får besøk av tre spøkelser?",
+    "options": [
+      "Ebenezer Scrooge",
+      "Oliver Twist",
+      "Tiny Tim",
+      "Bob Cratchit"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTIyOjA="
+  },
+  {
+    "id": "jul-tv-23",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken norsk julefilm fra 2016 handler om en snekker som bytter plass med selveste julenissen på julaften?",
+    "options": [
+      "Jul i Flåklypa",
+      "Snekker Andersen og Julenissen",
+      "Gledelig jul",
+      "Reisen til Julestjernen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTIzOjE="
+  },
+  {
+    "id": "jul-tv-24",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken animert julefilm fra 2004 med Tom Hanks i flere roller handler om et magisk tog som kjører barn til Nordpolen?",
+    "options": [
+      "Arthur og julegaveracet",
+      "Snømannen",
+      "Polarekspressen",
+      "Klaus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTI0OjI="
+  },
+  {
+    "id": "jul-tv-25",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den britiske tegnefilmen uten dialog fra 1982 der en gutt bygger en snømann som blir levende og flyr ham til Nordpolen?",
+    "options": [
+      "Frost",
+      "Snømannen (The Snowman)",
+      "Rudolf",
+      "Snøfall"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTI1OjE="
+  },
+  {
+    "id": "jul-mus-1",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem sang «All I Want for Christmas Is You» fra 1994?",
+    "options": [
+      "Ariana Grande",
+      "Whitney Houston",
+      "Céline Dion",
+      "Mariah Carey"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xOjM="
+  },
+  {
+    "id": "jul-mus-2",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken britisk duo ga ut juleklassikeren «Last Christmas» i 1984?",
+    "options": [
+      "Culture Club",
+      "Wham!",
+      "Duran Duran",
+      "Pet Shop Boys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yOjE="
+  },
+  {
+    "id": "jul-mus-3",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter det mest kjente reinsdyret til julenissen, som har en lysende rød nese?",
+    "options": [
+      "Lynet",
+      "Danser",
+      "Rudolf",
+      "Komet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zOjI="
+  },
+  {
+    "id": "jul-mus-4",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem skrev «Julekveldsvisa» («Nå har vi vaska golvet og vi har børi ved»)?",
+    "options": [
+      "Thorbjørn Egner",
+      "Alf Prøysen",
+      "Nordahl Grieg",
+      "Margrethe Munthe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00OjE="
+  },
+  {
+    "id": "jul-mus-5",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang av The Pogues og Kirsty MacColl fra 1987 regnes som en av tidenes mest spilte julesanger?",
+    "options": [
+      "Fairytale of New York",
+      "Do They Know It’s Christmas?",
+      "Driving Home for Christmas",
+      "Step Into Christmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01OjA="
+  },
+  {
+    "id": "jul-mus-6",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger «Driving Home for Christmas»?",
+    "options": [
+      "Chris Rea",
+      "Phil Collins",
+      "Elton John",
+      "Cliff Richard"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02OjA="
+  },
+  {
+    "id": "jul-mus-7",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen som John Lennon og Yoko Ono ga ut i 1971 med teksten «So this is Christmas...»?",
+    "options": [
+      "Imagine Christmas",
+      "Wonderful Christmastime",
+      "Give Peace a Chance",
+      "Happy Xmas (War Is Over)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03OjM="
+  },
+  {
+    "id": "jul-mus-8",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem av de tidligere Beatles-medlemmene ga ut «Wonderful Christmastime» i 1979?",
+    "options": [
+      "John Lennon",
+      "Ringo Starr",
+      "Paul McCartney",
+      "George Harrison"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04OjI="
+  },
+  {
+    "id": "jul-mus-9",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk artist ga ut «En stjerne skinner i natt» sammen med Oslo Gospel Choir?",
+    "options": [
+      "Tore W. Aas (skrevet av Eyvind Skeie)",
+      "Kurt Nilsen",
+      "Sissel Kyrkjebø",
+      "Odd Nordstoga"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05OjA="
+  },
+  {
+    "id": "jul-mus-10",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem sang «Himmel på jord» i TV-serien «Jul i Svingen» og på julealbumet «Have Yourself a Merry Little Christmas»?",
+    "options": [
+      "Espen Lind",
+      "Maria Mena",
+      "Bjørn Eidsvåg",
+      "Kurt Nilsen (original av Jan Vincents Johannessen / Amund Enger)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xMDoz"
+  },
+  {
+    "id": "jul-mus-11",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk artist ga ut den moderne norske juleklassikeren «Home for Christmas» i 2010?",
+    "options": [
+      "Astrid S",
+      "Ane Brun",
+      "Sigrid",
+      "Maria Mena"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xMToz"
+  },
+  {
+    "id": "jul-mus-12",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem ga ut julelåten «Romjulsdrøm» («En skulle vøri fire år i romjul’n»)?",
+    "options": [
+      "Halvdan Sivertsen",
+      "Øystein Sunde",
+      "Lillebjørn Nilsen",
+      "Alf Prøysen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xMjoz"
+  },
+  {
+    "id": "jul-mus-13",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken svensk eller internasjonal veldedighetslåt fra 1984 (Band Aid) startet med «It’s Christmas time, there’s no need to be afraid»?",
+    "options": [
+      "We Are the World",
+      "Do They Know It’s Christmas?",
+      "Feed the World",
+      "Last Christmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xMzox"
+  },
+  {
+    "id": "jul-mus-14",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger «White Christmas» i den berømte innspillingen fra 1942 som er verdens mest solgte singel gjennom tidene?",
+    "options": [
+      "Frank Sinatra",
+      "Nat King Cole",
+      "Bing Crosby",
+      "Dean Martin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xNDoy"
+  },
+  {
+    "id": "jul-mus-15",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem ga ut «Rockin’ Around the Christmas Tree» i 1958 da hun bare var 13 år gammel?",
+    "options": [
+      "Connie Francis",
+      "Brenda Lee",
+      "Peggy Lee",
+      "Ella Fitzgerald"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xNTox"
+  },
+  {
+    "id": "jul-mus-16",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang synger man når man går rundt juletreet og synger «Så gjør vi så når vi vasker vårt tøy...»?",
+    "options": [
+      "Glade jul",
+      "På låven sitter nissen",
+      "Så går vi rundt om en enebærbusk",
+      "Jeg gikk meg over sjø og land"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xNjoy"
+  },
+  {
+    "id": "jul-mus-17",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken spansk-engelsk julesang av José Feliciano fra 1970 har refrenget «I wanna wish you a Merry Christmas from the bottom of my heart»?",
+    "options": [
+      "Noche de Paz",
+      "Feliz Navidad",
+      "El Burrito Sabanero",
+      "Navidad Negra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xNzox"
+  },
+  {
+    "id": "jul-mus-18",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger duetten «Baby, It’s Cold Outside» i mange klassiske juleversjoner, og hvem hadde en stor hit med «It’s Beginning to Look a Lot Like Christmas» i 2011?",
+    "options": [
+      "Michael Bublé",
+      "Robbie Williams",
+      "Josh Groban",
+      "Harry Connick jr."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xODow"
+  },
+  {
+    "id": "jul-mus-19",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk artist ga ut «Sonjas sang til julestjernen» i filmen «Reisen til Julestjernen»?",
+    "options": [
+      "Wenche Myhre",
+      "Hanne Krogh",
+      "Elisabeth Andreassen",
+      "Sissel Kyrkjebø"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xOTox"
+  },
+  {
+    "id": "jul-mus-20",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den norske julesangen som har teksten «Tenn lys! Et lys skal brenne for denne lille jord»?",
+    "options": [
+      "Det lyser i stille grender",
+      "Tenn lys (av Eyvind Skeie)",
+      "Nordnorsk julesalme",
+      "Et barn er født i Betlehem"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yMDox"
+  },
+  {
+    "id": "jul-mus-21",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem skrev «Nordnorsk julesalme» («Velsigna du dag over fjordan»)?",
+    "options": [
+      "Kari Bremnes",
+      "Terje Nilsen",
+      "Trygve Hoff",
+      "Halvdan Sivertsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yMToy"
+  },
+  {
+    "id": "jul-mus-22",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter sangen fra «Snømannen» som ble sunget av Peter Auty (og senere Aled Jones) mens gutten og snømannen flyr over snølandskapet?",
+    "options": [
+      "Let It Snow",
+      "Walking in the Air",
+      "Snowfall",
+      "Winter Wonderland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yMjox"
+  },
+  {
+    "id": "jul-mus-23",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger «Jingle Bell Rock» i den originale versjonen fra 1957?",
+    "options": [
+      "Buddy Holly",
+      "Elvis Presley",
+      "Bobby Helms",
+      "Chuck Berry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yMzoy"
+  },
+  {
+    "id": "jul-mus-24",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen som begynner med «Det kimer nå til julefest»? ",
+    "options": [
+      "Kimer, I klokker",
+      "Det kimer nå til julefest",
+      "Deilig er den himmel blå",
+      "Her kommer dine arme små"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yNDox"
+  },
+  {
+    "id": "jul-mus-25",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem skrev den norske julesangen «Det lyser i stille grender»?",
+    "options": [
+      "Halldis Moren Vesaas",
+      "Olav H. Hauge",
+      "Tarjei Vesaas",
+      "Jakob Sande"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yNToz"
+  },
+  {
+    "id": "jul-ver-1",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dag i desember åpnes julegavene vanligvis i Storbritannia og USA?",
+    "options": [
+      "2. juledag",
+      "1. juledag (25. desember) om morgenen",
+      "Julaften (24. desember)",
+      "Lille julaften"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xOjE="
+  },
+  {
+    "id": "jul-ver-2",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva kalles 2. juledag (26. desember) i Storbritannia, Canada og Australia?",
+    "options": [
+      "Winter Day",
+      "Gift Day",
+      "Saint Stephen’s Eve",
+      "Boxing Day"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yOjM="
+  },
+  {
+    "id": "jul-ver-3",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken amerikansk høytid feires den fjerde torsdagen i november med kalkun, gresskarpai og familie?",
+    "options": [
+      "Thanksgiving",
+      "Memorial Day",
+      "Independence Day",
+      "Labor Day"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zOjA="
+  },
+  {
+    "id": "jul-ver-4",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires USAs nasjonaldag (Independence Day)?",
+    "options": [
+      "4. juli",
+      "4. juni",
+      "1. juli",
+      "14. juli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00OjA="
+  },
+  {
+    "id": "jul-ver-5",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Halloween?",
+    "options": [
+      "1. november",
+      "30. oktober",
+      "13. oktober",
+      "31. oktober"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01OjM="
+  },
+  {
+    "id": "jul-ver-6",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Valentinesdag (alle hjerters dag)?",
+    "options": [
+      "1. mars",
+      "14. januar",
+      "24. februar",
+      "14. februar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02OjM="
+  },
+  {
+    "id": "jul-ver-7",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land feirer St. Patrick’s Day den 17. mars med grønne klær og trekløvere?",
+    "options": [
+      "Skottland",
+      "Irland",
+      "Wales",
+      "England"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03OjE="
+  },
+  {
+    "id": "jul-ver-8",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Frankrikes nasjonaldag (Bastilledagen)?",
+    "options": [
+      "11. november",
+      "14. juli",
+      "8. mai",
+      "4. juli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04OjE="
+  },
+  {
+    "id": "jul-ver-9",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land har en litt spesiell juletradisjon der millioner av familier spiser stekt kylling fra KFC på julaften?",
+    "options": [
+      "Sør-Korea",
+      "Brasil",
+      "Australia",
+      "Japan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05OjM="
+  },
+  {
+    "id": "jul-ver-10",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "I hvilket land feires «Las Posadas» og «Día de los Muertos» som store fargerike høytider?",
+    "options": [
+      "Chile",
+      "Spania",
+      "Mexico",
+      "Argentina"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xMDoy"
+  },
+  {
+    "id": "jul-ver-11",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den skotske nyttårsfeiringen den 31. desember, der man synger «Auld Lang Syne» ved midnatt?",
+    "options": [
+      "Beltane",
+      "Burns Night",
+      "Samhain",
+      "Hogmanay"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xMToz"
+  },
+  {
+    "id": "jul-ver-12",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken farge er spesielt knyttet til lykke i kinesisk nyttårsfeiring (røde konvolutter med penger)?",
+    "options": [
+      "Rød",
+      "Grønn",
+      "Hvit",
+      "Blå"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xMjow"
+  },
+  {
+    "id": "jul-ver-13",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvor mange «julesveinar» (rampete julenisser) gir gaver til barna i skoene deres i dagene før jul på Island?",
+    "options": [
+      "7",
+      "24",
+      "3",
+      "13"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xMzoz"
+  },
+  {
+    "id": "jul-ver-14",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter det svenske julefenomenet av halm i Gävle som nesten hvert år blir forsøkt brent ned?",
+    "options": [
+      "Gävlebocken (julebukken)",
+      "Tomten",
+      "Julgranen",
+      "Luciakronan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xNDow"
+  },
+  {
+    "id": "jul-ver-15",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken tradisjonell svensk TV-sending ser millioner av svensker på kl. 15.00 på julaften?",
+    "options": [
+      "Pippi Långstrump",
+      "Kalle Anka och hans vänner önskar God Jul",
+      "Emil i Lönneberga",
+      "Sällskapsresan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xNTox"
+  },
+  {
+    "id": "jul-ver-16",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land feirer midtsommer (Midsommar) med å danse «Små grodorna» rundt en blomsterkledd stang?",
+    "options": [
+      "Sverige",
+      "Finland",
+      "Estland",
+      "Danmark"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xNjow"
+  },
+  {
+    "id": "jul-ver-17",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den store øl- og folkefesten i München i Tyskland som starter i midten av september og varer til oktober?",
+    "options": [
+      "Weihnachtsmarkt",
+      "Karneval",
+      "Oktoberfest",
+      "Frühlingsfest"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xNzoy"
+  },
+  {
+    "id": "jul-ver-18",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken by i Brasil er verdensberømt for sitt enorme karneval med sambaskoler i februar/mars?",
+    "options": [
+      "São Paulo",
+      "Rio de Janeiro",
+      "Salvador",
+      "Brasília"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xODox"
+  },
+  {
+    "id": "jul-ver-19",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken italiensk by er berømt for sitt elegante karneval med utsmykkede masker?",
+    "options": [
+      "Firenze",
+      "Milano",
+      "Roma",
+      "Venezia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xOToz"
+  },
+  {
+    "id": "jul-ver-20",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den tyske, søte julekaken med tørket frukt, nøtter og ofte marsipan, drysset med melis?",
+    "options": [
+      "Stollen",
+      "Panettone",
+      "Bûche de Noël",
+      "Lebkuchen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yMDow"
+  },
+  {
+    "id": "jul-ver-21",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den høye, luftige italienske julekaken fra Milano med rosiner og kandisert frukt?",
+    "options": [
+      "Panettone",
+      "Stollen",
+      "Pavlova",
+      "Tiramisu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yMTow"
+  },
+  {
+    "id": "jul-ver-22",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den franske julekaken som er formet og pyntet til å ligne en vedkubbe?",
+    "options": [
+      "Bûche de Noël",
+      "Tarte Tatin",
+      "Croquembouche",
+      "Galette des Rois"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yMjow"
+  },
+  {
+    "id": "jul-ver-23",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "I Spania feires julegavene ofte ikke på julaften, men den 6. januar – hvem kommer med gavene da?",
+    "options": [
+      "La Befana",
+      "Engelen Gabriel",
+      "Julenissen",
+      "De tre vise menn (Los Reyes Magos)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yMzoz"
+  },
+  {
+    "id": "jul-ver-24",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva spiser spanjoler tradisjonelt ved hvert av de tolv klokkeslagene ved midnatt på nyttårsaften?",
+    "options": [
+      "12 kirsebær",
+      "12 mandler",
+      "12 oliven",
+      "12 druer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yNDoz"
+  },
+  {
+    "id": "jul-ver-25",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken måned feires julen i Australia og New Zealand, slik at mange feirer jul på stranden i sommervarme?",
+    "options": [
+      "Juli",
+      "Mars",
+      "Juni",
+      "Desember (sommer på den sørlige halvkule)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yNToz"
+  },
+  {
+    "id": "jul-nor-26",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julemat lages tradisjonelt av svineribbe som stekes i ovn med sprø svor?",
+    "options": [
+      "Pinnekjøtt",
+      "Smalahove",
+      "Lutefisk",
+      "Svineribbe (juleribbe)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yNjoz"
+  },
+  {
+    "id": "jul-nor-27",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken rotgrønnsak er hovedingrediensen i tilbehøret kålrotstappe som ofte serveres til pinnekjøtt?",
+    "options": [
+      "Kålrot",
+      "Potet",
+      "Pastinakk",
+      "Sellerirot"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yNzow"
+  },
+  {
+    "id": "jul-nor-28",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken type fisk brukes til å lage tradisjonell norsk lutefisk?",
+    "options": [
+      "Makrell",
+      "Sild",
+      "Tørrfisk av torsk (eller lange/sei)",
+      "Laks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yODoy"
+  },
+  {
+    "id": "jul-nor-29",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den søte, hvite julekaken med sukat og rosiner som ofte spises med smør og brunost i desember?",
+    "options": [
+      "Julekake (julebrød)",
+      "Vørterkake",
+      "Delfiakake",
+      "Fyrstekake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0yOTow"
+  },
+  {
+    "id": "jul-nor-30",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken mektig konfektkake til jul lages av kokosfett, mørk sjokolade, egg, sukker, Per-kjeks og gjerne gelétopper?",
+    "options": [
+      "Sarah Bernard",
+      "Kransekake",
+      "Suksessterte",
+      "Delfiakake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zMDoz"
+  },
+  {
+    "id": "jul-nor-31",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter de små, flate, krydrede julekakene som skjæres ut i ruter og pyntes med en halv mandel på toppen?",
+    "options": [
+      "Krumkaker",
+      "Brune pinner",
+      "Sirupssnipper",
+      "Pepperkaker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zMToy"
+  },
+  {
+    "id": "jul-nor-32",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilke fire krydder er klassiske i norske pepperkaker?",
+    "options": [
+      "Oregano, basilikum, timian og rosmarin",
+      "Kanel, ingefær, nellik og kardemomme",
+      "Safran, vanilje, anis og fennikel",
+      "Karri, gurkemeie, spisskummen og chili"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zMjox"
+  },
+  {
+    "id": "jul-nor-33",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julekake lages av deig i et firkantet vaffelaktig jern med mønster og deles i avlange rektangler?",
+    "options": [
+      "Goro",
+      "Sandkake",
+      "Serinakake",
+      "Krumkake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zMzow"
+  },
+  {
+    "id": "jul-nor-34",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den norske konfektkaken laget av mandelbunn, gul smørkrem og smeltet sjokolade på toppen?",
+    "options": [
+      "Pavlovakake",
+      "Oreokake",
+      "Verdens beste",
+      "Suksessterte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zNDoz"
+  },
+  {
+    "id": "jul-nor-35",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den runde lille julepynten som ofte lages av flettet glanspapir og henges på juletreet med godteri oppi?",
+    "options": [
+      "Julekule",
+      "Julestjerne",
+      "Englehår",
+      "Julekurv"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zNToz"
+  },
+  {
+    "id": "jul-nor-36",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvem skal ifølge gammel norsk folketro ha en skål med smørøye på grøten på låven på julaften?",
+    "options": [
+      "Huldra",
+      "Fjøsnissen",
+      "Draugen",
+      "Julenissen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zNjox"
+  },
+  {
+    "id": "jul-nor-37",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den gamle norske skikken med å brygge eget sterkt øl til jul (som til og med var påbudt i Gulatingsloven)?",
+    "options": [
+      "Gløgg",
+      "Juleøl (julebrygging)",
+      "Sider",
+      "Mjød"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zNzox"
+  },
+  {
+    "id": "jul-nor-38",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den varme, krydrede juledrikken som ofte serveres med rosiner og hakkede mandler i førjulstiden?",
+    "options": [
+      "Gløgg",
+      "Akevitt",
+      "Eggerøre",
+      "Sjokolademelk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zODow"
+  },
+  {
+    "id": "jul-nor-39",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles den gamle norske tradisjonen der man lager små medisterboller/medisterpølser som serveres til ribbe?",
+    "options": [
+      "Kjøttboller og sodd",
+      "Pinnekjøtt og vossakorv",
+      "Medisterkaker og julepølse",
+      "Frikadeller og leverpostei"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0zOToy"
+  },
+  {
+    "id": "jul-nor-40",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken frukt er nesten synonym med desember og jul i Norge, gjerne i store kasser i butikkene?",
+    "options": [
+      "Klementiner",
+      "Pærer",
+      "Plommer",
+      "Epler"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00MDow"
+  },
+  {
+    "id": "jul-nor-41",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken rød stueplante med fargede høyblader er Norges mest solgte juleblomst?",
+    "options": [
+      "Asalea",
+      "Amaryllis",
+      "Julestjerne",
+      "Svibel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00MToy"
+  },
+  {
+    "id": "jul-nor-42",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken velduftende løkblomst i glass eller potte er en annen klassiker til jul i Norge?",
+    "options": [
+      "Tulipan",
+      "Orkidé",
+      "Svibel (hyasint)",
+      "Påskelilje"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00Mjoy"
+  },
+  {
+    "id": "jul-nor-43",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken plante henger man ofte i døråpningen til jul, der tradisjonen sier man skal kysse under den?",
+    "options": [
+      "Granbar",
+      "Eføy",
+      "Kristtorn",
+      "Misteltein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00Mzoz"
+  },
+  {
+    "id": "jul-nor-44",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvem holder den tradisjonelle nyttårstalen på NRK TV kl. 19.30 på nyttårsaften?",
+    "options": [
+      "Kringkastingssjefen",
+      "Statsministeren",
+      "Kongen",
+      "Stortingspresidenten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00NDoy"
+  },
+  {
+    "id": "jul-nor-45",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Når holder Norges statsminister tradisjonelt sin nyttårstale på TV?",
+    "options": [
+      "Julaften",
+      "1. nyttårsdag (1. januar)",
+      "Nyttårsaften (31. desember)",
+      "Lille nyttårsaften"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00NTox"
+  },
+  {
+    "id": "jul-nor-46",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den store juletrefesten for barn med godteposer og gang rundt juletreet som ofte arrangeres i romjulen eller januar?",
+    "options": [
+      "Juletrefest",
+      "Fastelavn",
+      "Luciatog",
+      "Julebord"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00Njow"
+  },
+  {
+    "id": "jul-nor-47",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den gamle norske skikken med en julekalender som har 24 luker?",
+    "options": [
+      "Almanakk",
+      "Primstav",
+      "Nissekalender",
+      "Adventskalender (julekalender)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00Nzoz"
+  },
+  {
+    "id": "jul-nor-48",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk sjokolade- og godteriprodusent lager de klassiske julemarsipangrisene?",
+    "options": [
+      "Nidar (og Anthon Berg / Freia)",
+      "Maarud",
+      "Brynild",
+      "Hennig-Olsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00ODow"
+  },
+  {
+    "id": "jul-nor-49",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter det klassiske, store hvite eller sølvfargede stjernedekoret som mange nordmenn henger i vinduet i adventstiden?",
+    "options": [
+      "Adventsstjerne",
+      "Julenisse",
+      "Snøkrystall",
+      "Engleklokke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci00OTow"
+  },
+  {
+    "id": "jul-nor-50",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dag i julen (26. desember) er i Norge en offentlig helligdag?",
+    "options": [
+      "2. juledag",
+      "Lille julaften",
+      "Nyttårsaften",
+      "23. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01MDow"
+  },
+  {
+    "id": "jul-tv-26",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilket år ble «Grevinnen og hovmesteren» (Dinner for One) spilt inn for tysk TV?",
+    "options": [
+      "1980",
+      "1963",
+      "1955",
+      "1973"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTI2OjE="
+  },
+  {
+    "id": "jul-tv-27",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken bursdag feirer Miss Sophie i «Grevinnen og hovmesteren»?",
+    "options": [
+      "90-årsdagen sin",
+      "75-årsdagen sin",
+      "80-årsdagen sin",
+      "100-årsdagen sin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTI3OjA="
+  },
+  {
+    "id": "jul-tv-28",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva sier hovmesteren James hver gang før han skåler på vegne av en av de avdøde gjestene?",
+    "options": [
+      "«Cheers to you, Miss Sophie!»",
+      "«Another glass, Madam?»",
+      "«The same procedure as last year, Miss Sophie?»",
+      "«Happy birthday, my lady!»"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTI4OjI="
+  },
+  {
+    "id": "jul-tv-29",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter de to kjeltringene som prøver å bryte seg inn hos familien McCallister i «Alene hjemme»?",
+    "options": [
+      "Bill og Ted",
+      "Frank og Joe",
+      "Harry og Marv (De våte bandittene)",
+      "Tom og Jerry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTI5OjI="
+  },
+  {
+    "id": "jul-tv-30",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken storby reiser Kevin McCallister til ved en feiltakelse i «Alene hjemme 2»?",
+    "options": [
+      "New York",
+      "Los Angeles",
+      "Boston",
+      "Chicago"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTMwOjA="
+  },
+  {
+    "id": "jul-tv-31",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilke to skuespillere bytter hus over julen i den romantiske julefilmen «The Holiday» (sammen med Jude Law og Jack Black)?",
+    "options": [
+      "Julia Roberts og Sandra Bullock",
+      "Cameron Diaz og Kate Winslet",
+      "Meg Ryan og Reese Witherspoon",
+      "Keira Knightley og Emma Thompson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTMxOjE="
+  },
+  {
+    "id": "jul-tv-32",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den norske animerte julefilmen fra 2013 med Solan og Ludvig, der Reodor Felgen lager en snømaskin?",
+    "options": [
+      "Herfra til Flåklypa",
+      "Flåklypa Grand Prix",
+      "Månelyst i Flåklypa",
+      "Solan og Ludvig – Jul i Flåklypa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTMyOjM="
+  },
+  {
+    "id": "jul-tv-33",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter NRKs populære julekalender fra 2006 om Linus og vennene hans i Svingen?",
+    "options": [
+      "Jul på Månetoppen",
+      "Amalies jul",
+      "Jul i Svingen",
+      "Jul i Blåfjell"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTMzOjI="
+  },
+  {
+    "id": "jul-tv-34",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken julekalender på NRK fra 2002 er oppfølgeren til «Jul i Blåfjell» og handler om både blånisser og rødnisser?",
+    "options": [
+      "Vazelina Hjulkalender",
+      "Snøfall",
+      "Jul på Månetoppen",
+      "Vertshuset Den Gyldne Hale"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTM0OjI="
+  },
+  {
+    "id": "jul-tv-35",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva het TV 2-julekalenderen fra 2000 med Vazelina Bilopphøggers?",
+    "options": [
+      "Olsenbandens første kupp",
+      "Julefergå",
+      "The Julekalender",
+      "Vazelina Hjulkalender"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTM1OjM="
+  },
+  {
+    "id": "jul-tv-36",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spilte den onde greven i den originale «Reisen til Julestjernen» fra 1976?",
+    "options": [
+      "Harald Heide-Steen jr.",
+      "Henki Kolstad",
+      "Knut Risan (eller Alf Nordvang som greven / Knut Risan som kongen)",
+      "Rolv Wesenlund"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTM2OjI="
+  },
+  {
+    "id": "jul-tv-37",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den mørke, animerte jule-/halloween-filmen skapt av Tim Burton med hovedpersonen Jack Skellington?",
+    "options": [
+      "Corpse Bride",
+      "Coraline",
+      "Et førjulsmareritt (The Nightmare Before Christmas)",
+      "Edward Saksehånd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTM3OjI="
+  },
+  {
+    "id": "jul-tv-38",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller hovedrollen i den klassiske julefilmen «It’s a Wonderful Life» (Livet er vidunderlig) fra 1946?",
+    "options": [
+      "James Stewart",
+      "Gregory Peck",
+      "Humphrey Bogart",
+      "Cary Grant"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTM4OjA="
+  },
+  {
+    "id": "jul-tv-39",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den Oscar-nominerte spansk-amerikanske animasjonsfilmen fra 2019 på Netflix om en postmann som blir venn med leketøysmakeren Klaus?",
+    "options": [
+      "Gutten som ble julenissen",
+      "Klaus",
+      "Arthur og julegaveracet",
+      "Polarekspressen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTM5OjE="
+  },
+  {
+    "id": "jul-tv-40",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken britisk skuespiller spiller en avdanket rockestjerne som prøver å få julehit i «Love Actually»?",
+    "options": [
+      "Rowan Atkinson",
+      "Alan Rickman",
+      "Colin Firth",
+      "Bill Nighy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQwOjM="
+  },
+  {
+    "id": "jul-tv-41",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den lille skapningen som ikke må få vann på seg eller bli matet etter midnatt i julefilmen fra 1984?",
+    "options": [
+      "Gizmo (Gremlins)",
+      "Dobby",
+      "E.T.",
+      "Stitch"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQxOjA="
+  },
+  {
+    "id": "jul-tv-42",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken berømt konsert sendes direkte på NRK fra Østerrikes hovedstad hver formiddag 1. nyttårsdag?",
+    "options": [
+      "Julemorgen",
+      "Nyttårskonserten fra Wien",
+      "Nobels fredspriskonsert",
+      "Kvelden før kvelden"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQyOjE="
+  },
+  {
+    "id": "jul-tv-43",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter NRKs faste direktesendte underholdningsshow på lille julaften der det lages julemat og ventes på Grevinnen og hovmesteren?",
+    "options": [
+      "Lindmo jul",
+      "Kvelden før kvelden",
+      "Julemorgen",
+      "Nytt på nytt jul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQzOjE="
+  },
+  {
+    "id": "jul-tv-44",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken norsk julekalender fra 2012 handler om ni år gamle Kevin som finner en rustning og blir konge i Ridderdalen?",
+    "options": [
+      "Snøfall",
+      "Stjernestøv",
+      "Julekongen",
+      "Jul i Svingen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQ0OjI="
+  },
+  {
+    "id": "jul-tv-45",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller rollen som Amalie i NRKs julekalender «Amalies jul» fra 1995?",
+    "options": [
+      "Anne Marit Jacobsen",
+      "Hanne Krogh",
+      "Hege Schøyen",
+      "Pia Tjelta (nei, Solveig Kloppen? Nei: Cecilie Mosli)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQ1OjM="
+  },
+  {
+    "id": "jul-tv-46",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller den grønne Grinchen i spillefilmen «Grinchen» (How the Grinch Stole Christmas) fra år 2000?",
+    "options": [
+      "Mike Myers",
+      "Eddie Murphy",
+      "Jim Carrey",
+      "Robin Williams"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQ2OjI="
+  },
+  {
+    "id": "jul-tv-47",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter hunden til Grinchen i historien om Grinchen?",
+    "options": [
+      "Max",
+      "Snoopy",
+      "Rex",
+      "Buddy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQ3OjA="
+  },
+  {
+    "id": "jul-tv-48",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken norsk julefilm fra 2022 handler om en familie som får besøk av «Teddy» – en levende teddybjørn som blir vunnet på tivoli?",
+    "options": [
+      "Tre nøtter til Askepott",
+      "Teddybjørnens jul",
+      "Jul i Flåklypa",
+      "Snekker Andersen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQ4OjE="
+  },
+  {
+    "id": "jul-tv-49",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den klassiske julefilmen fra 1947 (og nyinnspilling i 1994) der en gammel mann hevder han er den ekte julenissen i et varehus i New York?",
+    "options": [
+      "It’s a Wonderful Life",
+      "The Shop Around the Corner",
+      "White Christmas",
+      "Mirakelet på Manhattan (Miracle on 34th Street)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTQ5OjM="
+  },
+  {
+    "id": "jul-tv-50",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilket kjent varehus i New York er sentralt i julefilmen «Mirakelet på Manhattan»?",
+    "options": [
+      "Macy’s",
+      "Tiffany’s",
+      "Bloomingdale’s",
+      "Harrods"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTUwOjA="
+  },
+  {
+    "id": "jul-mus-26",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den amerikanske sangeren med kallenavnet «The Voice» som har sunget juleklassikere som «Have Yourself a Merry Little Christmas» og «Let It Snow»?",
+    "options": [
+      "Johnny Cash",
+      "Elvis Presley",
+      "Frank Sinatra",
+      "Chuck Berry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yNjoy"
+  },
+  {
+    "id": "jul-mus-27",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang har teksten «Oh, the weather outside is frightful, but the fire is so delightful»?",
+    "options": [
+      "Frosty the Snowman",
+      "Winter Wonderland",
+      "Jingle Bells",
+      "Let It Snow! Let It Snow! Let It Snow!"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yNzoz"
+  },
+  {
+    "id": "jul-mus-28",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den kjente norske julesangen som har teksten «Vi tenner våre lykter når det mørkner»?",
+    "options": [
+      "Vi tenner våre lykter",
+      "Tenn lys",
+      "Stjernesangen",
+      "Snøfall"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yODow"
+  },
+  {
+    "id": "jul-mus-29",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger julesangen «Blue Christmas» fra 1957?",
+    "options": [
+      "Roy Orbison",
+      "Buddy Holly",
+      "Jerry Lee Lewis",
+      "Elvis Presley"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0yOToz"
+  },
+  {
+    "id": "jul-mus-30",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem ga ut julehiten «Santa Tell Me» i 2014?",
+    "options": [
+      "Taylor Swift",
+      "Dua Lipa",
+      "Katy Perry",
+      "Ariana Grande"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zMDoz"
+  },
+  {
+    "id": "jul-mus-31",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken låt fra 1973 av Slade har refrenget «So here it is, Merry Christmas, everybody’s having fun»?",
+    "options": [
+      "I Wish It Could Be Christmas Everyday",
+      "Merry Xmas Everybody",
+      "Step Into Christmas",
+      "Happy Xmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zMTox"
+  },
+  {
+    "id": "jul-mus-32",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken rockeartist ga ut julesangen «Step Into Christmas» i 1973?",
+    "options": [
+      "David Bowie",
+      "Queen",
+      "Rod Stewart",
+      "Elton John"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zMjoz"
+  },
+  {
+    "id": "jul-mus-33",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem sang «Thank God It’s Christmas» i 1984?",
+    "options": [
+      "U2",
+      "The Police",
+      "Dire Straits",
+      "Queen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zMzoz"
+  },
+  {
+    "id": "jul-mus-34",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken kjent barnebok- og tegnefilmfigur synger «Det snør, det snør, tiddelibom»?",
+    "options": [
+      "Emil i Lønneberget",
+      "Ole Brumm (A.A. Milne / norsk oversettelse)",
+      "Pippi Langstrømpe",
+      "Karius og Baktus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zNDox"
+  },
+  {
+    "id": "jul-mus-35",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter sangen i «The Julekalender» der de tre nissene synger om at det er hardt å være nissemann («It’s hard to be a nissemann»)?",
+    "options": [
+      "Bærre lækkert",
+      "It’s Hard to Be a Nissemann",
+      "The Støvel Dance",
+      "Nisse-boogie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zNTox"
+  },
+  {
+    "id": "jul-mus-36",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken dans danser Olaf og Gjertrud Sand (eller nissene) i «The Julekalender»?",
+    "options": [
+      "The Støvel Dance",
+      "Jule-vals",
+      "Nisse-polka",
+      "Reinlender"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zNjow"
+  },
+  {
+    "id": "jul-mus-37",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger juleduetten «Peace on Earth / Little Drummer Boy» fra 1977 sammen med Bing Crosby?",
+    "options": [
+      "Elton John",
+      "David Bowie",
+      "Mick Jagger",
+      "Paul McCartney"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zNzox"
+  },
+  {
+    "id": "jul-mus-38",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk artist har solgt hundretusenvis av eksemplarer av julealbumet «Glade jul» (1987)?",
+    "options": [
+      "Wenche Myhre",
+      "Elisabeth Andreassen",
+      "Sissel Kyrkjebø",
+      "Bettan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zODoy"
+  },
+  {
+    "id": "jul-mus-39",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken amerikansk vokalgruppe (a cappella) er kjent for moderne julehits som «Mary, Did You Know?» og «Little Drummer Boy»?",
+    "options": [
+      "Take 6",
+      "Pentatonix",
+      "Backstreet Boys",
+      "Boyz II Men"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0zOTox"
+  },
+  {
+    "id": "jul-mus-40",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den klassiske amerikanske julesangen om en snømann med maispipe og knappenese som blir levende av en magisk flosshatt?",
+    "options": [
+      "Jingle Bells",
+      "Rudolph the Red-Nosed Reindeer",
+      "Frosty the Snowman",
+      "Sleigh Ride"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00MDoy"
+  },
+  {
+    "id": "jul-mus-41",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken julesang ble opprinnelig skrevet av James Lord Pierpont i 1857 for Thanksgiving, men ble verdens mest kjente julesang?",
+    "options": [
+      "Silent Night",
+      "O Holy Night",
+      "Deck the Halls",
+      "Jingle Bells (Bjelleklang)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00MToz"
+  },
+  {
+    "id": "jul-mus-42",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen «O helga natt» på engelsk?",
+    "options": [
+      "The First Noel",
+      "O Come, All Ye Faithful",
+      "Silent Night",
+      "O Holy Night"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00Mjoz"
+  },
+  {
+    "id": "jul-mus-43",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem sang «O helga natt» i en berømt svensk innspilling som spilles på radio hver jul i Norden?",
+    "options": [
+      "Jussi Björling",
+      "Benny Andersson",
+      "Tommy Körberg",
+      "Carola"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00Mzow"
+  },
+  {
+    "id": "jul-mus-44",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk artist ga ut den morsomme julesangen «Jeg så mamma kysse nissen» (på norsk) eller hvem sang «Hei, hå, nå er det jul igjen»?",
+    "options": [
+      "Øystein Sunde",
+      "Dizzie Tunes (eller Wenche Myhre)",
+      "Vazelina Bilopphøggers",
+      "Gitarkameratene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00NDox"
+  },
+  {
+    "id": "jul-mus-45",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken verdensberømt ballett av Pjotr Tsjajkovskij fra 1892 utspiller seg på julaften og spilles på scener verden over hver desember?",
+    "options": [
+      "Tornerose",
+      "Nøtteknekkeren",
+      "Romeo og Julie",
+      "Svanesjøen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00NTox"
+  },
+  {
+    "id": "jul-mus-46",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk julesang handler om en liten gutt som ikke har penger til gave, men spiller på trommen sin for Jesusbarnet?",
+    "options": [
+      "Et barn er født i Betlehem",
+      "Jeg synger julekvad",
+      "Glade jul",
+      "Lille trommeslager (Little Drummer Boy)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00Njoz"
+  },
+  {
+    "id": "jul-mus-47",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger julesangen «Santa Baby» i den originale versjonen fra 1953?",
+    "options": [
+      "Marilyn Monroe",
+      "Ella Fitzgerald",
+      "Eartha Kitt",
+      "Doris Day"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00Nzoy"
+  },
+  {
+    "id": "jul-mus-48",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken britisk julesang starter med «On the first day of Christmas, my true love sent to me...»?",
+    "options": [
+      "Deck the Halls",
+      "The Twelve Days of Christmas",
+      "Hark! The Herald Angels Sing",
+      "We Wish You a Merry Christmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00ODox"
+  },
+  {
+    "id": "jul-mus-49",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken gave får sangeren på den første dagen i «The Twelve Days of Christmas»?",
+    "options": [
+      "En rapphøne i et pæretre (A partridge in a pear tree)",
+      "Tre franske høner",
+      "To turtelduer",
+      "Fem gullringer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy00OTow"
+  },
+  {
+    "id": "jul-mus-50",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken australsk popstjerne ga ut julehiten «Snowman» i 2017?",
+    "options": [
+      "Sia",
+      "Billie Eilish",
+      "Adele",
+      "Taylor Swift"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01MDow"
+  },
+  {
+    "id": "jul-ver-26",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva kalles de fargerike papirsylindrene som briter drar i hver sin ende av ved julemiddagen slik at de smeller og gir en papirkrone og en vits?",
+    "options": [
+      "Christmas crackers",
+      "Piñatas",
+      "Party poppers",
+      "Confetti bombs"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yNjow"
+  },
+  {
+    "id": "jul-ver-27",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den tradisjonelle britiske juledesserten som ofte settes fyr på med konjakk eller brandy ved bordet?",
+    "options": [
+      "Sticky toffee pudding",
+      "Christmas pudding",
+      "Eton mess",
+      "Trifle"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yNzox"
+  },
+  {
+    "id": "jul-ver-28",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket europeisk land er opprinnelsen til tradisjonen med å pynte et juletre innendørs på 1500–1600-tallet?",
+    "options": [
+      "Frankrike",
+      "Italia",
+      "Tyskland",
+      "Storbritannia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yODoy"
+  },
+  {
+    "id": "jul-ver-29",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvem har skylden for julenissens moderne røde og hvite utseende i populærkulturen (eller gjorde den verdensberømt i reklame på 1930-tallet)?",
+    "options": [
+      "Disney",
+      "McDonald’s",
+      "Coca-Cola",
+      "Pepsi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0yOToy"
+  },
+  {
+    "id": "jul-ver-30",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "I hvilket land bor julenissen offisielt i «Julenissens landsby» i Rovaniemi ved polarsirkelen?",
+    "options": [
+      "Norge",
+      "Canada",
+      "Sverige",
+      "Finland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zMDoz"
+  },
+  {
+    "id": "jul-ver-31",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den skumle, hornkledde figuren fra alpelandene (Østerrike/Tyskland) som følger St. Nikolas og skremmer slemme barn?",
+    "options": [
+      "Krampus",
+      "Knecht Ruprecht",
+      "Belsnickel",
+      "Grinchen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zMTow"
+  },
+  {
+    "id": "jul-ver-32",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den nederlandske gaveutdeleren som kommer med båt fra Spania i november og deler ut gaver den 5. desember?",
+    "options": [
+      "Ded Moroz",
+      "Père Noël",
+      "Sinterklaas",
+      "Babbo Natale"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zMjoy"
+  },
+  {
+    "id": "jul-ver-33",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feirer den russisk-ortodokse kirken (som følger den julianske kalenderen) sin julaften/juledag?",
+    "options": [
+      "25. desember",
+      "19. januar",
+      "1. januar",
+      "7. januar (juledag)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zMzoz"
+  },
+  {
+    "id": "jul-ver-34",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den amerikanske høytiden i slutten av desember (26. desember–1. januar) som feirer afroamerikansk kultur og arv?",
+    "options": [
+      "Kwanzaa",
+      "Juneteenth",
+      "Hanukka",
+      "Thanksgiving"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zNDow"
+  },
+  {
+    "id": "jul-ver-35",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den britiske kvelden den 5. november der man tenner bål og sender opp fyrverkeri til minne om kruttkomplottet i 1605?",
+    "options": [
+      "Boxing Day",
+      "Halloween",
+      "Remembrance Day",
+      "Guy Fawkes Night (Bonfire Night)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zNToz"
+  },
+  {
+    "id": "jul-ver-36",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires «Cinco de Mayo» (til minne om slaget ved Puebla i 1862)?",
+    "options": [
+      "5. juni",
+      "5. mars",
+      "5. mai",
+      "15. mai"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zNjoy"
+  },
+  {
+    "id": "jul-ver-37",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato er Canadas nasjonaldag (Canada Day)?",
+    "options": [
+      "1. juni",
+      "1. juli",
+      "4. juli",
+      "14. juli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zNzox"
+  },
+  {
+    "id": "jul-ver-38",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den danske juletradisjonen der man spiser «risalamande» (risgrøt med krem og mandler) – hva er premien i Danmark?",
+    "options": [
+      "En mynt",
+      "Et gulleple",
+      "Mandelgave (ofte en marsipangris)",
+      "En pepperkake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zODoy"
+  },
+  {
+    "id": "jul-ver-39",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den italienske heksen eller gamle konen som kommer med gaver eller kull til barna natt til 6. januar?",
+    "options": [
+      "La Befana",
+      "Santa Lucia",
+      "Babbo Natale",
+      "Nonnina"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0zOTow"
+  },
+  {
+    "id": "jul-ver-40",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires «Mardi Gras» (fetettirsdag) i New Orleans og mange katolske land?",
+    "options": [
+      "1. mai",
+      "31. oktober",
+      "Dagen før askeonsdag (starten på fasten)",
+      "14. februar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00MDoy"
+  },
+  {
+    "id": "jul-ver-41",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land feirer «Kjøttets dag» eller «Songkran» (vannfestivalen) som sitt tradisjonelle nyttår i april?",
+    "options": [
+      "Vietnam",
+      "Thailand",
+      "Japan",
+      "Kina"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00MTox"
+  },
+  {
+    "id": "jul-ver-42",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den store japanske tradisjonen om våren der folk har piknik under blomstrende kirsebærtrær?",
+    "options": [
+      "Obon",
+      "Shogatsu",
+      "Tanabata",
+      "Hanami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00Mjoz"
+  },
+  {
+    "id": "jul-ver-43",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Kvinnedagen internasjonalt hvert år?",
+    "options": [
+      "8. mai",
+      "8. mars",
+      "1. mai",
+      "17. mai"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00Mzox"
+  },
+  {
+    "id": "jul-ver-44",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Arbeidernes internasjonale kampdag?",
+    "options": [
+      "17. mai",
+      "8. mai",
+      "1. april",
+      "1. mai"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00NDoz"
+  },
+  {
+    "id": "jul-ver-45",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den amerikanske handledagen dagen etter Thanksgiving som markerer starten på julehandelen med store tilbud?",
+    "options": [
+      "Cyber Monday",
+      "Boxing Day",
+      "Black Friday",
+      "Super Saturday"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00NToy"
+  },
+  {
+    "id": "jul-ver-46",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land har den tradisjonelle julefiguren «Fader Frost» (Ded Moroz), ofte i følge med barnebarnet Snøpiken (Snegurotsjka)?",
+    "options": [
+      "Russland",
+      "Polen",
+      "Tyskland",
+      "Sveits"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00Njow"
+  },
+  {
+    "id": "jul-ver-47",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken by i verden er berømt for å senke en stor lysende krystallkule («The Ball Drop») på Times Square ved midnatt på nyttårsaften?",
+    "options": [
+      "London",
+      "Paris",
+      "Sydney",
+      "New York"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00Nzoz"
+  },
+  {
+    "id": "jul-ver-48",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken storby i Australia er berømt for sitt enorme nyttårsfyrverkeri over Harbour Bridge og Operahuset, som er blant de første store i verden?",
+    "options": [
+      "Brisbane",
+      "Sydney",
+      "Perth",
+      "Melbourne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00ODox"
+  },
+  {
+    "id": "jul-ver-49",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den lille sukkerstangen formet som en J (eller hyrdestav) med røde og hvite striper som ofte henges på juletreet?",
+    "options": [
+      "Karamellstang",
+      "Lakrisstang",
+      "Polkastang (Candy cane)",
+      "Peppermyntekule"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci00OToy"
+  },
+  {
+    "id": "jul-ver-50",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den kremete amerikanske juledrikken laget av melk, fløte, sukker, piskede egg og krydder som muskat?",
+    "options": [
+      "Irish coffee",
+      "Gløgg",
+      "Hot toddy",
+      "Eggnog"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01MDoz"
+  },
+  {
+    "id": "jul-nor-51",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva henger vanligvis helt øverst i toppen av et norsk juletre?",
+    "options": [
+      "Et hjerte",
+      "En engel",
+      "En julestjerne",
+      "Et norsk flagg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01MToy"
+  },
+  {
+    "id": "jul-nor-52",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dato er første søndag i advent tidligst mulig på kalenderen?",
+    "options": [
+      "27. november",
+      "1. desember",
+      "24. november",
+      "3. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01Mjow"
+  },
+  {
+    "id": "jul-nor-53",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter de sprø, mørkebrune småkakene som ofte bakes til jul og skjæres på skrå i stenger med perlesukker og hakkede mandler?",
+    "options": [
+      "Sandkaker",
+      "Serinakaker",
+      "Krumkaker",
+      "Brune pinner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01Mzoz"
+  },
+  {
+    "id": "jul-nor-54",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter de små, lyse småkakene som trykkes ned med en gaffel på stekeplaten og pyntes med perlesukker og mandler?",
+    "options": [
+      "Serinakaker",
+      "Goro",
+      "Berlinerkranser",
+      "Peppernøtter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01NDow"
+  },
+  {
+    "id": "jul-nor-55",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken liten julekake stekes i små riflede metallformer og fylles ofte med krem og bær før servering?",
+    "options": [
+      "Sandkaker",
+      "Fattigmann",
+      "Rosettbakkels",
+      "Krumkaker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01NTow"
+  },
+  {
+    "id": "jul-nor-56",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den norske julekaken som lages av eggehviter, sukker og kokosmasse?",
+    "options": [
+      "Marsipanbrød",
+      "Kransekakestenger",
+      "Krumkaker",
+      "Kokosmakroner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01Njoz"
+  },
+  {
+    "id": "jul-nor-57",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den norske kaken av mandelmasse, melis og eggehvite som ofte lages som et høyt tårn til jul og nyttår?",
+    "options": [
+      "Kvæfjordkake",
+      "Delfiakake",
+      "Kransekake",
+      "Fyrstekake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01Nzoy"
+  },
+  {
+    "id": "jul-nor-58",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julemat lages av saltet og tørket lammelår som skjæres i tynne skiver til julelunsjen?",
+    "options": [
+      "Lammerull",
+      "Pinnekjøtt",
+      "Fenalår",
+      "Sylte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01ODoy"
+  },
+  {
+    "id": "jul-nor-59",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilket pålegg til julefrokosten lages av presset svinekjøtt (hode og bog) med krydder som allehånde og nellik, ofte spist på lefse med sennep?",
+    "options": [
+      "Lammerull",
+      "Sylte (julesylte)",
+      "Leverpostei",
+      "Salami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci01OTox"
+  },
+  {
+    "id": "jul-nor-60",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken fiskerett i lake (med løk, gulrot, allehånde og laurbærblad) er fast innslag på det norske julekoldtbordet?",
+    "options": [
+      "Gravlaks",
+      "Sursild (tomatsild/sennepssild)",
+      "Rakfisk",
+      "Lutefisk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02MDox"
+  },
+  {
+    "id": "jul-nor-61",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dag i desember er det tradisjonelt vanligst å pynte selve juletreet i Norge?",
+    "options": [
+      "23. desember (lille julaften)",
+      "13. desember",
+      "26. desember",
+      "1. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02MTow"
+  },
+  {
+    "id": "jul-nor-62",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den gamle norske trekalenderen med innskrifter for årets dager og merkedager (som julemerket med drikkehorn)?",
+    "options": [
+      "Runestaven",
+      "Primstaven",
+      "Almanakken",
+      "Soluret"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02Mjox"
+  },
+  {
+    "id": "jul-nor-63",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dato feires «Tolfte dag jul» (Helligtrekongersdag)?",
+    "options": [
+      "31. desember",
+      "1. januar",
+      "6. januar",
+      "13. januar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02Mzoy"
+  },
+  {
+    "id": "jul-nor-64",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles juletiden på Vestlandet og i Trøndelag når man feirer «julebord» med jobb eller venner i november og desember?",
+    "options": [
+      "Fastelavn",
+      "Romjulen",
+      "Julebordsesongen",
+      "Adventstiden"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02NDoy"
+  },
+  {
+    "id": "jul-nor-65",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk avis eller magasin kommer hvert år ut med tykke julehefter med tegneserier som Smørbukk, Nr. 91 Stomperud og Knoll og Tott?",
+    "options": [
+      "Juleaviser",
+      "Julealmanakker",
+      "Julebøker",
+      "Julehefter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02NToz"
+  },
+  {
+    "id": "jul-nor-66",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den klassiske norske julekonfekten med nougat, marsipan og sjokolade som selges i røde esker?",
+    "options": [
+      "After Eight",
+      "Twist",
+      "Toffifee",
+      "Kong Haakon (eller Sfinx)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02Njoz"
+  },
+  {
+    "id": "jul-nor-67",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter de små, runde, hvite godterikulene med peppermyntesmak som mange pynter med eller spiser i julen?",
+    "options": [
+      "Marsipankuler",
+      "Skumnisser",
+      "Mokkabønner",
+      "Peppermyntekonfekt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02Nzoz"
+  },
+  {
+    "id": "jul-nor-68",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter det norske uttrykket for å spise og kose seg ekstra mye i julen (det motsatte av hverdag)?",
+    "options": [
+      "Julekos (eller julefred)",
+      "Høstjevndøgn",
+      "Sommerferie",
+      "Påskekrim"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02ODow"
+  },
+  {
+    "id": "jul-nor-69",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk konge ble kjent for å ha startet tradisjonen med å feire jul som en kristen høytid i Norge rundt år 950 (flyttet julefeiringen til 25. desember)?",
+    "options": [
+      "Harald Hårfagre",
+      "Håkon den gode",
+      "Olav Tryggvason",
+      "Olav den hellige"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci02OTox"
+  },
+  {
+    "id": "jul-nor-70",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter de hvite eller røde skumgodteriene formet som julenisser som selges i store poser i desember?",
+    "options": [
+      "Seigmenn",
+      "Skumnisser (Juleskum)",
+      "Marshmallows",
+      "Labans julemenn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03MDox"
+  },
+  {
+    "id": "jul-nor-71",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den klassiske norske retten av surret og krydret lammekjøtt som skjæres i skiver til julefrokost?",
+    "options": [
+      "Fenalår",
+      "Lammerull",
+      "Sodd",
+      "Pinnekjøtt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03MTox"
+  },
+  {
+    "id": "jul-nor-72",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles det når man baker et helt lite hus av pepperkakedeig og pynter det med melis og nonstop?",
+    "options": [
+      "Marsipanhus",
+      "Sukkerhus",
+      "Pepperkakehus",
+      "Krumkakehus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03Mjoy"
+  },
+  {
+    "id": "jul-nor-73",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter det mørke, krydrede julebrødet laget med vørterøl som mange spiser med brunost i julen?",
+    "options": [
+      "Sirupskake",
+      "Rugbrød",
+      "Julekake",
+      "Vørterkake (vørterbrød)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03Mzoz"
+  },
+  {
+    "id": "jul-nor-74",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilket kjent TV- og radioprogram på NRK sender juleønsker og spiller julesanger hele lille julaften og julaften?",
+    "options": [
+      "Nitimen",
+      "Dagsnytt 18",
+      "NRK P1s juleønsker / Julemorgen",
+      "Herreavdelingen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03NDoy"
+  },
+  {
+    "id": "jul-nor-75",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dato feires nyttårsaften?",
+    "options": [
+      "30. desember",
+      "24. desember",
+      "31. desember",
+      "1. januar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03NToy"
+  },
+  {
+    "id": "jul-tv-51",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter julefilmen med Arnold Schwarzenegger fra 1996 der han leter febrilsk etter leketøyet «Turbo-Man» på julaften?",
+    "options": [
+      "The Santa Clause",
+      "Jingle All the Way (Bjelleklang)",
+      "Elf",
+      "Home Alone"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTUxOjE="
+  },
+  {
+    "id": "jul-tv-52",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter skuespilleren som spiller faren som ved et uhell tar over jobben som julenissen i «The Santa Clause» (Nå er det jul igjen)?",
+    "options": [
+      "Chevy Chase",
+      "Tom Hanks",
+      "Tim Allen",
+      "Billy Bob Thornton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTUyOjI="
+  },
+  {
+    "id": "jul-tv-53",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller den ufine, alkoholiserte kjøpesenter-nissen Willie i julekomedien «Bad Santa» (2003)?",
+    "options": [
+      "Steve Buscemi",
+      "Will Ferrell",
+      "Billy Bob Thornton",
+      "Jack Black"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTUzOjI="
+  },
+  {
+    "id": "jul-tv-54",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den romantiske julefilmen fra 2019 med Emilia Clarke i hovedrollen, inspirert av musikken til George Michael og Wham!?",
+    "options": [
+      "Love Actually",
+      "Last Christmas",
+      "The Holiday",
+      "Happiest Season"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTU0OjE="
+  },
+  {
+    "id": "jul-tv-55",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken norsk julekalender fra 2020 handler om Nova som har krefter til å skape stjernestøv?",
+    "options": [
+      "Snøfall",
+      "Stjernestøv",
+      "Kristiania magiske tivolitheater",
+      "Julekongen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTU1OjE="
+  },
+  {
+    "id": "jul-tv-56",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva het NRKs julekalender fra 2021 som utspiller seg i Oslo rundt 1909 på et teater med fattige barn?",
+    "options": [
+      "Pakten",
+      "Kristiania magiske tivolitheater",
+      "Snøfall",
+      "Jul i Blåfjell"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTU2OjE="
+  },
+  {
+    "id": "jul-tv-57",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den gamle norske julekalenderen på NRK fra 1986 som foregikk i et teaterhus, med Kalle og vaktmesteren?",
+    "options": [
+      "Portveien 2",
+      "Jul i Skomakergata",
+      "Teodors julekalender",
+      "Vertshuset Den Gyldne Hale"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTU3OjI="
+  },
+  {
+    "id": "jul-tv-58",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilket år hadde «Jul i Skomakergata» premiere på NRK?",
+    "options": [
+      "1985",
+      "1991",
+      "1979",
+      "1972"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTU4OjI="
+  },
+  {
+    "id": "jul-tv-59",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken klassisk Disney-figur synger «When You Wish Upon a Star» i julesendingen på julaften?",
+    "options": [
+      "Askepott",
+      "Bambi",
+      "Peter Pan",
+      "Pinocchio (Timmy Gresshoppe)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTU5OjM="
+  },
+  {
+    "id": "jul-tv-60",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "I Disneys julesending på julaften vises en scene der Donald Duck har snøballkrig med hvem?",
+    "options": [
+      "Snipp og Snapp",
+      "Ole, Dole og Doffen",
+      "Svarteper",
+      "Mikke og Langbein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTYwOjE="
+  },
+  {
+    "id": "jul-tv-61",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den animerte Disney-filmen fra 1983 basert på Charles Dickens’ «Et juleeventyr» der Onkel Skrue spiller Ebenezer Scrooge?",
+    "options": [
+      "Andebys jul",
+      "Skrues julefortelling",
+      "Mikkes juleeventyr",
+      "Donalds juleønske"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTYxOjI="
+  },
+  {
+    "id": "jul-tv-62",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken karakter i Muppet-universet spiller fortelleren Charles Dickens i «The Muppet Christmas Carol» (1992)?",
+    "options": [
+      "Miss Piggy",
+      "Gonzo (sammen med Rizzo)",
+      "Fozzie Bear",
+      "Kermit"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTYyOjE="
+  },
+  {
+    "id": "jul-tv-63",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller Ebenezer Scrooge i «The Muppet Christmas Carol» (1992)?",
+    "options": [
+      "Ian McKellen",
+      "Patrick Stewart",
+      "Michael Caine",
+      "Anthony Hopkins"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTYzOjI="
+  },
+  {
+    "id": "jul-tv-64",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den populære svenske julefilmen fra 1982 av Ingmar Bergman som følger en storfamilie i Uppsala?",
+    "options": [
+      "Sällskapsresan",
+      "Kalle Anka",
+      "Fanny og Alexander",
+      "Tomten är far till alla barnen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTY0OjI="
+  },
+  {
+    "id": "jul-tv-65",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den norske TV-tradisjonen fra 2021 (nyinnspilling av «Tre nøtter til Askepott») der Astrid S spiller Askepott?",
+    "options": [
+      "Tre nøtter til Askepott (2021)",
+      "Reisen til Julestjernen",
+      "Askepotts jul",
+      "Snøfall"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTY1OjA="
+  },
+  {
+    "id": "jul-tv-66",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller prinsen mot Astrid S i den norske nyinnspillingen av «Tre nøtter til Askepott» fra 2021?",
+    "options": [
+      "Cengiz Al",
+      "Herman Tømmeraas",
+      "Tobias Santelmann",
+      "Jakob Oftebro"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTY2OjA="
+  },
+  {
+    "id": "jul-tv-67",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den klassiske britiske julefilmen med Hugh Grant der en liten gutt spiller trommer på skoleavslutningen før de drar til flyplassen?",
+    "options": [
+      "About a Boy",
+      "Four Weddings and a Funeral",
+      "Love Actually",
+      "Bridget Jones"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTY3OjI="
+  },
+  {
+    "id": "jul-tv-68",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken karakter i «Friends» kler seg ut som «The Holiday Armadillo» for å lære sønnen Ben om hanukka?",
+    "options": [
+      "Joey Tribbiani",
+      "Monica Geller",
+      "Ross Geller",
+      "Chandler Bing"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTY4OjI="
+  },
+  {
+    "id": "jul-tv-69",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den animerte familiefilmen fra 2011 der julenissens klønete sønn Arthur må levere én glemt julegave før morgengry?",
+    "options": [
+      "Polarekspressen",
+      "Klaus",
+      "Arthur og julegaveracet (Arthur Christmas)",
+      "Rise of the Guardians"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTY5OjI="
+  },
+  {
+    "id": "jul-tv-70",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den amerikanske julekomedien fra 1989 der familien Griswold skal feire en perfekt gammeldags familiejul hjemme, men alt går galt?",
+    "options": [
+      "Alene hjemme",
+      "Scrooged",
+      "Hjelp, det er juleferie!",
+      "Elf"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTcwOjI="
+  },
+  {
+    "id": "jul-tv-71",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller den kyniske TV-sjefen Frank Cross i julekomedien «Scrooged» (1988)?",
+    "options": [
+      "Chevy Chase",
+      "Dan Aykroyd",
+      "Bill Murray",
+      "Steve Martin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTcxOjI="
+  },
+  {
+    "id": "jul-tv-72",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilket navn står på skiltet eller adressen til huset i «Jul i Skomakergata»?",
+    "options": [
+      "Bakkegata",
+      "Julegata",
+      "Storgata",
+      "Skomakergata"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTcyOjM="
+  },
+  {
+    "id": "jul-tv-73",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva het den snille politimesteren i NRKs julekalender «Jul i Skomakergata»?",
+    "options": [
+      "Politimester Blom",
+      "Politimester Bastian",
+      "Politimester Fiks",
+      "Politimester Klinke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTczOjM="
+  },
+  {
+    "id": "jul-tv-74",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den norske dukkefilmen fra 1975 som ofte sendes i romjulen, der Reodor Felgen bygger Il Tempo Gigante?",
+    "options": [
+      "Karius og Baktus",
+      "Solan og Ludvig",
+      "Dyrene i Hakkebakkeskogen",
+      "Flåklypa Grand Prix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTc0OjM="
+  },
+  {
+    "id": "jul-tv-75",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter ugla som hjelper Askepott i «Tre nøtter til Askepott»?",
+    "options": [
+      "Hedwig",
+      "Uhu",
+      "Atene",
+      "Rosalie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTc1OjM="
+  },
+  {
+    "id": "jul-mus-51",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger julesangen «Have Yourself a Merry Little Christmas» opprinnelig i filmen «Meet Me in St. Louis» (1944)?",
+    "options": [
+      "Julie Andrews",
+      "Doris Day",
+      "Bing Crosby",
+      "Judy Garland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01MToz"
+  },
+  {
+    "id": "jul-mus-52",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger den kjente versjonen av «The Christmas Song» som begynner med «Chestnuts roasting on an open fire»?",
+    "options": [
+      "Frank Sinatra",
+      "Tony Bennett",
+      "Dean Martin",
+      "Nat King Cole"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01Mjoz"
+  },
+  {
+    "id": "jul-mus-53",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk artist ga ut sangen «Stjernesludd» i 1995 (opprinnelig med DumDum Boys)?",
+    "options": [
+      "Jokke & Valentinerne",
+      "CC Cowboys",
+      "deLillos",
+      "DumDum Boys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01Mzoz"
+  },
+  {
+    "id": "jul-mus-54",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger den norske juleklassikeren «Hei, hå, nå er det jul igjen» og «Musevisa»?",
+    "options": [
+      "André Bjerke",
+      "Thorbjørn Egner",
+      "Alf Prøysen (skrev Musevisa)",
+      "Henrik Wergeland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01NDoy"
+  },
+  {
+    "id": "jul-mus-55",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen til Alf Prøysen der musefamilien gjør klart til jul og synger «Heisann og hoppsann og fallerallera»?",
+    "options": [
+      "Julekveldsvisa",
+      "Musevisa",
+      "Nissevisa",
+      "Romjulsdrøm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01NTox"
+  },
+  {
+    "id": "jul-mus-56",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk Idol-vinner ga ut et av Norges mest solgte julealbum i 2010?",
+    "options": [
+      "Alejandro Fuentes",
+      "Kjartan Salvesen",
+      "Kurt Nilsen",
+      "Espen Lind"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01Njoy"
+  },
+  {
+    "id": "jul-mus-57",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang av Coldplay fra 2010 er en melankolsk julelåt med tittelen «Christmas Lights»?",
+    "options": [
+      "Fix You",
+      "Christmas Lights",
+      "Yellow",
+      "Winter Winds"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01Nzox"
+  },
+  {
+    "id": "jul-mus-58",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken britisk artist og tidligere Wham!-stjerne skrev «Last Christmas»?",
+    "options": [
+      "Sting",
+      "Elton John",
+      "George Michael",
+      "Andrew Ridgeley"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01ODoy"
+  },
+  {
+    "id": "jul-mus-59",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang har teksten «You better watch out, you better not cry, better not pout, I’m telling you why...»?",
+    "options": [
+      "Frosty the Snowman",
+      "Santa Claus Is Comin’ to Town",
+      "Jingle Bell Rock",
+      "Rudolph the Red-Nosed Reindeer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy01OTox"
+  },
+  {
+    "id": "jul-mus-60",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den norske julesangen som har teksten «Jeg er så glad hver julekveld, for da ble Jesus født»?",
+    "options": [
+      "Jeg er så glad hver julekveld",
+      "Et barn er født i Betlehem",
+      "Deilig er jorden",
+      "Glade jul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02MDow"
+  },
+  {
+    "id": "jul-mus-61",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger julesangen «Underneath the Tree» fra 2013?",
+    "options": [
+      "Kelly Clarkson",
+      "Katy Perry",
+      "Pink",
+      "Mariah Carey"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02MTow"
+  },
+  {
+    "id": "jul-mus-62",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken britisk artist ga ut «I Wish It Could Be Christmas Everyday» med bandet Wizzard i 1973?",
+    "options": [
+      "David Bowie",
+      "Marc Bolan",
+      "Noddy Holder",
+      "Roy Wood"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02Mjoz"
+  },
+  {
+    "id": "jul-mus-63",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den kjente norske barnesangen om å bake til jul som begynner med «Når nettene blir lange og kulda setter inn...»?",
+    "options": [
+      "På låven sitter nissen",
+      "Jeg gikk meg over sjø og land",
+      "Bake kake søte",
+      "Musevisa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02Mzoz"
+  },
+  {
+    "id": "jul-mus-64",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger «Mistletoe» fra julealbumet «Under the Mistletoe» i 2011?",
+    "options": [
+      "Justin Bieber",
+      "Shawn Mendes",
+      "Bruno Mars",
+      "Ed Sheeran"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02NDow"
+  },
+  {
+    "id": "jul-mus-65",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen av Anne Grete Preus som ble brukt som kjenningsmelodi til «Snøfall» i 2016?",
+    "options": [
+      "Ingebjørg Bratland",
+      "Anne Grete Preus",
+      "Aurora",
+      "Susanne Sundfør"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02NTox"
+  },
+  {
+    "id": "jul-mus-66",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger «When You Wish Upon a Star» i Disney-filmen «Pinocchio», som spilles i julesendingen?",
+    "options": [
+      "Donald Duck",
+      "Ole Brumm",
+      "Timmy Gresshoppe (Cliff Edwards)",
+      "Mikke Mus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02Njoy"
+  },
+  {
+    "id": "jul-mus-67",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen av Chris Rea der han sitter fast i bilkø på vei hjem til jul?",
+    "options": [
+      "Coming Home for Christmas",
+      "Road to Christmas",
+      "Driving Home for Christmas",
+      "Home for the Holidays"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02Nzoy"
+  },
+  {
+    "id": "jul-mus-68",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem ga ut julelåten «Merry Christmas» sammen med Ed Sheeran i 2021?",
+    "options": [
+      "Michael Bublé",
+      "Paul McCartney",
+      "Sam Smith",
+      "Elton John"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02ODoz"
+  },
+  {
+    "id": "jul-mus-69",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken kjent julesang handler om at «Det hev ei rose sprunge ut av ei rot så grann»?",
+    "options": [
+      "Det hev ei rose sprunge",
+      "Deilig er den himmel blå",
+      "Mitt hjerte alltid vanker",
+      "Kimer, I klokker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy02OTow"
+  },
+  {
+    "id": "jul-mus-70",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken norsk artist synger juleklassikeren «Engler i sneen» sammen med Jonas Fjeld?",
+    "options": [
+      "Sissel Kyrkjebø",
+      "Silje Nergaard",
+      "Kari Bremnes",
+      "Lynni Treekrem"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03MDoz"
+  },
+  {
+    "id": "jul-mus-71",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken amerikansk countrystjerne ga ut julealbumet «Once Upon a Christmas» sammen med Kenny Rogers i 1984?",
+    "options": [
+      "Reba McEntire",
+      "Dolly Parton",
+      "Shania Twain",
+      "Taylor Swift"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03MTox"
+  },
+  {
+    "id": "jul-mus-72",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter sangen fra 1975 av Greg Lake (fra Emerson, Lake & Palmer) som er en britisk julerock-klassiker?",
+    "options": [
+      "Merry Xmas Everybody",
+      "I Believe in Father Christmas",
+      "Happy Xmas",
+      "Step Into Christmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03Mjox"
+  },
+  {
+    "id": "jul-mus-73",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang synges ofte ved midnatt på nyttårsaften i engelskspråklige land, basert på et skotsk dikt av Robert Burns?",
+    "options": [
+      "Auld Lang Syne",
+      "Amazing Grace",
+      "Silent Night",
+      "Happy New Year"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03Mzow"
+  },
+  {
+    "id": "jul-mus-74",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken svensk popgruppe ga ut nyttårsklassikeren «Happy New Year» i 1980?",
+    "options": [
+      "Ace of Base",
+      "ABBA",
+      "Roxette",
+      "Europe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03NDox"
+  },
+  {
+    "id": "jul-mus-75",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang har teksten «It’s the most wonderful time of the year» (gjort berømt av Andy Williams i 1963)?",
+    "options": [
+      "Silver Bells",
+      "Winter Wonderland",
+      "It’s the Most Wonderful Time of the Year",
+      "Let It Snow"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03NToy"
+  },
+  {
+    "id": "jul-ver-51",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Bastilledagen, som også ofte markeres med fyrverkeri og militærparade på Champs-Élysées i Paris?",
+    "options": [
+      "4. juli",
+      "1. mai",
+      "14. juli",
+      "11. november"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01MToy"
+  },
+  {
+    "id": "jul-ver-52",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato er nasjonaldagen i Sverige (Svenska flaggans dag)?",
+    "options": [
+      "5. juni",
+      "6. juni",
+      "17. mai",
+      "6. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01Mjox"
+  },
+  {
+    "id": "jul-ver-53",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato er Danmarks grunnlovsdag?",
+    "options": [
+      "5. juni",
+      "17. mai",
+      "16. april",
+      "6. juni"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01Mzow"
+  },
+  {
+    "id": "jul-ver-54",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato er Finlands selvstendighetsdag?",
+    "options": [
+      "6. desember",
+      "17. mai",
+      "1. juli",
+      "6. juni"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01NDow"
+  },
+  {
+    "id": "jul-ver-55",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Islands nasjonaldag?",
+    "options": [
+      "24. juni",
+      "17. juni",
+      "6. juni",
+      "17. mai"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01NTox"
+  },
+  {
+    "id": "jul-ver-56",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den amerikanske høytiden siste mandag i mai der man minnes falne soldater?",
+    "options": [
+      "Memorial Day",
+      "Labor Day",
+      "Veterans Day",
+      "Independence Day"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01Njow"
+  },
+  {
+    "id": "jul-ver-57",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires «Earth Day» (Jordens dag) over hele verden hvert år?",
+    "options": [
+      "21. mars",
+      "1. mai",
+      "5. juni",
+      "22. april"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01Nzoz"
+  },
+  {
+    "id": "jul-ver-58",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires «April Fools’ Day» (aprilsnarr) i store deler av verden?",
+    "options": [
+      "1. april",
+      "31. mars",
+      "1. mai",
+      "15. april"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01ODow"
+  },
+  {
+    "id": "jul-ver-59",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den kjente festivalen i Pamplona i Spania i juli der folk løper foran okser gjennom gatene?",
+    "options": [
+      "Semana Santa",
+      "La Tomatina",
+      "Fallas",
+      "San Fermín (okseløpet)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci01OToz"
+  },
+  {
+    "id": "jul-ver-60",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken frukt eller grønnsak kaster folk på hverandre under den berømte spanske festivalen «La Tomatina» i Buñol?",
+    "options": [
+      "Poteter",
+      "Tomater",
+      "Appelsiner",
+      "Druer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02MDox"
+  },
+  {
+    "id": "jul-ver-61",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den store ølfestivalen i Tyskland som faktisk starter i september, men har «oktober» i navnet?",
+    "options": [
+      "Oktoberfest",
+      "Cannstatter Volksfest",
+      "Weinfest",
+      "Starkbierfest"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02MTow"
+  },
+  {
+    "id": "jul-ver-62",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den tradisjonelle julefiguren i Tyskland som legger gaver i skoene til barna natt til 6. desember?",
+    "options": [
+      "Krampus",
+      "Nikolaus (Sankt Nikolas)",
+      "Christkind",
+      "Weihnachtsmann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02Mjox"
+  },
+  {
+    "id": "jul-ver-63",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva kalles det tyske julemarkedet som finnes i nesten hver eneste by i desember med glühwein og brente mandler?",
+    "options": [
+      "Weihnachtsmarkt (Christkindlmarkt)",
+      "Oktoberfest",
+      "Karneval",
+      "Sommerfest"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02Mzow"
+  },
+  {
+    "id": "jul-ver-64",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken frukt skjæres det ofte ut skumle ansikter i med lys inni til Halloween?",
+    "options": [
+      "Eple",
+      "Gresskar",
+      "Kålrot",
+      "Melon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02NDox"
+  },
+  {
+    "id": "jul-ver-65",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter det kjente uttrykket barn roper når de går fra dør til dør på Halloween («Trick or treat» på norsk)?",
+    "options": [
+      "Godteri eller spøk",
+      "Godt eller vondt",
+      "Søtt eller surt",
+      "Knask eller knep"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02NToz"
+  },
+  {
+    "id": "jul-ver-66",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den store påsketradisjonen i mange engelskspråklige land der barn leter etter gjemte sjokoladeegg i hagen?",
+    "options": [
+      "Egg rolling",
+      "Easter egg hunt (påskeeggjakt)",
+      "Bunny hop",
+      "Hot cross bun"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02Njox"
+  },
+  {
+    "id": "jul-ver-67",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken farge er tradisjonelt den viktigste for klær og pynt på St. Patrick’s Day?",
+    "options": [
+      "Rød",
+      "Oransje",
+      "Blå",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02Nzoz"
+  },
+  {
+    "id": "jul-ver-68",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken amerikansk by farger elven sin grønn hvert år på St. Patrick’s Day?",
+    "options": [
+      "Chicago",
+      "Boston",
+      "Philadelphia",
+      "New York"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02ODow"
+  },
+  {
+    "id": "jul-ver-69",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva kalles feiringen den 19. juni i USA som markerer slutten på slaveriet og ble føderal helligdag i 2021?",
+    "options": [
+      "Kwanzaa",
+      "Juneteenth",
+      "Presidents’ Day",
+      "Memorial Day"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci02OTox"
+  },
+  {
+    "id": "jul-ver-70",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken skotsk poet hedres hvert år den 25. januar med «Burns Night» (med haggis og sekkepipe)?",
+    "options": [
+      "Robert Burns",
+      "Arthur Conan Doyle",
+      "Walter Scott",
+      "Robert Louis Stevenson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03MDow"
+  },
+  {
+    "id": "jul-ver-71",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den britiske tradisjonen i juletiden der en stor, familievennlig musikalkomedie med overdådige kostymer spilles på teatre?",
+    "options": [
+      "Cabaret",
+      "Vaudeville",
+      "Pantomime (Panto)",
+      "Burlesque"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03MToy"
+  },
+  {
+    "id": "jul-ver-72",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "I hvilket land feires julaften ofte med «Nochebuena» og stekt gris («lechón») sent på kvelden?",
+    "options": [
+      "Spania og Latin-Amerika (f.eks. Filippinene/Cuba)",
+      "Storbritannia",
+      "Sverige",
+      "Tyskland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03Mjow"
+  },
+  {
+    "id": "jul-ver-73",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket kjent dyr brukes i USA og Canada den 2. februar («Groundhog Day») for å «spå» om vinteren varer seks uker til?",
+    "options": [
+      "Ekorn",
+      "Grevling",
+      "Piggsvin",
+      "Murmeldyr (skogmurmeldyr)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03Mzoz"
+  },
+  {
+    "id": "jul-ver-74",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den store franske kaken av butterdeig og mandelfyll (frangipane) med en liten figur inni som spises rundt 6. januar?",
+    "options": [
+      "Bûche de Noël",
+      "Croquembouche",
+      "Galette des Rois (Kongenes kake)",
+      "Tarte Tatin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03NDoy"
+  },
+  {
+    "id": "jul-ver-75",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land feirer «Australia Day» hvert år den 26. januar?",
+    "options": [
+      "Australia",
+      "Canada",
+      "Storbritannia",
+      "New Zealand"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03NTow"
+  },
+  {
+    "id": "jul-nor-76",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julemat lages av kvernet svinekjøtt, spekk, mel og krydder og stekes i panne?",
+    "options": [
+      "Lutefisk",
+      "Medisterkaker",
+      "Pinnekjøtt",
+      "Fenalår"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03Njox"
+  },
+  {
+    "id": "jul-nor-77",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den klassiske norske desserten som lages av risgrøt blandet med pisket krem, sukker og vanilje, servert med rød saus?",
+    "options": [
+      "Riskrem",
+      "Karamellpudding",
+      "Multekrem",
+      "Tilslørte bondepiker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03Nzow"
+  },
+  {
+    "id": "jul-nor-78",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken søt frukt brukes ofte i sviskegrøt eller som fyll i ribbe og julemat i Norge?",
+    "options": [
+      "Dadler",
+      "Aprikoser",
+      "Svisker (tørkede plommer)",
+      "Fiken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03ODoy"
+  },
+  {
+    "id": "jul-nor-79",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles den gamle norske julekaken som stekes i smult og formes som en ring med hull i midten?",
+    "options": [
+      "Smultring",
+      "Goro",
+      "Berlinerkrans",
+      "Krumkake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci03OTow"
+  },
+  {
+    "id": "jul-nor-80",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter det norske uttrykket for å brenne et stort lys med tall fra 1 til 24 på, ett stykke for hver dag i desember?",
+    "options": [
+      "Kalenderlys",
+      "Adventsstake",
+      "Talglys",
+      "Juletrelys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04MDow"
+  },
+  {
+    "id": "jul-nor-81",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles den tradisjonelle julebukken laget av halm med rødt bånd rundt, som mange har stående under juletreet?",
+    "options": [
+      "Julegeit",
+      "Nissebukk",
+      "Vinterbukk",
+      "Halmjulebukk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04MToz"
+  },
+  {
+    "id": "jul-nor-82",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk by er kjent for å ha Norges største utendørs julemarked «Jul i Vinterland» i Spikersuppa?",
+    "options": [
+      "Trondheim",
+      "Tromsø",
+      "Oslo",
+      "Bergen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04Mjoy"
+  },
+  {
+    "id": "jul-nor-83",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den gamle norske juleskikken der hele familien tar hverandre i hendene og går rundt juletreet mens de synger?",
+    "options": [
+      "Springdans",
+      "Å gå rundt juletreet",
+      "Julebukk",
+      "Polonese"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04Mzox"
+  },
+  {
+    "id": "jul-nor-84",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken farge har vanligvis nisseluen til både fjøsnissen og julenissen?",
+    "options": [
+      "Blå",
+      "Hvit",
+      "Rød",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04NDoy"
+  },
+  {
+    "id": "jul-nor-85",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles de tynne sølv- eller gulltrådene som mange henger på juletreet?",
+    "options": [
+      "Kuler",
+      "Julekurver",
+      "Kranser",
+      "Englehår / glitter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04NToz"
+  },
+  {
+    "id": "jul-nor-86",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles den spesielle juleposten med frimerker som Posten oppfordrer til å sende før en bestemt dato i desember?",
+    "options": [
+      "Julebrev",
+      "Nyttårskort",
+      "Takketegning",
+      "Julekort"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04Njoz"
+  },
+  {
+    "id": "jul-nor-87",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk julemat serveres tradisjonelt med bacon, ertestuing, sennep og kokte poteter?",
+    "options": [
+      "Rakfisk",
+      "Pinnekjøtt",
+      "Svineribbe",
+      "Lutefisk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04Nzoz"
+  },
+  {
+    "id": "jul-nor-88",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den sydeuropeiske eller norske konfekten av hvit eggehviteskum dyppet i sjokolade formet som en liten kjegle eller topp?",
+    "options": [
+      "Mokkabønne",
+      "Troika",
+      "Marsipanbrød",
+      "Kokosbolle"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04ODoz"
+  },
+  {
+    "id": "jul-nor-89",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk sjokoladeplate med marsipan, trøffel og bringebærgele i tre lag er populær i julestrømpen og twistposen?",
+    "options": [
+      "Troika",
+      "Stratos",
+      "Japp",
+      "Firkløver"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci04OTow"
+  },
+  {
+    "id": "jul-nor-90",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvor henger mange barn opp en stor sokk natt til julaften i håp om at julenissen fyller den med godteri?",
+    "options": [
+      "Julestrømpen",
+      "Julevotten",
+      "Nisselua",
+      "Julesekken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05MDow"
+  },
+  {
+    "id": "jul-nor-91",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken dato feires 1. juledag, som i Norge tradisjonelt er en rolig familiedag?",
+    "options": [
+      "26. desember",
+      "1. januar",
+      "25. desember",
+      "24. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05MToy"
+  },
+  {
+    "id": "jul-nor-92",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den gamle norske tradisjonen med å sette opp en lysende bueformet lysestake med sju elektriske lys i vinduskarmen?",
+    "options": [
+      "Adventsstake (syvarmet lysestake)",
+      "Menora",
+      "Kandelaber",
+      "Fakkel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05Mjow"
+  },
+  {
+    "id": "jul-nor-93",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva kalles det når folk sender opp fargerike raketter ved midnatt mellom 31. desember og 1. januar?",
+    "options": [
+      "Sankthansbål",
+      "Julelys",
+      "Nyttårsfyrverkeri",
+      "Stjerneskudd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05Mzoy"
+  },
+  {
+    "id": "jul-nor-94",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken norsk juleskikk betyr at man gir bort noe godt eller en liten gave på døren til en nabo uten å bli sett?",
+    "options": [
+      "Julevask",
+      "Julebukk",
+      "Julebakst",
+      "Nissestreker / hemmelig julenisse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05NDoz"
+  },
+  {
+    "id": "jul-nor-95",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den klassiske norske juledesserten laget av egg, sukker, melk og karamellisert sukker i bunnen av formen?",
+    "options": [
+      "Riskrem",
+      "Dronning Maud-pudding",
+      "Karamellpudding",
+      "Panna cotta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05NToy"
+  },
+  {
+    "id": "jul-nor-96",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilken region i Norge er mest kjent for den luftige sjokolade- og kremdesserten «Dronning Maud-pudding» (Haugesunds-dessert)?",
+    "options": [
+      "Vestlandet (Haugesund/Rogaland)",
+      "Østfold",
+      "Innlandet",
+      "Nord-Norge"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05Njow"
+  },
+  {
+    "id": "jul-nor-97",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter den årlige førjulstradisjonen i mange norske barnehager og skoler den 13. desember med hvite kapper og lussekatter?",
+    "options": [
+      "Advent",
+      "Luciadagen",
+      "Julebukk",
+      "Fastelavn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05Nzox"
+  },
+  {
+    "id": "jul-nor-98",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hvilket krydder gir lussekatter den karakteristiske gule fargen?",
+    "options": [
+      "Ingefær",
+      "Safran",
+      "Kanel",
+      "Kardemomme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05ODox"
+  },
+  {
+    "id": "jul-nor-99",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter det når mange nordmenn tar på seg sin fineste stas (ofte dress, kjole eller bunad) på julaften?",
+    "options": [
+      "Påsketur",
+      "Karneval",
+      "Russefeiring",
+      "Julepynting / juleantrekk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci05OToz"
+  },
+  {
+    "id": "jul-nor-100",
+    "category": "Jul & Høytider",
+    "subcategory": "Norske juletradisjoner",
+    "question": "Hva heter det gamle norske ordet for den grundige rengjøringen av hele huset før jul?",
+    "options": [
+      "Vårrengjøring",
+      "Dugnad",
+      "Julevasken",
+      "Storvask"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW5vci0xMDA6Mg=="
+  },
+  {
+    "id": "jul-tv-76",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den klassiske julefilmen med Bing Crosby og Danny Kaye fra 1954 der to sangere redder et vertshus i Vermont?",
+    "options": [
+      "It’s a Wonderful Life",
+      "White Christmas",
+      "Meet Me in St. Louis",
+      "Holiday Inn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTc2OjE="
+  },
+  {
+    "id": "jul-tv-77",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter engelen i «It’s a Wonderful Life» som må gjøre en god gjerning for George Bailey for å få vingene sine?",
+    "options": [
+      "Rafael",
+      "Clarence",
+      "Mikael",
+      "Gabriel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTc3OjE="
+  },
+  {
+    "id": "jul-tv-78",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller statsministerens sekretær Natalie i julefilmen «Love Actually»?",
+    "options": [
+      "Martine McCutcheon",
+      "Laura Linney",
+      "Keira Knightley",
+      "Emma Thompson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTc4OjA="
+  },
+  {
+    "id": "jul-tv-79",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "I «Love Actually», hva gjør Mark (Andrew Lincoln) med store hvite plakater utenfor døren til Juliet (Keira Knightley)?",
+    "options": [
+      "Spør om veien til flyplassen",
+      "Erklærer sin kjærlighet i stillhet mens han spiller julesanger på kassett",
+      "Ber om unnskyldning for en ødelagt gave",
+      "Inviterer henne til julemiddag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTc5OjE="
+  },
+  {
+    "id": "jul-tv-80",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter hunden som bor på gården til snekker Andersen, eller hva heter nissen i «Snekker Andersen og Julenissen»?",
+    "options": [
+      "St. Nikolas",
+      "Fjøsnissen",
+      "Nissefar",
+      "Julenissen (spilt av Anders Baasmo Christiansen)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTgwOjM="
+  },
+  {
+    "id": "jul-tv-81",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvem spiller rollen som Snekker Andersen i den norske filmen «Snekker Andersen og Julenissen» fra 2016?",
+    "options": [
+      "Trond Espen Seim",
+      "Kristoffer Joner",
+      "Nicolai Cleve Broch",
+      "Aksel Hennie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTgxOjA="
+  },
+  {
+    "id": "jul-tv-82",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter NRKs julekalender fra 2023 der en hel familie reiser tilbake til Snøfall / eller julekalenderen «Snøfall 2»?",
+    "options": [
+      "Snøfall 2",
+      "Jul i Blåfjell 2",
+      "Julekongen 2",
+      "Kristiania 2"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTgyOjA="
+  },
+  {
+    "id": "jul-tv-83",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter katten eller hunden til Pippi? Tenk jul på TV: Hvilken svensk julekalender fra 1996 handler om to småbarn i en by som heter Greveholm?",
+    "options": [
+      "Teskedsgumman",
+      "Sunes jul",
+      "Pelle Svanslös",
+      "Mysteriet på Greveholm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTgzOjM="
+  },
+  {
+    "id": "jul-tv-84",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "I filmen «Alene hjemme», hvilken skuespiller spiller Kevin McCallister?",
+    "options": [
+      "Haley Joel Osment",
+      "Elijah Wood",
+      "Edward Furlong",
+      "Macaulay Culkin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTg0OjM="
+  },
+  {
+    "id": "jul-tv-85",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken kjent politiker hadde en kort cameo-opptreden i «Alene hjemme 2» inne på Plaza Hotel i New York?",
+    "options": [
+      "Donald Trump",
+      "Bill Clinton",
+      "Arnold Schwarzenegger",
+      "Joe Biden"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTg1OjA="
+  },
+  {
+    "id": "jul-tv-86",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter det kjente hotellet i New York der Kevin bor alene med farens kredittkort i «Alene hjemme 2»?",
+    "options": [
+      "The Ritz",
+      "Chelsea Hotel",
+      "The Plaza Hotel",
+      "Waldorf Astoria"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTg2OjI="
+  },
+  {
+    "id": "jul-tv-87",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken karakter i «Die Hard» spilles av Alan Rickman?",
+    "options": [
+      "Skurken Hans Gruber",
+      "Politisjefen",
+      "Limousinsjåføren Argyle",
+      "FBI-agenten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTg3OjA="
+  },
+  {
+    "id": "jul-tv-88",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den norske julekomedien fra 2021 med Otto Jespersen og Anne Marit Jacobsen der familien feirer en litt kaotisk jul?",
+    "options": [
+      "Jul i Blåfjell",
+      "Juleferie",
+      "Snekker Andersen",
+      "Gledelig jul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTg4OjM="
+  },
+  {
+    "id": "jul-tv-89",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken TV-kanal i Norge viser hvert år «Reisen til Julestjernen» og «Tre nøtter til Askepott» på julaften?",
+    "options": [
+      "TV3",
+      "TV 2",
+      "NRK1",
+      "TVNorge"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTg5OjI="
+  },
+  {
+    "id": "jul-tv-90",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken julefilm fra 2018 på Netflix har Kurt Russell i rollen som en kul, rocka julenisse?",
+    "options": [
+      "The Christmas Chronicles",
+      "Klaus",
+      "Noelle",
+      "Jingle Jangle"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTkwOjA="
+  },
+  {
+    "id": "jul-tv-91",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den populære julefilmen fra 2003 med Will Ferrell der han spiser spaghetti med lønnesirup og godteri?",
+    "options": [
+      "The Santa Clause",
+      "Elf",
+      "Four Christmases",
+      "Fred Claus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTkxOjE="
+  },
+  {
+    "id": "jul-tv-92",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken skuespiller spiller broren til julenissen i julekomedien «Fred Claus» (2007)?",
+    "options": [
+      "Owen Wilson",
+      "Vince Vaughn",
+      "Paul Rudd",
+      "Ben Stiller"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTkyOjE="
+  },
+  {
+    "id": "jul-tv-93",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den britiske TV-spesialen av «Wallace & Gromit» eller «Mr. Bean» der Mr. Bean setter en kalkun på hodet?",
+    "options": [
+      "Mr. Bean’s Holiday",
+      "Merry Christmas, Mr. Bean",
+      "Mr. Bean Goes to Town",
+      "Blackadder’s Christmas Carol"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTkzOjE="
+  },
+  {
+    "id": "jul-tv-94",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den lille gutten med krykke i Charles Dickens’ «Et juleeventyr» som sier «God bless us, everyone!»?",
+    "options": [
+      "Tiny Tim",
+      "Oliver Twist",
+      "Billy",
+      "Little John"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTk0OjA="
+  },
+  {
+    "id": "jul-tv-95",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken norsk skuespiller spiller «Nissen» i Espen Eckbos «Nissene over skog og hei» (2011) og «Nissene i bingen» (2021)?",
+    "options": [
+      "Thomas Giertsen",
+      "Espen Eckbo (og flere kjente komikere)",
+      "Harald Eia",
+      "Bård Tufte Johansen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTk1OjE="
+  },
+  {
+    "id": "jul-tv-96",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken karakter i «The Julekalender» sier stadig «It’s bærre lækkert!» og snakker engelsk-trøndersk?",
+    "options": [
+      "Tøfflus",
+      "Asbjørn",
+      "Jens Petrus",
+      "Oluf / Gjertrud Sand og nissene (Benny)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTk2OjM="
+  },
+  {
+    "id": "jul-tv-97",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken TV-kanal sendte den norske julekalenderen «Den unge Fleksnes» i 2010?",
+    "options": [
+      "TVNorge",
+      "TV3",
+      "TV 2",
+      "NRK1"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTk3OjA="
+  },
+  {
+    "id": "jul-tv-98",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hvilken amerikansk animasjonsserie har laget over 20 berømte juleepisoder, der familien ofte feirer jul i Springfield?",
+    "options": [
+      "Futurama",
+      "South Park",
+      "The Simpsons",
+      "Family Guy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTk4OjI="
+  },
+  {
+    "id": "jul-tv-99",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter den lille blåbærspisende eller gulrotelskende snømannen i Disney-filmen «Frost» (Frozen)?",
+    "options": [
+      "Hans",
+      "Sven",
+      "Kristoff",
+      "Olaf"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTk5OjM="
+  },
+  {
+    "id": "jul-tv-100",
+    "category": "Jul & Høytider",
+    "subcategory": "Jul på TV & film",
+    "question": "Hva heter julefilmen fra 2022 med Will Ferrell og Ryan Reynolds som er en musikalversjon av «Et juleeventyr»?",
+    "options": [
+      "Red One",
+      "Violent Night",
+      "Spirited",
+      "Falling for Christmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXR2LTEwMDoy"
+  },
+  {
+    "id": "jul-mus-76",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem skrev den svenske originalteksten til julesangen «Nå tennes tusen julelys» i 1898?",
+    "options": [
+      "Evert Taube",
+      "Astrid Lindgren",
+      "Alf Prøysen",
+      "Emmy Köhler (svensk salme fra 1898)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03Njoz"
+  },
+  {
+    "id": "jul-mus-77",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken kjent julesang synges i «Alene hjemme»-filmen når Kevin går inn i kirken og snakker med naboen Marley (koret synger den)?",
+    "options": [
+      "Deck the Halls",
+      "Silent Night",
+      "Jingle Bells",
+      "O Holy Night (O helga natt)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03Nzoz"
+  },
+  {
+    "id": "jul-mus-78",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den kjente norske julesangen som har teksten «Et barn er født i Betlehem, i Betlehem, thi glede seg Jerusalem»?",
+    "options": [
+      "Jeg synger julekvad",
+      "Deilig er jorden",
+      "Et barn er født i Betlehem",
+      "Glade jul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03ODoy"
+  },
+  {
+    "id": "jul-mus-79",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilke to norske artister ga ut julelåten «Hvis verden» sammen i 2020?",
+    "options": [
+      "Sigrid",
+      "Marcus & Martinus",
+      "Kurt Nilsen",
+      "Chris Holsten og Frida Ånnevik (Hvis verden)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy03OToz"
+  },
+  {
+    "id": "jul-mus-80",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger julesangen «Rockin’ Around the Christmas Tree» i filmen «Alene hjemme» (når Kevin later som det er fest i huset med utklippede figurer)?",
+    "options": [
+      "Cher",
+      "Brenda Lee",
+      "Dolly Parton",
+      "Mariah Carey"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04MDox"
+  },
+  {
+    "id": "jul-mus-81",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen av Dean Martin fra 1959 med teksten «Oh, the weather outside is frightful»?",
+    "options": [
+      "Let It Snow! Let It Snow! Let It Snow!",
+      "Baby, It’s Cold Outside",
+      "Silver Bells",
+      "Winter Wonderland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04MTow"
+  },
+  {
+    "id": "jul-mus-82",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken sang har teksten «Sleigh bells ring, are you listening? In the lane, snow is glistening»?",
+    "options": [
+      "White Christmas",
+      "Jingle Bells",
+      "Winter Wonderland",
+      "Let It Snow"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04Mjoy"
+  },
+  {
+    "id": "jul-mus-83",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den kjente julesangen fra «The Polar Express» (Polarekspressen) sunget av Josh Groban?",
+    "options": [
+      "When Christmas Comes to Town",
+      "Hot Chocolate",
+      "Believe",
+      "Spirit of the Season"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04Mzoy"
+  },
+  {
+    "id": "jul-mus-84",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilket band synger «Do They Know It’s Christmas?» i den originale innspillingen fra 1984 til inntekt for Etiopia?",
+    "options": [
+      "Live Aid",
+      "Queen",
+      "Band Aid",
+      "USA for Africa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04NDoy"
+  },
+  {
+    "id": "jul-mus-85",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem tok initiativet til Band Aid og skrev «Do They Know It’s Christmas?» sammen med Midge Ure?",
+    "options": [
+      "Sting",
+      "Bob Geldof",
+      "Bono",
+      "George Michael"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04NTox"
+  },
+  {
+    "id": "jul-mus-86",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger julesangen «Wonderful Christmastime» (med synth-lyd) fra 1979?",
+    "options": [
+      "Paul McCartney",
+      "Billy Joel",
+      "Stevie Wonder",
+      "Elton John"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04Njow"
+  },
+  {
+    "id": "jul-mus-87",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter julesangen av Bruce Springsteen som han ofte spiller live i desember («...is comin’ to town»)?",
+    "options": [
+      "Blue Christmas",
+      "Born to Run",
+      "Santa Claus Is Comin’ to Town",
+      "Merry Christmas Baby"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04Nzoy"
+  },
+  {
+    "id": "jul-mus-88",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilket kjent kor i Norge er berømt for sine julekonserter og album med «En stjerne skinner i natt»?",
+    "options": [
+      "Nidarosdomens Guttekor",
+      "Det Norske Solistkor",
+      "Oslo Gospel Choir",
+      "Sølvguttene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04ODoy"
+  },
+  {
+    "id": "jul-mus-89",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter NRKs kjente guttekor som synger julen inn på TV hver julaften klokken 17?",
+    "options": [
+      "Nidarosdomens Guttekor",
+      "Bislett Guttekor",
+      "Oslo Gospel Choir",
+      "Sølvguttene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy04OToz"
+  },
+  {
+    "id": "jul-mus-90",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem synger den kjente versjonen av «Himmel på jord» i TV-serien «Jul i Svingen»?",
+    "options": [
+      "Maria Solheim (og Kurt Nilsen)",
+      "Sigrid",
+      "Sissel Kyrkjebø",
+      "Astrid S"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05MDow"
+  },
+  {
+    "id": "jul-mus-91",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter sangen av Mariah Carey som hver desember klatrer tilbake til førsteplass på hitlistene verden over?",
+    "options": [
+      "Hero",
+      "Always Be My Baby",
+      "All I Want for Christmas Is You",
+      "Fantasy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05MToy"
+  },
+  {
+    "id": "jul-mus-92",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den kjente julesangen fra 1951 med teksten «City sidewalks, busy sidewalks, dressed in holiday style»?",
+    "options": [
+      "Silver Bells",
+      "Sleigh Ride",
+      "Jingle Bell Rock",
+      "White Christmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05Mjow"
+  },
+  {
+    "id": "jul-mus-93",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken kjent julesang har teksten «Deck the halls with boughs of holly, fa la la la la...»?",
+    "options": [
+      "Jingle Bells",
+      "We Wish You a Merry Christmas",
+      "Joy to the World",
+      "Deck the Halls"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05Mzoz"
+  },
+  {
+    "id": "jul-mus-94",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken julesang har teksten «Dashing through the snow, in a one-horse open sleigh»?",
+    "options": [
+      "Frosty the Snowman",
+      "Winter Wonderland",
+      "Let It Snow",
+      "Jingle Bells"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05NDoz"
+  },
+  {
+    "id": "jul-mus-95",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem ga ut julealbumet «Christmas» i 2011, som er et av de mest solgte julealbumene på 2000-tallet?",
+    "options": [
+      "Robbie Williams",
+      "Justin Bieber",
+      "Ed Sheeran",
+      "Michael Bublé"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05NToz"
+  },
+  {
+    "id": "jul-mus-96",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den kjente julesangen som starter med «Kimer, I klokker, ja, kimer før dag i det dunkle»?",
+    "options": [
+      "Glade jul",
+      "Kimer, I klokker (av N.F.S. Grundtvig)",
+      "Deilig er den himmel blå",
+      "Det kimer nå til julefest"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05Njox"
+  },
+  {
+    "id": "jul-mus-97",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvem skrev «Deilig er den himmel blå» (1810)?",
+    "options": [
+      "B.S. Ingemann",
+      "N.F.S. Grundtvig",
+      "Petter Dass",
+      "Thomas Kingo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05Nzox"
+  },
+  {
+    "id": "jul-mus-98",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter den svenske julesangen som synges på Luciadagen 13. desember («Natten går tunga fjät...»)?",
+    "options": [
+      "Nu tändas tusen juleljus",
+      "Stilla natt",
+      "Jul, jul, strålande jul",
+      "Luciasangen (Sankta Lucia)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05ODoz"
+  },
+  {
+    "id": "jul-mus-99",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hvilken kjent julesang av Shakin’ Stevens kom ut i 1985 og starter med «Snow is falling, all around me»?",
+    "options": [
+      "Driving Home for Christmas",
+      "Merry Christmas Everyone",
+      "Last Christmas",
+      "Step Into Christmas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy05OTox"
+  },
+  {
+    "id": "jul-mus-100",
+    "category": "Jul & Høytider",
+    "subcategory": "Julemusikk",
+    "question": "Hva heter Boney M.s kjente julelåt fra 1978 om Maria og Jesusbarnet?",
+    "options": [
+      "Little Drummer Boy",
+      "Hark! The Herald Angels Sing",
+      "Mary’s Boy Child / Oh My Lord",
+      "Feliz Navidad"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLW11cy0xMDA6Mg=="
+  },
+  {
+    "id": "jul-ver-76",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land feirer «Waitangi Day» den 6. februar som sin nasjonaldag?",
+    "options": [
+      "Irland",
+      "Canada",
+      "Australia",
+      "New Zealand"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03Njoz"
+  },
+  {
+    "id": "jul-ver-77",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires «Veterans Day» i USA (og Remembrance Day i Storbritannia/Samveldet til minne om slutten på 1. verdenskrig)?",
+    "options": [
+      "8. mai",
+      "25. april",
+      "11. november",
+      "4. juli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03Nzoy"
+  },
+  {
+    "id": "jul-ver-78",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken blomst bærer briter på jakkeslaget rundt 11. november (Remembrance Day) for å minnes falne soldater?",
+    "options": [
+      "Lilje",
+      "Hvit rose",
+      "Nellik",
+      "Rød valmue (Poppy)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03ODoz"
+  },
+  {
+    "id": "jul-ver-79",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken amerikansk høytid feires på den andre mandagen i oktober (i mange delstater også kalt Indigenous Peoples’ Day)?",
+    "options": [
+      "Presidents’ Day",
+      "Columbus Day",
+      "Martin Luther King Jr. Day",
+      "Labor Day"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci03OTox"
+  },
+  {
+    "id": "jul-ver-80",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den kjente østasiatiske høstfesten der man spiser månekaker og beundrer fullmånen?",
+    "options": [
+      "Dragebåtfesten",
+      "Kinesisk nyttår",
+      "Månefesten (Mid-Autumn Festival)",
+      "Lyktefesten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04MDoy"
+  },
+  {
+    "id": "jul-ver-81",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den britiske tradisjonen med å rulle hardkokte, malte egg ned en bakke på 1. eller 2. påskedag (også kjent fra Det hvite hus)?",
+    "options": [
+      "Egg rolling (påskeeggrulling)",
+      "Egg hunt",
+      "Egg toss",
+      "Pancake race"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04MTow"
+  },
+  {
+    "id": "jul-ver-82",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dag spiser britene tradisjonelt masse pannekaker («Pancake Day» / Shrove Tuesday)?",
+    "options": [
+      "1. mai",
+      "Palmesøndag",
+      "Boxing Day",
+      "Tirsdagen før askeonsdag (fetettirsdag)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04Mjoz"
+  },
+  {
+    "id": "jul-ver-83",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den skikken i USA der folk pynter hele huset utvendig med tusenvis av blinkende julelys?",
+    "options": [
+      "Lyktefest",
+      "Hanukka-lys",
+      "Christmas lights (julelysdekorasjon)",
+      "Diwali-lamper"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04Mzoy"
+  },
+  {
+    "id": "jul-ver-84",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "I hvilken amerikansk by tennes et verdensberømt, gigantisk juletre på Rockefeller Plaza hvert år?",
+    "options": [
+      "Boston",
+      "New York",
+      "Washington D.C.",
+      "Chicago"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04NDox"
+  },
+  {
+    "id": "jul-ver-85",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land har tradisjon for «Julbord» med blant annet Janssons frestelse, prinskorv og julskinka?",
+    "options": [
+      "Danmark",
+      "Finland",
+      "Island",
+      "Sverige"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04NToz"
+  },
+  {
+    "id": "jul-ver-86",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den danske julematen som består av svinestek med sprø svor, rødkål og brunede kartofler?",
+    "options": [
+      "Smørrebrød",
+      "Flæskesteg",
+      "Frikadeller",
+      "Leverpostej"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04Njox"
+  },
+  {
+    "id": "jul-ver-87",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter de runde, danske julebollene som stekes i en spesiell panne med halvkuleformede hull og spises med melis og syltetøy?",
+    "options": [
+      "Fastelavnsboller",
+      "Kransekage",
+      "Æbleskiver",
+      "Kleiner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04Nzoy"
+  },
+  {
+    "id": "jul-ver-88",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den finske julebaksten av butterdeig formet som en stjerne med plommesyltetøy i midten?",
+    "options": [
+      "Runebergstorte",
+      "Joulutorttu (julestjerne)",
+      "Korvapuusti",
+      "Karelsk pirog"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04ODox"
+  },
+  {
+    "id": "jul-ver-89",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den islandske juletradisjonen «Jólabókaflóð» som skjer i ukene før jul?",
+    "options": [
+      "At folk gir hverandre bøker i julegave og leser dem på julaften",
+      "At man bader i varme kilder",
+      "At man spiser fermentert hai",
+      "At man tenner bål på stranden"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci04OTow"
+  },
+  {
+    "id": "jul-ver-90",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato feires Tysklands nasjonaldag («Tag der Deutschen Einheit», til minne om gjenforeningen i 1990)?",
+    "options": [
+      "1. mai",
+      "3. oktober",
+      "8. mai",
+      "9. november"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05MDox"
+  },
+  {
+    "id": "jul-ver-91",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den kjente vårfesten i Tyskland og Norden der man tenner bål kvelden før 1. mai (30. april)?",
+    "options": [
+      "Sankthans",
+      "Fastelavn",
+      "Valborgsnatt (Walpurgisnacht)",
+      "Olsok"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05MToy"
+  },
+  {
+    "id": "jul-ver-92",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket land feirer «Koningsdag» (Kongens dag) med oransje klær og gatefester hvert år den 27. april?",
+    "options": [
+      "Sverige",
+      "Danmark",
+      "Nederland",
+      "Belgia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05Mjoy"
+  },
+  {
+    "id": "jul-ver-93",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter den kjente vårfesten i Valencia i Spania der gigantiske pappmasjé-figurer brennes opp på bål i mars?",
+    "options": [
+      "San Fermín",
+      "La Tomatina",
+      "Feria de Abril",
+      "Las Fallas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05Mzoz"
+  },
+  {
+    "id": "jul-ver-94",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken søt fruktkake med masse tørket frukt, marsipan og hvit glasur er tradisjonell til jul i Storbritannia?",
+    "options": [
+      "Banoffee pie",
+      "Carrot cake",
+      "Victoria sponge",
+      "Christmas cake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05NDoz"
+  },
+  {
+    "id": "jul-ver-95",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter de små britiske paiene fylt med krydret tørket frukt (mincemeat) som spises hele desember?",
+    "options": [
+      "Shepherd’s pies",
+      "Cornish pasties",
+      "Mince pies",
+      "Pork pies"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05NToy"
+  },
+  {
+    "id": "jul-ver-96",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilket språk betyr «Merry Christmas» på spansk?",
+    "options": [
+      "Buon Natale",
+      "Frohe Weihnachten",
+      "Feliz Navidad",
+      "Joyeux Noël"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05Njoy"
+  },
+  {
+    "id": "jul-ver-97",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva betyr «Joyeux Noël» på fransk?",
+    "options": [
+      "Godt nyttår",
+      "God jul",
+      "Gratulerer med dagen",
+      "God påske"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05Nzox"
+  },
+  {
+    "id": "jul-ver-98",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter «God jul» på tysk?",
+    "options": [
+      "God Jul",
+      "Frohe Weihnachten",
+      "Buon Natale",
+      "Feliz Navidad"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05ODox"
+  },
+  {
+    "id": "jul-ver-99",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hva heter «God jul» på italiensk?",
+    "options": [
+      "Joyeux Noël",
+      "Buon Natale",
+      "Feliz Navidad",
+      "Frohe Weihnachten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci05OTox"
+  },
+  {
+    "id": "jul-ver-100",
+    "category": "Jul & Høytider",
+    "subcategory": "Høytider i verden",
+    "question": "Hvilken dato er FN-dagen (De forente nasjoners dag) hvert år?",
+    "options": [
+      "1. januar",
+      "24. oktober",
+      "8. mai",
+      "10. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "anVsLXZlci0xMDA6MQ=="
+  }
+]

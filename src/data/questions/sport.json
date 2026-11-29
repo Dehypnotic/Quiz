@@ -4198,5 +4198,1405 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "c3BvLWZvdC0xMDA6MQ=="
+  },
+  {
+    "id": "spo-mot-1",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket Formel 1-lag har den ikoniske knallrøde bilfargen og kalles «Scuderia»?",
+    "options": [
+      "Mercedes",
+      "Red Bull Racing",
+      "Ferrari",
+      "McLaren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xOjI="
+  },
+  {
+    "id": "spo-mot-2",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken nederlandsk Formel 1-fører vant fire strake verdensmesterskap fra 2021 til 2024 for Red Bull?",
+    "options": [
+      "Charles Leclerc",
+      "Max Verstappen",
+      "Lewis Hamilton",
+      "Lando Norris"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yOjE="
+  },
+  {
+    "id": "spo-mot-3",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilke to Formel 1-førere deler rekorden for flest verdensmestertitteler (7 titler hver)?",
+    "options": [
+      "Ayrton Senna og Alain Prost",
+      "Sebastian Vettel og Max Verstappen",
+      "Niki Lauda og Juan Manuel Fangio",
+      "Michael Schumacher og Lewis Hamilton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zOjM="
+  },
+  {
+    "id": "spo-mot-4",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk rallyfører vant Rally-VM (WRC) i 2003 og Rallycross-VM i 2014 og 2015?",
+    "options": [
+      "Andreas Mikkelsen",
+      "Mads Østberg",
+      "Petter Solberg",
+      "Henning Solberg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00OjI="
+  },
+  {
+    "id": "spo-mot-5",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter sønnen til Petter Solberg som også kjører rally på toppnivå internasjonalt?",
+    "options": [
+      "Henrik Solberg",
+      "Oliver Solberg",
+      "Oscar Solberg",
+      "Lukas Solberg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01OjE="
+  },
+  {
+    "id": "spo-mot-6",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den norske sjakkstormesteren som var verdensmester i klassisk sjakk fra 2013 til 2023?",
+    "options": [
+      "Simen Agdestein",
+      "Magnus Carlsen",
+      "Jon Ludvig Hammer",
+      "Aryan Tari"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02OjE="
+  },
+  {
+    "id": "spo-mot-7",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvor mange ruter er det totalt på et vanlig sjakkbrett?",
+    "options": [
+      "72 ruter",
+      "100 ruter",
+      "64 ruter (8×8)",
+      "48 ruter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03OjI="
+  },
+  {
+    "id": "spo-mot-8",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter verdens største og mest berømte 24-timers baneløp som arrangeres hvert år i Frankrike?",
+    "options": [
+      "Daytona 500",
+      "Monaco Grand Prix",
+      "Indianapolis 500",
+      "24-timersløpet på Le Mans"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04OjM="
+  },
+  {
+    "id": "spo-mot-9",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket beryktet og svært langt terrengrally startet opprinnelig fra Paris til Senegals hovedstad, og kjøres i dag i Saudi-Arabia?",
+    "options": [
+      "Dakar-rallyet",
+      "Safari Rally",
+      "Monte Carlo-rallyet",
+      "Rally Finland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05OjA="
+  },
+  {
+    "id": "spo-mot-10",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk golfspiller vant FedEx Cup-sluttspillet i 2023 og har vunnet flere turneringer på PGA-touren?",
+    "options": [
+      "Suzann Pettersen",
+      "Casper Ruud",
+      "Kristoffer Ventura",
+      "Viktor Hovland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xMDoz"
+  },
+  {
+    "id": "spo-mot-11",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den norske tidligere golfstjernen som vant to majorturneringer og senket vinnerputten i Solheim Cup i 2019?",
+    "options": [
+      "Celine Borge",
+      "Suzann Pettersen («Tutta»)",
+      "Marianne Skarpnord",
+      "Madelene Stavnar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xMTox"
+  },
+  {
+    "id": "spo-mot-12",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det i golf når man bruker ett slag færre enn banens par på et hull?",
+    "options": [
+      "Albatross",
+      "Birdie",
+      "Eagle",
+      "Bogey"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xMjox"
+  },
+  {
+    "id": "spo-mot-13",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det i golf når man bruker to slag færre enn par på et hull?",
+    "options": [
+      "Bogey",
+      "Condor",
+      "Eagle",
+      "Birdie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xMzoy"
+  },
+  {
+    "id": "spo-mot-14",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvor mange hull består en vanlig full golfrunde av?",
+    "options": [
+      "9 hull",
+      "18 hull",
+      "24 hull",
+      "12 hull"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xNDox"
+  },
+  {
+    "id": "spo-mot-15",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken sport har verdensmesterskap der man kaster tre piler per runde mot en skive der «bullseye» i midten gir 50 poeng?",
+    "options": [
+      "Petanque",
+      "Dart",
+      "Curling",
+      "Bueskyting"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xNTox"
+  },
+  {
+    "id": "spo-mot-16",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva er den høyeste poengsummen man kan få med tre piler på én runde i vanlig dart (tre ganger trippel 20)?",
+    "options": [
+      "150",
+      "160",
+      "180",
+      "200"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xNjoy"
+  },
+  {
+    "id": "spo-mot-17",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken farge har kulen som gir flest poeng (7 poeng) i biljardvarianten snooker?",
+    "options": [
+      "Svart",
+      "Rød",
+      "Blå",
+      "Rosa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xNzow"
+  },
+  {
+    "id": "spo-mot-18",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva er den høyeste mulige poengsummen i én serie vanlig bowling (12 strikes på rad)?",
+    "options": [
+      "300 poeng",
+      "360 poeng",
+      "200 poeng",
+      "250 poeng"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xODow"
+  },
+  {
+    "id": "spo-mot-19",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket kjent Formel 1-løp kjøres i gatene i et lite fyrstedømme ved Middelhavet?",
+    "options": [
+      "Spansk Grand Prix",
+      "Singapores Grand Prix",
+      "Italias Grand Prix",
+      "Monacos Grand Prix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xOToz"
+  },
+  {
+    "id": "spo-mot-20",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket flagg viftes når et Formel 1-løp er ferdig og bilene krysser målstreken?",
+    "options": [
+      "Grønt flagg",
+      "Svart- og hvitrutete flagg",
+      "Gult flagg",
+      "Rødt flagg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yMDox"
+  },
+  {
+    "id": "spo-mot-21",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva betyr et gult flagg i bilsport (Formel 1)?",
+    "options": [
+      "Fare på banen – senk farten og forbikjøring forbudt",
+      "Løpet er avbrutt",
+      "Du er diskvalifisert",
+      "Siste runde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yMTow"
+  },
+  {
+    "id": "spo-mot-22",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken italiensk motorsykkelprodusent er berømt i MotoGP og kjører i knallrøde farger?",
+    "options": [
+      "Yamaha",
+      "Honda",
+      "Suzuki",
+      "Ducati"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yMjoz"
+  },
+  {
+    "id": "spo-mot-23",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvem er den italienske MotoGP-legenden med kallenavnet «The Doctor» og startnummer 46?",
+    "options": [
+      "Giacomo Agostini",
+      "Valentino Rossi",
+      "Marc Márquez",
+      "Francesco Bagnaia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yMzox"
+  },
+  {
+    "id": "spo-mot-24",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk bilsportutøver ble verdensmester i drifting (Formula Drift) hele tre ganger (2015, 2021 og 2022)?",
+    "options": [
+      "Dennis Hauger",
+      "Martin Schanche",
+      "Petter Solberg",
+      "Fredric Aasbø"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yNDoz"
+  },
+  {
+    "id": "spo-mot-25",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken nordmann fra Aurskog vant Formel 3-mesterskapet i 2021 og har kjørt flere sesonger i Formel 2?",
+    "options": [
+      "Petter Solberg",
+      "Martinius Stenshorne",
+      "Dennis Hauger",
+      "Martin Schanche"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yNToy"
+  },
+  {
+    "id": "spo-mot-26",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk rallycross-legende ble kalt «Mister Rallycross» og vant EM seks ganger på 1970-, 80- og 90-tallet?",
+    "options": [
+      "Andreas Bakkerud",
+      "Martin Schanche",
+      "Sverre Isachsen",
+      "Petter Solberg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yNjox"
+  },
+  {
+    "id": "spo-mot-27",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken brasiliansk Formel 1-legende vant tre VM-titler (1988, 1990 og 1991) før han døde tragisk på Imola-banen i 1994?",
+    "options": [
+      "Ayrton Senna",
+      "Rubens Barrichello",
+      "Emerson Fittipaldi",
+      "Nelson Piquet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yNzow"
+  },
+  {
+    "id": "spo-mot-28",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket kjent amerikansk billøp kjøres hvert år på en ovalbane i Indiana over 500 engelske mil (ca. 805 km)?",
+    "options": [
+      "Sebring 12 Hours",
+      "Le Mans 24 Hours",
+      "Daytona 500",
+      "Indianapolis 500 (Indy 500)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yODoz"
+  },
+  {
+    "id": "spo-mot-29",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken amerikansk stockcar-serie er kjent for å kjøre mye på ovalbaner, med stjerner som Richard Petty og Dale Earnhardt?",
+    "options": [
+      "Formel 1",
+      "IMSA",
+      "NASCAR",
+      "IndyCar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0yOToy"
+  },
+  {
+    "id": "spo-mot-30",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter verdens eldste aktive Formel 1-bane i Italia, kjent som «Temple of Speed» og hjemmebanen til Ferrari?",
+    "options": [
+      "Monza",
+      "Mugello",
+      "Imola",
+      "Silverstone"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zMDow"
+  },
+  {
+    "id": "spo-mot-31",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "På hvilken britisk bane ble det aller første VM-løpet i Formel 1 kjørt i 1950?",
+    "options": [
+      "Silverstone",
+      "Donington Park",
+      "Brands Hatch",
+      "Goodwood"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zMTow"
+  },
+  {
+    "id": "spo-mot-32",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det når Formel 1-bilene kjører inn i depotet under løpet for å skifte alle fire dekkene på rundt 2 sekunder?",
+    "options": [
+      "Qualifying",
+      "Pitstop (depotstopp)",
+      "Safety car",
+      "Drive-through"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zMjox"
+  },
+  {
+    "id": "spo-mot-33",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter bilen som kommer ut på banen i Formel 1 for å samle feltet og senke farten etter en ulykke?",
+    "options": [
+      "Pace Car",
+      "Marshal Car",
+      "Safety Car (sikkerhetsbil)",
+      "Medical Car"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zMzoy"
+  },
+  {
+    "id": "spo-mot-34",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken spansk MotoGP-stjerne har vunnet hele seks verdensmestertitteler i den øverste klassen (og åtte VM-titler totalt)?",
+    "options": [
+      "Jorge Lorenzo",
+      "Marc Márquez",
+      "Joan Mir",
+      "Dani Pedrosa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zNDox"
+  },
+  {
+    "id": "spo-mot-35",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk rallyfører har vunnet flest WRC-seire i moderne tid etter Petter Solberg, med seire for Volkswagen og Hyundai?",
+    "options": [
+      "Henning Solberg",
+      "Andreas Mikkelsen",
+      "Mads Østberg",
+      "Eyvind Brynildsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zNTox"
+  },
+  {
+    "id": "spo-mot-36",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles de seks forskjellige sjakkbrikkene i et vanlig parti sjakk?",
+    "options": [
+      "Konge, prinsesse, tårn, biskop, ridder og bonde",
+      "Konge, dronning, slott, prest, hest og knekt",
+      "Keiser, dronning, tårn, løper, hest og soldat",
+      "Konge, dronning, tårn, løper, springer og bonde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zNjoz"
+  },
+  {
+    "id": "spo-mot-37",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken sjakkbrikke er den eneste som kan hoppe over andre brikker?",
+    "options": [
+      "Tårn",
+      "Springer (hest)",
+      "Dronning",
+      "Løper"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zNzox"
+  },
+  {
+    "id": "spo-mot-38",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det spesielle trekket i sjakk der kongen flytter to ruter mot et tårn og tårnet hopper over kongen?",
+    "options": [
+      "Gaffel",
+      "Rokade",
+      "En passant",
+      "Remis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zODox"
+  },
+  {
+    "id": "spo-mot-39",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter stillingen i sjakk når spillet ender uavgjort?",
+    "options": [
+      "Remis",
+      "Patt",
+      "Sjakkmatt",
+      "Rokade"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0zOTow"
+  },
+  {
+    "id": "spo-mot-40",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvem var den første kvinnelige sjakkspilleren som nådde topp 10 i verden på den åpne verdensrankingen (ofte regnet som tidenes sterkeste kvinnelige sjakkspiller)?",
+    "options": [
+      "Nona Gaprindashvili",
+      "Judit Polgár",
+      "Susan Polgár",
+      "Hou Yifan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00MDox"
+  },
+  {
+    "id": "spo-mot-41",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken amerikansk bokser het egentlig Cassius Clay før han skiftet navn i 1964?",
+    "options": [
+      "Muhammad Ali",
+      "Joe Frazier",
+      "George Foreman",
+      "Mike Tyson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00MTow"
+  },
+  {
+    "id": "spo-mot-42",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk kvinnelig bokser var ubestridt verdensmester i weltervekt og vant 37 proffkamper på rad uten tap før sitt første tap i 2020?",
+    "options": [
+      "Tim-Robin Lihaug",
+      "Ole Klemetsen",
+      "Cecilia Brækhus",
+      "Anne-Sophie Mathis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00Mjoy"
+  },
+  {
+    "id": "spo-mot-43",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den amerikanske UFC-organisasjonen for kampsporten der man kombinerer boksing, bryting, judo og muay thai?",
+    "options": [
+      "Kickboksing",
+      "Krav Maga",
+      "MMA (Mixed Martial Arts)",
+      "Sumo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00Mzoy"
+  },
+  {
+    "id": "spo-mot-44",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket land kommer kampsporten judo og sumobryting opprinnelig fra?",
+    "options": [
+      "Japan",
+      "Sør-Korea",
+      "Thailand",
+      "Kina"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00NDow"
+  },
+  {
+    "id": "spo-mot-45",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket land kommer kampsporten taekwondo (som er en OL-gren) opprinnelig fra?",
+    "options": [
+      "Kina",
+      "Vietnam",
+      "Japan",
+      "Sør-Korea (Korea)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00NToz"
+  },
+  {
+    "id": "spo-mot-46",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket berømt sykkelritt for landeveissyklister heter «Tour de France», og hvilken farge har sammenlagtlederens trøye?",
+    "options": [
+      "Rosa trøye",
+      "Prikkete trøye",
+      "Gul trøye",
+      "Grønn trøye"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00Njoy"
+  },
+  {
+    "id": "spo-mot-47",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken farge har ledertrøyen i det italienske sykkelrittet Giro d’Italia?",
+    "options": [
+      "Rød trøye",
+      "Blå trøye",
+      "Gul trøye",
+      "Rosa trøye (Maglia rosa)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00Nzoz"
+  },
+  {
+    "id": "spo-mot-48",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk syklist vant verdensmesterskapet i landeveissykling i 2010 og hadde den gule ledertrøyen i Tour de France hele åtte dager?",
+    "options": [
+      "Thor Hushovd",
+      "Edvald Boasson Hagen",
+      "Kurt Asle Arvesen",
+      "Alexander Kristoff"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00ODow"
+  },
+  {
+    "id": "spo-mot-49",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk syklist vant monumentet Milano–Sanremo i 2014 og Flandern rundt i 2015?",
+    "options": [
+      "Tobias Foss",
+      "Edvald Boasson Hagen",
+      "Alexander Kristoff",
+      "Thor Hushovd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC00OToy"
+  },
+  {
+    "id": "spo-mot-50",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk landeveissyklist ble verdensmester i tempo i 2022?",
+    "options": [
+      "Tobias Foss",
+      "Søren Wærenskjold",
+      "Jonas Abrahamsen",
+      "Andreas Leknessund"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01MDow"
+  },
+  {
+    "id": "spo-mot-51",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk tennisspiller nådde verdenstoppen (nr. 2 i verden i 2022) og har spilt i flere Grand Slam-finaler?",
+    "options": [
+      "Viktor Durasovic",
+      "Casper Ruud",
+      "Christian Ruud",
+      "Nicolai Budkov Kjær"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01MTox"
+  },
+  {
+    "id": "spo-mot-52",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter de fire største tennisturneringene i året, kalt Grand Slam?",
+    "options": [
+      "Wimbledon, US Open, Monte Carlo og Miami Open",
+      "Australian Open, Wimbledon, Rome Masters og US Open",
+      "Australian Open, French Open (Roland-Garros), Wimbledon og US Open",
+      "Roland-Garros, Wimbledon, Indian Wells og Madrid Open"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01Mjoy"
+  },
+  {
+    "id": "spo-mot-53",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "På hvilket underlag spilles den prestisjetunge tennisturneringen Wimbledon?",
+    "options": [
+      "Teppe",
+      "Gress",
+      "Grus",
+      "Hardcourt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01Mzox"
+  },
+  {
+    "id": "spo-mot-54",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "På hvilket underlag spilles French Open (Roland-Garros) i Paris?",
+    "options": [
+      "Kunstgress",
+      "Grus",
+      "Gress",
+      "Hardcourt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01NDox"
+  },
+  {
+    "id": "spo-mot-55",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken spansk tennislegende har vunnet French Open hele 14 ganger («Gruskongen»)?",
+    "options": [
+      "Carlos Alcaraz",
+      "Rafael Nadal",
+      "Roger Federer",
+      "Novak Djokovic"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01NTox"
+  },
+  {
+    "id": "spo-mot-56",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket ord brukes i tennis når stillingen i et game er 0?",
+    "options": [
+      "Love",
+      "Ace",
+      "Null",
+      "Deuce"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01Njow"
+  },
+  {
+    "id": "spo-mot-57",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det i golf når man bruker ett slag MER enn banens par på et hull?",
+    "options": [
+      "Bogey",
+      "Par",
+      "Eagle",
+      "Birdie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01Nzow"
+  },
+  {
+    "id": "spo-mot-58",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den prestisjetunge golfturneringen som hvert år spilles på Augusta National Golf Club i Georgia, der vinneren får en grønn jakke?",
+    "options": [
+      "The Open Championship",
+      "PGA Championship",
+      "US Open",
+      "The Masters"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01ODoz"
+  },
+  {
+    "id": "spo-mot-59",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den årlige golfmatchen mellom Europa og USA for menn (som spilles annethvert år)?",
+    "options": [
+      "Ryder Cup",
+      "Solheim Cup",
+      "Walker Cup",
+      "Presidents Cup"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC01OTow"
+  },
+  {
+    "id": "spo-mot-60",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken amerikansk golfspiller har vunnet 15 majorturneringer og dominerte sporten på slutten av 1990- og 2000-tallet?",
+    "options": [
+      "Jack Nicklaus",
+      "Tiger Woods",
+      "Phil Mickelson",
+      "Rory McIlroy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02MDox"
+  },
+  {
+    "id": "spo-mot-61",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk terrengsyklist vant OL-gull i Athen 2004 og hele 10 VM-gull i løpet av karrieren?",
+    "options": [
+      "Thor Hushovd",
+      "Edvald Boasson Hagen",
+      "Gunn-Rita Dahle Flesjå",
+      "Anita Valen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02MToy"
+  },
+  {
+    "id": "spo-mot-62",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den svært tøffe sykkelkonkurransen over grus og brostein i Nord-Frankrike som ofte kalles «Helvetet i nord»?",
+    "options": [
+      "Liège–Bastogne–Liège",
+      "Milano–Sanremo",
+      "Paris–Roubaix",
+      "Flandern rundt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02Mjoy"
+  },
+  {
+    "id": "spo-mot-63",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter Norges mest kjente turritt på sykkel fra Rena til Lillehammer over fjellet?",
+    "options": [
+      "Grenserittet",
+      "Birkebeinerrittet",
+      "Den Store Styrkeprøven",
+      "Offroad Finnmark"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02Mzox"
+  },
+  {
+    "id": "spo-mot-64",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter det klassiske norske landeveisrittet på sykkel mellom Trondheim og Oslo (ca. 540 km)?",
+    "options": [
+      "Arctic Race of Norway",
+      "Birkebeinerrittet",
+      "Den Store Styrkeprøven",
+      "Tour of Norway"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02NDoy"
+  },
+  {
+    "id": "spo-mot-65",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken bilprodusent har rekorden for flest sammenlagtseire i 24-timersløpet på Le Mans (19 seire)?",
+    "options": [
+      "Toyota",
+      "Porsche",
+      "Ferrari",
+      "Audi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02NTox"
+  },
+  {
+    "id": "spo-mot-66",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken fransk rallyfører vant hele ni strake VM-titler i rally (WRC) fra 2004 til 2012?",
+    "options": [
+      "Sébastien Ogier",
+      "Sébastien Loeb",
+      "Carlos Sainz",
+      "Tommi Mäkinen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02Njox"
+  },
+  {
+    "id": "spo-mot-67",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvem er den andre franske Sébastien som har vunnet 8 VM-titler i rally (WRC)?",
+    "options": [
+      "Sébastien Ogier",
+      "François Delecour",
+      "Didier Auriol",
+      "Sébastien Loeb"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02Nzow"
+  },
+  {
+    "id": "spo-mot-68",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter Red Bulls søsterlag (det andre Formel 1-laget eid av Red Bull-konsernet)?",
+    "options": [
+      "Haas",
+      "Sauber",
+      "Racing Bulls (tidligere AlphaTauri / Toro Rosso)",
+      "Williams"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02ODoy"
+  },
+  {
+    "id": "spo-mot-69",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken berømt Formel 1-bane i Belgia er kjent for den bratte svingkombinasjonen «Eau Rouge / Raidillon»?",
+    "options": [
+      "Spa-Francorchamps",
+      "Zandvoort",
+      "Silverstone",
+      "Hockenheimring"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC02OTow"
+  },
+  {
+    "id": "spo-mot-70",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken tysk Formel 1-legende vant 7 VM-titler, hvorav fem på rad med Ferrari fra 2000 til 2004?",
+    "options": [
+      "Sebastian Vettel",
+      "Ralf Schumacher",
+      "Nico Rosberg",
+      "Michael Schumacher"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03MDoz"
+  },
+  {
+    "id": "spo-mot-71",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken britisk Formel 1-fører vant 7 VM-titler (én med McLaren og seks med Mercedes) før han gikk til Ferrari i 2025?",
+    "options": [
+      "Jenson Button",
+      "Lando Norris",
+      "Lewis Hamilton",
+      "George Russell"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03MToy"
+  },
+  {
+    "id": "spo-mot-72",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den elektriske formelbil-serien som startet i 2014 og kjører på gatebaner i storbyer verden over?",
+    "options": [
+      "Formel 2",
+      "Formel E",
+      "Extreme E",
+      "Indy NXT"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03Mjox"
+  },
+  {
+    "id": "spo-mot-73",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken idrett kalles «The Sport of Kings» på engelsk (med løp som Kentucky Derby og Grand National)?",
+    "options": [
+      "Fekting",
+      "Seiling",
+      "Hesteveddeløp (galopp)",
+      "Polo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03Mzoy"
+  },
+  {
+    "id": "spo-mot-74",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvor mange spillere er det på et lag i basketball på banen samtidig?",
+    "options": [
+      "11 spillere",
+      "5 spillere",
+      "7 spillere",
+      "6 spillere"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03NDox"
+  },
+  {
+    "id": "spo-mot-75",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvor mange spillere er det på et lag i amerikansk fotball (NFL) på banen samtidig?",
+    "options": [
+      "12 spillere",
+      "15 spillere",
+      "9 spillere",
+      "11 spillere"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03NToz"
+  },
+  {
+    "id": "spo-mot-76",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken basketball-legende bar draktnummer 23 hos Chicago Bulls og vant seks NBA-mesterskap?",
+    "options": [
+      "Magic Johnson",
+      "Kobe Bryant",
+      "LeBron James",
+      "Michael Jordan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03Njoz"
+  },
+  {
+    "id": "spo-mot-77",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den amerikanske basketballspilleren som i 2023 passerte Kareem Abdul-Jabbar og ble tidenes mestscorende spiller i NBA?",
+    "options": [
+      "LeBron James",
+      "Stephen Curry",
+      "Kobe Bryant",
+      "Kevin Durant"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03Nzow"
+  },
+  {
+    "id": "spo-mot-78",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvem vant flest Super Bowl-titler som quarterback i amerikansk fotball (7 titler med New England Patriots og Tampa Bay Buccaneers)?",
+    "options": [
+      "Patrick Mahomes",
+      "Tom Brady",
+      "Peyton Manning",
+      "Joe Montana"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03ODox"
+  },
+  {
+    "id": "spo-mot-79",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvor mange poeng får et lag i amerikansk fotball for en «touchdown» (før ekstrapoenget)?",
+    "options": [
+      "5 poeng",
+      "7 poeng",
+      "6 poeng",
+      "3 poeng"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC03OToy"
+  },
+  {
+    "id": "spo-mot-80",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken sport spilles med «køller» på en stor grønn bane med 15 røde baller og 6 fargede baller i tillegg til den hvite køballen?",
+    "options": [
+      "8-ball biljard",
+      "Snooker",
+      "Carambole",
+      "Croquet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04MDox"
+  },
+  {
+    "id": "spo-mot-81",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvor mange kjegler står det i en trekant på slutten av en vanlig bowlingbane?",
+    "options": [
+      "10 kjegler",
+      "9 kjegler",
+      "8 kjegler",
+      "12 kjegler"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04MTow"
+  },
+  {
+    "id": "spo-mot-82",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det i bowling når man slår ned alle de 10 kjeglene på det første kastet i en rute?",
+    "options": [
+      "Strike",
+      "Spare",
+      "Split",
+      "Turkey"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04Mjow"
+  },
+  {
+    "id": "spo-mot-83",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det i bowling når man får ned alle 10 kjeglene på to kast i en rute?",
+    "options": [
+      "Split",
+      "Strike",
+      "Gutter",
+      "Spare"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04Mzoz"
+  },
+  {
+    "id": "spo-mot-84",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket kjent amerikansk sykkelritt vant Greg LeMond og senere Lance Armstrong (som mistet alle sine 7 titler for doping)?",
+    "options": [
+      "Tour de France",
+      "Tour of California",
+      "Vuelta a España",
+      "Giro d’Italia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04NDow"
+  },
+  {
+    "id": "spo-mot-85",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket årlig rally i Europa kjøres på vinterveier i Värmland/Umeå-området og er en fast del av Rally-VM?",
+    "options": [
+      "Rally Finland",
+      "Rally Norway",
+      "Rally Sweden (Svenska rallyt)",
+      "Monte Carlo-rallyet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04NToy"
+  },
+  {
+    "id": "spo-mot-86",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter Norges mest kjente motorsportanlegg for bil og motorsykkel, som ligger i Rakkestad i Østfold?",
+    "options": [
+      "Rudskogen Motorsenter",
+      "Vålerbanen",
+      "Arctic Circle Raceway",
+      "Lånkebanen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04Njow"
+  },
+  {
+    "id": "spo-mot-87",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk bane i Trøndelag er kjent for å arrangere VM i rallycross («Hell RX»)?",
+    "options": [
+      "Gardermoen Raceway",
+      "Rudskogen",
+      "Vålerbanen",
+      "Lånkebanen (Hell)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04Nzoz"
+  },
+  {
+    "id": "spo-mot-88",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk rallycrossfører fra Bergen tok VM-sølv i 2019 med samme poengsum som verdensmesteren?",
+    "options": [
+      "Andreas Bakkerud",
+      "Petter Solberg",
+      "Ole Christian Veiby",
+      "Martin Schanche"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04ODow"
+  },
+  {
+    "id": "spo-mot-89",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva heter den norske klatreren som i 2023 ble kåret til «Årets kvinnelige utøver» på Idrettsgallaen etter å ha bestiget alle verdens 14 fjell over 8 000 meter på rekordtid?",
+    "options": [
+      "Therese Johaug",
+      "Kristin Harila",
+      "Tiril Eckhoff",
+      "Ragna Debats"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC04OTox"
+  },
+  {
+    "id": "spo-mot-90",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk padler tok OL-gull i kajakk (K1 1000 m) i både 2004 og 2012 (samt sølv i 2008)?",
+    "options": [
+      "Lars Magne Ullvang",
+      "Amund Vold",
+      "Eirik Verås Larsen",
+      "Knut Holmann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05MDoy"
+  },
+  {
+    "id": "spo-mot-91",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk kajakkpadler vant tre OL-gull (1996 og 2000)?",
+    "options": [
+      "Olaf Tufte",
+      "Nils Johan Semb",
+      "Eirik Verås Larsen",
+      "Knut Holmann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05MToz"
+  },
+  {
+    "id": "spo-mot-92",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk roer har deltatt i hele syv OL og vunnet to OL-gull i singelsculler (2004 og 2008)?",
+    "options": [
+      "Kristoffer Brun",
+      "Kjetil Borch",
+      "Nils Jakob Hoff",
+      "Olaf Tufte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05Mjoz"
+  },
+  {
+    "id": "spo-mot-93",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk seiler vant OL-gull i Europajolle i Athen i 2004?",
+    "options": [
+      "Hermann Tomasgaard",
+      "Line Flem Høst",
+      "Siren Sundby",
+      "Eivind Melleby"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05Mzoy"
+  },
+  {
+    "id": "spo-mot-94",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken idrett konkurrerer man i når man kaster en 19 kilo tung granittstein på is og koster foran den med kost?",
+    "options": [
+      "Bandy",
+      "Curling",
+      "Skøyter",
+      "Ishockey"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05NDox"
+  },
+  {
+    "id": "spo-mot-95",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket norsk curlinglag ble verdensberømt under OL i Vancouver 2010 for sine fargerike klovnebuxer?",
+    "options": [
+      "Magnus Ramsfjell",
+      "Pål Trulsen (Lag Trulsen)",
+      "Steffen Walstad",
+      "Thomas Ulsrud (Lag Ulsrud)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05NToz"
+  },
+  {
+    "id": "spo-mot-96",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilket år tok det norske herrelaget i curling (med Pål Trulsen som skip) OL-gull i Salt Lake City?",
+    "options": [
+      "1998",
+      "2002",
+      "2010",
+      "2006"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05Njox"
+  },
+  {
+    "id": "spo-mot-97",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hva kalles det når man i sjakk ikke står i sjakk, men ikke har noen lovlige trekk å gjøre (slik at partiet ender uavgjort)?",
+    "options": [
+      "Evig sjakk",
+      "Patt",
+      "Rokade",
+      "Sjakkmatt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05Nzox"
+  },
+  {
+    "id": "spo-mot-98",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvor mange felt (ruter) kan en bonde maksimalt flytte fremover på sitt aller første trekk i sjakk?",
+    "options": [
+      "3 ruter",
+      "2 ruter",
+      "4 ruter",
+      "1 rute"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05ODox"
+  },
+  {
+    "id": "spo-mot-99",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken nordmann ble verdensmester i Fortnite World Cup Duo i New York i 2019 sammen med østerrikske «Aqua»?",
+    "options": [
+      "Joakim «jkaem» Myrbostad",
+      "Tommy «Taiga» Le",
+      "Håvard «rain» Nygaard",
+      "Emil «Nyhrox» Bergquist Pedersen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC05OToz"
+  },
+  {
+    "id": "spo-mot-100",
+    "category": "Sport",
+    "subcategory": "Motorsport & annen sport",
+    "question": "Hvilken norsk Counter-Strike-spiller fra Bergen har vært en av verdens mest kjente stjerner for FaZe Clan og vant Major-tittel i 2022?",
+    "options": [
+      "Emil «Nyhrox» Bergquist Pedersen",
+      "Ruben «RUBINO» Villarroel",
+      "Joakim «jkaem» Myrbostad",
+      "Håvard «rain» Nygaard"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c3BvLW1vdC0xMDA6Mw=="
   }
 ]

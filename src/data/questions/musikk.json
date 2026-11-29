@@ -8398,5 +8398,2805 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "bXVzLWV1cm8tMTAwOjM="
+  },
+  {
+    "id": "mus-5060-1",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Jailhouse Rock» (1957) og «Hound Dog» (1956)?",
+    "options": [
+      "Chuck Berry",
+      "Little Richard",
+      "Buddy Holly",
+      "Elvis Presley"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMToz"
+  },
+  {
+    "id": "mus-5060-2",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band ga ut «Hey Jude» i 1968 og «Yesterday» i 1965?",
+    "options": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Kinks",
+      "The Who"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjow"
+  },
+  {
+    "id": "mus-5060-3",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem hadde en enorm hit med «(I Can’t Get No) Satisfaction» i 1965?",
+    "options": [
+      "The Animals",
+      "The Doors",
+      "The Beatles",
+      "The Rolling Stones"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzoz"
+  },
+  {
+    "id": "mus-5060-4",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang rockeklassikeren «Johnny B. Goode» fra 1958?",
+    "options": [
+      "Elvis Presley",
+      "Fats Domino",
+      "Jerry Lee Lewis",
+      "Chuck Berry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDoz"
+  },
+  {
+    "id": "mus-5060-5",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Respect» (1967) og ble kjent som «The Queen of Soul»?",
+    "options": [
+      "Etta James",
+      "Tina Turner",
+      "Diana Ross",
+      "Aretha Franklin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNToz"
+  },
+  {
+    "id": "mus-5060-6",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket amerikansk band ga ut «Good Vibrations» (1966) og «Surfin’ U.S.A.» (1963)?",
+    "options": [
+      "The Byrds",
+      "The Monkees",
+      "Creedence Clearwater Revival",
+      "The Beach Boys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjoz"
+  },
+  {
+    "id": "mus-5060-7",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «What a Wonderful World» (1967) med sin karakteristiske hese stemme og trompet?",
+    "options": [
+      "Louis Armstrong",
+      "Ray Charles",
+      "Frank Sinatra",
+      "Nat King Cole"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzow"
+  },
+  {
+    "id": "mus-5060-8",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem hadde en stor hit med «Great Balls of Fire» (1957) og var kjent for å spille piano med føttene?",
+    "options": [
+      "Elvis Presley",
+      "Jerry Lee Lewis",
+      "Carl Perkins",
+      "Little Richard"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODox"
+  },
+  {
+    "id": "mus-5060-9",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «The Sound of Silence» (1965) og «Mrs. Robinson» (1968)?",
+    "options": [
+      "The Everly Brothers",
+      "Simon & Garfunkel",
+      "Peter, Paul and Mary",
+      "The Mamas & the Papas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTox"
+  },
+  {
+    "id": "mus-5060-10",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Blowin’ in the Wind» (1963) og «Like a Rolling Stone» (1965)?",
+    "options": [
+      "Leonard Cohen",
+      "Joan Baez",
+      "Bob Dylan",
+      "Neil Young"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTA6Mg=="
+  },
+  {
+    "id": "mus-5060-11",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Fly Me to the Moon» (1964) og «My Way» (1969)?",
+    "options": [
+      "Bing Crosby",
+      "Dean Martin",
+      "Frank Sinatra",
+      "Tony Bennett"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTE6Mg=="
+  },
+  {
+    "id": "mus-5060-12",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Ring of Fire» (1963) og «I Walk the Line» (1956)?",
+    "options": [
+      "Willie Nelson",
+      "Hank Williams",
+      "Johnny Cash",
+      "Roy Orbison"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTI6Mg=="
+  },
+  {
+    "id": "mus-5060-13",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Oh, Pretty Woman» (1964) med sin karakteristiske lyse stemme og mørke solbriller?",
+    "options": [
+      "Del Shannon",
+      "Elvis Presley",
+      "Roy Orbison",
+      "Buddy Holly"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTM6Mg=="
+  },
+  {
+    "id": "mus-5060-14",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band sang «Light My Fire» (1967) med Jim Morrison som vokalist?",
+    "options": [
+      "Jimi Hendrix Experience",
+      "Led Zeppelin",
+      "Pink Floyd",
+      "The Doors"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTQ6Mw=="
+  },
+  {
+    "id": "mus-5060-15",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem hadde hiten «The House of the Rising Sun» i 1964?",
+    "options": [
+      "The Yardbirds",
+      "The Hollies",
+      "The Animals",
+      "The Kinks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTU6Mg=="
+  },
+  {
+    "id": "mus-5060-16",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «California Dreamin’» (1965)?",
+    "options": [
+      "The Turtles",
+      "The Beach Boys",
+      "The Lovin’ Spoonful",
+      "The Mamas & the Papas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTY6Mw=="
+  },
+  {
+    "id": "mus-5060-17",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Tutti Frutti» (1955) og «Long Tall Sally» (1956)?",
+    "options": [
+      "Ray Charles",
+      "Little Richard",
+      "Fats Domino",
+      "Chuck Berry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTc6MQ=="
+  },
+  {
+    "id": "mus-5060-18",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Hit the Road Jack» (1961) og «Georgia on My Mind» (1960)?",
+    "options": [
+      "Ray Charles",
+      "Sam Cooke",
+      "Otis Redding",
+      "Stevie Wonder"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTg6MA=="
+  },
+  {
+    "id": "mus-5060-19",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «(Sittin’ On) The Dock of the Bay» (utgitt i 1968 rett etter hans død)?",
+    "options": [
+      "James Brown",
+      "Marvin Gaye",
+      "Otis Redding",
+      "Sam Cooke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTk6Mg=="
+  },
+  {
+    "id": "mus-5060-20",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band sang «I Want to Hold Your Hand» (1963) og «Help!» (1965)?",
+    "options": [
+      "The Beatles",
+      "Herman’s Hermits",
+      "The Dave Clark Five",
+      "The Rolling Stones"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjA6MA=="
+  },
+  {
+    "id": "mus-5060-21",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Rock Around the Clock» (1954), ofte kalt den første store rock and roll-hiten?",
+    "options": [
+      "Elvis Presley",
+      "Bill Haley & His Comets",
+      "Buddy Holly",
+      "Chuck Berry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjE6MQ=="
+  },
+  {
+    "id": "mus-5060-22",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Stand by Me» (1961)?",
+    "options": [
+      "Sam Cooke",
+      "Ben E. King",
+      "Percy Sledge",
+      "Al Green"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjI6MQ=="
+  },
+  {
+    "id": "mus-5060-23",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «When a Man Loves a Woman» (1966)?",
+    "options": [
+      "Percy Sledge",
+      "Otis Redding",
+      "Wilson Pickett",
+      "Ben E. King"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjM6MA=="
+  },
+  {
+    "id": "mus-5060-24",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket år ble den legendariske Woodstock-festivalen arrangert i delstaten New York?",
+    "options": [
+      "1969",
+      "1967",
+      "1971",
+      "1965"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjQ6MA=="
+  },
+  {
+    "id": "mus-5060-25",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Bad Moon Rising» og «Proud Mary» i 1969?",
+    "options": [
+      "Creedence Clearwater Revival",
+      "The Band",
+      "Steppenwolf",
+      "The Doors"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjU6MA=="
+  },
+  {
+    "id": "mus-kla-1",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte de fire fiolinkonsertene «De fire årstider»?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Antonio Vivaldi",
+      "Johann Sebastian Bach",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xOjE="
+  },
+  {
+    "id": "mus-kla-2",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken norsk komponist skrev «I Dovregubbens hall» og «Morgenstemning» til «Peer Gynt»?",
+    "options": [
+      "Rikard Nordraak",
+      "Harald Sæverud",
+      "Johan Svendsen",
+      "Edvard Grieg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yOjM="
+  },
+  {
+    "id": "mus-kla-3",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Skjebnesymfonien» (Symfoni nr. 5) og «Für Elise»?",
+    "options": [
+      "Franz Schubert",
+      "Ludwig van Beethoven",
+      "Wolfgang Amadeus Mozart",
+      "Johannes Brahms"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zOjE="
+  },
+  {
+    "id": "mus-kla-4",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte operaene «Tryllefløyten», «Figaros bryllup» og «Don Giovanni»?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Giacomo Puccini",
+      "Giuseppe Verdi",
+      "Richard Wagner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00OjA="
+  },
+  {
+    "id": "mus-kla-5",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen om en maskert skikkelse som skjuler seg i katakombene under operaen i Paris?",
+    "options": [
+      "The Phantom of the Opera (Operafantomet)",
+      "Les Misérables",
+      "Cats",
+      "West Side Story"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01OjA="
+  },
+  {
+    "id": "mus-kla-6",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte verdensberømte musikaler som «Cats», «The Phantom of the Opera» og «Evita»?",
+    "options": [
+      "Andrew Lloyd Webber",
+      "Richard Rodgers",
+      "Leonard Bernstein",
+      "Stephen Sondheim"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02OjA="
+  },
+  {
+    "id": "mus-kla-7",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal handler om ABBA-sanger på en gresk øy der Sophie prøver å finne ut hvem faren hennes er?",
+    "options": [
+      "Grease",
+      "Chess",
+      "Hairspray",
+      "Mamma Mia!"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03OjM="
+  },
+  {
+    "id": "mus-kla-8",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal fra 1957 er inspirert av Shakespeares «Romeo og Julie», med gjengene Jets og Sharks i New York?",
+    "options": [
+      "Guys and Dolls",
+      "Chicago",
+      "West Side Story",
+      "Grease"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04OjI="
+  },
+  {
+    "id": "mus-kla-9",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte balletten «Svanesjøen» og «Nøtteknekkeren»?",
+    "options": [
+      "Sergej Rakhmaninov",
+      "Igor Stravinskij",
+      "Sergej Prokofjev",
+      "Pjotr Tsjajkovskij"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05OjM="
+  },
+  {
+    "id": "mus-kla-10",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Toccata og fuge i d-moll» og «Brandenburgkonsertene»?",
+    "options": [
+      "Joseph Haydn",
+      "Georg Friedrich Händel",
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xMDoy"
+  },
+  {
+    "id": "mus-kla-11",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte oratoriet «Messias» (med det kjente «Halleluja»-koret)?",
+    "options": [
+      "Felix Mendelssohn",
+      "Johann Sebastian Bach",
+      "Georg Friedrich Händel",
+      "Wolfgang Amadeus Mozart"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xMToy"
+  },
+  {
+    "id": "mus-kla-12",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter hovedpersonen og sangen «Do-Re-Mi» fra musikalen som handler om familien von Trapp i Østerrike?",
+    "options": [
+      "My Fair Lady",
+      "Mary Poppins",
+      "Annie",
+      "The Sound of Music"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xMjoz"
+  },
+  {
+    "id": "mus-kla-13",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte operaen «Carmen» (med den kjente «Toreadorsangen»)?",
+    "options": [
+      "Georges Bizet",
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Gioachino Rossini"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xMzow"
+  },
+  {
+    "id": "mus-kla-14",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken italiensk operakomponist skrev «La Bohème», «Tosca» og «Turandot» (med arien «Nessun dorma»)?",
+    "options": [
+      "Giacomo Puccini",
+      "Giuseppe Verdi",
+      "Gaetano Donizetti",
+      "Gioachino Rossini"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xNDow"
+  },
+  {
+    "id": "mus-kla-15",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte operaene «La Traviata», «Rigoletto» og «Aida»?",
+    "options": [
+      "Giacomo Puccini",
+      "Wolfgang Amadeus Mozart",
+      "Giuseppe Verdi",
+      "Richard Wagner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xNToy"
+  },
+  {
+    "id": "mus-kla-16",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter den berømte musikalen basert på Victor Hugos roman, med sanger som «I Dreamed a Dream» og «One Day More»?",
+    "options": [
+      "Oliver!",
+      "Miss Saigon",
+      "Les Misérables",
+      "The Phantom of the Opera"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xNjoy"
+  },
+  {
+    "id": "mus-kla-17",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Nibelungens ring» (inkludert «Valkyrierittet»)?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Gustav Mahler",
+      "Richard Strauss",
+      "Richard Wagner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xNzoz"
+  },
+  {
+    "id": "mus-kla-18",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken østerriksk komponist er kjent som «Valserkongen» og skrev «An der schönen blauen Donau»?",
+    "options": [
+      "Joseph Haydn",
+      "Johannes Brahms",
+      "Franz Schubert",
+      "Johann Strauss d.y."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xODoz"
+  },
+  {
+    "id": "mus-kla-19",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken fransk komponist skrev det berømte orkesterstykket «Boléro»?",
+    "options": [
+      "Hector Berlioz",
+      "Camille Saint-Saëns",
+      "Claude Debussy",
+      "Maurice Ravel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xOToz"
+  },
+  {
+    "id": "mus-kla-20",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte klaverstykket «Clair de lune» (Måneskinn)?",
+    "options": [
+      "Frédéric Chopin",
+      "Maurice Ravel",
+      "Erik Satie",
+      "Claude Debussy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yMDoz"
+  },
+  {
+    "id": "mus-kla-21",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken polsk-fransk komponist skrev nesten utelukkende for piano (blant annet «Nocturner» og «Minuttvalsen»)?",
+    "options": [
+      "Robert Schumann",
+      "Sergej Rakhmaninov",
+      "Franz Liszt",
+      "Frédéric Chopin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yMToz"
+  },
+  {
+    "id": "mus-kla-22",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen om Danny og Sandy på Rydell High på 1950-tallet (filmatisert med John Travolta og Olivia Newton-John)?",
+    "options": [
+      "Footloose",
+      "Grease",
+      "Dirty Dancing",
+      "Saturday Night Fever"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yMjox"
+  },
+  {
+    "id": "mus-kla-23",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Carmina Burana» (som åpner med den dramatiske «O Fortuna»)?",
+    "options": [
+      "Gustav Holst",
+      "Igor Stravinskij",
+      "Carl Orff",
+      "Edward Elgar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yMzoy"
+  },
+  {
+    "id": "mus-kla-24",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter den kjente operaen i Oslo som ligger ved fjorden i Bjørvika (åpnet i 2008)?",
+    "options": [
+      "Kilden",
+      "Oslo Konserthus",
+      "Grieghallen",
+      "Operahuset i Oslo (Den Norske Opera & Ballett)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yNDoz"
+  },
+  {
+    "id": "mus-kla-25",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen som handler om USAs grunnlovsfader Alexander Hamilton, laget av Lin-Manuel Miranda i 2015?",
+    "options": [
+      "The Book of Mormon",
+      "Dear Evan Hansen",
+      "Hamilton",
+      "Wicked"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yNToy"
+  },
+  {
+    "id": "mus-5060-26",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Purple Haze» og «All Along the Watchtower» på slutten av 1960-tallet?",
+    "options": [
+      "Jimmy Page",
+      "Jeff Beck",
+      "Jimi Hendrix",
+      "Eric Clapton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjY6Mg=="
+  },
+  {
+    "id": "mus-5060-27",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken soulgruppe fra Detroit hadde hits som «Stop! In the Name of Love» og «Baby Love» på 60-tallet (med Diana Ross)?",
+    "options": [
+      "The Four Tops",
+      "The Temptations",
+      "The Supremes",
+      "The Shirelles"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjc6Mg=="
+  },
+  {
+    "id": "mus-5060-28",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «My Girl» (1964)?",
+    "options": [
+      "The Jackson 5",
+      "The Temptations",
+      "The Four Tops",
+      "The Supremes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjg6MQ=="
+  },
+  {
+    "id": "mus-5060-29",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I Heard It Through the Grapevine» (1968)?",
+    "options": [
+      "Stevie Wonder",
+      "Smokey Robinson",
+      "Marvin Gaye",
+      "Otis Redding"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMjk6Mg=="
+  },
+  {
+    "id": "mus-5060-30",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken artist sang «Peggy Sue» og «That’ll Be the Day» før han døde i en flyulykke i 1959 («The Day the Music Died»)?",
+    "options": [
+      "Gene Vincent",
+      "Buddy Holly",
+      "Eddie Cochran",
+      "Ritchie Valens"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzA6MQ=="
+  },
+  {
+    "id": "mus-5060-31",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «La Bamba» i 1958?",
+    "options": [
+      "Buddy Holly",
+      "Ritchie Valens",
+      "Carlos Santana",
+      "Chuck Berry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzE6MQ=="
+  },
+  {
+    "id": "mus-5060-32",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Can’t Help Falling in Love» (1961) og «Suspicious Minds» (1969)?",
+    "options": [
+      "Elvis Presley",
+      "Frank Sinatra",
+      "Roy Orbison",
+      "Tom Jones"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzI6MA=="
+  },
+  {
+    "id": "mus-5060-33",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken walisisk sanger hadde megahits som «It’s Not Unusual» (1965) og «Delilah» (1968)?",
+    "options": [
+      "Engelbert Humperdinck",
+      "Tom Jones",
+      "Cliff Richard",
+      "Rod Stewart"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzM6MQ=="
+  },
+  {
+    "id": "mus-5060-34",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «These Boots Are Made for Walkin’» (1966)?",
+    "options": [
+      "Nancy Sinatra",
+      "Petula Clark",
+      "Dusty Springfield",
+      "Cher"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzQ6MA=="
+  },
+  {
+    "id": "mus-5060-35",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Son of a Preacher Man» (1968)?",
+    "options": [
+      "Dusty Springfield",
+      "Aretha Franklin",
+      "Tina Turner",
+      "Dionne Warwick"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzU6MA=="
+  },
+  {
+    "id": "mus-5060-36",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band ga ut «You Really Got Me» (1964) og «Waterloo Sunset» (1967)?",
+    "options": [
+      "The Small Faces",
+      "The Rolling Stones",
+      "The Who",
+      "The Kinks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzY6Mw=="
+  },
+  {
+    "id": "mus-5060-37",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band sang «My Generation» (1965) og «Pinball Wizard» (1969)?",
+    "options": [
+      "Led Zeppelin",
+      "Cream",
+      "The Who",
+      "The Kinks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzc6Mg=="
+  },
+  {
+    "id": "mus-5060-38",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I Got You (I Feel Good)» (1965) og ble kalt «The Godfather of Soul»?",
+    "options": [
+      "Wilson Pickett",
+      "Little Richard",
+      "James Brown",
+      "Ray Charles"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzg6Mg=="
+  },
+  {
+    "id": "mus-5060-39",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band besto av John, Paul, George og Ringo?",
+    "options": [
+      "The Beatles",
+      "The Beach Boys",
+      "The Rolling Stones",
+      "The Monkees"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMzk6MA=="
+  },
+  {
+    "id": "mus-5060-40",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hva heter The Beatles-albumet fra 1969 med det ikoniske bildet av bandet som går over et fotgjengerfelt?",
+    "options": [
+      "Let It Be",
+      "Revolver",
+      "Abbey Road",
+      "Sgt. Pepper’s Lonely Hearts Club Band"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDA6Mg=="
+  },
+  {
+    "id": "mus-5060-41",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Unchained Melody» i 1965 (den mest kjente versjonen, blant annet fra filmen «Ghost»)?",
+    "options": [
+      "The Drifters",
+      "The Platters",
+      "The Everly Brothers",
+      "The Righteous Brothers"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDE6Mw=="
+  },
+  {
+    "id": "mus-5060-42",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Only You (And You Alone)» (1955) og «The Great Pretender»?",
+    "options": [
+      "The Coasters",
+      "The Drifters",
+      "The Platters",
+      "The Everly Brothers"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDI6Mg=="
+  },
+  {
+    "id": "mus-5060-43",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Bye Bye Love» (1957) og «Wake Up Little Susie»?",
+    "options": [
+      "The Beach Boys",
+      "The Everly Brothers",
+      "The Righteous Brothers",
+      "Simon & Garfunkel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDM6MQ=="
+  },
+  {
+    "id": "mus-5060-44",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Sweet Caroline» (1969)?",
+    "options": [
+      "Barry Manilow",
+      "Billy Joel",
+      "Elton John",
+      "Neil Diamond"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDQ6Mw=="
+  },
+  {
+    "id": "mus-5060-45",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Space Oddity» (1969, om Major Tom)?",
+    "options": [
+      "Pink Floyd",
+      "David Bowie",
+      "T. Rex",
+      "Elton John"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDU6MQ=="
+  },
+  {
+    "id": "mus-5060-46",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band ga ut debutalbumet «Led Zeppelin» og «Whole Lotta Love» i 1969?",
+    "options": [
+      "Cream",
+      "Black Sabbath",
+      "Led Zeppelin",
+      "Deep Purple"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDY6Mg=="
+  },
+  {
+    "id": "mus-5060-47",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Blueberry Hill» (1956) og «Ain’t That a Shame» (1955)?",
+    "options": [
+      "Chubby Checker",
+      "Fats Domino",
+      "Chuck Berry",
+      "Little Richard"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDc6MQ=="
+  },
+  {
+    "id": "mus-5060-48",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem gjorde dansen «The Twist» til en verdenssensasjon med sangen ved samme navn i 1960?",
+    "options": [
+      "Sam Cooke",
+      "Fats Domino",
+      "Little Richard",
+      "Chubby Checker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDg6Mw=="
+  },
+  {
+    "id": "mus-5060-49",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Downtown» (1964)?",
+    "options": [
+      "Cilla Black",
+      "Petula Clark",
+      "Lulu",
+      "Sandie Shaw"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNDk6MQ=="
+  },
+  {
+    "id": "mus-5060-50",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I’m a Believer» (1966), som også ble populær igjen i filmen «Shrek»?",
+    "options": [
+      "The Turtles",
+      "The Monkees",
+      "The Beatles",
+      "The Byrds"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTA6MQ=="
+  },
+  {
+    "id": "mus-kla-26",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket kjent verk av Edvard Grieg inneholder «Solveigs sang» og «Anitras dans»?",
+    "options": [
+      "Peer Gynt",
+      "Haugtussa",
+      "Holbergsuiten",
+      "Klaverkonsert i a-moll"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yNjow"
+  },
+  {
+    "id": "mus-kla-27",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte operaen «Barberen i Sevilla» og «Wilhelm Tell»-ouverturen?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Giuseppe Verdi",
+      "Giacomo Puccini",
+      "Gioachino Rossini"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yNzoz"
+  },
+  {
+    "id": "mus-kla-28",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte orkestersuiten «Planetene» (The Planets)?",
+    "options": [
+      "Gustav Holst",
+      "Benjamin Britten",
+      "Ralph Vaughan Williams",
+      "Edward Elgar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yODow"
+  },
+  {
+    "id": "mus-kla-29",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte det musikalske eventyret «Peter og ulven»?",
+    "options": [
+      "Pjotr Tsjajkovskij",
+      "Sergej Prokofjev",
+      "Dmitrij Sjostakovitsj",
+      "Igor Stravinskij"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0yOTox"
+  },
+  {
+    "id": "mus-kla-30",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal handler om den grønne heksa Elphaba og Glinda i landet Oz (før Dorothy kom)?",
+    "options": [
+      "Frozen",
+      "Into the Woods",
+      "The Wizard of Oz",
+      "Wicked"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zMDoz"
+  },
+  {
+    "id": "mus-kla-31",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen om foreldreløse Annie som synger «Tomorrow»?",
+    "options": [
+      "Mary Poppins",
+      "Oliver!",
+      "Matilda",
+      "Annie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zMToz"
+  },
+  {
+    "id": "mus-kla-32",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen der hovedpersonen synger «Supercalifragilisticexpialidocious»?",
+    "options": [
+      "Chitty Chitty Bang Bang",
+      "Mary Poppins",
+      "The Sound of Music",
+      "My Fair Lady"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zMjox"
+  },
+  {
+    "id": "mus-kla-33",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen basert på George Bernard Shaws «Pygmalion», der professor Higgins lærer Eliza Doolittle å snakke pent?",
+    "options": [
+      "Hello, Dolly!",
+      "Singin’ in the Rain",
+      "Oliver!",
+      "My Fair Lady"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zMzoz"
+  },
+  {
+    "id": "mus-kla-34",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte den 9. symfonien med «Ode til gleden» (An die Freude) som i dag er Europas hymne?",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Johannes Brahms",
+      "Franz Schubert"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zNDox"
+  },
+  {
+    "id": "mus-kla-35",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken berømt komponist ble døv mot slutten av livet, men fortsatte likevel å komponere mesterverk?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi",
+      "Frédéric Chopin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zNTow"
+  },
+  {
+    "id": "mus-kla-36",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva kalles en kvinnelig operastemme som ligger høyest i toneleie?",
+    "options": [
+      "Alt",
+      "Mezzosopran",
+      "Sopran",
+      "Tenor"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zNjoy"
+  },
+  {
+    "id": "mus-kla-37",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva kalles den lyseste (høyeste) vanlige mannsstemmen i opera?",
+    "options": [
+      "Baryton",
+      "Tenor",
+      "Bass",
+      "Alt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zNzox"
+  },
+  {
+    "id": "mus-kla-38",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem var de tre verdensberømte tenorene som opptrådte sammen som «De tre tenorer» (Luciano Pavarotti, Plácido Domingo og ...)?",
+    "options": [
+      "Andrea Bocelli",
+      "Enrico Caruso",
+      "José Carreras",
+      "Jonas Kaufmann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zODoy"
+  },
+  {
+    "id": "mus-kla-39",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken finsk komponist skrev det nasjonalromantiske verket «Finlandia»?",
+    "options": [
+      "Einojuhani Rautavaara",
+      "Edvard Grieg",
+      "Carl Nielsen",
+      "Jean Sibelius"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0zOToz"
+  },
+  {
+    "id": "mus-kla-40",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket kjent orkesterstykke av Camille Saint-Saëns skildrer ulike dyr som løver, elefanter og svaner?",
+    "options": [
+      "Dyrenes karneval",
+      "Peter og ulven",
+      "De fire årstider",
+      "Bilder på en utstilling"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00MDow"
+  },
+  {
+    "id": "mus-kla-41",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen som foregår på «Kit Kat Club» i Berlin rundt 1930 (med Liza Minnelli i filmversjonen)?",
+    "options": [
+      "Burlesque",
+      "Cabaret",
+      "Chicago",
+      "Moulin Rouge!"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00MTox"
+  },
+  {
+    "id": "mus-kla-42",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal handler om de fengslede kvinnene Roxie Hart og Velma Kelly på 1920-tallet?",
+    "options": [
+      "Guys and Dolls",
+      "Chicago",
+      "Cabaret",
+      "Dreamgirls"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00Mjox"
+  },
+  {
+    "id": "mus-kla-43",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem skrev rockeoperaen «Jesus Christ Superstar» sammen med tekstforfatter Tim Rice?",
+    "options": [
+      "Freddie Mercury",
+      "Elton John",
+      "Andrew Lloyd Webber",
+      "Benny Andersson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00Mzoy"
+  },
+  {
+    "id": "mus-kla-44",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal fra 1979 handler om en hevngjerrig barberer i London som samarbeider med bakerfruen Mrs. Lovett?",
+    "options": [
+      "The Phantom of the Opera",
+      "Sweeney Todd",
+      "Oliver!",
+      "Jekyll & Hyde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00NDox"
+  },
+  {
+    "id": "mus-kla-45",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva kalles det kjente operahuset i Milano?",
+    "options": [
+      "Covent Garden",
+      "La Fenice",
+      "La Scala (Teatro alla Scala)",
+      "Teatro Colón"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00NToy"
+  },
+  {
+    "id": "mus-kla-46",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket berømt operahus i Australia har et tak som ligner hvite seil?",
+    "options": [
+      "Brisbane Opera",
+      "Perth Concert Hall",
+      "Operahuset i Melbourne",
+      "Operahuset i Sydney"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00Njoz"
+  },
+  {
+    "id": "mus-kla-47",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Vårofferet» (Le Sacre du printemps), som skapte skandale og opptøyer på premieren i Paris i 1913?",
+    "options": [
+      "Claude Debussy",
+      "Igor Stravinskij",
+      "Sergej Prokofjev",
+      "Maurice Ravel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00Nzox"
+  },
+  {
+    "id": "mus-kla-48",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken østerriksk komponist ble kalt «Symfoniens far» og skrev over 100 symfonier?",
+    "options": [
+      "Joseph Haydn",
+      "Wolfgang Amadeus Mozart",
+      "Franz Schubert",
+      "Anton Bruckner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00ODow"
+  },
+  {
+    "id": "mus-kla-49",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Pomp and Circumstance» (marsj nr. 1), ofte brukt ved eksamensseremonier og «Last Night of the Proms»?",
+    "options": [
+      "Gustav Holst",
+      "Edward Elgar",
+      "Henry Purcell",
+      "Benjamin Britten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS00OTox"
+  },
+  {
+    "id": "mus-kla-50",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal har sanger som «Circle of Life», «Hakuna Matata» og «Can You Feel the Love Tonight»?",
+    "options": [
+      "Løvenes konge (The Lion King)",
+      "Tarzan",
+      "Aladdin",
+      "Skjønnheten og udyret"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01MDow"
+  },
+  {
+    "id": "mus-5060-51",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Fever» (1958)?",
+    "options": [
+      "Billie Holiday",
+      "Peggy Lee",
+      "Etta James",
+      "Ella Fitzgerald"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTE6MQ=="
+  },
+  {
+    "id": "mus-5060-52",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «At Last» (1960)?",
+    "options": [
+      "Diana Ross",
+      "Aretha Franklin",
+      "Nina Simone",
+      "Etta James"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTI6Mw=="
+  },
+  {
+    "id": "mus-5060-53",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Feeling Good» (1965) og «Sinnerman»?",
+    "options": [
+      "Billie Holiday",
+      "Nina Simone",
+      "Ella Fitzgerald",
+      "Etta James"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTM6MQ=="
+  },
+  {
+    "id": "mus-5060-54",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Dream a Little Dream of Me» (den berømte versjonen fra 1968)?",
+    "options": [
+      "Cass Elliot (Mama Cass)",
+      "Doris Day",
+      "Cher",
+      "Nancy Sinatra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTQ6MA=="
+  },
+  {
+    "id": "mus-5060-55",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Que Sera, Sera (Whatever Will Be, Will Be)» i 1956?",
+    "options": [
+      "Marilyn Monroe",
+      "Julie Andrews",
+      "Judy Garland",
+      "Doris Day"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTU6Mw=="
+  },
+  {
+    "id": "mus-5060-56",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I Got You Babe» sammen med Sonny Bono i 1965?",
+    "options": [
+      "Barbra Streisand",
+      "Dolly Parton",
+      "Tina Turner",
+      "Cher (Sonny & Cher)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTY6Mw=="
+  },
+  {
+    "id": "mus-5060-57",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket svensk-norsk eller britisk instrumentalband hadde hits som «Apache» (1960) med Hank Marvin på gitar?",
+    "options": [
+      "The Ventures",
+      "The Tornados",
+      "The Shadows",
+      "The Spotnicks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTc6Mg=="
+  },
+  {
+    "id": "mus-5060-58",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Paint It, Black» (1966) og «Sympathy for the Devil» (1968)?",
+    "options": [
+      "The Rolling Stones",
+      "The Animals",
+      "The Doors",
+      "The Beatles"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTg6MA=="
+  },
+  {
+    "id": "mus-5060-59",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «All You Need Is Love» (1967) og «Strawberry Fields Forever» (1967)?",
+    "options": [
+      "The Byrds",
+      "The Beach Boys",
+      "Pink Floyd",
+      "The Beatles"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNTk6Mw=="
+  },
+  {
+    "id": "mus-5060-60",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Mr. Tambourine Man» i en berømt folk-rock-versjon i 1965 (skrevet av Bob Dylan)?",
+    "options": [
+      "Crosby, Stills & Nash",
+      "The Byrds",
+      "The Mamas & the Papas",
+      "Simon & Garfunkel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjA6MQ=="
+  },
+  {
+    "id": "mus-5060-61",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «San Francisco (Be Sure to Wear Flowers in Your Hair)» i 1967?",
+    "options": [
+      "Bob Dylan",
+      "Cat Stevens",
+      "Scott McKenzie",
+      "Donovan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjE6Mg=="
+  },
+  {
+    "id": "mus-5060-62",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Happy Together» (1967)?",
+    "options": [
+      "The Monkees",
+      "The Beach Boys",
+      "The Association",
+      "The Turtles"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjI6Mw=="
+  },
+  {
+    "id": "mus-5060-63",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «A Whiter Shade of Pale» (1967) med det karakteristiske orgelet?",
+    "options": [
+      "Deep Purple",
+      "The Moody Blues",
+      "Procol Harum",
+      "Traffic"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjM6Mg=="
+  },
+  {
+    "id": "mus-5060-64",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Nights in White Satin» (1967)?",
+    "options": [
+      "Procol Harum",
+      "King Crimson",
+      "Pink Floyd",
+      "The Moody Blues"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjQ6Mw=="
+  },
+  {
+    "id": "mus-5060-65",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken britisk sangerinne hadde en stor hit med «The Look of Love» i 1967 og «I Only Want to Be with You» i 1963?",
+    "options": [
+      "Marianne Faithfull",
+      "Petula Clark",
+      "Cilla Black",
+      "Dusty Springfield"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjU6Mw=="
+  },
+  {
+    "id": "mus-5060-66",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Brown Eyed Girl» (1967)?",
+    "options": [
+      "Bob Dylan",
+      "Rod Stewart",
+      "Van Morrison",
+      "Eric Clapton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjY6Mg=="
+  },
+  {
+    "id": "mus-5060-67",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Sunshine of Your Love» (1967) i supergruppen Cream?",
+    "options": [
+      "Jimi Hendrix",
+      "Jeff Beck",
+      "Eric Clapton (med Jack Bruce og Ginger Baker)",
+      "Jimmy Page"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjc6Mg=="
+  },
+  {
+    "id": "mus-5060-68",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Born to Be Wild» (1968), kjent fra filmen «Easy Rider»?",
+    "options": [
+      "The Doors",
+      "Steppenwolf",
+      "Lynyrd Skynyrd",
+      "Creedence Clearwater Revival"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjg6MQ=="
+  },
+  {
+    "id": "mus-5060-69",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Jackson» i en berømt duett med sin kone June Carter i 1967?",
+    "options": [
+      "Johnny Cash",
+      "Waylon Jennings",
+      "Kris Kristofferson",
+      "Willie Nelson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNjk6MA=="
+  },
+  {
+    "id": "mus-5060-70",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Crazy» (1961, skrevet av Willie Nelson)?",
+    "options": [
+      "Patsy Cline",
+      "Loretta Lynn",
+      "Dolly Parton",
+      "Tammy Wynette"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzA6MA=="
+  },
+  {
+    "id": "mus-5060-71",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Stand by Your Man» (1968)?",
+    "options": [
+      "Loretta Lynn",
+      "Patsy Cline",
+      "Tammy Wynette",
+      "Dolly Parton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzE6Mg=="
+  },
+  {
+    "id": "mus-5060-72",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Summertime Blues» (1958)?",
+    "options": [
+      "Gene Vincent",
+      "Eddie Cochran",
+      "Buddy Holly",
+      "Bill Haley"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzI6MQ=="
+  },
+  {
+    "id": "mus-5060-73",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Be-Bop-A-Lula» (1956)?",
+    "options": [
+      "Eddie Cochran",
+      "Carl Perkins",
+      "Jerry Lee Lewis",
+      "Gene Vincent"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzM6Mw=="
+  },
+  {
+    "id": "mus-5060-74",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem skrev og spilte inn originalen til «Blue Suede Shoes» i 1955 (før Elvis)?",
+    "options": [
+      "Chuck Berry",
+      "Johnny Cash",
+      "Buddy Holly",
+      "Carl Perkins"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzQ6Mw=="
+  },
+  {
+    "id": "mus-5060-75",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I Want You Back» og «ABC» i 1969/1970 da Michael Jackson var bare 11 år gammel?",
+    "options": [
+      "The Four Tops",
+      "Sly & the Family Stone",
+      "The Jackson 5",
+      "The Temptations"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzU6Mg=="
+  },
+  {
+    "id": "mus-kla-51",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen som handler om gjengen på Broadway-showet «Rent» (med sangen «Seasons of Love»)?",
+    "options": [
+      "Hair",
+      "Rent",
+      "Tick, Tick... Boom!",
+      "A Chorus Line"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01MTox"
+  },
+  {
+    "id": "mus-kla-52",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken hippiemusikal fra 1967 har sanger som «Aquarius» og «Let the Sunshine In»?",
+    "options": [
+      "Jesus Christ Superstar",
+      "Grease",
+      "Hair",
+      "Tommy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01Mjoy"
+  },
+  {
+    "id": "mus-kla-53",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Ungarsk rapsodi nr. 2» og var kjent som 1800-tallets største pianovirtuos?",
+    "options": [
+      "Robert Schumann",
+      "Frédéric Chopin",
+      "Johannes Brahms",
+      "Franz Liszt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01Mzoz"
+  },
+  {
+    "id": "mus-kla-54",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Gymnopédie nr. 1» for piano?",
+    "options": [
+      "Erik Satie",
+      "Claude Debussy",
+      "Frédéric Chopin",
+      "Maurice Ravel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01NDow"
+  },
+  {
+    "id": "mus-kla-55",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken tysk komponist skrev «Vuggesang» (Wiegenlied) og fire kjente symfonier?",
+    "options": [
+      "Felix Mendelssohn",
+      "Robert Schumann",
+      "Johannes Brahms",
+      "Ludwig van Beethoven"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01NToy"
+  },
+  {
+    "id": "mus-kla-56",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Bryllupsmarsj» til Shakespeares «En midtsommernattsdrøm»?",
+    "options": [
+      "Edvard Grieg",
+      "Richard Wagner",
+      "Johann Sebastian Bach",
+      "Felix Mendelssohn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01Njoz"
+  },
+  {
+    "id": "mus-kla-57",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken tsjekkisk komponist skrev Symfoni nr. 9 «Fra den nye verden»?",
+    "options": [
+      "Bedřich Smetana",
+      "Leoš Janáček",
+      "Gustav Mahler",
+      "Antonín Dvořák"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01Nzoz"
+  },
+  {
+    "id": "mus-kla-58",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte symfonidiktet «Moldau» (Vltava) om elven som renner gjennom Praha?",
+    "options": [
+      "Bedřich Smetana",
+      "Johannes Brahms",
+      "Franz Schubert",
+      "Antonín Dvořák"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01ODow"
+  },
+  {
+    "id": "mus-kla-59",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Måneskinnssonaten» (Pianosonate nr. 14)?",
+    "options": [
+      "Ludwig van Beethoven",
+      "Frédéric Chopin",
+      "Wolfgang Amadeus Mozart",
+      "Franz Liszt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS01OTow"
+  },
+  {
+    "id": "mus-kla-60",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Eine kleine Nachtmusik»?",
+    "options": [
+      "Joseph Haydn",
+      "Wolfgang Amadeus Mozart",
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02MDox"
+  },
+  {
+    "id": "mus-kla-61",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken opera av Giacomo Puccini har handlingen lagt til Japan og handler om geishaen Cio-Cio-San?",
+    "options": [
+      "Madama Butterfly",
+      "Tosca",
+      "Turandot",
+      "La Bohème"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02MTow"
+  },
+  {
+    "id": "mus-kla-62",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter den kjente arien som synger «Figaro! Figaro! Figaro!» i Rossinis «Barberen i Sevilla»?",
+    "options": [
+      "Largo al factotum",
+      "Nessun dorma",
+      "La donna è mobile",
+      "Habanera"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02Mjow"
+  },
+  {
+    "id": "mus-kla-63",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken norsk operasangerinne (1895–1962) ble kalt «århundrets stemme» og sang ved Metropolitan Opera i New York?",
+    "options": [
+      "Lise Davidsen",
+      "Birgit Nilsson",
+      "Kirsten Flagstad",
+      "Sissel Kyrkjebø"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02Mzoy"
+  },
+  {
+    "id": "mus-kla-64",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken norsk sopran har de siste årene blitt regnet som en av verdens aller fremste operastjerner (blant annet i Wagner-roller)?",
+    "options": [
+      "Lise Davidsen",
+      "Marita Sølberg",
+      "Kirsten Flagstad",
+      "Solveig Kringlebotn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02NDow"
+  },
+  {
+    "id": "mus-kla-65",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen der en kjøttetende plante heter Audrey II?",
+    "options": [
+      "The Rocky Horror Show",
+      "Little Shop of Horrors",
+      "Sweeney Todd",
+      "Beetlejuice"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02NTox"
+  },
+  {
+    "id": "mus-kla-66",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken kultmusikal fra 1973 handler om Dr. Frank-N-Furter og har sangen «Time Warp»?",
+    "options": [
+      "The Rocky Horror Show",
+      "Little Shop of Horrors",
+      "Grease",
+      "Cabaret"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02Njow"
+  },
+  {
+    "id": "mus-kla-67",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen om en gruppe katter som samles én natt i året for å velge hvem som skal få et nytt liv?",
+    "options": [
+      "Cats",
+      "Wicked",
+      "Starlight Express",
+      "The Lion King"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02Nzow"
+  },
+  {
+    "id": "mus-kla-68",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem skrev musikken til musikalen «Chess» (sammen med Tim Rice)?",
+    "options": [
+      "Elton John",
+      "Andrew Lloyd Webber",
+      "Benny Andersson og Björn Ulvaeus (fra ABBA)",
+      "Sting"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02ODoy"
+  },
+  {
+    "id": "mus-kla-69",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken kjent norsk musikal handler om den skrytende bygdekremmeren fra Olderdalen, gjort udødelig av Rolv Wesenlund?",
+    "options": [
+      "Which Witch",
+      "Bør Børson jr.",
+      "Trost i taklampa",
+      "Ungen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS02OTox"
+  },
+  {
+    "id": "mus-kla-70",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket instrument spiller den norske verdensstjernen Leif Ove Andsnes?",
+    "options": [
+      "Cello",
+      "Piano",
+      "Trompet",
+      "Fiolin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03MDox"
+  },
+  {
+    "id": "mus-kla-71",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket instrument spiller den norske verdensstjernen Truls Mørk?",
+    "options": [
+      "Bratsj",
+      "Cello",
+      "Fiolin",
+      "Piano"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03MTox"
+  },
+  {
+    "id": "mus-kla-72",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket instrument spiller Ole Edvard Antonsen?",
+    "options": [
+      "Saksofon",
+      "Trompet",
+      "Klarinett",
+      "Trombone"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03Mjox"
+  },
+  {
+    "id": "mus-kla-73",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalske verk der én solist spiller sammen med et helt symfoniorkester (f.eks. Griegs i a-moll)?",
+    "options": [
+      "Symfoni",
+      "Kvartett",
+      "Konsert (solokonsert)",
+      "Sonate"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03Mzoy"
+  },
+  {
+    "id": "mus-kla-74",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvor mange musikere spiller i en strykekvartett?",
+    "options": [
+      "5",
+      "6",
+      "4 (to fioliner, bratsj og cello)",
+      "3"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03NDoy"
+  },
+  {
+    "id": "mus-kla-75",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva betyr det italienske musikkuttrykket «Allegro» i et noteark?",
+    "options": [
+      "Raskt og livlig",
+      "Høyt og kraftig",
+      "Svært sakte",
+      "Stille og svakt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03NTow"
+  },
+  {
+    "id": "mus-5060-76",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Ain’t No Mountain High Enough» i duett i 1967?",
+    "options": [
+      "Aretha Franklin og Otis Redding",
+      "Diana Ross og Lionel Richie",
+      "Marvin Gaye og Tammi Terrell",
+      "Sam & Dave"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzY6Mg=="
+  },
+  {
+    "id": "mus-5060-77",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «My Way» (1969), med engelsk tekst av Paul Anka basert på en fransk melodi?",
+    "options": [
+      "Nat King Cole",
+      "Sammy Davis jr.",
+      "Frank Sinatra",
+      "Dean Martin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzc6Mg=="
+  },
+  {
+    "id": "mus-5060-78",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Volare (Nel blu, dipinto di blu)» som ble en kjempehit i 1958?",
+    "options": [
+      "Adriano Celentano",
+      "Domenico Modugno",
+      "Andrea Bocelli",
+      "Dean Martin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzg6MQ=="
+  },
+  {
+    "id": "mus-5060-79",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken norsk sanger og låtskriver hadde en stor slager med «Jeg vil ha en blå ballong» i 1966?",
+    "options": [
+      "Jens Book-Jenssen",
+      "Arne Bendiksen",
+      "Vidar Sandbeck",
+      "Alf Prøysen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtNzk6MQ=="
+  },
+  {
+    "id": "mus-5060-80",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Unforgettable» (1951) og «Mona Lisa» (1950)?",
+    "options": [
+      "Frank Sinatra",
+      "Ray Charles",
+      "Nat King Cole",
+      "Louis Armstrong"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODA6Mg=="
+  },
+  {
+    "id": "mus-5060-81",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «That’s Amore» (1953) og «Everybody Loves Somebody» (1964)?",
+    "options": [
+      "Frank Sinatra",
+      "Perry Como",
+      "Dean Martin",
+      "Tony Bennett"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODE6Mg=="
+  },
+  {
+    "id": "mus-5060-82",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I Left My Heart in San Francisco» (1962)?",
+    "options": [
+      "Bing Crosby",
+      "Tony Bennett",
+      "Frank Sinatra",
+      "Dean Martin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODI6MQ=="
+  },
+  {
+    "id": "mus-5060-83",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «A Change Is Gonna Come» (1964) og «Cupid» (1961)?",
+    "options": [
+      "Sam Cooke",
+      "Otis Redding",
+      "Al Green",
+      "Marvin Gaye"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODM6MA=="
+  },
+  {
+    "id": "mus-5060-84",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Mustang Sally» (1966) og «In the Midnight Hour» (1965)?",
+    "options": [
+      "Percy Sledge",
+      "Otis Redding",
+      "James Brown",
+      "Wilson Pickett"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODQ6Mw=="
+  },
+  {
+    "id": "mus-5060-85",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I Put a Spell on You» (1956), kjent for sin teatralske stil?",
+    "options": [
+      "Chuck Berry",
+      "Little Richard",
+      "Bo Diddley",
+      "Screamin’ Jay Hawkins"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODU6Mw=="
+  },
+  {
+    "id": "mus-5060-86",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Maybellene» (1955) og «Roll Over Beethoven» (1956)?",
+    "options": [
+      "Jerry Lee Lewis",
+      "Chuck Berry",
+      "Elvis Presley",
+      "Buddy Holly"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODY6MQ=="
+  },
+  {
+    "id": "mus-5060-87",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «California Girls» (1965) og «Wouldn’t It Be Nice» (1966)?",
+    "options": [
+      "The Beach Boys",
+      "The Byrds",
+      "The Beatles",
+      "The Monkees"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODc6MA=="
+  },
+  {
+    "id": "mus-5060-88",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Come Together» og «Here Comes the Sun» på albumet Abbey Road (1969)?",
+    "options": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Kinks",
+      "Pink Floyd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODg6MA=="
+  },
+  {
+    "id": "mus-5060-89",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Fortunate Son» (1969)?",
+    "options": [
+      "The Doors",
+      "Creedence Clearwater Revival",
+      "Led Zeppelin",
+      "Buffalo Springfield"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtODk6MQ=="
+  },
+  {
+    "id": "mus-5060-90",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «For What It’s Worth» (1966, kjent for linjen «Stop, children, what’s that sound»)?",
+    "options": [
+      "The Doors",
+      "The Byrds",
+      "Buffalo Springfield",
+      "Simon & Garfunkel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTA6Mg=="
+  },
+  {
+    "id": "mus-5060-91",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Piece of My Heart» (1968) sammen med Big Brother and the Holding Company?",
+    "options": [
+      "Stevie Nicks",
+      "Janis Joplin",
+      "Joni Mitchell",
+      "Grace Slick"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTE6MQ=="
+  },
+  {
+    "id": "mus-5060-92",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «White Rabbit» (1967) og «Somebody to Love» med Jefferson Airplane?",
+    "options": [
+      "Grace Slick",
+      "Joan Baez",
+      "Cher",
+      "Janis Joplin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTI6MA=="
+  },
+  {
+    "id": "mus-5060-93",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Suzanne» (1967)?",
+    "options": [
+      "Cat Stevens",
+      "Nick Drake",
+      "Leonard Cohen",
+      "Bob Dylan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTM6Mg=="
+  },
+  {
+    "id": "mus-5060-94",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Both Sides, Now» (kjent versjon i 1969) og skrev «Big Yellow Taxi»?",
+    "options": [
+      "Janis Joplin",
+      "Joni Mitchell",
+      "Carole King",
+      "Joan Baez"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTQ6MQ=="
+  },
+  {
+    "id": "mus-5060-95",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Be My Baby» (1963), produsert av Phil Spector?",
+    "options": [
+      "The Shirelles",
+      "The Crystals",
+      "The Ronettes",
+      "The Supremes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTU6Mg=="
+  },
+  {
+    "id": "mus-5060-96",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Under the Boardwalk» (1964) og «Save the Last Dance for Me» (1960)?",
+    "options": [
+      "The Drifters",
+      "The Temptations",
+      "The Platters",
+      "The Coasters"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTY6MA=="
+  },
+  {
+    "id": "mus-5060-97",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Walk On By» (1964) og «I Say a Little Prayer» (1967)?",
+    "options": [
+      "Diana Ross",
+      "Dusty Springfield",
+      "Aretha Franklin",
+      "Dionne Warwick"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTc6Mw=="
+  },
+  {
+    "id": "mus-5060-98",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «The Girl from Ipanema» sammen med Stan Getz i 1964?",
+    "options": [
+      "Peggy Lee",
+      "Astrud Gilberto",
+      "Nina Simone",
+      "Ella Fitzgerald"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTg6MQ=="
+  },
+  {
+    "id": "mus-5060-99",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang den norske Grand Prix-vinneren «Oj, oj, oj, så glad jeg skal bli» i 1969?",
+    "options": [
+      "Nora Brockstedt",
+      "Wenche Myhre",
+      "Kirsti Sparboe",
+      "Åse Kleveland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtOTk6Mg=="
+  },
+  {
+    "id": "mus-5060-100",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang den norske slageren «Voi-voi» i 1960 (Norges aller første bidrag i Eurovision Song Contest)?",
+    "options": [
+      "Grynet Molvig",
+      "Nora Brockstedt",
+      "Wenche Myhre",
+      "Kirsti Sparboe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLTUwNjAtMTAwOjE="
+  },
+  {
+    "id": "mus-kla-76",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva betyr det italienske musikkuttrykket «Forte» (forkortet f)?",
+    "options": [
+      "Raskt",
+      "Svakt og stille",
+      "Sakte",
+      "Kraftig og sterkt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03Njoz"
+  },
+  {
+    "id": "mus-kla-77",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva betyr det italienske musikkuttrykket «Piano» (forkortet p)?",
+    "options": [
+      "Veldig fort",
+      "Gradvis raskere",
+      "Svakt og stille",
+      "Kraftig"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03Nzoy"
+  },
+  {
+    "id": "mus-kla-78",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Ave Maria» (Ellens dritte Gesang) og «Erlkönig»?",
+    "options": [
+      "Franz Schubert",
+      "Ludwig van Beethoven",
+      "Robert Schumann",
+      "Johannes Brahms"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03ODow"
+  },
+  {
+    "id": "mus-kla-79",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Bilder på en utstilling» (opprinnelig for piano, senere orkestrert av Ravel)?",
+    "options": [
+      "Aleksandr Borodin",
+      "Modest Musorgskij",
+      "Pjotr Tsjajkovskij",
+      "Nikolaj Rimskij-Korsakov"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS03OTox"
+  },
+  {
+    "id": "mus-kla-80",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Humlens flukt» (fra operaen «Tsar Saltan»)?",
+    "options": [
+      "Nikolaj Rimskij-Korsakov",
+      "Sergej Prokofjev",
+      "Igor Stravinskij",
+      "Modest Musorgskij"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04MDow"
+  },
+  {
+    "id": "mus-kla-81",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Rhapsody in Blue» og operaen «Porgy and Bess»?",
+    "options": [
+      "Aaron Copland",
+      "Cole Porter",
+      "George Gershwin",
+      "Leonard Bernstein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04MToy"
+  },
+  {
+    "id": "mus-kla-82",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte musikken til musikalen «West Side Story»?",
+    "options": [
+      "Leonard Bernstein",
+      "Andrew Lloyd Webber",
+      "George Gershwin",
+      "Stephen Sondheim"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04Mjow"
+  },
+  {
+    "id": "mus-kla-83",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen om gatetjuven i London som roper «Consider Yourself» og «Food, Glorious Food»?",
+    "options": [
+      "Annie",
+      "Matilda",
+      "Oliver!",
+      "Newsies"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04Mzoy"
+  },
+  {
+    "id": "mus-kla-84",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal er basert på Roald Dahls bok om en veldig smart jente med magiske krefter og en streng rektor?",
+    "options": [
+      "Charlie og sjokoladefabrikken",
+      "Matilda",
+      "Wicked",
+      "Annie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04NDox"
+  },
+  {
+    "id": "mus-kla-85",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter den norske folkemusikk-inspirerte musikalen/rockeoperaen fra 1992 av Benedicte Adrian og Ingrid Bjørnov?",
+    "options": [
+      "Trost i taklampa",
+      "Which Witch",
+      "Bør Børson jr.",
+      "Peer Gynt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04NTox"
+  },
+  {
+    "id": "mus-kla-86",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Adagio for Strings»?",
+    "options": [
+      "Leonard Bernstein",
+      "Aaron Copland",
+      "Samuel Barber",
+      "John Williams"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04Njoy"
+  },
+  {
+    "id": "mus-kla-87",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte «Canon in D» (Kanon i D-dur), som ofte spilles i bryllup?",
+    "options": [
+      "Johann Sebastian Bach",
+      "Georg Friedrich Händel",
+      "Johann Pachelbel",
+      "Antonio Vivaldi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04Nzoy"
+  },
+  {
+    "id": "mus-kla-88",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken norsk komponist skrev «Sæterjentens søndag» og var en berømt fiolinvirtuos på 1800-tallet?",
+    "options": [
+      "Halfdan Kjerulf",
+      "Ole Bull",
+      "Edvard Grieg",
+      "Johan Halvorsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04ODox"
+  },
+  {
+    "id": "mus-kla-89",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem komponerte musikken til den norske nasjonalsangen «Ja, vi elsker dette landet»?",
+    "options": [
+      "Ole Bull",
+      "Edvard Grieg",
+      "Rikard Nordraak",
+      "Johan Svendsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS04OToy"
+  },
+  {
+    "id": "mus-kla-90",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter den kjente operaen av Wolfgang Amadeus Mozart der «Nattens dronning» synger en berømt, skyhøy arie?",
+    "options": [
+      "Figaros bryllup",
+      "Così fan tutte",
+      "Don Giovanni",
+      "Tryllefløyten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05MDoz"
+  },
+  {
+    "id": "mus-kla-91",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvem sang arien «Nessun dorma» så berømt under fotball-VM i Italia i 1990 at den gikk til topps på hitlistene?",
+    "options": [
+      "José Carreras",
+      "Andrea Bocelli",
+      "Plácido Domingo",
+      "Luciano Pavarotti"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05MToz"
+  },
+  {
+    "id": "mus-kla-92",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen der Gene Kelly danser og synger med paraply i regnet (filmmusikal fra 1952)?",
+    "options": [
+      "Top Hat",
+      "Guys and Dolls",
+      "An American in Paris",
+      "Singin’ in the Rain"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05Mjoz"
+  },
+  {
+    "id": "mus-kla-93",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter musikalen fra 1964 om melkemannen Tevje i en jødisk landsby i Russland (med sangen «If I Were a Rich Man»)?",
+    "options": [
+      "Cabaret",
+      "My Fair Lady",
+      "Spelemann på taket (Fiddler on the Roof)",
+      "Hello, Dolly!"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05Mzoy"
+  },
+  {
+    "id": "mus-kla-94",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket instrument har vanligvis 88 tangenter (52 hvite og 36 svarte)?",
+    "options": [
+      "Orgel",
+      "Piano (flygel)",
+      "Trekkspill",
+      "Cembalo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05NDox"
+  },
+  {
+    "id": "mus-kla-95",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvor mange strenger har en vanlig konsertfiolin?",
+    "options": [
+      "3 strenger",
+      "5 strenger",
+      "6 strenger",
+      "4 strenger"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05NToz"
+  },
+  {
+    "id": "mus-kla-96",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket strykeinstrument er størst og har dypest klang i et vanlig symfoniorkester?",
+    "options": [
+      "Fiolin",
+      "Cello",
+      "Kontrabass",
+      "Bratsj"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05Njoy"
+  },
+  {
+    "id": "mus-kla-97",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilket treblåseinstrument brukes ofte for å gi «stemmetonen» (en ren A) som hele symfoniorkesteret stemmer etter før konserten?",
+    "options": [
+      "Klarinett",
+      "Obo",
+      "Fagott",
+      "Tverrfløyte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05Nzox"
+  },
+  {
+    "id": "mus-kla-98",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva kalles pinnen som en dirigent bruker for å lede et orkester?",
+    "options": [
+      "Notepinne",
+      "Taktstokk",
+      "Bue",
+      "Dirigentstav"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05ODox"
+  },
+  {
+    "id": "mus-kla-99",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hvilken musikal handler om tenåringen Evan Hansen og et brev som blir misforstått?",
+    "options": [
+      "Dear Evan Hansen",
+      "Be More Chill",
+      "Spring Awakening",
+      "Next to Normal"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS05OTow"
+  },
+  {
+    "id": "mus-kla-100",
+    "category": "Musikk",
+    "subcategory": "Musikaler, opera & klassisk",
+    "question": "Hva heter den berømte nyttårskonserten som hvert år sendes på TV 1. januar fra Musikverein i Østerrike?",
+    "options": [
+      "Proms i London",
+      "Bayreuth-festivalen",
+      "Salzburg-festivalen",
+      "Nyttårskonserten i Wien"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXVzLWtsYS0xMDA6Mw=="
   }
 ]

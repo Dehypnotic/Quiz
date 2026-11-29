@@ -5598,5 +5598,1405 @@
     ],
     "addedAt": "2026-11-29",
     "answerToken": "bGl0LXRlZy0xMDA6MA=="
+  },
+  {
+    "id": "lit-ver-1",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev tragediene «Romeo og Julie», «Hamlet» og «Macbeth»?",
+    "options": [
+      "William Shakespeare",
+      "Charles Dickens",
+      "Christopher Marlowe",
+      "Oscar Wilde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xOjA="
+  },
+  {
+    "id": "lit-ver-2",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter hovedpersonen i Miguel de Cervantes’ klassiker «Don Quijote», som kjemper mot vindmøller?",
+    "options": [
+      "Sancho Panza",
+      "Don Quijote (Alonso Quijano)",
+      "El Cid",
+      "Cyrano de Bergerac"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yOjE="
+  },
+  {
+    "id": "lit-ver-3",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev de russiske storverkene «Krig og fred» og «Anna Karenina»?",
+    "options": [
+      "Fjodor Dostojevskij",
+      "Aleksandr Pusjkin",
+      "Lev Tolstoj",
+      "Anton Tsjekhov"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zOjI="
+  },
+  {
+    "id": "lit-ver-4",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Forbrytelse og straff» og «Brødrene Karamasov»?",
+    "options": [
+      "Fjodor Dostojevskij",
+      "Ivan Turgenjev",
+      "Nikolaj Gogol",
+      "Lev Tolstoj"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00OjA="
+  },
+  {
+    "id": "lit-ver-5",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den dystopiske romanen «1984» (om «Storebror ser deg»)?",
+    "options": [
+      "George Orwell",
+      "Ray Bradbury",
+      "Aldous Huxley",
+      "H.G. Wells"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01OjA="
+  },
+  {
+    "id": "lit-ver-6",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Stolthet og fordom» og «Fornuft og følelser»?",
+    "options": [
+      "Emily Brontë",
+      "Charlotte Brontë",
+      "Mary Shelley",
+      "Jane Austen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02OjM="
+  },
+  {
+    "id": "lit-ver-7",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den engelske forfatteren som skrev «Oliver Twist», «David Copperfield» og «Store forventninger»?",
+    "options": [
+      "William Makepeace Thackeray",
+      "Charles Dickens",
+      "Thomas Hardy",
+      "Robert Louis Stevenson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03OjE="
+  },
+  {
+    "id": "lit-ver-8",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Den lille prinsen» (Le Petit Prince)?",
+    "options": [
+      "Albert Camus",
+      "Jules Verne",
+      "Victor Hugo",
+      "Antoine de Saint-Exupéry"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04OjM="
+  },
+  {
+    "id": "lit-ver-9",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «De elendige» (Les Misérables) og «Ringeren i Notre-Dame»?",
+    "options": [
+      "Honoré de Balzac",
+      "Émile Zola",
+      "Victor Hugo",
+      "Alexandre Dumas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05OjI="
+  },
+  {
+    "id": "lit-ver-10",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev eventyrromanene «De tre musketerer» og «Greven av Monte Cristo»?",
+    "options": [
+      "Victor Hugo",
+      "Gustave Flaubert",
+      "Jules Verne",
+      "Alexandre Dumas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xMDoz"
+  },
+  {
+    "id": "lit-ver-11",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev science fiction-klassikerne «En verdensomseiling under havet» og «Jorden rundt på 80 dager»?",
+    "options": [
+      "Jules Verne",
+      "Arthur C. Clarke",
+      "H.G. Wells",
+      "Isaac Asimov"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xMTow"
+  },
+  {
+    "id": "lit-ver-12",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter de to greske eposene «Iliaden» og «Odysseen» sin kjente dikter?",
+    "options": [
+      "Homer",
+      "Vergil",
+      "Euripides",
+      "Sofokles"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xMjow"
+  },
+  {
+    "id": "lit-ver-13",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Den gamle mannen og havet» og «Klokkene ringer for deg»?",
+    "options": [
+      "William Faulkner",
+      "Ernest Hemingway",
+      "F. Scott Fitzgerald",
+      "John Steinbeck"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xMzox"
+  },
+  {
+    "id": "lit-ver-14",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Den store Gatsby» (The Great Gatsby)?",
+    "options": [
+      "Harper Lee",
+      "J.D. Salinger",
+      "F. Scott Fitzgerald",
+      "Ernest Hemingway"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xNDoy"
+  },
+  {
+    "id": "lit-ver-15",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Drep ikke en sangfugl» (To Kill a Mockingbird)?",
+    "options": [
+      "Truman Capote",
+      "Harper Lee",
+      "John Steinbeck",
+      "Toni Morrison"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xNTox"
+  },
+  {
+    "id": "lit-ver-16",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter boken av J.D. Salinger fra 1951 om tenåringen Holden Caulfield?",
+    "options": [
+      "Redderen i rugen (The Catcher in the Rye)",
+      "Veien",
+      "Vredens druer",
+      "Fluenes herre"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xNjow"
+  },
+  {
+    "id": "lit-ver-17",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Fluenes herre» (Lord of the Flies)?",
+    "options": [
+      "Graham Greene",
+      "George Orwell",
+      "Roald Dahl",
+      "William Golding"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xNzoz"
+  },
+  {
+    "id": "lit-ver-18",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Moby Dick», romanen om kaptein Ahab og den hvite hvalen?",
+    "options": [
+      "Edgar Allan Poe",
+      "Mark Twain",
+      "Herman Melville",
+      "Jack London"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xODoy"
+  },
+  {
+    "id": "lit-ver-19",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Huckleberry Finn» og «Tom Sawyer»?",
+    "options": [
+      "Mark Twain",
+      "Herman Melville",
+      "Louisa May Alcott",
+      "Jack London"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xOTow"
+  },
+  {
+    "id": "lit-ver-20",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev romanen «Boktyven» (The Book Thief), der selve Døden er fortelleren?",
+    "options": [
+      "John Boyne",
+      "Markus Zusak",
+      "Anthony Doerr",
+      "Khaled Hosseini"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yMDox"
+  },
+  {
+    "id": "lit-ver-21",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Frankenstein» (1818), ofte regnet som den første science fiction-romanen?",
+    "options": [
+      "Emily Brontë",
+      "Jane Austen",
+      "Bram Stoker",
+      "Mary Shelley"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yMToz"
+  },
+  {
+    "id": "lit-ver-22",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Bildet av Dorian Gray»?",
+    "options": [
+      "Robert Louis Stevenson",
+      "Arthur Conan Doyle",
+      "Oscar Wilde",
+      "Virginia Woolf"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yMjoy"
+  },
+  {
+    "id": "lit-ver-23",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Dr. Jekyll og Mr. Hyde» og «Skatten på sjørøverøya»?",
+    "options": [
+      "Rudyard Kipling",
+      "Robert Louis Stevenson",
+      "Jonathan Swift",
+      "Daniel Defoe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yMzox"
+  },
+  {
+    "id": "lit-ver-24",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Robinson Crusoe» (1719)?",
+    "options": [
+      "Robert Louis Stevenson",
+      "Herman Melville",
+      "Jonathan Swift",
+      "Daniel Defoe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yNDoz"
+  },
+  {
+    "id": "lit-ver-25",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Gullivers reiser» (1726)?",
+    "options": [
+      "Charles Dickens",
+      "Lewis Carroll",
+      "Jonathan Swift",
+      "Daniel Defoe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yNToy"
+  },
+  {
+    "id": "lit-ver-26",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Alice i Eventyrland» (1865)?",
+    "options": [
+      "Lewis Carroll",
+      "L. Frank Baum",
+      "J.M. Barrie",
+      "C.S. Lewis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yNjow"
+  },
+  {
+    "id": "lit-ver-27",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skapte karakteren «Peter Pan» (gutten som aldri blir voksen)?",
+    "options": [
+      "Lewis Carroll",
+      "J.M. Barrie",
+      "Roald Dahl",
+      "A.A. Milne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yNzox"
+  },
+  {
+    "id": "lit-ver-28",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Ole Brumm» (Winnie-the-Pooh)?",
+    "options": [
+      "J.M. Barrie",
+      "Kenneth Grahame",
+      "A.A. Milne",
+      "Beatrix Potter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yODoy"
+  },
+  {
+    "id": "lit-ver-29",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Jungelboken» (om menneskevalpen Mowgli)?",
+    "options": [
+      "Rudyard Kipling",
+      "Robert Louis Stevenson",
+      "Edgar Rice Burroughs",
+      "Jack London"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0yOTow"
+  },
+  {
+    "id": "lit-ver-30",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Når villdyret våkner» og «Ulvehunden»?",
+    "options": [
+      "Mark Twain",
+      "John Steinbeck",
+      "Ernest Hemingway",
+      "Jack London"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zMDoz"
+  },
+  {
+    "id": "lit-ver-31",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Vredens druer» og «Om mus og menn»?",
+    "options": [
+      "Sinclair Lewis",
+      "Ernest Hemingway",
+      "F. Scott Fitzgerald",
+      "John Steinbeck"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zMToz"
+  },
+  {
+    "id": "lit-ver-32",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Forvandlingen» (om Gregor Samsa som våkner som et stort insekt) og «Prosessen»?",
+    "options": [
+      "Stefan Zweig",
+      "Franz Kafka",
+      "Thomas Mann",
+      "Hermann Hesse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zMjox"
+  },
+  {
+    "id": "lit-ver-33",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den tyske klassikeren «Faust» og «Den unge Werthers lidelser»?",
+    "options": [
+      "Johann Wolfgang von Goethe",
+      "Heinrich Heine",
+      "Bertolt Brecht",
+      "Friedrich Schiller"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zMzow"
+  },
+  {
+    "id": "lit-ver-34",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Den guddommelige komedie» (om reisen gjennom Helvete, Skjærsilden og Paradiset)?",
+    "options": [
+      "Giovanni Boccaccio",
+      "Petrarca",
+      "Niccolò Machiavelli",
+      "Dante Alighieri"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zNDoz"
+  },
+  {
+    "id": "lit-ver-35",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Hundre års ensomhet» og fikk Nobelprisen i litteratur i 1982?",
+    "options": [
+      "Mario Vargas Llosa",
+      "Jorge Luis Borges",
+      "Isabel Allende",
+      "Gabriel García Márquez"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zNToz"
+  },
+  {
+    "id": "lit-ver-36",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Åndenes hus» (La casa de los espíritus)?",
+    "options": [
+      "Isabel Allende",
+      "Laura Esquivel",
+      "Gabriel García Márquez",
+      "Elena Ferrante"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zNjow"
+  },
+  {
+    "id": "lit-ver-37",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter romanen av Aldous Huxley fra 1932 om et fremtidssamfunn styrt av teknologi og lykkepillen «soma»?",
+    "options": [
+      "Klokke-appelsinen",
+      "1984",
+      "Fahrenheit 451",
+      "Vidunderlige nye verden (Brave New World)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zNzoz"
+  },
+  {
+    "id": "lit-ver-38",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Fahrenheit 451», der brannmenn har som jobb å brenne bøker?",
+    "options": [
+      "Aldous Huxley",
+      "Ray Bradbury",
+      "George Orwell",
+      "Philip K. Dick"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zODox"
+  },
+  {
+    "id": "lit-ver-39",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Kamerat Napoleon» (Animal Farm), en allegori om den russiske revolusjon?",
+    "options": [
+      "Mikhail Bulgakov",
+      "Fjodor Dostojevskij",
+      "Aldous Huxley",
+      "George Orwell"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0zOToz"
+  },
+  {
+    "id": "lit-ver-40",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Stormfulle høyder» (Wuthering Heights)?",
+    "options": [
+      "Anne Brontë",
+      "Jane Austen",
+      "Charlotte Brontë",
+      "Emily Brontë"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00MDoz"
+  },
+  {
+    "id": "lit-ver-41",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Jane Eyre»?",
+    "options": [
+      "Jane Austen",
+      "Charlotte Brontë",
+      "George Eliot",
+      "Emily Brontë"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00MTox"
+  },
+  {
+    "id": "lit-ver-42",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Madame Bovary» (1856)?",
+    "options": [
+      "Émile Zola",
+      "Gustave Flaubert",
+      "Honoré de Balzac",
+      "Stendhal"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00Mjox"
+  },
+  {
+    "id": "lit-ver-43",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Den fremmede» (L’Étranger) og «Pesten»?",
+    "options": [
+      "Simone de Beauvoir",
+      "Marcel Proust",
+      "Jean-Paul Sartre",
+      "Albert Camus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00Mzoz"
+  },
+  {
+    "id": "lit-ver-44",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev det franske kjempeverket «På sporet av den tapte tid»?",
+    "options": [
+      "Victor Hugo",
+      "Albert Camus",
+      "André Gide",
+      "Marcel Proust"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00NDoz"
+  },
+  {
+    "id": "lit-ver-45",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Mrs. Dalloway» og «Et eget rom»?",
+    "options": [
+      "Agatha Christie",
+      "Jane Austen",
+      "Virginia Woolf",
+      "Doris Lessing"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00NToy"
+  },
+  {
+    "id": "lit-ver-46",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den irske klassikeren «Ulysses» (1922)?",
+    "options": [
+      "W.B. Yeats",
+      "James Joyce",
+      "Oscar Wilde",
+      "Samuel Beckett"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00Njox"
+  },
+  {
+    "id": "lit-ver-47",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev skuespillet «Mens vi venter på Godot»?",
+    "options": [
+      "James Joyce",
+      "Samuel Beckett",
+      "Harold Pinter",
+      "Arthur Miller"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00Nzox"
+  },
+  {
+    "id": "lit-ver-48",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev det amerikanske skuespillet «En handelsreisendes død»?",
+    "options": [
+      "Tennessee Williams",
+      "Eugene O’Neill",
+      "Edward Albee",
+      "Arthur Miller"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00ODoz"
+  },
+  {
+    "id": "lit-ver-49",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev skuespillet «Sporvogn til Begjær» (A Streetcar Named Desire)?",
+    "options": [
+      "Tennessee Williams",
+      "Arthur Miller",
+      "F. Scott Fitzgerald",
+      "Truman Capote"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci00OTow"
+  },
+  {
+    "id": "lit-ver-50",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Tatt av vinden» (Gone with the Wind)?",
+    "options": [
+      "Louisa May Alcott",
+      "Pearl S. Buck",
+      "Harper Lee",
+      "Margaret Mitchell"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01MDoz"
+  },
+  {
+    "id": "lit-ver-51",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Ringenes herre» og «Hobbiten»?",
+    "options": [
+      "J.R.R. Tolkien",
+      "C.S. Lewis",
+      "Terry Pratchett",
+      "George R.R. Martin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01MTow"
+  },
+  {
+    "id": "lit-ver-52",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Legenden om Narnia» (blant annet «Løven, heksa og klesskapet»)?",
+    "options": [
+      "Roald Dahl",
+      "Philip Pullman",
+      "J.R.R. Tolkien",
+      "C.S. Lewis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01Mjoz"
+  },
+  {
+    "id": "lit-ver-53",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Harry Potter»-bøkene?",
+    "options": [
+      "Rick Riordan",
+      "Suzanne Collins",
+      "J.K. Rowling",
+      "Roald Dahl"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01Mzoy"
+  },
+  {
+    "id": "lit-ver-54",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den italienske middelalder-krimklassikeren «Rosens navn»?",
+    "options": [
+      "Umberto Eco",
+      "Dante Alighieri",
+      "Alberto Moravia",
+      "Italo Calvino"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01NDow"
+  },
+  {
+    "id": "lit-ver-55",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Mesteren og Margarita»?",
+    "options": [
+      "Aleksandr Solzjenitsyn",
+      "Mikhail Bulgakov",
+      "Maksim Gorkij",
+      "Boris Pasternak"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01NTox"
+  },
+  {
+    "id": "lit-ver-56",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Doktor Zhivago»?",
+    "options": [
+      "Boris Pasternak",
+      "Vladimir Nabokov",
+      "Lev Tolstoj",
+      "Fjodor Dostojevskij"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01Njow"
+  },
+  {
+    "id": "lit-ver-57",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Lolita» (1955)?",
+    "options": [
+      "Ernest Hemingway",
+      "Graham Greene",
+      "Vladimir Nabokov",
+      "Fjodor Dostojevskij"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01Nzoy"
+  },
+  {
+    "id": "lit-ver-58",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Alkymisten» (O Alquimista)?",
+    "options": [
+      "José Saramago",
+      "Jorge Amado",
+      "Gabriel García Márquez",
+      "Paulo Coelho"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01ODoz"
+  },
+  {
+    "id": "lit-ver-59",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Kafka på stranden» og «Norwegian Wood»?",
+    "options": [
+      "Yukio Mishima",
+      "Banana Yoshimoto",
+      "Kazuo Ishiguro",
+      "Haruki Murakami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci01OToz"
+  },
+  {
+    "id": "lit-ver-60",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Resten av dagen» (The Remains of the Day) og fikk Nobelprisen i litteratur i 2017?",
+    "options": [
+      "Salman Rushdie",
+      "Kazuo Ishiguro",
+      "Ian McEwan",
+      "Haruki Murakami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02MDox"
+  },
+  {
+    "id": "lit-ver-61",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Sataniske vers» og «Midnattsbarn»?",
+    "options": [
+      "V.S. Naipaul",
+      "Khaled Hosseini",
+      "Salman Rushdie",
+      "Arundhati Roy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02MToy"
+  },
+  {
+    "id": "lit-ver-62",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Drageløperen» (The Kite Runner)?",
+    "options": [
+      "Orhan Pamuk",
+      "Elif Shafak",
+      "Khaled Hosseini",
+      "Salman Rushdie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02Mjoy"
+  },
+  {
+    "id": "lit-ver-63",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Tjenerinnens beretning» (The Handmaid’s Tale)?",
+    "options": [
+      "Margaret Atwood",
+      "Doris Lessing",
+      "Toni Morrison",
+      "Ursula K. Le Guin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02Mzow"
+  },
+  {
+    "id": "lit-ver-64",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Elskede» (Beloved) og ble den første svarte kvinnen som vant Nobelprisen i litteratur?",
+    "options": [
+      "Maya Angelou",
+      "Alice Walker",
+      "Toni Morrison",
+      "Harper Lee"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02NDoy"
+  },
+  {
+    "id": "lit-ver-65",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den verdensberømte dagboken fra skjulestedet i Amsterdam under andre verdenskrig?",
+    "options": [
+      "Anne Frank",
+      "Etty Hillesum",
+      "Hannah Arendt",
+      "Margot Frank"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02NTow"
+  },
+  {
+    "id": "lit-ver-66",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Pippi Langstrømpe», «Emil i Lønneberget» og «Brødrene Løvehjerte»?",
+    "options": [
+      "Selma Lagerlöf",
+      "Astrid Lindgren",
+      "Tove Jansson",
+      "Elsa Beskow"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02Njox"
+  },
+  {
+    "id": "lit-ver-67",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skapte Mummitrollet og Mummidalen?",
+    "options": [
+      "Astrid Lindgren",
+      "Tove Jansson",
+      "Selma Lagerlöf",
+      "H.C. Andersen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02Nzox"
+  },
+  {
+    "id": "lit-ver-68",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev eventyrene «Den lille havfrue», «Den stygge andungen» og «Keiserens nye klær»?",
+    "options": [
+      "Astrid Lindgren",
+      "H.C. Andersen",
+      "Brødrene Grimm",
+      "Charles Perrault"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02ODox"
+  },
+  {
+    "id": "lit-ver-69",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem samlet inn og ga ut tyske folkeeventyr som «Askepott», «Tornerose», «Hans og Grete» og «Rødhette»?",
+    "options": [
+      "Johann Wolfgang von Goethe",
+      "Asbjørnsen og Moe",
+      "H.C. Andersen",
+      "Brødrene Grimm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci02OToz"
+  },
+  {
+    "id": "lit-ver-70",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Nils Holgerssons forunderlige reise gjennom Sverige» (og var første kvinne som vant Nobelprisen i litteratur)?",
+    "options": [
+      "Astrid Lindgren",
+      "Ellen Key",
+      "Selma Lagerlöf",
+      "Karin Boye"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03MDoy"
+  },
+  {
+    "id": "lit-ver-71",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Den uendelige historie» (Die unendliche Geschichte)?",
+    "options": [
+      "Otfried Preußler",
+      "Cornelia Funke",
+      "Erich Kästner",
+      "Michael Ende"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03MToz"
+  },
+  {
+    "id": "lit-ver-72",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev barnebøkene «Charlie og sjokoladefabrikken», «Matilda» og «SVK»?",
+    "options": [
+      "David Walliams",
+      "Roald Dahl",
+      "Enid Blyton",
+      "J.K. Rowling"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03Mjox"
+  },
+  {
+    "id": "lit-ver-73",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Trollmannen fra Oz» (The Wonderful Wizard of Oz)?",
+    "options": [
+      "Lewis Carroll",
+      "C.S. Lewis",
+      "Mark Twain",
+      "L. Frank Baum"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03Mzoz"
+  },
+  {
+    "id": "lit-ver-74",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Småfrøknene» (Little Women)?",
+    "options": [
+      "Lucy Maud Montgomery",
+      "Frances Hodgson Burnett",
+      "Jane Austen",
+      "Louisa May Alcott"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03NDoz"
+  },
+  {
+    "id": "lit-ver-75",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Anne fra Bjørkely» (Anne of Green Gables)?",
+    "options": [
+      "Louisa May Alcott",
+      "Lucy Maud Montgomery",
+      "Laura Ingalls Wilder",
+      "Astrid Lindgren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03NTox"
+  },
+  {
+    "id": "lit-ver-76",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Det lille huset på prærien»?",
+    "options": [
+      "Lucy Maud Montgomery",
+      "Astrid Lindgren",
+      "Louisa May Alcott",
+      "Laura Ingalls Wilder"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03Njoz"
+  },
+  {
+    "id": "lit-ver-77",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev eventyrromanen «Den hemmelige hagen»?",
+    "options": [
+      "E. Nesbit",
+      "Frances Hodgson Burnett",
+      "Johanna Spyri",
+      "Beatrix Potter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03Nzox"
+  },
+  {
+    "id": "lit-ver-78",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den sveitsiske barneklassikeren «Heidi»?",
+    "options": [
+      "Tove Jansson",
+      "Johanna Spyri",
+      "Erich Kästner",
+      "Astrid Lindgren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03ODox"
+  },
+  {
+    "id": "lit-ver-79",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Pinocchio» (Eventyret om tredukken som vil bli en ekte gutt)?",
+    "options": [
+      "Italo Calvino",
+      "Carlo Collodi",
+      "Roald Dahl",
+      "Gianni Rodari"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci03OTox"
+  },
+  {
+    "id": "lit-ver-80",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Det suser i sivet» (The Wind in the Willows)?",
+    "options": [
+      "A.A. Milne",
+      "Beatrix Potter",
+      "Lewis Carroll",
+      "Kenneth Grahame"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04MDoz"
+  },
+  {
+    "id": "lit-ver-81",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Fortellingen om Peter Kanin» (The Tale of Peter Rabbit)?",
+    "options": [
+      "Kenneth Grahame",
+      "Beatrix Potter",
+      "A.A. Milne",
+      "Enid Blyton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04MTox"
+  },
+  {
+    "id": "lit-ver-82",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev barne- og ungdomsbøkene om «Fem»-gjengen (The Famous Five)?",
+    "options": [
+      "Carolyn Keene",
+      "Enid Blyton",
+      "Astrid Lindgren",
+      "Roald Dahl"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04Mjox"
+  },
+  {
+    "id": "lit-ver-83",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Rødt og svart» (Le Rouge et le Noir)?",
+    "options": [
+      "Stendhal",
+      "Gustave Flaubert",
+      "Émile Zola",
+      "Honoré de Balzac"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04Mzow"
+  },
+  {
+    "id": "lit-ver-84",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Germinal» og «Nana»?",
+    "options": [
+      "Émile Zola",
+      "Alexandre Dumas",
+      "Victor Hugo",
+      "Guy de Maupassant"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04NDow"
+  },
+  {
+    "id": "lit-ver-85",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Siddhartha» og «Steppeulven» (Nobelprisen i litteratur 1946)?",
+    "options": [
+      "Thomas Mann",
+      "Franz Kafka",
+      "Günter Grass",
+      "Hermann Hesse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04NToz"
+  },
+  {
+    "id": "lit-ver-86",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Blikktrommen» (Die Blechtrommel)?",
+    "options": [
+      "Hermann Hesse",
+      "Heinrich Böll",
+      "Günter Grass",
+      "Thomas Mann"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04Njoy"
+  },
+  {
+    "id": "lit-ver-87",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Trolldomsfjellet» og «Buddenbrooks»?",
+    "options": [
+      "Thomas Mann",
+      "Bertolt Brecht",
+      "Stefan Zweig",
+      "Hermann Hesse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04Nzow"
+  },
+  {
+    "id": "lit-ver-88",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Intet nytt fra Vestfronten» (om første verdenskrig)?",
+    "options": [
+      "Ernest Hemingway",
+      "Stefan Zweig",
+      "Joseph Roth",
+      "Erich Maria Remarque"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04ODoz"
+  },
+  {
+    "id": "lit-ver-89",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Klokke-appelsinen» (A Clockwork Orange)?",
+    "options": [
+      "William Golding",
+      "George Orwell",
+      "Anthony Burgess",
+      "Aldous Huxley"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci04OToy"
+  },
+  {
+    "id": "lit-ver-90",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Dune» (Sand), en av verdens mest kjente science fiction-romaner?",
+    "options": [
+      "Frank Herbert",
+      "Philip K. Dick",
+      "Arthur C. Clarke",
+      "Isaac Asimov"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05MDow"
+  },
+  {
+    "id": "lit-ver-91",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «2001: En romodyssé» (samtidig med at Stanley Kubrick laget filmen)?",
+    "options": [
+      "Ray Bradbury",
+      "Robert A. Heinlein",
+      "Arthur C. Clarke",
+      "Isaac Asimov"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05MToy"
+  },
+  {
+    "id": "lit-ver-92",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Haikerens guide til galaksen» (The Hitchhiker’s Guide to the Galaxy)?",
+    "options": [
+      "Terry Pratchett",
+      "Neil Gaiman",
+      "Kurt Vonnegut",
+      "Douglas Adams"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05Mjoz"
+  },
+  {
+    "id": "lit-ver-93",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Slaktehus-5» (Slaughterhouse-Five)?",
+    "options": [
+      "Jack Kerouac",
+      "Ernest Hemingway",
+      "Joseph Heller",
+      "Kurt Vonnegut"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05Mzoz"
+  },
+  {
+    "id": "lit-ver-94",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Catch-22» (Paragraf 22)?",
+    "options": [
+      "Norman Mailer",
+      "Joseph Heller",
+      "Kurt Vonnegut",
+      "J.D. Salinger"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05NDox"
+  },
+  {
+    "id": "lit-ver-95",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «På kjøret» (On the Road), hovedverket i beat-generasjonen?",
+    "options": [
+      "Jack Kerouac",
+      "William S. Burroughs",
+      "Hunter S. Thompson",
+      "Allen Ginsberg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05NTow"
+  },
+  {
+    "id": "lit-ver-96",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den italienske romanen «Min briljante venninne» (Napoli-kvartetten) under et pseudonym?",
+    "options": [
+      "Elena Ferrante",
+      "Italo Calvino",
+      "Elsa Morante",
+      "Umberto Eco"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05Njow"
+  },
+  {
+    "id": "lit-ver-97",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Orlando» og «Til fyret»?",
+    "options": [
+      "Virginia Woolf",
+      "E.M. Forster",
+      "Sylvia Plath",
+      "Katherine Mansfield"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05Nzow"
+  },
+  {
+    "id": "lit-ver-98",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Glassklokken» (The Bell Jar)?",
+    "options": [
+      "Joan Didion",
+      "Virginia Woolf",
+      "Margaret Atwood",
+      "Sylvia Plath"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05ODoz"
+  },
+  {
+    "id": "lit-ver-99",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev det greske dramaet «Kong Ødipus»?",
+    "options": [
+      "Aristofanes",
+      "Sofokles",
+      "Euripides",
+      "Aiskhylos"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci05OTox"
+  },
+  {
+    "id": "lit-ver-100",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev renessanseverket «Dekameronen» (100 noveller fortalt under pesten i Firenze)?",
+    "options": [
+      "Geoffrey Chaucer",
+      "Dante Alighieri",
+      "Niccolò Machiavelli",
+      "Giovanni Boccaccio"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXZlci0xMDA6Mw=="
   }
 ]

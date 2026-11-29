@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "sam-tra-1",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land kommer bilmerket Volvo opprinnelig fra?",
+    "options": [
+      "Danmark",
+      "Norge",
+      "Tyskland",
+      "Sverige"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xOjM="
+  },
+  {
+    "id": "sam-tra-2",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket tysk bilmerke har fire sammenflettede ringer som logo?",
+    "options": [
+      "BMW",
+      "Mercedes-Benz",
+      "Audi",
+      "Volkswagen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yOjI="
+  },
+  {
+    "id": "sam-tra-3",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket bilmerke produserer modellen «911»?",
+    "options": [
+      "Ferrari",
+      "Maserati",
+      "Porsche",
+      "Lamborghini"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zOjI="
+  },
+  {
+    "id": "sam-tra-4",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land kommer bilmerket Toyota fra?",
+    "options": [
+      "Kina",
+      "Sør-Korea",
+      "Japan",
+      "USA"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00OjI="
+  },
+  {
+    "id": "sam-tra-5",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva betyr forkortelsen «BMW» på tysk?",
+    "options": [
+      "Bayerische Motoren Werke",
+      "Berliner Motor Wagen",
+      "Bavaria Machine Works",
+      "Bundes Motor Werke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01OjA="
+  },
+  {
+    "id": "sam-tra-6",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket bilmerke har en steilende svart hest på gul bakgrunn som logo?",
+    "options": [
+      "Ferrari",
+      "Lamborghini",
+      "Ford Mustang",
+      "Porsche"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02OjA="
+  },
+  {
+    "id": "sam-tra-7",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket dyr er avbildet i logoen til Lamborghini?",
+    "options": [
+      "Løve",
+      "Okse",
+      "Hest",
+      "Panter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03OjE="
+  },
+  {
+    "id": "sam-tra-8",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter Norges hovedflyplass?",
+    "options": [
+      "Oslo lufthavn, Gardermoen",
+      "Bergen lufthavn, Flesland",
+      "Trondheim lufthavn, Værnes",
+      "Stavanger lufthavn, Sola"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04OjA="
+  },
+  {
+    "id": "sam-tra-9",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilke to selskaper dominerer produksjonen av store passasjerfly i verden?",
+    "options": [
+      "Boeing og Airbus",
+      "Lockheed og Embraer",
+      "Saab og Fokker",
+      "Cessna og Bombardier"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05OjA="
+  },
+  {
+    "id": "sam-tra-10",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter den kjente norske jernbanestrekningen som går mellom Oslo og Bergen?",
+    "options": [
+      "Dovrebanen",
+      "Raumabanen",
+      "Nordlandsbanen",
+      "Bergensbanen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xMDoz"
+  },
+  {
+    "id": "sam-tra-11",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter hurtigtoget som går mellom Oslo sentralstasjon og Gardermoen?",
+    "options": [
+      "Lyntoget",
+      "Vy Ekspress",
+      "Flytoget",
+      "Ekspresstoget"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xMToy"
+  },
+  {
+    "id": "sam-tra-12",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket fellesnordisk flyselskap ble grunnlagt i 1946 av Norge, Sverige og Danmark?",
+    "options": [
+      "SAS",
+      "Norwegian",
+      "Widerøe",
+      "Finnair"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xMjow"
+  },
+  {
+    "id": "sam-tra-13",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken farge har et norsk påbudsskilt i trafikken?",
+    "options": [
+      "Svart med hvite striper",
+      "Rødt med gul bakgrunn",
+      "Grønt med hvit tekst",
+      "Blått med hvitt symbol"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xMzoz"
+  },
+  {
+    "id": "sam-tra-14",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken form har et norsk vikepliktskilt?",
+    "options": [
+      "Trekant med spissen ned",
+      "Åttekant",
+      "Kvadrat",
+      "Sirkel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xNDow"
+  },
+  {
+    "id": "sam-tra-15",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva er den generelle fartsgrensen i tettbygd strøk i Norge når ikke annet er skiltet?",
+    "options": [
+      "60 km/t",
+      "30 km/t",
+      "50 km/t",
+      "40 km/t"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xNToy"
+  },
+  {
+    "id": "sam-tra-16",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land har venstrekjøring i trafikken (blant annet i Europa)?",
+    "options": [
+      "Frankrike",
+      "Nederland",
+      "Storbritannia (og Irland)",
+      "Tyskland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xNjoy"
+  },
+  {
+    "id": "sam-tra-17",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter den klassiske norske båtruten som har gått mellom Bergen og Kirkenes siden 1893?",
+    "options": [
+      "Bastø Fosen",
+      "Fjord Line",
+      "Hurtigruten",
+      "Color Line"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xNzoy"
+  },
+  {
+    "id": "sam-tra-18",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket bilmerke laget den ikoniske «Bobla» (Type 1)?",
+    "options": [
+      "Ford",
+      "Fiat",
+      "Opel",
+      "Volkswagen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xODoz"
+  },
+  {
+    "id": "sam-tra-19",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket amerikansk bilmerke ble grunnlagt av Henry Ford og gjorde samlebåndet berømt med T-Forden?",
+    "options": [
+      "Dodge",
+      "Chevrolet",
+      "Chrysler",
+      "Ford"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xOToz"
+  },
+  {
+    "id": "sam-tra-20",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket fransk bilmerke har en løve som logo?",
+    "options": [
+      "Renault",
+      "Bugatti",
+      "Peugeot",
+      "Citroën"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yMDoy"
+  },
+  {
+    "id": "sam-tra-21",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket britisk-amerikansk passasjerfly fløy dobbelt så fort som lyden (Mach 2) mellom London/Paris og New York frem til 2003?",
+    "options": [
+      "Boeing 747",
+      "Spitfire",
+      "Airbus A380",
+      "Concorde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yMToz"
+  },
+  {
+    "id": "sam-tra-22",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens mest solgte bilmodell gjennom tidene (over 50 millioner eksemplarer)?",
+    "options": [
+      "Ford F-Series",
+      "Honda Civic",
+      "Volkswagen Golf",
+      "Toyota Corolla"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yMjoz"
+  },
+  {
+    "id": "sam-tra-23",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken bokstavkombinasjon står det på skiltene til elektriske biler (elbiler) i Norge, som EL, EK, EV, EB osv.?",
+    "options": [
+      "AB, AC, AD",
+      "EL, EK, EV, EB, EC, ED, EE, EF, EH (starter på E)",
+      "NR, NS, NT",
+      "XB, XC, XD"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yMzox"
+  },
+  {
+    "id": "sam-tra-24",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens største flyplasspassasjerfly med to fulle etasjer langs hele skroget?",
+    "options": [
+      "Boeing 787",
+      "Airbus A380",
+      "Airbus A320",
+      "Boeing 737"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yNDox"
+  },
+  {
+    "id": "sam-tra-25",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket japansk høyhastighetstog er kjent som «kuletoget» (Bullet Train)?",
+    "options": [
+      "ICE",
+      "Eurostar",
+      "Shinkansen",
+      "TGV"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yNToy"
+  },
+  {
+    "id": "sam-mer-1",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket sportsmerke har slagordet «Just Do It»?",
+    "options": [
+      "Nike",
+      "Adidas",
+      "Reebok",
+      "Puma"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xOjA="
+  },
+  {
+    "id": "sam-mer-2",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken hurtigmatkjede har slagordet «I’m Lovin’ It»?",
+    "options": [
+      "KFC",
+      "Burger King",
+      "Subway",
+      "McDonald’s"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yOjM="
+  },
+  {
+    "id": "sam-mer-3",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket teknologiselskap har slagordet «Think Different» fra slutten av 1990-tallet?",
+    "options": [
+      "Apple",
+      "Microsoft",
+      "IBM",
+      "Samsung"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zOjA="
+  },
+  {
+    "id": "sam-mer-4",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk dagligvarekjede har slagordet «Det enkle er ofte det beste»?",
+    "options": [
+      "Kiwi",
+      "Coop Extra",
+      "Rema 1000",
+      "Meny"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00OjI="
+  },
+  {
+    "id": "sam-mer-5",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk kjede har slagordet «Vi gir oss aldri på pris»?",
+    "options": [
+      "Bunnpris",
+      "Rema 1000",
+      "Kiwi",
+      "Spar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01OjI="
+  },
+  {
+    "id": "sam-mer-6",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk sjokolade bruker slagordet «Et lite stykke Norge»?",
+    "options": [
+      "Firkløver",
+      "Kvikk Lunsj",
+      "Freia Melkesjokolade",
+      "Stratos"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02OjI="
+  },
+  {
+    "id": "sam-mer-7",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken kosmetikkgigant er kjent for slagordet «Because You’re Worth It»?",
+    "options": [
+      "Dove",
+      "Nivea",
+      "Garnier",
+      "L’Oréal"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03OjM="
+  },
+  {
+    "id": "sam-mer-8",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken kaffekjede fra Seattle har en grønn og hvit havfrue (sirene) i logoen?",
+    "options": [
+      "Wayne’s Coffee",
+      "Costa Coffee",
+      "Espresso House",
+      "Starbucks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04OjM="
+  },
+  {
+    "id": "sam-mer-9",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket nettbasert selskap startet som en bokhandel av Jeff Bezos i 1994?",
+    "options": [
+      "Amazon",
+      "eBay",
+      "Zalando",
+      "Alibaba"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05OjA="
+  },
+  {
+    "id": "sam-mer-10",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det i økonomi når prisene på varer og tjenester generelt stiger over tid slik at pengenes verdi faller?",
+    "options": [
+      "Inflasjon",
+      "Deflasjon",
+      "Monopol",
+      "Resesjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xMDow"
+  },
+  {
+    "id": "sam-mer-11",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter Norges sentralbank, som blant annet fastsetter styringsrenten og forvalter Oljefondet?",
+    "options": [
+      "Norges Bank",
+      "DNB",
+      "Statens pensjonskasse",
+      "Finansdepartementet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xMTow"
+  },
+  {
+    "id": "sam-mer-12",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva er det offisielle navnet på det vi til daglig kaller «Oljefondet»?",
+    "options": [
+      "Folketrygdfondet",
+      "Norsk industrifond",
+      "Norges oljereserve",
+      "Statens pensjonsfond utland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xMjoz"
+  },
+  {
+    "id": "sam-mer-13",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva står forkortelsen «BNP» for i samfunnsøkonomi?",
+    "options": [
+      "Bankenes nasjonale prisindeks",
+      "Bruttonasjonalprodukt",
+      "Bruttonettpris",
+      "Budsjettets nettooverskudd"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xMzox"
+  },
+  {
+    "id": "sam-mer-14",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva er vanlig merverdiavgift (moms) på de fleste varer og tjenester i Norge (generell sats)?",
+    "options": [
+      "12 %",
+      "20 %",
+      "15 %",
+      "25 %"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xNDoz"
+  },
+  {
+    "id": "sam-mer-15",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva er redusert moms-sats på mat og drikke i dagligvarebutikker i Norge?",
+    "options": [
+      "25 %",
+      "10 %",
+      "15 %",
+      "12 %"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xNToy"
+  },
+  {
+    "id": "sam-mer-16",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter børsen i New York som ligger i finansdistriktet på Manhattan?",
+    "options": [
+      "Wall Street (NYSE)",
+      "Frankfurt Børs",
+      "Nasdaq London",
+      "City of London"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xNjow"
+  },
+  {
+    "id": "sam-mer-17",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk betalingsapp ble lansert av DNB i 2015 og brukes av nesten hele Norges befolkning?",
+    "options": [
+      "Swish",
+      "Vipps",
+      "Klarna",
+      "MobilePay"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xNzox"
+  },
+  {
+    "id": "sam-mer-18",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket land kommer kleskjeden H&M (Hennes & Mauritz) fra?",
+    "options": [
+      "Sverige",
+      "Danmark",
+      "Nederland",
+      "Tyskland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xODow"
+  },
+  {
+    "id": "sam-mer-19",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket tysk sportsmerke ble grunnlagt av Adolf «Adi» Dassler i 1949?",
+    "options": [
+      "Puma",
+      "Adidas",
+      "Umbro",
+      "Nike"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xOTox"
+  },
+  {
+    "id": "sam-mer-20",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvem grunnla det rivaliserende tyske sportsmerket Puma (broren til Adi Dassler)?",
+    "options": [
+      "Werner von Siemens",
+      "Rudolf Dassler",
+      "Karl Lagerfeld",
+      "Hugo Boss"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yMDox"
+  },
+  {
+    "id": "sam-mer-21",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken energidrikk bruker slagordet «Gir deg vinger»?",
+    "options": [
+      "Battery",
+      "Monster",
+      "Red Bull",
+      "Burn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yMToy"
+  },
+  {
+    "id": "sam-mer-22",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket sveitsisk selskap står bak merkevarer som Nespresso, KitKat og Nesquik?",
+    "options": [
+      "Mondelez",
+      "Unilever",
+      "Nestlé",
+      "Mars"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yMjoy"
+  },
+  {
+    "id": "sam-mer-23",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket år ble Norges første pengesedler med torsk, vikingskip og fyrtårn (den nyeste seddelserien) satt i omløp?",
+    "options": [
+      "2022–2024",
+      "2017–2019",
+      "1999–2001",
+      "2005–2007"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yMzox"
+  },
+  {
+    "id": "sam-mer-24",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk seddel har et motiv av Gokstadskipet (vikingskip) på forsiden?",
+    "options": [
+      "200-lappen",
+      "50-lappen",
+      "100-lappen",
+      "500-lappen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yNDoy"
+  },
+  {
+    "id": "sam-mer-25",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken fisk er avbildet på den norske 200-kronersseddelen?",
+    "options": [
+      "Sild",
+      "Makrell",
+      "Laks",
+      "Torsk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yNToz"
+  },
+  {
+    "id": "sam-pol-1",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem har vært Norges statsminister siden oktober 2021?",
+    "options": [
+      "Jens Stoltenberg",
+      "Trygve Slagsvold Vedum",
+      "Jonas Gahr Støre",
+      "Erna Solberg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xOjI="
+  },
+  {
+    "id": "sam-pol-2",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor mange år er det mellom hvert stortingsvalg i Norge?",
+    "options": [
+      "2 år",
+      "3 år",
+      "5 år",
+      "4 år"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yOjM="
+  },
+  {
+    "id": "sam-pol-3",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken norsk politiker var generalsekretær i NATO fra 2014 til 2024?",
+    "options": [
+      "Jens Stoltenberg",
+      "Børge Brende",
+      "Espen Barth Eide",
+      "Thorbjørn Jagland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zOjA="
+  },
+  {
+    "id": "sam-pol-4",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem overtok som generalsekretær i NATO etter Jens Stoltenberg i oktober 2024?",
+    "options": [
+      "Ursula von der Leyen",
+      "Boris Johnson",
+      "Mark Rutte",
+      "Kaja Kallas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00OjI="
+  },
+  {
+    "id": "sam-pol-5",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter presidenten i EU-kommisjonen (gjenvalgt i 2024)?",
+    "options": [
+      "Ursula von der Leyen",
+      "Angela Merkel",
+      "Roberta Metsola",
+      "Christine Lagarde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01OjA="
+  },
+  {
+    "id": "sam-pol-6",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "I hvilken by ligger hovedkvarteret til både EU-kommisjonen og NATO?",
+    "options": [
+      "Brussel",
+      "Luxembourg",
+      "Genève",
+      "Strasbourg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02OjA="
+  },
+  {
+    "id": "sam-pol-7",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "I hvilken by ligger FNs hovedkvarter?",
+    "options": [
+      "New York",
+      "Haag",
+      "Wien",
+      "Genève"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03OjA="
+  },
+  {
+    "id": "sam-pol-8",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter FNs generalsekretær siden 2017 (tidligere statsminister i Portugal)?",
+    "options": [
+      "Kofi Annan",
+      "Boutros Boutros-Ghali",
+      "Ban Ki-moon",
+      "António Guterres"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04OjM="
+  },
+  {
+    "id": "sam-pol-9",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs første svarte president (2009–2017)?",
+    "options": [
+      "Bill Clinton",
+      "Jimmy Carter",
+      "Joe Biden",
+      "Barack Obama"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05OjM="
+  },
+  {
+    "id": "sam-pol-10",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilke to partier dominerer amerikansk politikk?",
+    "options": [
+      "Sosialistene og Liberalerne",
+      "Demokratene og Republikanerne",
+      "Venstre og Høyre",
+      "Labour og Conservatives"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xMDox"
+  },
+  {
+    "id": "sam-pol-11",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken farge representerer tradisjonelt Republikanerne i USA på valgkart?",
+    "options": [
+      "Grønn",
+      "Blå",
+      "Rød",
+      "Gul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xMToy"
+  },
+  {
+    "id": "sam-pol-12",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den britiske statsministerboligen i London?",
+    "options": [
+      "221B Baker Street",
+      "Buckingham Palace",
+      "10 Downing Street",
+      "Whitehall 1"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xMjoy"
+  },
+  {
+    "id": "sam-pol-13",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem ble Storbritannias statsminister etter valget i juli 2024 (Labour)?",
+    "options": [
+      "Rishi Sunak",
+      "Liz Truss",
+      "Boris Johnson",
+      "Keir Starmer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xMzoz"
+  },
+  {
+    "id": "sam-pol-14",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Frankrikes president siden 2017?",
+    "options": [
+      "François Hollande",
+      "Marine Le Pen",
+      "Nicolas Sarkozy",
+      "Emmanuel Macron"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xNDoz"
+  },
+  {
+    "id": "sam-pol-15",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Tysklands forbundskansler i hele 16 år fra 2005 til 2021?",
+    "options": [
+      "Olaf Scholz",
+      "Angela Merkel",
+      "Helmut Kohl",
+      "Gerhard Schröder"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xNTox"
+  },
+  {
+    "id": "sam-pol-16",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Ukrainas president som har ledet landet under den russiske invasjonen siden 2022?",
+    "options": [
+      "Petro Porosjenko",
+      "Vitalij Klitsjko",
+      "Viktor Jusjtsjenko",
+      "Volodymyr Zelenskyj"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xNjoz"
+  },
+  {
+    "id": "sam-pol-17",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles de tre statsmaktene i det norske demokratiet etter maktfordelingsprinsippet?",
+    "options": [
+      "Media, Staten og Næringslivet",
+      "Kongen, Kirken og Folket",
+      "Den lovgivende, den utøvende og den dømmende makt",
+      "Stortinget, Kommunene og Politiet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xNzoy"
+  },
+  {
+    "id": "sam-pol-18",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken avtale knytter Norge til EUs indre marked uten at Norge er fullverdig medlem av EU?",
+    "options": [
+      "Maastricht-traktaten",
+      "NATO-pakten",
+      "EØS-avtalen",
+      "Schengen-avtalen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xODoy"
+  },
+  {
+    "id": "sam-pol-19",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva er sperregrensen for å få utjevningsmandater på Stortinget i Norge?",
+    "options": [
+      "5 %",
+      "4 %",
+      "2 %",
+      "7 %"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xOTox"
+  },
+  {
+    "id": "sam-pol-20",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken norsk politiker fra Høyre var statsminister fra 2013 til 2021?",
+    "options": [
+      "Ine Eriksen Søreide",
+      "Kaci Kullmann Five",
+      "Erna Solberg",
+      "Gro Harlem Brundtland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yMDoy"
+  },
+  {
+    "id": "sam-pol-21",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den internasjonale domstolen i Haag i Nederland som dømmer i tvister mellom stater (ICJ)?",
+    "options": [
+      "Menneskerettighetsdomstolen",
+      "Høyesterett",
+      "Den internasjonale domstolen (ICJ)",
+      "EU-domstolen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yMToy"
+  },
+  {
+    "id": "sam-pol-22",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor mange faste medlemmer med vetorett sitter i FNs sikkerhetsråd?",
+    "options": [
+      "5 (USA, Kina, Russland, Frankrike og Storbritannia)",
+      "7",
+      "10",
+      "3"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yMjow"
+  },
+  {
+    "id": "sam-pol-23",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter komiteen som deler ut Nobels fredspris i Oslo?",
+    "options": [
+      "Nobelstiftelsen i Stockholm",
+      "Stortingets presidentskap",
+      "Svenska Akademien",
+      "Den Norske Nobelkomite"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yMzoz"
+  },
+  {
+    "id": "sam-pol-24",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva er stemmerettsalderen ved stortingsvalg og kommunevalg i Norge?",
+    "options": [
+      "16 år",
+      "21 år",
+      "18 år",
+      "20 år"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yNDoy"
+  },
+  {
+    "id": "sam-pol-25",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket land var det siste nordiske landet som ble medlem av NATO (i mars 2024)?",
+    "options": [
+      "Finland",
+      "Danmark",
+      "Sverige",
+      "Island"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yNToy"
+  },
+  {
+    "id": "sam-tra-26",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket bilmerke har en sølvfarget stjerne med tre spisser i en sirkel som logo?",
+    "options": [
+      "Opel",
+      "Porsche",
+      "BMW",
+      "Mercedes-Benz"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yNjoz"
+  },
+  {
+    "id": "sam-tra-27",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land kommer bilmerket Hyundai fra?",
+    "options": [
+      "Japan",
+      "Sør-Korea",
+      "Taiwan",
+      "Kina"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yNzox"
+  },
+  {
+    "id": "sam-tra-28",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket bilmerke produserer elbilmodellene «Model 3», «Model Y» og «Model S»?",
+    "options": [
+      "Polestar",
+      "Rivian",
+      "Tesla",
+      "BYD"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yODoy"
+  },
+  {
+    "id": "sam-tra-29",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken farge har et norsk fareskilt (advarselsskilt) vanligvis?",
+    "options": [
+      "Blå sirkel",
+      "Svart åttekant",
+      "Trekant med rød kant og hvit (eller gul) bunn",
+      "Grønn firkant"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0yOToy"
+  },
+  {
+    "id": "sam-tra-30",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken form har et norsk stoppskilt?",
+    "options": [
+      "Sekskant",
+      "Sirkel",
+      "Åttekant",
+      "Trekant"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zMDoy"
+  },
+  {
+    "id": "sam-tra-31",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva er den generelle fartsgrensen utenfor tettbygd strøk i Norge når ikke annet er skiltet?",
+    "options": [
+      "80 km/t",
+      "100 km/t",
+      "90 km/t",
+      "70 km/t"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zMTow"
+  },
+  {
+    "id": "sam-tra-32",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket norsk flyselskap ble startet i 1934 og flyr i dag mye på kortbanenettet i Distrikts-Norge med sine grønne og hvite fly?",
+    "options": [
+      "Braathens",
+      "Flyr",
+      "Norwegian",
+      "Widerøe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zMjoz"
+  },
+  {
+    "id": "sam-tra-33",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva het det tidligere norske flyselskapet med blå og røde fly (oppkalt etter skipsreder Ludvig G. Braathen) som ble slått sammen med SAS i 2004?",
+    "options": [
+      "Braathens (SAFE)",
+      "Busy Bee",
+      "Color Air",
+      "Partnair"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zMzow"
+  },
+  {
+    "id": "sam-tra-34",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken norsk toglinje går fra Oslo nordover gjennom Gudbrandsdalen over Dovrefjell til Trondheim?",
+    "options": [
+      "Rørosbanen",
+      "Nordlandsbanen",
+      "Raumabanen",
+      "Dovrebanen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zNDoz"
+  },
+  {
+    "id": "sam-tra-35",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken norsk jernbanestrekning går mellom Trondheim og Bodø?",
+    "options": [
+      "Sørlandsbanen",
+      "Ofotbanen",
+      "Dovrebanen",
+      "Nordlandsbanen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zNToz"
+  },
+  {
+    "id": "sam-tra-36",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket navn brukes i dag om persontog-selskapet som tidligere het NSB?",
+    "options": [
+      "Go-Ahead",
+      "Bane NOR",
+      "SJ Norge",
+      "Vy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zNjoz"
+  },
+  {
+    "id": "sam-tra-37",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket bilmerke er verdens største målt i antall solgte biler de siste årene (sammen med Volkswagen-gruppen)?",
+    "options": [
+      "Toyota",
+      "Renault",
+      "Fiat",
+      "Ford"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zNzow"
+  },
+  {
+    "id": "sam-tra-38",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land kommer bilmerket Škoda opprinnelig fra?",
+    "options": [
+      "Tyskland",
+      "Østerrike",
+      "Polen",
+      "Tsjekkia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zODoz"
+  },
+  {
+    "id": "sam-tra-39",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket berømt britisk luksusbilmerke har statuetten «Spirit of Ecstasy» på panseret?",
+    "options": [
+      "Aston Martin",
+      "Jaguar",
+      "Rolls-Royce",
+      "Bentley"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0zOToy"
+  },
+  {
+    "id": "sam-tra-40",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket bilmerke har James Bond oftest kjørt i filmene (spesielt modellen DB5)?",
+    "options": [
+      "BMW",
+      "Jaguar",
+      "Aston Martin",
+      "Lotus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00MDoy"
+  },
+  {
+    "id": "sam-tra-41",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens travleste flyplass målt i antall passasjerer (ligger i USA)?",
+    "options": [
+      "New York (JFK)",
+      "Chicago (O’Hare)",
+      "Los Angeles (LAX)",
+      "Atlanta (Hartsfield-Jackson)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00MToz"
+  },
+  {
+    "id": "sam-tra-42",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva står flyplasskoden «OSL» for?",
+    "options": [
+      "Oslo Sentralstasjon",
+      "Oslo lufthavn, Gardermoen",
+      "Oslo Havn",
+      "Oslo Fornebu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00Mjox"
+  },
+  {
+    "id": "sam-tra-43",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva står flyplasskoden «BGO» for i Norge?",
+    "options": [
+      "Brønnøysund lufthavn",
+      "Bergen lufthavn, Flesland",
+      "Bodø lufthavn",
+      "Bardufoss lufthavn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00Mzox"
+  },
+  {
+    "id": "sam-tra-44",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket år ble Oslo lufthavn på Gardermoen åpnet som Norges nye hovedflyplass etter Fornebu?",
+    "options": [
+      "2001",
+      "1989",
+      "1998",
+      "1994"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00NDoy"
+  },
+  {
+    "id": "sam-tra-45",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter Norges lengste bruksområde for bilferge – hvilken by har fergesambandene til Kiel i Tyskland og Hirtshals i Danmark?",
+    "options": [
+      "Trondheim til Skagen",
+      "Bergen til Amsterdam",
+      "Oslo (til Kiel) og Kristiansand/Larvik (til Hirtshals)",
+      "Stavanger til Hamburg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00NToy"
+  },
+  {
+    "id": "sam-tra-46",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens mest kjente undergrunnsbane i London, ofte kalt «The Tube»?",
+    "options": [
+      "Thames Rail",
+      "Metro London",
+      "London S-Bahn",
+      "London Underground"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00Njoz"
+  },
+  {
+    "id": "sam-tra-47",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken europeisk by er berømt for sine gule trikker (spesielt linje 28) og bratte bakker?",
+    "options": [
+      "Praha",
+      "Roma",
+      "Lisboa",
+      "Wien"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00Nzoy"
+  },
+  {
+    "id": "sam-tra-48",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken amerikansk bilprodusent laget den ikoniske muskelbilen «Mustang» i 1964?",
+    "options": [
+      "Dodge",
+      "Chevrolet",
+      "Pontiac",
+      "Ford"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00ODoz"
+  },
+  {
+    "id": "sam-tra-49",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens største elbil-produsent fra Kina, som konkurrerer med Tesla globalt?",
+    "options": [
+      "Xpeng",
+      "Geely",
+      "BYD",
+      "NIO"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS00OToy"
+  },
+  {
+    "id": "sam-tra-50",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket skip sank etter å ha truffet et isfjell på sin jomfrutur i Nord-Atlanteren natt til 15. april 1912?",
+    "options": [
+      "RMS Lusitania",
+      "HMHS Britannic",
+      "SS Andrea Doria",
+      "RMS Titanic"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01MDoz"
+  },
+  {
+    "id": "sam-mer-26",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk dagligvarekjede har en grønn logo og fokuserer på «trippel-trumf» eller «sunnhetsgaranti» (tidligere grønn pris)?",
+    "options": [
+      "Rema 1000",
+      "Meny",
+      "Bunnpris",
+      "Kiwi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yNjoz"
+  },
+  {
+    "id": "sam-mer-27",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk meierisamvirke står bak merkevarer som Jarlsberg, Norvegia og TineMelk?",
+    "options": [
+      "Synnøve Finden",
+      "Rørosmeieriet",
+      "Tine",
+      "Q-Meieriene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yNzoy"
+  },
+  {
+    "id": "sam-mer-28",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk frossenpizza fra Stabburet/Orkla er Norges mest solgte og har sin egen uoffisielle «nasjonalrett»-status?",
+    "options": [
+      "Peppes",
+      "Dr. Oetker",
+      "Big One",
+      "Grandiosa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yODoz"
+  },
+  {
+    "id": "sam-mer-29",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket sjokolademerke har slagordet «Have a break, have a...»?",
+    "options": [
+      "Snickers",
+      "Twix",
+      "Mars",
+      "KitKat"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0yOToz"
+  },
+  {
+    "id": "sam-mer-30",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket brusmerke hadde slagordet «Taste the Feeling» og «Open Happiness»?",
+    "options": [
+      "Coca-Cola",
+      "Sprite",
+      "Pepsi",
+      "Fanta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zMDow"
+  },
+  {
+    "id": "sam-mer-31",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket selskap har slagordet «Impossible Is Nothing»?",
+    "options": [
+      "Reebok",
+      "Nike",
+      "Under Armour",
+      "Adidas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zMToz"
+  },
+  {
+    "id": "sam-mer-32",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk bank het tidligere Den norske Bank og Postbanken før de ble slått sammen til dagens navn?",
+    "options": [
+      "SpareBank 1",
+      "Nordea",
+      "DNB",
+      "Handelsbanken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zMjoy"
+  },
+  {
+    "id": "sam-mer-33",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det når én enkelt bedrift har full kontroll over et helt marked uten konkurrenter?",
+    "options": [
+      "Oligopol",
+      "Kartell",
+      "Frikonkurranse",
+      "Monopol"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zMzoz"
+  },
+  {
+    "id": "sam-mer-34",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles skatten eller avgiften som trekkes fra lønnen din hver måned før du får den utbetalt?",
+    "options": [
+      "Merverdiavgift",
+      "Inntektsskatt (forskuddstrekk)",
+      "Formuesskatt",
+      "Dokumentavgift"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zNDox"
+  },
+  {
+    "id": "sam-mer-35",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter den norske ordningen der arbeidsgiver setter av penger som utbetales skattefritt (men skattes som lønn året før) til sommerferien?",
+    "options": [
+      "Feriepenger",
+      "Sykepenger",
+      "Dagpenger",
+      "Pensjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zNTow"
+  },
+  {
+    "id": "sam-mer-36",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles den årlige dagen i juni når nordmenn får beskjed om de har betalt for mye eller for lite skatt (skatteoppgjøret)?",
+    "options": [
+      "Skattemeldingen / skatteoppgjøret",
+      "Lønnsoppgjøret",
+      "Rentemøtet",
+      "Statsbudsjettet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zNjow"
+  },
+  {
+    "id": "sam-mer-37",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det når du kjøper en eierandel i et børsnotert selskap?",
+    "options": [
+      "Aksje",
+      "Obligasjon",
+      "Fond",
+      "Valuta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zNzow"
+  },
+  {
+    "id": "sam-mer-38",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter det svenske selskapet som lar deg betale «kjøp nå, betal senere» på netthandel?",
+    "options": [
+      "Klarna",
+      "PayPal",
+      "Stripe",
+      "Vipps"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zODow"
+  },
+  {
+    "id": "sam-mer-39",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken strømmetjeneste for musikk ble grunnlagt i Sverige av Daniel Ek og Martin Lorentzon i 2006?",
+    "options": [
+      "Deezer",
+      "SoundCloud",
+      "Tidal",
+      "Spotify"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0zOToz"
+  },
+  {
+    "id": "sam-mer-40",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk klesmerke fra Sandefjord er kjent for sine dunjakker og tekniske turklær med logo av en trekant/fjelltopp?",
+    "options": [
+      "Bergans",
+      "Norrøna",
+      "Helly Hansen",
+      "Moods of Norway"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00MDow"
+  },
+  {
+    "id": "sam-mer-41",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk merke ble grunnlagt i Moss i 1877 og er verdensberømt for regntøy, seiltøy og arbeidstøy (forkortes HH)?",
+    "options": [
+      "Helly Hansen",
+      "Norrøna",
+      "Dale of Norway",
+      "Devold"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00MTow"
+  },
+  {
+    "id": "sam-mer-42",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket bildekkmerke har den hvite, lubne maskoten «Bibendum» laget av bildekk?",
+    "options": [
+      "Pirelli",
+      "Continental",
+      "Goodyear",
+      "Michelin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00Mjoz"
+  },
+  {
+    "id": "sam-mer-43",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken hurtigmatkjede har slagordet «Have It Your Way» og kronen som symbol?",
+    "options": [
+      "Wendy’s",
+      "Burger King",
+      "McDonald’s",
+      "Max"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00Mzox"
+  },
+  {
+    "id": "sam-mer-44",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk seddel (blå/lilla) har et motiv av en redningsskøyte (RS 14 Stavanger) designet av Colin Archer?",
+    "options": [
+      "100-lappen",
+      "1000-lappen",
+      "200-lappen",
+      "500-lappen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00NDoz"
+  },
+  {
+    "id": "sam-mer-45",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva er motivet på den norske 50-kronersseddelen (grønn)?",
+    "options": [
+      "Gokstadskipet",
+      "En bølge på åpent hav",
+      "Torsk",
+      "Utvær fyr"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00NToz"
+  },
+  {
+    "id": "sam-mer-46",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles hovedindeksen på Oslo Børs?",
+    "options": [
+      "FTSE 100",
+      "OSEBX",
+      "S&P 500",
+      "DAX"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00Njox"
+  },
+  {
+    "id": "sam-mer-47",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva betyr forkortelsen «NOK» på valutakurser?",
+    "options": [
+      "Norges offentlige konto",
+      "Nordisk okkupasjonsvaluta",
+      "Ny norsk krone",
+      "Norske kroner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00Nzoz"
+  },
+  {
+    "id": "sam-mer-48",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter verdens største klesmerke fra Spania (eid av Inditex, grunnlagt av Amancio Ortega)?",
+    "options": [
+      "Zara",
+      "Mango",
+      "H&M",
+      "Uniqlo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00ODow"
+  },
+  {
+    "id": "sam-mer-49",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket japansk klesmerke har blitt verdensberømt for rimelige, funksjonelle basisplagg som dunjakker og Heattech?",
+    "options": [
+      "Descente",
+      "Asics",
+      "Muji",
+      "Uniqlo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci00OToz"
+  },
+  {
+    "id": "sam-mer-50",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket amerikansk teknologiselskap eier både Facebook, Instagram og WhatsApp?",
+    "options": [
+      "Meta",
+      "Alphabet",
+      "Microsoft",
+      "ByteDance"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01MDow"
+  },
+  {
+    "id": "sam-pol-26",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem ble valgt til USAs 47. president i november 2024 (og var også den 45. presidenten)?",
+    "options": [
+      "Joe Biden",
+      "Ron DeSantis",
+      "Donald Trump",
+      "Kamala Harris"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yNjoy"
+  },
+  {
+    "id": "sam-pol-27",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs første kvinnelige visepresident (2021–2025)?",
+    "options": [
+      "Kamala Harris",
+      "Sarah Palin",
+      "Hillary Clinton",
+      "Condoleezza Rice"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yNzow"
+  },
+  {
+    "id": "sam-pol-28",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Kinas president og generalsekretær i det kinesiske kommunistpartiet siden 2012/2013?",
+    "options": [
+      "Xi Jinping",
+      "Deng Xiaoping",
+      "Li Qiang",
+      "Hu Jintao"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yODow"
+  },
+  {
+    "id": "sam-pol-29",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Indias statsminister siden 2014?",
+    "options": [
+      "Narendra Modi",
+      "Rahul Gandhi",
+      "Manmohan Singh",
+      "Amit Shah"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0yOTow"
+  },
+  {
+    "id": "sam-pol-30",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Sveriges statsminister som tok over i oktober 2022 (Moderaterna)?",
+    "options": [
+      "Ulf Kristersson",
+      "Magdalena Andersson",
+      "Stefan Löfven",
+      "Jimmie Åkesson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zMDow"
+  },
+  {
+    "id": "sam-pol-31",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Danmarks statsminister siden 2019 (Socialdemokratiet)?",
+    "options": [
+      "Helle Thorning-Schmidt",
+      "Lars Løkke Rasmussen",
+      "Jakob Ellemann-Jensen",
+      "Mette Frederiksen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zMToz"
+  },
+  {
+    "id": "sam-pol-32",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Langs hvilken berømt gate i Oslo ligger Stortinget?",
+    "options": [
+      "Akersgata",
+      "Bygdøy allé",
+      "Storgata",
+      "Karl Johans gate"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zMjoz"
+  },
+  {
+    "id": "sam-pol-33",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor mange stortingsrepresentanter velges hvert fjerde år i Norge?",
+    "options": [
+      "150",
+      "169",
+      "165",
+      "200"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zMzox"
+  },
+  {
+    "id": "sam-pol-34",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det øverste vervet på Stortinget, som leder møtene i salen?",
+    "options": [
+      "Høyesterettsjustitiarius",
+      "Parlamentarisk leder",
+      "Statsministeren",
+      "Stortingspresidenten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zNDoz"
+  },
+  {
+    "id": "sam-pol-35",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem har vært Norges finansminister siden oktober 2021 (leder i Senterpartiet)?",
+    "options": [
+      "Kristin Halvorsen",
+      "Trygve Slagsvold Vedum",
+      "Siv Jensen",
+      "Jan Tore Sanner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zNTox"
+  },
+  {
+    "id": "sam-pol-36",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken norsk politiker var verdens yngste kvinnelige statsminister da hun ble utnevnt i 1981 (og senere generaldirektør i WHO)?",
+    "options": [
+      "Erna Solberg",
+      "Siv Jensen",
+      "Liv Signe Navarsete",
+      "Gro Harlem Brundtland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zNjoz"
+  },
+  {
+    "id": "sam-pol-37",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor mange medlemsland har EU i dag (etter at Storbritannia meldte seg ut i 2020)?",
+    "options": [
+      "25",
+      "27",
+      "28",
+      "30"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zNzox"
+  },
+  {
+    "id": "sam-pol-38",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles folkeavstemningen og prosessen da Storbritannia meldte seg ut av EU?",
+    "options": [
+      "Frexit",
+      "Brexit",
+      "Norge-ut",
+      "Grexit"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zODox"
+  },
+  {
+    "id": "sam-pol-39",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den europeiske samarbeidsavtalen som gjør at man kan reise mellom de fleste europeiske land uten passkontroll på grensen?",
+    "options": [
+      "Maastricht-avtalen",
+      "Lisboa-traktaten",
+      "Schengen-avtalen",
+      "EØS-avtalen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0zOToy"
+  },
+  {
+    "id": "sam-pol-40",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Storbritannias første kvinnelige statsminister (1979–1990), kalt «Jernkvinnen»?",
+    "options": [
+      "Liz Truss",
+      "Margaret Thatcher",
+      "Angela Merkel",
+      "Theresa May"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00MDox"
+  },
+  {
+    "id": "sam-pol-41",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter parlamentet i Storbritannia som holder til i Palace of Westminster?",
+    "options": [
+      "Underhuset og Overhuset",
+      "Nasjonalforamlingen",
+      "Senatet og Kongressen",
+      "Bundestag og Bundesrat"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00MTow"
+  },
+  {
+    "id": "sam-pol-42",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den amerikanske kongressbygningen på Capitol Hill i Washington D.C.?",
+    "options": [
+      "Lincoln Memorial",
+      "Det hvite hus",
+      "Capitol (The U.S. Capitol)",
+      "Pentagon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00Mjoy"
+  },
+  {
+    "id": "sam-pol-43",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor mange år varer én presidentperiode i USA, og maks hvor mange perioder kan én person sitte?",
+    "options": [
+      "4 år per periode, maks 2 perioder",
+      "4 år per periode, ubegrenset",
+      "5 år per periode, maks 2 perioder",
+      "6 år per periode, maks 1 periode"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00Mzow"
+  },
+  {
+    "id": "sam-pol-44",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den tidligere generalsekretæren i FN fra Ghana som fikk Nobels fredspris i 2001?",
+    "options": [
+      "Kofi Annan",
+      "Trygve Lie",
+      "Ban Ki-moon",
+      "Dag Hammarskjöld"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00NDow"
+  },
+  {
+    "id": "sam-pol-45",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var FNs aller første generalsekretær (1946–1952), og var fra Norge?",
+    "options": [
+      "Carl Joachim Hambro",
+      "Dag Hammarskjöld",
+      "Trygve Lie",
+      "Halvard Lange"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00NToy"
+  },
+  {
+    "id": "sam-pol-46",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem er Italias statsminister siden oktober 2022 (landets første kvinnelige statsminister)?",
+    "options": [
+      "Giorgia Meloni",
+      "Silvio Berlusconi",
+      "Matteo Salvini",
+      "Mario Draghi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00Njow"
+  },
+  {
+    "id": "sam-pol-47",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det årlige dokumentet der den norske regjeringen foreslår hvor mye penger staten skal bruke og kreve inn neste år?",
+    "options": [
+      "Langtidsprogrammet",
+      "Nasjonalbudsjettet",
+      "Finansplanen",
+      "Statsbudsjettet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00Nzoz"
+  },
+  {
+    "id": "sam-pol-48",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket norsk politisk parti har en rød rose som symbol?",
+    "options": [
+      "Sosialistisk Venstreparti",
+      "Arbeiderpartiet",
+      "Senterpartiet",
+      "Rødt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00ODox"
+  },
+  {
+    "id": "sam-pol-49",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket norsk politisk parti har en firkløver (grønn) som symbol?",
+    "options": [
+      "Venstre",
+      "Kristelig Folkeparti",
+      "Miljøpartiet De Grønne",
+      "Senterpartiet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC00OToz"
+  },
+  {
+    "id": "sam-pol-50",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter presidenten i Tyrkia siden 2014 (tidligere statsminister fra 2003)?",
+    "options": [
+      "Recep Tayyip Erdoğan",
+      "Ekrem İmamoğlu",
+      "Kemal Kılıçdaroğlu",
+      "Abdullah Gül"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01MDow"
+  },
+  {
+    "id": "sam-tra-51",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land kommer bilmerket Kia fra?",
+    "options": [
+      "Sør-Korea",
+      "Tyskland",
+      "Kina",
+      "Japan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01MTow"
+  },
+  {
+    "id": "sam-tra-52",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket svensk-kinesisk elbilmerke startet opprinnelig som Volvos motorsportavdeling?",
+    "options": [
+      "Polestar",
+      "Saab",
+      "Koenigsegg",
+      "Lynk & Co"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01Mjow"
+  },
+  {
+    "id": "sam-tra-53",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva het det svenske bilmerket som hadde flybakgrunn og produserte modeller som 900 og 9-5 frem til konkursen i 2011?",
+    "options": [
+      "Volvo",
+      "Saab",
+      "Scania",
+      "Koenigsegg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01Mzox"
+  },
+  {
+    "id": "sam-tra-54",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken italiensk by er hovedkvarteret til både Fiat og Juventus?",
+    "options": [
+      "Roma",
+      "Milano",
+      "Torino",
+      "Bologna"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01NDoy"
+  },
+  {
+    "id": "sam-tra-55",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket fransk bilmerke har en dobbel pilspiss (vinkelhaker / tannhjul) som logo?",
+    "options": [
+      "Peugeot",
+      "Renault",
+      "Citroën",
+      "Dacia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01NToy"
+  },
+  {
+    "id": "sam-tra-56",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva kalles det påbudte varseltrekant-utstyret eller hva må alle biler i Norge ha med seg i bilen i tilfelle motorstopp?",
+    "options": [
+      "Varseltrekant (og refleksvest)",
+      "Brannslukningsapparat",
+      "Reservehjul",
+      "Startkabler"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01Njow"
+  },
+  {
+    "id": "sam-tra-57",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter hovedveien (europaveien) som går helt fra Kristiansand/Oslo nordover gjennom Norge til Kirkenes?",
+    "options": [
+      "E39",
+      "E16",
+      "E18",
+      "E6 (fra Trelleborg via Oslo til Kirkenes)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01Nzoz"
+  },
+  {
+    "id": "sam-tra-58",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken europavei går langs vestkysten av Norge fra Kristiansand via Stavanger, Bergen og Ålesund til Trondheim?",
+    "options": [
+      "E134",
+      "E18",
+      "E39",
+      "E6"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01ODoy"
+  },
+  {
+    "id": "sam-tra-59",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva kalles det når flere sjåfører deler på én bil eller kjører sammen til jobb for å spare miljø og bompenger?",
+    "options": [
+      "Bompenger",
+      "Piggdekkavgift",
+      "Kollektivtransport",
+      "Samkjøring (bildeling)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS01OToz"
+  },
+  {
+    "id": "sam-tra-60",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken by i Norge har et trikkesystem med blå trikker og eget T-banesystem (den eneste byen i Norge med T-bane)?",
+    "options": [
+      "Oslo",
+      "Bergen",
+      "Trondheim",
+      "Stavanger"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02MDow"
+  },
+  {
+    "id": "sam-tra-61",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter bybanen i Bergen?",
+    "options": [
+      "Fjordbanen",
+      "Bybanen",
+      "Gråkallbanen",
+      "Bergenstrikken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02MTox"
+  },
+  {
+    "id": "sam-tra-62",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens nordligste trikkelinje, som går i Trondheim?",
+    "options": [
+      "Holmenkollbanen",
+      "Gråkallbanen",
+      "Bybanen",
+      "Ekebergbanen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02Mjox"
+  },
+  {
+    "id": "sam-tra-63",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket kjent lavprisflyselskap i Europa er fra Irland og har en harpe i logoen?",
+    "options": [
+      "Wizz Air",
+      "Ryanair",
+      "Norwegian",
+      "EasyJet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02Mzox"
+  },
+  {
+    "id": "sam-tra-64",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter det norske lavprisflyselskapet med røde flyneser og kjente nordiske «halehelter» på halefinnen?",
+    "options": [
+      "SAS",
+      "Widerøe",
+      "Norse Atlantic",
+      "Norwegian"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02NDoz"
+  },
+  {
+    "id": "sam-tra-65",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens største flyplass i Europa målt i passasjerer (ligger vest for London)?",
+    "options": [
+      "London Heathrow",
+      "Frankfurt Airport",
+      "Paris Charles de Gaulle",
+      "Amsterdam Schiphol"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02NTow"
+  },
+  {
+    "id": "sam-tra-66",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter boksen om bord i fly som registrerer flydata og samtaler i cockpiten (egentlig knalloransje, ikke svart)?",
+    "options": [
+      "Altimeteret",
+      "Autopiloten",
+      "Den svarte boksen (ferdskriver / taleregistrator)",
+      "Transponderen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02Njoy"
+  },
+  {
+    "id": "sam-tra-67",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva måles i «knop» når man snakker om hastigheten til skip og fly?",
+    "options": [
+      "Nautiske mil per time (ca. 1,852 km/t)",
+      "Engelske mil per time",
+      "Meter per sekund",
+      "Kilometer per minutt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02Nzow"
+  },
+  {
+    "id": "sam-tra-68",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva betyr det når et skip eller fly sender ut nødsignalet «Mayday» tre ganger på radio?",
+    "options": [
+      "Akutt livsfare / umiddelbar nødsituasjon",
+      "Ber om landingstillatelse",
+      "Ønsker værrapport",
+      "Motorstans uten fare"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02ODow"
+  },
+  {
+    "id": "sam-tra-69",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken farge har lanternen på styrbord (høyre) side av en båt eller et fly?",
+    "options": [
+      "Grønn",
+      "Rød",
+      "Hvit",
+      "Gul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS02OTow"
+  },
+  {
+    "id": "sam-tra-70",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken farge har lanternen på babord (venstre) side av en båt eller et fly?",
+    "options": [
+      "Hvit",
+      "Blå",
+      "Rød",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03MDoy"
+  },
+  {
+    "id": "sam-tra-71",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter den berømte amerikanske riksveien «Route 66» som går fra Chicago til Santa Monica i California?",
+    "options": [
+      "Interstate 95",
+      "Route 66",
+      "Highway 1",
+      "Blue Ridge Parkway"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03MTox"
+  },
+  {
+    "id": "sam-tra-72",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken kjent norsk vei med 11 hårnålssvinger går opp fra Isterdalen til Stigrøra i Møre og Romsdal?",
+    "options": [
+      "Geirangerveien",
+      "Valdresflye",
+      "Trollstigen",
+      "Atlanterhavsveien"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03Mjoy"
+  },
+  {
+    "id": "sam-tra-73",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter den spektakulære norske kystveien med åtte broer over holmer og skjær mellom Molde og Kristiansund?",
+    "options": [
+      "Helgelandskysten",
+      "Atlanterhavsveien",
+      "Lofast",
+      "Senjaveien"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03Mzox"
+  },
+  {
+    "id": "sam-tra-74",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken type drivstoff går et klassisk damplokomotiv på?",
+    "options": [
+      "Elektrisitet",
+      "Kull (eller ved) som varmer opp vann til damp",
+      "Bensin",
+      "Diesel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03NDox"
+  },
+  {
+    "id": "sam-tra-75",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken italiensk scooterklassiker fra Piaggio ble lansert i 1946 og har navn etter italiensk for «veps»?",
+    "options": [
+      "Aprilia",
+      "Ducati",
+      "Lambretta",
+      "Vespa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03NToz"
+  },
+  {
+    "id": "sam-mer-51",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket selskap eier søkemotoren Google og videotjenesten YouTube?",
+    "options": [
+      "Alphabet",
+      "Microsoft",
+      "Amazon",
+      "Meta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01MTow"
+  },
+  {
+    "id": "sam-mer-52",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk avis er kjent for slagordet «Verdens Gang» – eller hva står «VG» for?",
+    "options": [
+      "Viktige Greier",
+      "Verdens Gang",
+      "Vårt Grunnsyn",
+      "Vestre Gate"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01Mjox"
+  },
+  {
+    "id": "sam-mer-53",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter det norske selskapet som eier blant annet VG, Aftenposten og Finn.no?",
+    "options": [
+      "Schibsted",
+      "Aller Media",
+      "Polaris Media",
+      "Amedia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01Mzow"
+  },
+  {
+    "id": "sam-mer-54",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter Norges største markedsplass på nett for kjøp og salg av brukte ting, biler og bolig?",
+    "options": [
+      "eBay",
+      "Finn.no",
+      "Tise",
+      "Blocket"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01NDox"
+  },
+  {
+    "id": "sam-mer-55",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva står forkortelsen «NRK» for?",
+    "options": [
+      "Norges radio- og kanalselskap",
+      "Nordisk rikskringkasting",
+      "Norsk radio- og kunstforbund",
+      "Norsk rikskringkasting"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01NToz"
+  },
+  {
+    "id": "sam-mer-56",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket dansk leketøysselskap lager de kjente fargerike plastklossene som kan bygges sammen over hele verden?",
+    "options": [
+      "Mega Bloks",
+      "Brio",
+      "Playmobil",
+      "LEGO"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01Njoz"
+  },
+  {
+    "id": "sam-mer-57",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva betyr det danske uttrykket «leg godt», som navnet LEGO kommer fra?",
+    "options": [
+      "Bygg høyt",
+      "Lek godt",
+      "Tenk smart",
+      "Vær glad"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01Nzox"
+  },
+  {
+    "id": "sam-mer-58",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken farge har logoen til den internasjonale pakke- og logistikkgiganten UPS?",
+    "options": [
+      "Oransje og lilla",
+      "Brun og gul/gull",
+      "Blå og hvit",
+      "Rød og gul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01ODox"
+  },
+  {
+    "id": "sam-mer-59",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket merke har en skjult pil mellom bokstavene «E» og «x» i logoen sin?",
+    "options": [
+      "UPS",
+      "PostNord",
+      "FedEx",
+      "DHL"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci01OToy"
+  },
+  {
+    "id": "sam-mer-60",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket selskap har et smil som går fra «A» til «Z» i logoen sin?",
+    "options": [
+      "AliExpress",
+      "eBay",
+      "Zalando",
+      "Amazon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02MDoz"
+  },
+  {
+    "id": "sam-mer-61",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det i økonomi når to påfølgende kvartaler viser nedgang i et lands bruttonasjonalprodukt (BNP)?",
+    "options": [
+      "Deflasjon",
+      "Høykonjunktur",
+      "Resesjon",
+      "Inflasjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02MToy"
+  },
+  {
+    "id": "sam-mer-62",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter Norges nåværende sentralbanksjef (som tok over i 2022)?",
+    "options": [
+      "Svein Gjedrem",
+      "Øystein Olsen",
+      "Jens Stoltenberg",
+      "Ida Wolden Bache"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02Mjoz"
+  },
+  {
+    "id": "sam-mer-63",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter det når en bank låner deg penger for å kjøpe bolig, og tar pant i boligen som sikkerhet?",
+    "options": [
+      "Kredittkort",
+      "Studielån",
+      "Forbrukslån",
+      "Boliglån (pantelån)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02Mzoz"
+  },
+  {
+    "id": "sam-mer-64",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter den norske statlige ordningen som gir studenter lån og stipend til utdanning?",
+    "options": [
+      "Lånekassen",
+      "NAV",
+      "Innovasjon Norge",
+      "Husbanken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02NDow"
+  },
+  {
+    "id": "sam-mer-65",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket slagord hadde Nokia på sine mobiler på 1990- og 2000-tallet?",
+    "options": [
+      "Connecting People",
+      "Hello Moto",
+      "Life’s Good",
+      "Think Different"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02NTow"
+  },
+  {
+    "id": "sam-mer-66",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva står forkortelsen «LG» opprinnelig for (tidligere Lucky-Goldstar, nå ofte markedsført med «Life’s Good»)?",
+    "options": [
+      "Large Gadgets",
+      "Leading Group",
+      "Light & Green",
+      "Life’s Good (opprinnelig Lucky-Goldstar)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02Njoz"
+  },
+  {
+    "id": "sam-mer-67",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken stor nordisk elektronikk-kjede har grønn og hvit logo og ble startet i Norge som Elkjøp i 1962?",
+    "options": [
+      "Power",
+      "Komplett",
+      "Elkjøp",
+      "Kjell & Company"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02Nzoy"
+  },
+  {
+    "id": "sam-mer-68",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket svensk selskap er kjent for sine gule og blå varehus og møbler man må skru sammen selv?",
+    "options": [
+      "JYSK",
+      "Biltema",
+      "IKEA",
+      "Clas Ohlson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02ODoy"
+  },
+  {
+    "id": "sam-mer-69",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk selskap driver med olje, gass og havvind og het Statoil frem til 2018?",
+    "options": [
+      "Equinor",
+      "Hydro",
+      "Aker BP",
+      "Vår Energi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci02OTow"
+  },
+  {
+    "id": "sam-mer-70",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk industriselskap produserer aluminium og fornybar energi, og ble grunnlagt av Sam Eyde og Kristian Birkeland i 1905?",
+    "options": [
+      "Yara",
+      "Norsk Hydro",
+      "Orkla",
+      "Elkem"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03MDox"
+  },
+  {
+    "id": "sam-mer-71",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter den norske kjemikalie- og gjødselprodusenten som ble skilt ut fra Norsk Hydro i 2004?",
+    "options": [
+      "Yara",
+      "Borregaard",
+      "Kongsberg",
+      "Orkla"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03MTow"
+  },
+  {
+    "id": "sam-mer-72",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket kjent amerikansk selskap lager blant annet iPhone, Mac og iPad?",
+    "options": [
+      "Microsoft",
+      "Google",
+      "Apple",
+      "Samsung"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03Mjoy"
+  },
+  {
+    "id": "sam-mer-73",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det når man sprer investeringene sine over mange ulike selskaper i én pakke for å redusere risiko?",
+    "options": [
+      "Innskudd",
+      "Forbrukslån",
+      "Kryptovaluta",
+      "Aksjefond (indeksfond)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03Mzoz"
+  },
+  {
+    "id": "sam-mer-74",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles den offisielle valutaen i Sveits?",
+    "options": [
+      "Krone",
+      "Sveitsisk mark",
+      "Sveitserfranc (CHF)",
+      "Euro"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03NDoy"
+  },
+  {
+    "id": "sam-mer-75",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken valuta brukes i Polen?",
+    "options": [
+      "Forint",
+      "Koruna",
+      "Złoty",
+      "Euro"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03NToy"
+  },
+  {
+    "id": "sam-pol-51",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den tyske forbundskansleren som tok over etter Angela Merkel i desember 2021?",
+    "options": [
+      "Robert Habeck",
+      "Annalena Baerbock",
+      "Olaf Scholz",
+      "Friedrich Merz"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01MToy"
+  },
+  {
+    "id": "sam-pol-52",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter parlamentet i Tyskland som holder til i Riksdagsbygningen i Berlin?",
+    "options": [
+      "Senatet",
+      "Forbundsrådet",
+      "Underhuset",
+      "Forbundsdagen (Bundestag)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01Mjoz"
+  },
+  {
+    "id": "sam-pol-53",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket parti leder Sylvi Listhaug i Norge?",
+    "options": [
+      "Senterpartiet",
+      "Høyre",
+      "Venstre",
+      "Fremskrittspartiet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01Mzoz"
+  },
+  {
+    "id": "sam-pol-54",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket parti leder Kirsti Bergstø i Norge?",
+    "options": [
+      "Miljøpartiet De Grønne",
+      "Sosialistisk Venstreparti (SV)",
+      "Arbeiderpartiet",
+      "Rødt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01NDox"
+  },
+  {
+    "id": "sam-pol-55",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket år fikk Norge sin første kvinnelige stortingspresident (Kirsti Kolle Grøndahl)?",
+    "options": [
+      "1973",
+      "1981",
+      "2001",
+      "1993"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01NToz"
+  },
+  {
+    "id": "sam-pol-56",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Norges første kvinnelige utenriksminister (utnevnt i 2017)?",
+    "options": [
+      "Gro Harlem Brundtland",
+      "Kaci Kullmann Five",
+      "Ine Eriksen Søreide",
+      "Anniken Huitfeldt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01Njoy"
+  },
+  {
+    "id": "sam-pol-57",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem har vært Norges utenriksminister siden oktober 2023?",
+    "options": [
+      "Anniken Huitfeldt",
+      "Espen Barth Eide",
+      "Jonas Gahr Støre",
+      "Ine Eriksen Søreide"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01Nzox"
+  },
+  {
+    "id": "sam-pol-58",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles statsformen i Norge, der statsoverhodet er en konge eller dronning med seremoniell makt under Grunnloven?",
+    "options": [
+      "Føderasjon",
+      "Absolutt monarki",
+      "Republikk",
+      "Konstitusjonelt monarki"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01ODoz"
+  },
+  {
+    "id": "sam-pol-59",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket nordisk land er en republikk med president i stedet for konge/dronning (sammen med Finland)?",
+    "options": [
+      "Island",
+      "Sverige",
+      "Norge",
+      "Danmark"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC01OTow"
+  },
+  {
+    "id": "sam-pol-60",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Canadas statsminister siden 2015?",
+    "options": [
+      "Pierre Poilievre",
+      "Mark Carney",
+      "Stephen Harper",
+      "Justin Trudeau"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02MDoz"
+  },
+  {
+    "id": "sam-pol-61",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem ble valgt til Brasils president i 2022 (og var også president 2003–2010)?",
+    "options": [
+      "Luiz Inácio Lula da Silva",
+      "Fernando Henrique Cardoso",
+      "Jair Bolsonaro",
+      "Dilma Rousseff"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02MTow"
+  },
+  {
+    "id": "sam-pol-62",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den internasjonale forsvarsalliansen som ble grunnlagt i 1949 med Norge som ett av de tolv opprinnelige medlemslandene?",
+    "options": [
+      "FN",
+      "EU",
+      "NATO",
+      "OSSE"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02Mjoy"
+  },
+  {
+    "id": "sam-pol-63",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles NATO-paktens berømte artikkel 5?",
+    "options": [
+      "At NATO ikke kan bruke atomvåpen først",
+      "At et angrep på ett medlemsland er et angrep på alle",
+      "At nye medlemmer må godkjennes av FN",
+      "At alle land må bruke minst 2 % av BNP på forsvar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02Mzox"
+  },
+  {
+    "id": "sam-pol-64",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken by i Sveits huser hovedkvarterene til blant annet WHO, WTO og Røde Kors?",
+    "options": [
+      "Basel",
+      "Zürich",
+      "Genève",
+      "Bern"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02NDoy"
+  },
+  {
+    "id": "sam-pol-65",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva står forkortelsen «WHO» for?",
+    "options": [
+      "World Human Organization",
+      "World Heritage Office",
+      "World Health Organization (Verdens helseorganisasjon)",
+      "Western Health Organization"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02NToy"
+  },
+  {
+    "id": "sam-pol-66",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den kjente sørafrikanske frigjøringslederen som satt 27 år i fengsel før han ble landets første svarte president i 1994?",
+    "options": [
+      "Steve Biko",
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Thabo Mbeki"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02Njoy"
+  },
+  {
+    "id": "sam-pol-67",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var den siste lederen av Sovjetunionen før den ble oppløst i 1991 (kjent for glasnost og perestrojka)?",
+    "options": [
+      "Nikita Khrusjtsjov",
+      "Boris Jeltsin",
+      "Mikhail Gorbatsjov",
+      "Leonid Bresjnev"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02Nzoy"
+  },
+  {
+    "id": "sam-pol-68",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken tidligere norsk statsminister og arbeiderpartileder ga ut boken «Min historie» og var leder i hele etterkrigstiden?",
+    "options": [
+      "Odvar Nordli",
+      "Reiulf Steen",
+      "Trygve Bratteli",
+      "Einar Gerhardsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02ODoz"
+  },
+  {
+    "id": "sam-pol-69",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det når velgerne i et land stemmer direkte «Ja» eller «Nei» i en viktig sak (for eksempel om EU-medlemskap)?",
+    "options": [
+      "Stortingsvalg",
+      "Høring",
+      "Mistillitsforslag",
+      "Folkeavstemning"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC02OToz"
+  },
+  {
+    "id": "sam-pol-70",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter det når Stortinget vedtar at de ikke lenger har tillit til regjeringen, slik at regjeringen må gå av?",
+    "options": [
+      "Interpellasjon",
+      "Mistillitsvotum (mistillitsforslag)",
+      "Kabinettsspørsmål",
+      "Riksrett"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03MDox"
+  },
+  {
+    "id": "sam-pol-71",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor mange fylker har Norge fra 1. januar 2024 (etter at Viken, Vestfold og Telemark, og Troms og Finnmark ble delt opp igjen)?",
+    "options": [
+      "15",
+      "19",
+      "11",
+      "18"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03MTow"
+  },
+  {
+    "id": "sam-pol-72",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter det offisielle bygget der Norges statsminister har sin embedsbolig i Oslo (Inkognitogata 18)?",
+    "options": [
+      "Slottet",
+      "Statsministerboligen (Inkognitogata 18)",
+      "Victoria Terrasse",
+      "Akershus festning"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03Mjox"
+  },
+  {
+    "id": "sam-pol-73",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken europeisk sentralbanksjef har ledet Den europeiske sentralbanken (ECB) siden 2019?",
+    "options": [
+      "Ursula von der Leyen",
+      "Janet Yellen",
+      "Christine Lagarde",
+      "Mario Draghi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03Mzoy"
+  },
+  {
+    "id": "sam-pol-74",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles den internasjonale klimakonferansen som FN arrangerer hvert år (for eksempel COP28 i Dubai og COP29 i Baku)?",
+    "options": [
+      "G20",
+      "Kyoto-møtet",
+      "Davos (WEF)",
+      "FNs klimatoppmøte (COP)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03NDoz"
+  },
+  {
+    "id": "sam-pol-75",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den årlige internasjonale konferansen i Sveits der verdensledere og næringslivstopper møtes i januar?",
+    "options": [
+      "Bilderberg-møtet",
+      "G7-møtet",
+      "München sikkerhetskonferanse",
+      "Verdens økonomiske forum i Davos"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03NToz"
+  },
+  {
+    "id": "sam-tra-76",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket italiensk bilmerke har en logo med et rødt kors og en grønn slange (Biscione) inspirert av Milano?",
+    "options": [
+      "Alfa Romeo",
+      "Lancia",
+      "Fiat",
+      "Maserati"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03Njow"
+  },
+  {
+    "id": "sam-tra-77",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens lengste veitunnel (24,5 km), som ligger i Vestland fylke?",
+    "options": [
+      "Gudvangatunnelen",
+      "Lærdalstunnelen",
+      "Folgefonntunnelen",
+      "Ryfast"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03Nzox"
+  },
+  {
+    "id": "sam-tra-78",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken norsk flyplass har IATA-koden «TRD»?",
+    "options": [
+      "Tromsø lufthavn, Langnes",
+      "Harstad/Narvik lufthavn, Evenes",
+      "Torp Sandefjord lufthavn",
+      "Trondheim lufthavn, Værnes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03ODoz"
+  },
+  {
+    "id": "sam-tra-79",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken norsk flyplass har IATA-koden «TOS»?",
+    "options": [
+      "Tromsø lufthavn, Langnes",
+      "Bodø lufthavn",
+      "Trondheim lufthavn, Værnes",
+      "Torp Sandefjord lufthavn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS03OTow"
+  },
+  {
+    "id": "sam-tra-80",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens travleste sjøkanal som forbinder Rødehavet med Middelhavet?",
+    "options": [
+      "Suezkanalen",
+      "Kielkanalen",
+      "Korintkanalen",
+      "Panamakanalen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04MDow"
+  },
+  {
+    "id": "sam-tra-81",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilken kanal forbinder Atlanterhavet med Stillehavet gjennom Mellom-Amerika?",
+    "options": [
+      "Panamakanalen",
+      "Eriekanalen",
+      "Kielkanalen",
+      "Suezkanalen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04MTow"
+  },
+  {
+    "id": "sam-tra-82",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land kommer bilmerket Renault fra?",
+    "options": [
+      "Frankrike",
+      "Spania",
+      "Tyskland",
+      "Italia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04Mjow"
+  },
+  {
+    "id": "sam-tra-83",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket land kommer bilmerket SEAT fra?",
+    "options": [
+      "Spania",
+      "Frankrike",
+      "Portugal",
+      "Italia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04Mzow"
+  },
+  {
+    "id": "sam-tra-84",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva kalles det når man skifter fra sommerdekk til vinterdekk i Sør-Norge – hvilken dato er det som regel tillatt med piggdekk fra om høsten?",
+    "options": [
+      "15. oktober",
+      "15. november",
+      "1. oktober",
+      "1. november"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04NDoz"
+  },
+  {
+    "id": "sam-tra-85",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva er minimumskravet til mønsterdybde på sommerdekk på personbil i Norge?",
+    "options": [
+      "2,5 mm",
+      "1,0 mm",
+      "3,0 mm",
+      "1,6 mm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04NToz"
+  },
+  {
+    "id": "sam-tra-86",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva er minimumskravet til mønsterdybde på vinterdekk på personbil i Norge?",
+    "options": [
+      "2,0 mm",
+      "4,0 mm",
+      "1,6 mm",
+      "3,0 mm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04Njoz"
+  },
+  {
+    "id": "sam-tra-87",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket flyselskap fra Nederland er verdens eldste flyselskap som fortsatt opererer under sitt opprinnelige navn (grunnlagt 1919)?",
+    "options": [
+      "Air France",
+      "British Airways",
+      "KLM",
+      "Lufthansa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04Nzoy"
+  },
+  {
+    "id": "sam-tra-88",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter Tysklands største flyselskap, med en trane i logoen?",
+    "options": [
+      "Eurowings",
+      "Lufthansa",
+      "Swiss",
+      "Condor"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04ODox"
+  },
+  {
+    "id": "sam-tra-89",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket kjent togselskap kjører høyhastighetstog gjennom Kanaltunnelen mellom London og Paris/Brussel?",
+    "options": [
+      "TGV",
+      "Eurostar",
+      "ICE",
+      "Thalys"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS04OTox"
+  },
+  {
+    "id": "sam-tra-90",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter den 50 kilometer lange jernbanetunnelen under Den engelske kanal mellom Storbritannia og Frankrike?",
+    "options": [
+      "Seikantunnelen",
+      "Kanaltunnelen (Eurotunnel)",
+      "Brennertunnelen",
+      "Gotthard-basistunnelen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05MDox"
+  },
+  {
+    "id": "sam-tra-91",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter den berømte hengebroen som krysser Hardangerfjorden og ble åpnet i 2013?",
+    "options": [
+      "Gjemnessundbrua",
+      "Hardangerbrua",
+      "Storseisundet bru",
+      "Sotra-brua"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05MTox"
+  },
+  {
+    "id": "sam-tra-92",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket japansk bilmerke lager modellene «Civic», «CR-V» og «Accord»?",
+    "options": [
+      "Subaru",
+      "Honda",
+      "Nissan",
+      "Mazda"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05Mjox"
+  },
+  {
+    "id": "sam-tra-93",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket japansk bilmerke er spesielt kjent for sin firehjulsdrift og «boxer»-motor, med modeller som Outback og Impreza?",
+    "options": [
+      "Lexus",
+      "Subaru",
+      "Suzuki",
+      "Mitsubishi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05Mzox"
+  },
+  {
+    "id": "sam-tra-94",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket luksusbilmerke eies av Toyota?",
+    "options": [
+      "Infiniti",
+      "Acura",
+      "Lexus",
+      "Genesis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05NDoy"
+  },
+  {
+    "id": "sam-tra-95",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva kalles fartsgrense-skilt med hvitt tall på blå bakgrunn (f.eks. 30 eller 50) som man ser i enkelte soner eller fartshumper?",
+    "options": [
+      "Midlertidig fartsgrense",
+      "Miljøfartsgrense",
+      "Påbudt minimumsfart",
+      "Anbefalt fartsgrense"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05NToz"
+  },
+  {
+    "id": "sam-tra-96",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter Norges største bilfergerederi for innenriks fergeruter (sammen med Fjord1), kjent for blå og hvite ferger?",
+    "options": [
+      "Torghatten (tidligere FosenNamsos / Bastø Fosen)",
+      "DFDS",
+      "Stena Line",
+      "Color Line"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05Njow"
+  },
+  {
+    "id": "sam-tra-97",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket år ble den første personbilen med bensinmotor patentert av Karl Benz?",
+    "options": [
+      "1914",
+      "1865",
+      "1903",
+      "1886"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05Nzoz"
+  },
+  {
+    "id": "sam-tra-98",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter verdens lengste jernbanestrekning, som går fra Moskva til Vladivostok (over 9 200 km)?",
+    "options": [
+      "Den transsibirske jernbanen",
+      "Canadian Pacific",
+      "The Ghan",
+      "Orientekspressen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05ODow"
+  },
+  {
+    "id": "sam-tra-99",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hva heter det verdensberømte britiske motorsykkelmerket som laget modeller som «Bonneville»?",
+    "options": [
+      "Norton",
+      "Royal Enfield",
+      "Triumph",
+      "Ducati"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS05OToy"
+  },
+  {
+    "id": "sam-tra-100",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Biler, fly & transport",
+    "question": "Hvilket amerikansk motorsykkelmerke ble grunnlagt i Milwaukee i 1903 og er kjent for sin karakteristiske V-twin-lyd?",
+    "options": [
+      "Indian",
+      "Harley-Davidson",
+      "Victory",
+      "Zero"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXRyYS0xMDA6MQ=="
+  },
+  {
+    "id": "sam-mer-76",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken valuta brukes i Japan?",
+    "options": [
+      "Won",
+      "Yen",
+      "Baht",
+      "Yuan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03Njox"
+  },
+  {
+    "id": "sam-mer-77",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken valuta brukes i Storbritannia?",
+    "options": [
+      "Euro",
+      "Crown",
+      "Britiske pund (GBP)",
+      "Britiske dollar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03Nzoy"
+  },
+  {
+    "id": "sam-mer-78",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk selskap lager den gule og blå sjokoladen «Kvikk Lunsj»?",
+    "options": [
+      "Nidar (Orkla)",
+      "Freia (Mondelez)",
+      "Brynild",
+      "Hval Sjokolade"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03ODox"
+  },
+  {
+    "id": "sam-mer-79",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk sjokoladefabrikk i Trondheim står bak «Stratos», «Smash!» og «Crispo»?",
+    "options": [
+      "Nidar",
+      "Freia",
+      "Hval",
+      "Minde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci03OTow"
+  },
+  {
+    "id": "sam-mer-80",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk bryggeri i Oslo ble grunnlagt i 1856 og lager blant annet «Juleøl» og «Pils» med blått og gullfarget merke?",
+    "options": [
+      "Hansa",
+      "Aass",
+      "Mack",
+      "Ringnes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04MDoz"
+  },
+  {
+    "id": "sam-mer-81",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket bryggeri fra Drammen er Norges eldste eksisterende bryggeri (grunnlagt 1834)?",
+    "options": [
+      "CB (Christianssands Bryggeri)",
+      "Mack Bryggeri",
+      "Ringnes",
+      "Aass Bryggeri"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04MToz"
+  },
+  {
+    "id": "sam-mer-82",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter det norske klesmerket fra Ålesund som er kjent for ullundertøy og «Devold»-genseren?",
+    "options": [
+      "Dale of Norway",
+      "Kari Traa",
+      "Ulvang",
+      "Devold"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04Mjoz"
+  },
+  {
+    "id": "sam-mer-83",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken tidligere norsk skistjerne står bak det fargerike ullundertøy- og treningsmerket med samme navn?",
+    "options": [
+      "Kari Traa",
+      "Therese Johaug",
+      "Vegard Ulvang",
+      "Marit Bjørgen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04Mzow"
+  },
+  {
+    "id": "sam-mer-84",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket amerikansk selskap bruker slagordet «The Happiest Place on Earth» om sin første fornøyelsespark?",
+    "options": [
+      "SeaWorld",
+      "Universal Studios",
+      "Disneyland (Disney)",
+      "Six Flags"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04NDoy"
+  },
+  {
+    "id": "sam-mer-85",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket kjent amerikansk kredittkortselskap hadde slagordet «There are some things money can’t buy. For everything else, there’s...»?",
+    "options": [
+      "Visa",
+      "Mastercard",
+      "American Express",
+      "Diners Club"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04NTox"
+  },
+  {
+    "id": "sam-mer-86",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket svensk selskap lager verdens mest kjente knekkebrød i blå eller gul eske?",
+    "options": [
+      "Finncrisp",
+      "Wasa",
+      "Kavli",
+      "Leksands"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04Njox"
+  },
+  {
+    "id": "sam-mer-87",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter det norske selskapet som lager «Prim», «Gudbrandsdalsost» og «Fløtemysost»?",
+    "options": [
+      "Synnøve Finden",
+      "Q-Meieriene",
+      "TINE",
+      "Kavli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04Nzoy"
+  },
+  {
+    "id": "sam-mer-88",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det i økonomi når prisnivået synker over tid (motsatt av inflasjon)?",
+    "options": [
+      "Devaluering",
+      "Deflasjon",
+      "Resesjon",
+      "Stagflasjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04ODox"
+  },
+  {
+    "id": "sam-mer-89",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter det når en bedrift selger aksjer til allmennheten for første gang og noteres på børs (forkortes ofte IPO)?",
+    "options": [
+      "Opptak",
+      "Emisjon",
+      "Fusjon",
+      "Børsnotering (Initial Public Offering)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci04OToz"
+  },
+  {
+    "id": "sam-mer-90",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter den britiske økonomen som regnes som grunnleggeren av moderne samfunnsøkonomi med boken «Nasjonenes velstand» (1776)?",
+    "options": [
+      "Adam Smith",
+      "Karl Marx",
+      "John Maynard Keynes",
+      "Milton Friedman"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05MDow"
+  },
+  {
+    "id": "sam-mer-91",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket kjent merke har en hvit «swoosh»-hake som logo?",
+    "options": [
+      "Nike",
+      "Reebok",
+      "ASICS",
+      "New Balance"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05MTow"
+  },
+  {
+    "id": "sam-mer-92",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk dagligvarekjede eies av Reitan Retail og er oppkalt etter Odd Reitan og tallet 1000?",
+    "options": [
+      "REMA 1000",
+      "Extra",
+      "MENY",
+      "KIWI"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05Mjow"
+  },
+  {
+    "id": "sam-mer-93",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket stort norsk konsern eier dagligvarekjedene KIWI, MENY, Spar og Joker?",
+    "options": [
+      "Orkla",
+      "NorgesGruppen",
+      "Reitan Retail",
+      "Coop Norge"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05Mzox"
+  },
+  {
+    "id": "sam-mer-94",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket stort norsk konsern står bak merkevarer som Toro, Idun, Stabbur-Makrell og Jordan?",
+    "options": [
+      "Orkla",
+      "Yara",
+      "Telenor",
+      "Norsk Hydro"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05NDow"
+  },
+  {
+    "id": "sam-mer-95",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk teleselskap het tidligere Televerket og er fortsatt Norges største mobil- og bredbåndsoperatør?",
+    "options": [
+      "Ice",
+      "Telenor",
+      "Telia",
+      "Altibox"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05NTox"
+  },
+  {
+    "id": "sam-mer-96",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva betyr forkortelsen «B2B» i forretningslivet?",
+    "options": [
+      "Business-to-Business (handel mellom bedrifter)",
+      "Buy-to-Build",
+      "Back-to-Basics",
+      "Bank-to-Bank"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05Njow"
+  },
+  {
+    "id": "sam-mer-97",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter verdens største kryptovaluta målt i markedsverdi, lansert i 2009 av den anonyme «Satoshi Nakamoto»?",
+    "options": [
+      "Solana",
+      "Ripple",
+      "Ethereum",
+      "Bitcoin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05Nzoz"
+  },
+  {
+    "id": "sam-mer-98",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken farge er det på den norske 500-kronersseddelen?",
+    "options": [
+      "Oransje",
+      "Lilla",
+      "Blå",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05ODow"
+  },
+  {
+    "id": "sam-mer-99",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken farge er det på den norske 1000-kronersseddelen?",
+    "options": [
+      "Lilla",
+      "Oransje",
+      "Rød",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci05OTow"
+  },
+  {
+    "id": "sam-mer-100",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket kjent amerikansk iskremselskap ble grunnlagt i 1978 av to barndomsvenner i Vermont og er kjent for smaker som «Cookie Dough» og «Chunky Monkey»?",
+    "options": [
+      "Ben & Jerry’s",
+      "Häagen-Dazs",
+      "Baskin-Robbins",
+      "Magnum"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLW1lci0xMDA6MA=="
+  },
+  {
+    "id": "sam-pol-76",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Norges utenriksminister fra 2013 til 2017 (Høyre)?",
+    "options": [
+      "Espen Barth Eide",
+      "Børge Brende",
+      "Jonas Gahr Støre",
+      "Ine Eriksen Søreide"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03Njox"
+  },
+  {
+    "id": "sam-pol-77",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Norges statsminister fra 2013 til 2021?",
+    "options": [
+      "Erna Solberg",
+      "Jens Stoltenberg",
+      "Jonas Gahr Støre",
+      "Kjell Magne Bondevik"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03Nzow"
+  },
+  {
+    "id": "sam-pol-78",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var NATOs generalsekretær fra 2014 til oktober 2024?",
+    "options": [
+      "Jens Stoltenberg",
+      "Jaap de Hoop Scheffer",
+      "Mark Rutte",
+      "Anders Fogh Rasmussen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03ODow"
+  },
+  {
+    "id": "sam-pol-79",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem tok over som NATOs generalsekretær etter Jens Stoltenberg i oktober 2024?",
+    "options": [
+      "Boris Johnson",
+      "Ursula von der Leyen",
+      "Mark Rutte",
+      "Kaja Kallas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC03OToy"
+  },
+  {
+    "id": "sam-pol-80",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem er president i Europakommisjonen (gjenvalgt i 2024)?",
+    "options": [
+      "Christine Lagarde",
+      "Ursula von der Leyen",
+      "Roberta Metsola",
+      "Charles Michel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04MDox"
+  },
+  {
+    "id": "sam-pol-81",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket norsk politisk parti ble grunnlagt i 1884 som Norges eldste politiske parti (samme år som parlamentarismen ble innført)?",
+    "options": [
+      "Venstre",
+      "Høyre",
+      "Senterpartiet",
+      "Arbeiderpartiet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04MTow"
+  },
+  {
+    "id": "sam-pol-82",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket år ble Arbeiderpartiet stiftet i Arendal?",
+    "options": [
+      "1884",
+      "1920",
+      "1905",
+      "1887"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04Mjoz"
+  },
+  {
+    "id": "sam-pol-83",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket år fikk kvinner allmenn stemmerett i Norge?",
+    "options": [
+      "1898",
+      "1920",
+      "1905",
+      "1913"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04Mzoz"
+  },
+  {
+    "id": "sam-pol-84",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor gammel må man være for å kunne stemme ved stortings- og kommunevalg i Norge?",
+    "options": [
+      "20 år",
+      "16 år",
+      "18 år",
+      "21 år"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04NDoy"
+  },
+  {
+    "id": "sam-pol-85",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva er sperregrensen for utjevningsmandater ved stortingsvalg i Norge?",
+    "options": [
+      "5 prosent",
+      "3 prosent",
+      "4 prosent",
+      "2 prosent"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04NToy"
+  },
+  {
+    "id": "sam-pol-86",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Storbritannias statsminister under store deler av andre verdenskrig (1940–1945)?",
+    "options": [
+      "Clement Attlee",
+      "Anthony Eden",
+      "Neville Chamberlain",
+      "Winston Churchill"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04Njoz"
+  },
+  {
+    "id": "sam-pol-87",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs president under andre verdenskrig frem til sin død i april 1945 (den eneste som har blitt valgt fire ganger)?",
+    "options": [
+      "Woodrow Wilson",
+      "Dwight D. Eisenhower",
+      "Harry S. Truman",
+      "Franklin D. Roosevelt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04Nzoz"
+  },
+  {
+    "id": "sam-pol-88",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs 16. president, som avskaffet slaveriet under den amerikanske borgerkrigen?",
+    "options": [
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "George Washington",
+      "Theodore Roosevelt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04ODox"
+  },
+  {
+    "id": "sam-pol-89",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var president i USA da Berlinmuren falt i 1989?",
+    "options": [
+      "Ronald Reagan",
+      "Jimmy Carter",
+      "Bill Clinton",
+      "George H.W. Bush"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC04OToz"
+  },
+  {
+    "id": "sam-pol-90",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva het den berømte amerikanske borgerrettighetslederen som holdt talen «I Have a Dream» i 1963?",
+    "options": [
+      "Malcolm X",
+      "Martin Luther King jr.",
+      "Jesse Jackson",
+      "Rosa Parks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05MDox"
+  },
+  {
+    "id": "sam-pol-91",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Indias uavhengighetsleder som ble kjent for ikke-voldelig motstand mot britisk styre?",
+    "options": [
+      "Indira Gandhi",
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "Mahatma Gandhi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05MToz"
+  },
+  {
+    "id": "sam-pol-92",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket land var det første i verden som ga kvinner stemmerett i nasjonale valg i 1893?",
+    "options": [
+      "Norge",
+      "Australia",
+      "Finland",
+      "New Zealand"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05Mjoz"
+  },
+  {
+    "id": "sam-pol-93",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den norske kongefamilien sitt nåværende slektsnavn / dynasti?",
+    "options": [
+      "Windsor",
+      "Bernadotte",
+      "Oldenburg",
+      "Glücksburg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05Mzoz"
+  },
+  {
+    "id": "sam-pol-94",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem er nåværende konge av Storbritannia (kronet i 2023)?",
+    "options": [
+      "Kong William V",
+      "Kong Charles III",
+      "Kong Edward IX",
+      "Kong George VII"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05NDox"
+  },
+  {
+    "id": "sam-pol-95",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem er Danmarks konge siden januar 2024?",
+    "options": [
+      "Kong Christian XI",
+      "Kong Joachim",
+      "Kong Frederik X",
+      "Dronning Margrethe II"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05NToy"
+  },
+  {
+    "id": "sam-pol-96",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Sveriges konge som har sittet på tronen siden 1973?",
+    "options": [
+      "Carl XVII",
+      "Carl XVI Gustaf",
+      "Oscar III",
+      "Gustav VI Adolf"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05Njox"
+  },
+  {
+    "id": "sam-pol-97",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den politiske unionen eller samarbeidet mellom Norge, Sverige, Danmark, Finland og Island?",
+    "options": [
+      "Benelux",
+      "Nordisk råd",
+      "Baltisk råd",
+      "EFTA"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05Nzox"
+  },
+  {
+    "id": "sam-pol-98",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken avtale fra 1994 knytter Norge (uten å være EU-medlem) til EUs indre marked?",
+    "options": [
+      "NATO-pakten",
+      "Schengen-avtalen",
+      "EØS-avtalen",
+      "Maastricht-traktaten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05ODoy"
+  },
+  {
+    "id": "sam-pol-99",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter FNs sikkerhetsråds fem faste medlemsland som har vetorett?",
+    "options": [
+      "USA, Storbritannia, Tyskland, Frankrike og Italia",
+      "USA, Russland, Kina, Storbritannia og Frankrike",
+      "USA, Russland, India, Brasil og Kina",
+      "USA, Tyskland, Kina, Japan og Frankrike"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC05OTox"
+  },
+  {
+    "id": "sam-pol-100",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den internasjonale domstolen i Haag i Nederland som behandler krigsforbrytelser og folkemord?",
+    "options": [
+      "Den europeiske menneskerettsdomstolen (EMD)",
+      "Den internasjonale straffedomstolen (ICC)",
+      "Høyesterett",
+      "Nürnbergdomstolen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "c2FtLXBvbC0xMDA6MQ=="
+  }
+]
