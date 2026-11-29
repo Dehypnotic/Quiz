@@ -120,9 +120,20 @@ export interface PublicGameState {
   finishedAt: number | null;
 }
 
+export interface SubcategorySelection {
+  category: string;
+  subcategory: string;
+}
+
 export type ClientMessage =
   | { type: 'join'; playerId: string; name: string }
-  | { type: 'pick_category'; playerId: string; category: string; subcategories?: string[] | null }
+  | {
+      type: 'pick_category';
+      playerId: string;
+      category: string;
+      subcategories?: string[] | null;
+      selections?: SubcategorySelection[] | null;
+    }
   | { type: 'start_answering'; playerId: string }
   | { type: 'toggle_double'; playerId: string }
   | { type: 'submit_answer'; playerId: string; choiceIndex: number; clientElapsedMs?: number }

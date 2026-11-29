@@ -31,6 +31,7 @@ import type {
   PublicGameState,
   Question,
   RoundAward,
+  SubcategorySelection,
 } from '../types/quiz';
 
 const DEFAULT_SETTINGS: GameSettings = {
@@ -300,52 +301,110 @@ export function useQuizEngine() {
   );
 
   const startRoundWithCategory = useCallback(
-    (s: InternalHostState, category: string, subcategories?: string[] | null) => {
-      const group = allCategoryGroupsRef.current.find((g) => g.category === category);
-      const allSubNames = group?.subcategories.map((sub) => sub.name) ?? [];
-      const selectedSubs =
-        subcategories && subcategories.length > 0 ? subcategories : allSubNames;
-      const allSelected = !group || selectedSubs.length >= allSubNames.length;
-
-      const matches = (q: Question) =>
-        q.category === category &&
-        (allSelected || selectedSubs.includes(q.subcategory));
-
+    (
+      s: InternalHostState,
+      category: string,
+      subcategories?: string[] | null,
+      selections?: SubcategorySelection[] | null
+    ) => {
       const queue = loadQuestionQueue();
-      const directMatches = allQuestionsRef.current.filter(matches);
+      let picked: Question[];
+      let label: string;
 
-      let picked = pickQueuedQuestions(
-        directMatches,
-        s.settings.questionsPerRound,
-        queue,
-        s.usedQuestionIds
-      );
-
-      // If selected subcategories have fewer questions than questionsPerRound, top up from same main category
-      if (!allSelected && picked.length < s.settings.questionsPerRound) {
-        const pickedIds = new Set([...s.usedQuestionIds, ...picked.map((q) => q.id)]);
-        const categoryPool = allQuestionsRef.current.filter(
-          (q) => q.category === category
+      if (selections && selections.length > 0) {
+        const keySet = new Set(
+          selections.map((sel) => `${sel.category}\0${sel.subcategory}`)
         );
-        const needed = s.settings.questionsPerRound - picked.length;
-        const extras = pickQueuedQuestions(categoryPool, needed, queue, pickedIds);
-        picked = [...picked, ...extras];
+        const directMatches = allQuestionsRef.current.filter((q) =>
+          keySet.has(`${q.category}\0${q.subcategory}`)
+        );
+        picked = pickQueuedQuestions(
+          directMatches,
+          s.settings.questionsPerRound,
+          queue,
+          s.usedQuestionIds
+        );
+
+        const touchedCategories = new Set(selections.map((sel) => sel.category));
+        if (picked.length < s.settings.questionsPerRound) {
+          const pickedIds = new Set([...s.usedQuestionIds, ...picked.map((q) => q.id)]);
+          const categoryPool = allQuestionsRef.current.filter((q) =>
+            touchedCategories.has(q.category)
+          );
+          const needed = s.settings.questionsPerRound - picked.length;
+          const extras = pickQueuedQuestions(categoryPool, needed, queue, pickedIds);
+          picked = [...picked, ...extras];
+        }
+
+        selections.forEach((sel) =>
+          s.usedCategories.add(`${sel.category} • ${sel.subcategory}`)
+        );
+        for (const cat of touchedCategories) {
+          const group = allCategoryGroupsRef.current.find((g) => g.category === cat);
+          if (
+            group &&
+            group.subcategories.every((sub) =>
+              s.usedCategories.has(`${cat} • ${sub.name}`)
+            )
+          ) {
+            s.usedCategories.add(cat);
+          }
+        }
+
+        if (selections.length === 1) {
+          label = `${selections[0].category} • ${selections[0].subcategory}`;
+        } else if (selections.length <= 3) {
+          label = selections.map((sel) => sel.subcategory).join(', ');
+        } else {
+          label = `Blandet (${selections.length} underkategorier)`;
+        }
+      } else {
+        const group = allCategoryGroupsRef.current.find((g) => g.category === category);
+        const allSubNames = group?.subcategories.map((sub) => sub.name) ?? [];
+        const selectedSubs =
+          subcategories && subcategories.length > 0 ? subcategories : allSubNames;
+        const allSelected = !group || selectedSubs.length >= allSubNames.length;
+
+        const matches = (q: Question) =>
+          q.category === category &&
+          (allSelected || selectedSubs.includes(q.subcategory));
+
+        const directMatches = allQuestionsRef.current.filter(matches);
+
+        picked = pickQueuedQuestions(
+          directMatches,
+          s.settings.questionsPerRound,
+          queue,
+          s.usedQuestionIds
+        );
+
+        // If selected subcategories have fewer questions than questionsPerRound, top up from same main category
+        if (!allSelected && picked.length < s.settings.questionsPerRound) {
+          const pickedIds = new Set([...s.usedQuestionIds, ...picked.map((q) => q.id)]);
+          const categoryPool = allQuestionsRef.current.filter(
+            (q) => q.category === category
+          );
+          const needed = s.settings.questionsPerRound - picked.length;
+          const extras = pickQueuedQuestions(categoryPool, needed, queue, pickedIds);
+          picked = [...picked, ...extras];
+        }
+
+        label = allSelected
+          ? category
+          : selectedSubs.length === 1
+            ? `${category} • ${selectedSubs[0]}`
+            : `${category} (${selectedSubs.join(', ')})`;
+
+        if (allSelected) {
+          s.usedCategories.add(category);
+        }
+        selectedSubs.forEach((sub) => s.usedCategories.add(`${category} • ${sub}`));
       }
 
       picked.forEach((q) => s.usedQuestionIds.add(q.id));
       markQuestionsPlayed(picked.map((q) => q.id));
 
-      const label = allSelected
-        ? category
-        : selectedSubs.length === 1
-          ? `${category} • ${selectedSubs[0]}`
-          : `${category} (${selectedSubs.join(', ')})`;
-
       s.currentCategory = label;
-      if (allSelected) {
-        s.usedCategories.add(category);
-      }
-      selectedSubs.forEach((sub) => s.usedCategories.add(`${category} • ${sub}`));
       s.roundQuestions = picked;
       s.currentQuestionIndex = 0;
       s.currentAnswers = new Map();
@@ -455,7 +514,7 @@ export function useQuizEngine() {
         case 'pick_category': {
           if (s.phase !== 'category_pick') return;
           if (msg.playerId !== s.categoryPickerId && msg.playerId !== myPlayerId) return;
-          startRoundWithCategory(s, msg.category, msg.subcategories);
+          startRoundWithCategory(s, msg.category, msg.subcategories, msg.selections);
           break;
         }
 

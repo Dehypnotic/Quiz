@@ -172,12 +172,13 @@ export function App() {
           state={state}
           myPlayerId={myPlayerId}
           isHost={isHost}
-          onPickCategory={(category, subcategories) =>
+          onPickCategory={(category, subcategories, selections) =>
             sendAction({
               type: 'pick_category',
               playerId: myPlayerId,
               category,
               subcategories,
+              selections,
             })
           }
         />
