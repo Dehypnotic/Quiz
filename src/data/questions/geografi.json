@@ -5598,5 +5598,1405 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "Z2VvLWJ5Z2ctMTAwOjE="
+  },
+  {
+    "id": "geo-hl-1",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er verdens høyeste fjell, Mount Everest?",
+    "options": [
+      "8 125 moh.",
+      "7 980 moh.",
+      "8 848–8 849 moh.",
+      "9 210 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTE6Mg=="
+  },
+  {
+    "id": "geo-hl-2",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor dypt er det dypeste punktet i havet, Challengerdypet i Marianergropen (omtrentlig)?",
+    "options": [
+      "Ca. 7 500 meter",
+      "Ca. 5 200 meter",
+      "Ca. 11 000 meter",
+      "Ca. 15 000 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTI6Mg=="
+  },
+  {
+    "id": "geo-hl-3",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Norges høyeste fjell, Galdhøpiggen?",
+    "options": [
+      "2 469 moh.",
+      "2 286 moh.",
+      "2 652 moh.",
+      "2 110 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTM6MA=="
+  },
+  {
+    "id": "geo-hl-4",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Afrikas høyeste fjell, Kilimanjaro?",
+    "options": [
+      "5 199 moh.",
+      "5 895 moh.",
+      "4 810 moh.",
+      "6 961 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQ6MQ=="
+  },
+  {
+    "id": "geo-hl-5",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Vest-Europas høyeste fjell, Mont Blanc?",
+    "options": [
+      "4 205 moh.",
+      "3 776 moh.",
+      "4 808 moh.",
+      "5 642 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTU6Mg=="
+  },
+  {
+    "id": "geo-hl-6",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er verdens nest høyeste fjell, K2?",
+    "options": [
+      "8 167 moh.",
+      "8 611 moh.",
+      "7 890 moh.",
+      "8 848 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTY6MQ=="
+  },
+  {
+    "id": "geo-hl-7",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Dovrefjells høyeste fjell, Snøhetta?",
+    "options": [
+      "2 286 moh.",
+      "2 015 moh.",
+      "1 883 moh.",
+      "2 469 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTc6MA=="
+  },
+  {
+    "id": "geo-hl-8",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Sveriges høyeste fjell, Kebnekaise (sørtoppen/nordtoppen rundt)?",
+    "options": [
+      "Ca. 2 097 moh.",
+      "Ca. 2 750 moh.",
+      "Ca. 2 469 moh.",
+      "Ca. 1 780 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTg6MA=="
+  },
+  {
+    "id": "geo-hl-9",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Danmarks høyeste naturlige punkt, Møllehøj?",
+    "options": [
+      "98 moh.",
+      "312 moh.",
+      "170,86 moh.",
+      "450 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTk6Mg=="
+  },
+  {
+    "id": "geo-hl-10",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Japans mest kjente fjell, Mount Fuji?",
+    "options": [
+      "2 950 moh.",
+      "5 120 moh.",
+      "3 776 moh.",
+      "4 808 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTEwOjI="
+  },
+  {
+    "id": "geo-hl-11",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Sør-Amerikas høyeste fjell, Aconcagua?",
+    "options": [
+      "5 895 moh.",
+      "6 190 moh.",
+      "7 840 moh.",
+      "6 961 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTExOjM="
+  },
+  {
+    "id": "geo-hl-12",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Nord-Amerikas høyeste fjell, Denali (Mount McKinley)?",
+    "options": [
+      "5 420 moh.",
+      "6 961 moh.",
+      "6 190 moh.",
+      "4 808 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTEyOjI="
+  },
+  {
+    "id": "geo-hl-13",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Europas høyeste fjell, Elbrus i Kaukasus?",
+    "options": [
+      "6 210 moh.",
+      "4 808 moh.",
+      "5 642 moh.",
+      "5 137 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTEzOjI="
+  },
+  {
+    "id": "geo-hl-14",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor dyp er verdens dypeste innsjø, Bajkalsjøen i Russland?",
+    "options": [
+      "514 meter",
+      "2 450 meter",
+      "1 642 meter",
+      "920 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTE0OjI="
+  },
+  {
+    "id": "geo-hl-15",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor dyp er Norges (og Europas) dypeste innsjø, Hornindalsvatnet?",
+    "options": [
+      "514 meter",
+      "290 meter",
+      "449 meter",
+      "785 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTE1OjA="
+  },
+  {
+    "id": "geo-hl-16",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor dyp er Norges største innsjø, Mjøsa, på sitt dypeste?",
+    "options": [
+      "145 meter",
+      "612 meter",
+      "210 meter",
+      "453 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTE2OjM="
+  },
+  {
+    "id": "geo-hl-17",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor mange meter under havoverflaten ligger bredden av Dødehavet (jordens laveste punkt på land)?",
+    "options": [
+      "Ca. 50 meter under havet",
+      "Ca. 850 meter under havet",
+      "Ca. 430 meter under havet",
+      "Ca. 120 meter under havet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTE3OjI="
+  },
+  {
+    "id": "geo-hl-18",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er elven Nilen?",
+    "options": [
+      "Ca. 8 900 km",
+      "Ca. 4 200 km",
+      "Ca. 6 650 km",
+      "Ca. 2 850 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTE4OjI="
+  },
+  {
+    "id": "geo-hl-19",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er elven Amazonas?",
+    "options": [
+      "Ca. 5 100 km",
+      "Ca. 3 900 km",
+      "Ca. 9 100 km",
+      "Ca. 6 400–6 500 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTE5OjM="
+  },
+  {
+    "id": "geo-hl-20",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor lang er Norges lengste elv, Glomma?",
+    "options": [
+      "Ca. 350 km",
+      "Ca. 980 km",
+      "Ca. 420 km",
+      "Ca. 621 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTIwOjM="
+  },
+  {
+    "id": "geo-hl-21",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er verdens høyeste fossefall, Angel Falls (Salto Ángel) i Venezuela?",
+    "options": [
+      "1 420 meter",
+      "710 meter",
+      "540 meter",
+      "979 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTIxOjM="
+  },
+  {
+    "id": "geo-hl-22",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Norges høyeste fossefall totalt sett, Vinnufossen i Sunndal?",
+    "options": [
+      "480 meter",
+      "865 meter",
+      "1 120 meter",
+      "615 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTIyOjE="
+  },
+  {
+    "id": "geo-hl-23",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er det kjente fjellet Preikestolen over Lysefjorden?",
+    "options": [
+      "450 meter",
+      "604 meter",
+      "980 meter",
+      "320 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTIzOjE="
+  },
+  {
+    "id": "geo-hl-24",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt over havet ligger platået på Nordkapp-klippen?",
+    "options": [
+      "612 meter",
+      "307 meter",
+      "490 meter",
+      "125 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTI0OjE="
+  },
+  {
+    "id": "geo-hl-25",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor dypt er Sognefjorden på det dypeste?",
+    "options": [
+      "420 meter",
+      "2 100 meter",
+      "1 308 meter",
+      "650 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTI1OjI="
+  },
+  {
+    "id": "geo-hl-26",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det i luftlinje fra Lindesnes i sør til Nordkapp i nord?",
+    "options": [
+      "Ca. 2 450 km",
+      "Ca. 1 750 km",
+      "Ca. 1 150 km",
+      "Ca. 950 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTI2OjE="
+  },
+  {
+    "id": "geo-hl-27",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det i luftlinje mellom Oslo og Bergen?",
+    "options": [
+      "Ca. 305 km",
+      "Ca. 490 km",
+      "Ca. 180 km",
+      "Ca. 620 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTI3OjA="
+  },
+  {
+    "id": "geo-hl-28",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det i luftlinje mellom Oslo og Trondheim?",
+    "options": [
+      "Ca. 390 km",
+      "Ca. 220 km",
+      "Ca. 710 km",
+      "Ca. 580 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTI4OjA="
+  },
+  {
+    "id": "geo-hl-29",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det i luftlinje mellom Oslo og Tromsø?",
+    "options": [
+      "Ca. 680 km",
+      "Ca. 1 950 km",
+      "Ca. 1 150 km",
+      "Ca. 1 750 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTI5OjI="
+  },
+  {
+    "id": "geo-hl-30",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er jordens omkrets ved ekvator?",
+    "options": [
+      "Ca. 40 075 km",
+      "Ca. 25 000 km",
+      "Ca. 12 742 km",
+      "Ca. 63 700 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTMwOjA="
+  },
+  {
+    "id": "geo-hl-31",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er jordens diameter?",
+    "options": [
+      "Ca. 6 371 km",
+      "Ca. 40 075 km",
+      "Ca. 24 000 km",
+      "Ca. 12 742 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTMxOjM="
+  },
+  {
+    "id": "geo-hl-32",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det fra jorden til månen i gjennomsnitt?",
+    "options": [
+      "Ca. 1 200 000 km",
+      "Ca. 384 400 km",
+      "Ca. 150 000 km",
+      "Ca. 40 000 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTMyOjE="
+  },
+  {
+    "id": "geo-hl-33",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er verdens lengste veitunnel, Lærdalstunnelen?",
+    "options": [
+      "8,5 km",
+      "35,8 km",
+      "14,2 km",
+      "24,5 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTMzOjM="
+  },
+  {
+    "id": "geo-hl-34",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er Kanaltunnelen (Eurotunnelen) under Den engelske kanal mellom Storbritannia og Frankrike?",
+    "options": [
+      "Ca. 18 km",
+      "Ca. 85 km",
+      "Ca. 24,5 km",
+      "Ca. 50,5 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTM0OjM="
+  },
+  {
+    "id": "geo-hl-35",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor lang er verdens lengste jernbanetunnel, Gotthard-basetunnelen i Sveits?",
+    "options": [
+      "82 km",
+      "57 km",
+      "32 km",
+      "24,5 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTM1OjE="
+  },
+  {
+    "id": "geo-hl-36",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er Øresundsforbindelsen (bro og tunnel) mellom København og Malmö?",
+    "options": [
+      "Ca. 45 km",
+      "Ca. 16 km",
+      "Ca. 34 km",
+      "Ca. 5 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTM2OjE="
+  },
+  {
+    "id": "geo-hl-37",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er broen Golden Gate Bridge i San Francisco totalt?",
+    "options": [
+      "Ca. 5 400 meter",
+      "Ca. 2 737 meter",
+      "Ca. 980 meter",
+      "Ca. 1 200 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTM3OjE="
+  },
+  {
+    "id": "geo-hl-38",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er Panamakanalen mellom Atlanterhavet og Stillehavet?",
+    "options": [
+      "Ca. 310 km",
+      "Ca. 25 km",
+      "Ca. 193 km",
+      "Ca. 82 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTM4OjM="
+  },
+  {
+    "id": "geo-hl-39",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er Suezkanalen i Egypt?",
+    "options": [
+      "Ca. 82 km",
+      "Ca. 193 km",
+      "Ca. 410 km",
+      "Ca. 48 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTM5OjE="
+  },
+  {
+    "id": "geo-hl-40",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er Den kinesiske mur totalt (med alle forgreninger og seksjoner)?",
+    "options": [
+      "Ca. 8 800 km",
+      "Ca. 42 000 km",
+      "Over 21 000 km",
+      "Ca. 3 500 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQwOjI="
+  },
+  {
+    "id": "geo-hl-41",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er Norges fastlandskystlinje hvis man tar med alle fjorder og bukter?",
+    "options": [
+      "Ca. 4 500 km",
+      "Ca. 1 750 km",
+      "Ca. 29 000 km (eller over 100 000 km med øyer)",
+      "Ca. 8 200 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQxOjI="
+  },
+  {
+    "id": "geo-hl-42",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er riksgrensen mellom Norge og Sverige?",
+    "options": [
+      "Ca. 1 630 km",
+      "Ca. 450 km",
+      "Ca. 2 900 km",
+      "Ca. 750 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQyOjA="
+  },
+  {
+    "id": "geo-hl-43",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er Norges korteste landegrense – grensen mot Russland?",
+    "options": [
+      "Ca. 198 km",
+      "Ca. 520 km",
+      "Ca. 736 km",
+      "Ca. 45 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQzOjA="
+  },
+  {
+    "id": "geo-hl-44",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er den kjente jernbanelinjen Den transsibirske jernbanen fra Moskva til Vladivostok?",
+    "options": [
+      "Ca. 14 200 km",
+      "Ca. 9 289 km",
+      "Ca. 6 100 km",
+      "Ca. 4 500 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQ0OjE="
+  },
+  {
+    "id": "geo-hl-45",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor lang er verdens lengste sammenhengende fjellkjede på land, Andesfjellene i Sør-Amerika?",
+    "options": [
+      "Ca. 11 500 km",
+      "Ca. 4 200 km",
+      "Ca. 7 000 km",
+      "Ca. 2 500 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQ1OjI="
+  },
+  {
+    "id": "geo-hl-46",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor bred er Den engelske kanal på det smaleste stedet (Doverstredet)?",
+    "options": [
+      "Ca. 110 km",
+      "Ca. 12 km",
+      "Ca. 75 km",
+      "Ca. 33–34 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQ2OjM="
+  },
+  {
+    "id": "geo-hl-47",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor bredt er Gibraltarstredet mellom Spania og Marokko på det smaleste?",
+    "options": [
+      "Ca. 14 km",
+      "Ca. 55 km",
+      "Ca. 34 km",
+      "Ca. 3 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQ3OjA="
+  },
+  {
+    "id": "geo-hl-48",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det i luftlinje mellom Oslo og København?",
+    "options": [
+      "Ca. 950 km",
+      "Ca. 790 km",
+      "Ca. 250 km",
+      "Ca. 485 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQ4OjM="
+  },
+  {
+    "id": "geo-hl-49",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det i luftlinje mellom Oslo og Stockholm?",
+    "options": [
+      "Ca. 416 km",
+      "Ca. 840 km",
+      "Ca. 190 km",
+      "Ca. 690 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTQ5OjA="
+  },
+  {
+    "id": "geo-hl-50",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det fra ekvator til Nordpolen langs jordoverflaten?",
+    "options": [
+      "Ca. 40 000 km",
+      "Ca. 5 000 km",
+      "Ca. 10 000 km",
+      "Ca. 20 000 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTUwOjI="
+  },
+  {
+    "id": "geo-hl-51",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy er verdens høyeste bygning, Burj Khalifa i Dubai?",
+    "options": [
+      "828 meter",
+      "541 meter",
+      "1 008 meter",
+      "634 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTUxOjA="
+  },
+  {
+    "id": "geo-hl-52",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høyt er Eiffeltårnet i Paris (inkludert antennen på toppen)?",
+    "options": [
+      "Ca. 210 meter",
+      "Ca. 165 meter",
+      "Ca. 450 meter",
+      "Ca. 330 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTUyOjM="
+  },
+  {
+    "id": "geo-hl-53",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er Empire State Building i New York (inkludert spiret)?",
+    "options": [
+      "Ca. 315 meter",
+      "Ca. 580 meter",
+      "Ca. 260 meter",
+      "Ca. 443 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTUzOjM="
+  },
+  {
+    "id": "geo-hl-54",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy er Frihetsgudinnen i New York fra bakken (med sokkel) til toppen av fakkelen?",
+    "options": [
+      "46 meter",
+      "145 meter",
+      "93 meter",
+      "62 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTU0OjI="
+  },
+  {
+    "id": "geo-hl-55",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er selve Kristusstatuen (Cristo Redentor) i Rio de Janeiro, uten sokkelen?",
+    "options": [
+      "15 meter",
+      "65 meter",
+      "30 meter (38 m med sokkel)",
+      "90 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTU1OjI="
+  },
+  {
+    "id": "geo-hl-56",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høyt er Det skjeve tårn i Pisa?",
+    "options": [
+      "Ca. 115 meter",
+      "Ca. 56 meter",
+      "Ca. 28 meter",
+      "Ca. 98 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTU2OjE="
+  },
+  {
+    "id": "geo-hl-57",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy er Kheopspyramiden (Den store pyramiden i Giza) i dag?",
+    "options": [
+      "Ca. 85 meter",
+      "Ca. 310 meter",
+      "Ca. 220 meter",
+      "Ca. 138 meter (opprinnelig 146,6 m)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTU3OjM="
+  },
+  {
+    "id": "geo-hl-58",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Norges høyeste hotell- og høyhusbygg, Radisson Blu Plaza Hotel (Oslo Plaza)?",
+    "options": [
+      "117 meter",
+      "82 meter",
+      "165 meter",
+      "210 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTU4OjA="
+  },
+  {
+    "id": "geo-hl-59",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er Nordens høyeste skyskraper, Karlatornet i Göteborg?",
+    "options": [
+      "145 meter",
+      "246 meter",
+      "310 meter",
+      "190 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTU5OjE="
+  },
+  {
+    "id": "geo-hl-60",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høyt er verdens høyeste pariserhjul, Ain Dubai (eller London Eye til sammenligning: 135 m)?",
+    "options": [
+      "135 meter",
+      "250 meter (Ain Dubai)",
+      "95 meter",
+      "340 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTYwOjE="
+  },
+  {
+    "id": "geo-hl-61",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er pariserhjulet London Eye?",
+    "options": [
+      "210 meter",
+      "85 meter",
+      "55 meter",
+      "135 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTYxOjM="
+  },
+  {
+    "id": "geo-hl-62",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er klokketårnet Elizabeth Tower («Big Ben») ved parlamentet i London?",
+    "options": [
+      "54 meter",
+      "150 meter",
+      "185 meter",
+      "96 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTYyOjM="
+  },
+  {
+    "id": "geo-hl-63",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høye er verdens høyeste trær, kystsequoiaene (redwood) i California?",
+    "options": [
+      "Ca. 160 meter",
+      "Ca. 65 meter",
+      "Ca. 45 meter",
+      "Over 115 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTYzOjM="
+  },
+  {
+    "id": "geo-hl-64",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt var passasjerskipet RMS Titanic?",
+    "options": [
+      "195 meter",
+      "380 meter",
+      "269 meter",
+      "145 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTY0OjI="
+  },
+  {
+    "id": "geo-hl-65",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er verdens lengste cruiseskip (Icon of the Seas)?",
+    "options": [
+      "240 meter",
+      "480 meter",
+      "365 meter",
+      "190 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTY1OjI="
+  },
+  {
+    "id": "geo-hl-66",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor mange meter høy er hoppbakken Holmenkollbakken fra bunnen til toppen av tårnet (ca. tårnhøyde over ovarennet: 64 m)?",
+    "options": [
+      "Ca. 64 meter høyt hopptårn",
+      "Ca. 25 meter",
+      "Ca. 120 meter",
+      "Ca. 150 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTY2OjA="
+  },
+  {
+    "id": "geo-hl-67",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hva er bakkestørrelsen (HS) i verdens største skiflygingsbakke, Vikersundbakken?",
+    "options": [
+      "185 meter",
+      "240 meter",
+      "300 meter",
+      "140 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTY3OjE="
+  },
+  {
+    "id": "geo-hl-68",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor langt er et standard OL-svømmebasseng (langbane)?",
+    "options": [
+      "50 meter",
+      "40 meter",
+      "25 meter",
+      "100 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTY4OjA="
+  },
+  {
+    "id": "geo-hl-69",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor langt er én runde på en standard løpebane (friidrettsbane) i innerste bane?",
+    "options": [
+      "500 meter",
+      "400 meter",
+      "200 meter",
+      "1 000 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTY5OjE="
+  },
+  {
+    "id": "geo-hl-70",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt over bakken henger basketballkurven (ringen) i en vanlig basketballkamp?",
+    "options": [
+      "3,05 meter",
+      "2,75 meter",
+      "2,44 meter",
+      "3,50 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTcwOjA="
+  },
+  {
+    "id": "geo-hl-71",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor bredt og høyt er et vanlig senior fotballmål?",
+    "options": [
+      "6,40 m bredt og 2,20 m høyt",
+      "5,00 m bredt og 2,00 m høyt",
+      "7,32 m bredt og 2,44 m høyt",
+      "9,15 m bredt og 3,05 m høyt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTcxOjI="
+  },
+  {
+    "id": "geo-hl-72",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor mange meter er det fra straffemerket til mållinjen i fotball?",
+    "options": [
+      "16,5 meter",
+      "9,15 meter",
+      "7 meter",
+      "11 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTcyOjM="
+  },
+  {
+    "id": "geo-hl-73",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høyt er verdens høyeste tre-bygning, Mjøstårnet i Brumunddal?",
+    "options": [
+      "85,4 meter",
+      "117 meter",
+      "142 meter",
+      "52 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTczOjA="
+  },
+  {
+    "id": "geo-hl-74",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor lang er vingespennet på verdens største passasjerfly, Airbus A380?",
+    "options": [
+      "Ca. 115 meter",
+      "Ca. 79,8 meter",
+      "Ca. 36 meter",
+      "Ca. 45 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTc0OjE="
+  },
+  {
+    "id": "geo-hl-75",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor mange meter over havet ligger verdens høyest beliggende hovedstad, La Paz (administrativ hovedstad i Bolivia)?",
+    "options": [
+      "Ca. 2 200 moh.",
+      "Ca. 5 100 moh.",
+      "Ca. 1 800 moh.",
+      "Ca. 3 650 moh."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTc1OjM="
+  },
+  {
+    "id": "geo-hl-76",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy var verdens høyeste dokumenterte menneske gjennom tidene, amerikaneren Robert Wadlow?",
+    "options": [
+      "248 cm",
+      "272 cm",
+      "231 cm",
+      "291 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTc2OjE="
+  },
+  {
+    "id": "geo-hl-77",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy er verdens høyeste nålevende mann (Guinness-rekordholder), tyrkiske Sultan Kösen?",
+    "options": [
+      "251 cm",
+      "232 cm",
+      "272 cm",
+      "219 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTc3OjA="
+  },
+  {
+    "id": "geo-hl-78",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er basketball-legenden Shaquille O’Neal?",
+    "options": [
+      "188 cm",
+      "216 cm",
+      "198 cm",
+      "231 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTc4OjE="
+  },
+  {
+    "id": "geo-hl-79",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy er basketball-legenden Michael Jordan?",
+    "options": [
+      "208 cm",
+      "198 cm",
+      "216 cm",
+      "185 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTc5OjE="
+  },
+  {
+    "id": "geo-hl-80",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy er den tidligere engelske fotballspissen Peter Crouch?",
+    "options": [
+      "201 cm",
+      "179 cm",
+      "188 cm",
+      "214 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTgwOjA="
+  },
+  {
+    "id": "geo-hl-81",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er den norske fotballstjernen Erling Braut Haaland?",
+    "options": [
+      "194–195 cm",
+      "181 cm",
+      "176 cm",
+      "204 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTgxOjA="
+  },
+  {
+    "id": "geo-hl-82",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er verdensrekordholderen på 100 meter, Usain Bolt?",
+    "options": [
+      "178 cm",
+      "169 cm",
+      "206 cm",
+      "195 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTgyOjM="
+  },
+  {
+    "id": "geo-hl-83",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er den argentinske fotballstjernen Lionel Messi?",
+    "options": [
+      "190 cm",
+      "158 cm",
+      "182 cm",
+      "170 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTgzOjM="
+  },
+  {
+    "id": "geo-hl-84",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy var skuespilleren Danny DeVito (kjent for å være blant de laveste stjernene i Hollywood)?",
+    "options": [
+      "Ca. 168 cm",
+      "Ca. 176 cm",
+      "Ca. 147 cm",
+      "Ca. 125 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTg0OjI="
+  },
+  {
+    "id": "geo-hl-85",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy var keiser Napoleon Bonaparte egentlig (til tross for myten om at han var ekstremt lav)?",
+    "options": [
+      "Ca. 154 cm",
+      "Ca. 185 cm",
+      "Ca. 148 cm",
+      "Ca. 168–169 cm (normalt på den tiden)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTg1OjM="
+  },
+  {
+    "id": "geo-hl-86",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er den amerikanske popstjernen Taylor Swift?",
+    "options": [
+      "Ca. 152 cm",
+      "Ca. 160 cm",
+      "Ca. 191 cm",
+      "Ca. 178–180 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTg2OjM="
+  },
+  {
+    "id": "geo-hl-87",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er den norske skuespilleren og Hollywood-stjernen Kristofer Hivju?",
+    "options": [
+      "Ca. 183 cm",
+      "Ca. 168 cm",
+      "Ca. 201 cm",
+      "Ca. 172 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTg3OjA="
+  },
+  {
+    "id": "geo-hl-88",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er Norges statsminister Jonas Gahr Støre?",
+    "options": [
+      "Ca. 171 cm",
+      "Ca. 202 cm",
+      "Ca. 165 cm",
+      "Ca. 188 cm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTg4OjM="
+  },
+  {
+    "id": "geo-hl-89",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy kan en voksen hannsjiraff bli fra bakken til toppen av hornene?",
+    "options": [
+      "2,5 meter",
+      "8 til 9 meter",
+      "5 til 6 meter",
+      "3 til 3,5 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTg5OjI="
+  },
+  {
+    "id": "geo-hl-90",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang kan verdens største dyr, blåhvalen, bli?",
+    "options": [
+      "Opptil ca. 55 meter",
+      "Opptil ca. 30 meter",
+      "Opptil ca. 8 meter",
+      "Opptil ca. 14 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTkwOjE="
+  },
+  {
+    "id": "geo-hl-91",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy kan en voksen struts bli?",
+    "options": [
+      "1,2 til 1,5 meter",
+      "3,5 til 4 meter",
+      "0,9 meter",
+      "2,1 til 2,8 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTkxOjM="
+  },
+  {
+    "id": "geo-hl-92",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor lang er tynntarmen hos et voksent menneske?",
+    "options": [
+      "Ca. 5–7 meter",
+      "Ca. 50 cm",
+      "Ca. 1,5 meter",
+      "Ca. 15–20 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTkyOjA="
+  },
+  {
+    "id": "geo-hl-93",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor langt er det mellom høyvann og lavvann (tidevannsforskjellen) i Norges mest kjente tidevannsstrøm, Saltstraumen?",
+    "options": [
+      "Opptil ca. 3 meter",
+      "Ca. 15 meter",
+      "Ca. 30 cm",
+      "Ca. 10 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTkzOjA="
+  },
+  {
+    "id": "geo-hl-94",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hva er verdens lengste sammenhengende korallrev, Great Barrier Reef utenfor Australia, i lengde?",
+    "options": [
+      "Ca. 650 km",
+      "Ca. 5 500 km",
+      "Ca. 2 300 km",
+      "Ca. 1 100 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTk0OjI="
+  },
+  {
+    "id": "geo-hl-95",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høy er den svenske stavhopperen Armand Duplantis’ verdensrekord i stavsprang?",
+    "options": [
+      "Ca. 7,10 meter",
+      "Ca. 4,90 meter",
+      "Over 6,25 meter",
+      "Ca. 5,45 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTk1OjI="
+  },
+  {
+    "id": "geo-hl-96",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hva er verdensrekorden i høydehopp for menn (satt av Javier Sotomayor i 1993)?",
+    "options": [
+      "2,65 meter",
+      "2,45 meter",
+      "2,18 meter",
+      "1,98 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTk2OjE="
+  },
+  {
+    "id": "geo-hl-97",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hva er verdensrekorden i lengdehopp for menn (satt av Mike Powell i 1991)?",
+    "options": [
+      "8,95 meter",
+      "6,90 meter",
+      "7,80 meter",
+      "9,75 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTk3OjA="
+  },
+  {
+    "id": "geo-hl-98",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Omtrent hvor høyt over jorden går Den internasjonale romstasjonen (ISS) i bane?",
+    "options": [
+      "Ca. 40 km",
+      "Ca. 4 000 km",
+      "Ca. 36 000 km",
+      "Ca. 400–420 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTk4OjM="
+  },
+  {
+    "id": "geo-hl-99",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor høy er den høyeste kjente vulkanen i solsystemet, Olympus Mons på Mars?",
+    "options": [
+      "Ca. 21–22 km (nesten tre ganger Mount Everest)",
+      "Ca. 45 km",
+      "Ca. 4 km",
+      "Ca. 8,8 km"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTk5OjA="
+  },
+  {
+    "id": "geo-hl-100",
+    "category": "Geografi & Verden",
+    "subcategory": "Høyde & Lengde",
+    "question": "Hvor langt er et maratonløp oppgitt i meter?",
+    "options": [
+      "42 195 meter",
+      "50 000 meter",
+      "21 097 meter",
+      "30 000 meter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "Z2VvLWhsLTEwMDow"
   }
 ]

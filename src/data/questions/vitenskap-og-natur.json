@@ -44,7 +44,7 @@
   {
     "id": "vit-fys-1",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har det kjemiske symbolet Au?",
     "options": [
       "Sølv",
@@ -1066,7 +1066,7 @@
   {
     "id": "vit-fys-2",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva er den kjemiske formelen for vann?",
     "options": [
       "CO2",
@@ -1080,7 +1080,7 @@
   {
     "id": "vit-fys-3",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Ved hvilken temperatur koker rent vann ved normalt lufttrykk?",
     "options": [
       "90 °C",
@@ -1094,7 +1094,7 @@
   {
     "id": "vit-fys-4",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken gass utgjør omtrent 78 % av luften vi puster inn?",
     "options": [
       "Oksygen",
@@ -1108,7 +1108,7 @@
   {
     "id": "vit-fys-5",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva står «E», «m» og «c» for i Einsteins berømte formel E = mc²?",
     "options": [
       "Elektrisitet, masse og kraft",
@@ -1122,7 +1122,7 @@
   {
     "id": "vit-fys-6",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har det kjemiske symbolet Fe?",
     "options": [
       "Fluor",
@@ -1136,7 +1136,7 @@
   {
     "id": "vit-fys-7",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva måler man med enheten «volt»?",
     "options": [
       "Strømstyrke",
@@ -1150,7 +1150,7 @@
   {
     "id": "vit-fys-8",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket metall er flytende ved romtemperatur?",
     "options": [
       "Bly",
@@ -1164,7 +1164,7 @@
   {
     "id": "vit-fys-9",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva er pH-verdien til rent, nøytralt vann?",
     "options": [
       "5",
@@ -1178,7 +1178,7 @@
   {
     "id": "vit-fys-10",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «CPU» for i en datamaskin?",
     "options": [
       "Central Power Unit",
@@ -1192,7 +1192,7 @@
   {
     "id": "vit-fys-11",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff er verdens hardeste naturlige mineral (diamant) laget av?",
     "options": [
       "Silisium",
@@ -1206,7 +1206,7 @@
   {
     "id": "vit-fys-12",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvor fort beveger lyset seg i vakuum (omtrent)?",
     "options": [
       "30 000 km/s",
@@ -1220,7 +1220,7 @@
   {
     "id": "vit-fys-13",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «USB» for?",
     "options": [
       "Universal System Bus",
@@ -1234,7 +1234,7 @@
   {
     "id": "vit-fys-14",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken gass bruker planter i fotosyntesen (sammen med vann og sollys) for å lage sukker og oksygen?",
     "options": [
       "Metan",
@@ -1248,7 +1248,7 @@
   {
     "id": "vit-fys-15",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den minste byggesteinen i et grunnstoff?",
     "options": [
       "Molekyl",
@@ -1262,7 +1262,7 @@
   {
     "id": "vit-fys-16",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva måler man med enheten «watt»?",
     "options": [
       "Spenning",
@@ -1276,7 +1276,7 @@
   {
     "id": "vit-fys-17",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvilket år ble den første iPhone-modellen lansert av Apple?",
     "options": [
       "2005",
@@ -1290,7 +1290,7 @@
   {
     "id": "vit-fys-18",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva er vanlig bordsalt laget av kjemisk sett?",
     "options": [
       "Kaliumklorid",
@@ -1304,7 +1304,7 @@
   {
     "id": "vit-fys-19",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvilken teknologi bruker radiobølger over kort avstand og er oppkalt etter en dansk vikingkonge (Harald Blåtann)?",
     "options": [
       "Wi-Fi",
@@ -1318,7 +1318,7 @@
   {
     "id": "vit-fys-20",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvor mange bits er det i én byte?",
     "options": [
       "4",
@@ -1332,7 +1332,7 @@
   {
     "id": "vit-fys-21",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken farge har bølgelengde lengst ut i det synlige lysspekteret (lengst bølgelengde)?",
     "options": [
       "Blå",
@@ -1346,7 +1346,7 @@
   {
     "id": "vit-fys-22",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter prosessen der vann går fra flytende form til gass (vanndamp)?",
     "options": [
       "Kondensasjon",
@@ -1360,7 +1360,7 @@
   {
     "id": "vit-fys-23",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har atomnummer 1 i periodesystemet?",
     "options": [
       "Helium",
@@ -1374,7 +1374,7 @@
   {
     "id": "vit-fys-24",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «GPS» for?",
     "options": [
       "General Positioning System",
@@ -1388,7 +1388,7 @@
   {
     "id": "vit-fys-25",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken enhet brukes for å måle lydstyrke?",
     "options": [
       "Hertz",
@@ -2452,7 +2452,7 @@
   {
     "id": "vit-fys-26",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har det kjemiske symbolet Ag?",
     "options": [
       "Gull",
@@ -2466,7 +2466,7 @@
   {
     "id": "vit-fys-27",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva måler man med enheten «hertz» (Hz)?",
     "options": [
       "Strømstyrke",
@@ -2480,7 +2480,7 @@
   {
     "id": "vit-fys-28",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «AI» (eller «KI» på norsk) for?",
     "options": [
       "Automated Internet",
@@ -2494,7 +2494,7 @@
   {
     "id": "vit-fys-29",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken temperatur tilsvarer «det absolutte nullpunkt» (0 Kelvin) omtrent i Celsius?",
     "options": [
       "-100 °C",
@@ -2508,7 +2508,7 @@
   {
     "id": "vit-fys-30",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den negativt ladde partikkelen som går i bane rundt atomkjernen?",
     "options": [
       "Proton",
@@ -2522,7 +2522,7 @@
   {
     "id": "vit-fys-31",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «Wi-Fi» for i dagligtale (trådløst nettverk)?",
     "options": [
       "Trådløs internettforbindelse (opprinnelig et merkenavn)",
@@ -2536,7 +2536,7 @@
   {
     "id": "vit-fys-32",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken gass brukes ofte i ballonger for å få dem til å sveve (lettere enn luft og ikke brennbar)?",
     "options": [
       "Hydrogen",
@@ -2550,7 +2550,7 @@
   {
     "id": "vit-fys-33",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva måler man med enheten «newton» (N)?",
     "options": [
       "Masse",
@@ -2564,7 +2564,7 @@
   {
     "id": "vit-fys-34",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvilket grunnstoff brukes i databrikker (halvledere) og finnes i vanlig sand?",
     "options": [
       "Karbon",
@@ -2578,7 +2578,7 @@
   {
     "id": "vit-fys-35",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «LED» for i lyspærer og skjermer?",
     "options": [
       "Low Energy Device",
@@ -2592,7 +2592,7 @@
   {
     "id": "vit-fys-36",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket metall er hovedbestanddelen i vanlige oppladbare elbil- og mobilbatterier?",
     "options": [
       "Jern",
@@ -2606,7 +2606,7 @@
   {
     "id": "vit-fys-37",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter prosessen der en tung atomkjerne (som uran) spaltes i to mindre og frigjør energi?",
     "options": [
       "Fusjon",
@@ -2620,7 +2620,7 @@
   {
     "id": "vit-fys-38",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «HTML» for på internett?",
     "options": [
       "High Tech Machine Language",
@@ -2634,7 +2634,7 @@
   {
     "id": "vit-fys-39",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken enhet brukes for å måle elektrisk strømstyrke?",
     "options": [
       "Volt",
@@ -2648,7 +2648,7 @@
   {
     "id": "vit-fys-40",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter det når vann går direkte fra is til gass, eller fra vanndamp til flytende vann på en kald rute?",
     "options": [
       "Fordamping",
@@ -2662,7 +2662,7 @@
   {
     "id": "vit-fys-41",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har det kjemiske symbolet Cu?",
     "options": [
       "Kalsium",
@@ -2676,7 +2676,7 @@
   {
     "id": "vit-fys-42",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den britiske fysikeren som skrev «A Brief History of Time» og forsket på svarte hull?",
     "options": [
       "Richard Feynman",
@@ -2690,7 +2690,7 @@
   {
     "id": "vit-fys-43",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvor fort beveger lyden seg i luft (omtrent)?",
     "options": [
       "34 meter per sekund",
@@ -2704,7 +2704,7 @@
   {
     "id": "vit-fys-44",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «PDF» for når man lagrer dokumenter?",
     "options": [
       "Public Data File",
@@ -2718,7 +2718,7 @@
   {
     "id": "vit-fys-45",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken gass er hovedårsaken til den menneskeskapte globale oppvarmingen?",
     "options": [
       "Oksygen",
@@ -2732,7 +2732,7 @@
   {
     "id": "vit-fys-46",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter det når lys brytes gjennom vanndråper i luften og danner sju farger?",
     "options": [
       "Nordlys",
@@ -2746,7 +2746,7 @@
   {
     "id": "vit-fys-47",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvilket tallsystem bruker datamaskiner internt (bare 0 og 1)?",
     "options": [
       "Titallssystemet",
@@ -2760,7 +2760,7 @@
   {
     "id": "vit-fys-48",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva måler man med enheten «ohm» (Ω)?",
     "options": [
       "Spenning",
@@ -2774,7 +2774,7 @@
   {
     "id": "vit-fys-49",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken farge får lakmuspapir hvis man dypper det i en sur væske (som sitronsaft)?",
     "options": [
       "Blå",
@@ -2788,7 +2788,7 @@
   {
     "id": "vit-fys-50",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den kraften som trekker alle gjenstander med masse mot hverandre?",
     "options": [
       "Magnetisme",
@@ -3852,7 +3852,7 @@
   {
     "id": "vit-fys-51",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har det kjemiske symbolet Na?",
     "options": [
       "Nitrogen",
@@ -3866,7 +3866,7 @@
   {
     "id": "vit-fys-52",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «HTTP» for i starten av en nettadresse?",
     "options": [
       "High Tech Transfer Protocol",
@@ -3880,7 +3880,7 @@
   {
     "id": "vit-fys-53",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken temperatur fryser rent vann ved normalt lufttrykk?",
     "options": [
       "-10 °C",
@@ -3894,7 +3894,7 @@
   {
     "id": "vit-fys-54",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den positivt ladde partikkelen i atomkjernen?",
     "options": [
       "Elektron",
@@ -3908,7 +3908,7 @@
   {
     "id": "vit-fys-55",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «RAM» for i en datamaskin (arbeidsminnet)?",
     "options": [
       "Read Access Memory",
@@ -3922,7 +3922,7 @@
   {
     "id": "vit-fys-56",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken edelgass brukes i lysende neonskilt for å gi rød-oransje lys?",
     "options": [
       "Argon",
@@ -3936,7 +3936,7 @@
   {
     "id": "vit-fys-57",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva måler man med enheten «joule» (J)?",
     "options": [
       "Kraft",
@@ -3950,7 +3950,7 @@
   {
     "id": "vit-fys-58",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har det kjemiske symbolet O?",
     "options": [
       "Osmium",
@@ -3964,7 +3964,7 @@
   {
     "id": "vit-fys-59",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den kjente prosessen der to lette atomkjerner (som hydrogen) smelter sammen til én tyngre (som i Solen)?",
     "options": [
       "Fisjon",
@@ -3978,7 +3978,7 @@
   {
     "id": "vit-fys-60",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «QR» for i en QR-kode?",
     "options": [
       "Quality Read",
@@ -3992,7 +3992,7 @@
   {
     "id": "vit-fys-61",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket metall leder elektrisitet aller best av alle metaller (litt bedre enn kobber, men mye dyrere)?",
     "options": [
       "Gull",
@@ -4006,7 +4006,7 @@
   {
     "id": "vit-fys-62",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den kraften som virker mot bevegelse når to flater glir mot hverandre?",
     "options": [
       "Gravitasjon",
@@ -4020,7 +4020,7 @@
   {
     "id": "vit-fys-63",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvor mange megabyte er det i én gigabyte (i desimalsystemet)?",
     "options": [
       "100",
@@ -4034,7 +4034,7 @@
   {
     "id": "vit-fys-64",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken syre finnes naturlig i sitroner og andre sitrusfrukter?",
     "options": [
       "Eddiksyre",
@@ -4048,7 +4048,7 @@
   {
     "id": "vit-fys-65",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter det når en bil eller et fly bryter gjennom lydhastigheten (ca. 1235 km/t i luft)?",
     "options": [
       "Lysets hastighet",
@@ -4062,7 +4062,7 @@
   {
     "id": "vit-fys-66",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «URL» for når man snakker om en nettadresse?",
     "options": [
       "Universal Routing Link",
@@ -4076,7 +4076,7 @@
   {
     "id": "vit-fys-67",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken farge får du hvis du blander rødt, grønt og blått lys (additiv fargeblanding på en TV-skjerm)?",
     "options": [
       "Svart",
@@ -4090,7 +4090,7 @@
   {
     "id": "vit-fys-68",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva heter den kjente loven i fysikken som sier at energi aldri kan oppstå eller forsvinne, bare gå over i andre former?",
     "options": [
       "Newtons første lov",
@@ -4104,7 +4104,7 @@
   {
     "id": "vit-fys-69",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilket grunnstoff har det kjemiske symbolet K?",
     "options": [
       "Kalsium",
@@ -4118,7 +4118,7 @@
   {
     "id": "vit-fys-70",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «VPN» for?",
     "options": [
       "Very Private Network",
@@ -4132,7 +4132,7 @@
   {
     "id": "vit-fys-71",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken type stråling fra Solen gjør oss solbrente hvis vi er for lenge i solen uten solkrem?",
     "options": [
       "Infrarød stråling",
@@ -4146,8 +4146,8 @@
   {
     "id": "vit-fys-72",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva heter det kjemiske grunnstoffet som gjør at rust på jern blir rødbrunt (jernet reagerer med...)?",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket grunnstoff reagerer med jern slik at det dannes rødbrun rust?",
     "options": [
       "Nitrogen",
       "Oksygen (oksidasjon)",
@@ -4160,7 +4160,7 @@
   {
     "id": "vit-fys-73",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hva står forkortelsen «SSD» for i moderne datamaskiner (erstatter den gamle harddisken)?",
     "options": [
       "Super Speed Disk",
@@ -4174,7 +4174,7 @@
   {
     "id": "vit-fys-74",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvilken enhet brukes for å måle trykk (oppkalt etter en fransk matematiker og fysiker)?",
     "options": [
       "Watt",
@@ -4188,7 +4188,7 @@
   {
     "id": "vit-fys-75",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva kalles det når et stoff går direkte fra fast form til gass (for eksempel tørris som blir til CO2-gass uten å smelte)?",
     "options": [
       "Fordamping",
@@ -5250,107 +5250,9 @@
     "answerToken": "dml0LWtyb3BwLTEwMDow"
   },
   {
-    "id": "vit-fys-76",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva er det kjemiske symbolet for gull?",
-    "options": [
-      "Cu",
-      "Fe",
-      "Au",
-      "Ag"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy03Njoy"
-  },
-  {
-    "id": "vit-fys-77",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hvilken gass utgjør omtrent 78 % av jordens atmosfære?",
-    "options": [
-      "Argon",
-      "Oksygen",
-      "Nitrogen",
-      "Karbondioksid"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy03Nzoy"
-  },
-  {
-    "id": "vit-fys-78",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva er lysets hastighet i vakuum (omtrentlig)?",
-    "options": [
-      "30 000 km/s",
-      "300 000 km/s",
-      "150 000 km/s",
-      "1 000 000 km/s"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy03ODox"
-  },
-  {
-    "id": "vit-fys-79",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva måles i enheten watt?",
-    "options": [
-      "Motstand",
-      "Spenning",
-      "Strømstyrke",
-      "Effekt"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy03OToz"
-  },
-  {
-    "id": "vit-fys-80",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva er pH-verdien til rent vann ved 25 °C?",
-    "options": [
-      "14",
-      "5",
-      "7",
-      "0"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy04MDoy"
-  },
-  {
-    "id": "vit-fys-81",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hvilket grunnstoff har atomnummer 1?",
-    "options": [
-      "Karbon",
-      "Hydrogen",
-      "Litium",
-      "Helium"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy04MTox"
-  },
-  {
-    "id": "vit-fys-82",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva heter det hardeste naturlig forekommende mineralet på jorden (10 på Mohs skala)?",
-    "options": [
-      "Topas",
-      "Kvarts",
-      "Korund",
-      "Diamant"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy04Mjoz"
-  },
-  {
     "id": "vit-fys-83",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvem formulerte relativitetsteorien og den berømte ligningen E = mc²?",
     "options": [
       "Max Planck",
@@ -5362,23 +5264,9 @@
     "answerToken": "dml0LWZ5cy04Mzoy"
   },
   {
-    "id": "vit-fys-84",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva står forkortelsen CPU for i en datamaskin?",
-    "options": [
-      "Computer Personal Unit",
-      "Central Program Utility",
-      "Central Processing Unit",
-      "Core Power Unit"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy04NDoy"
-  },
-  {
     "id": "vit-fys-85",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hva er det kjemiske symbolet for kvikksølv?",
     "options": [
       "Pb",
@@ -5390,23 +5278,9 @@
     "answerToken": "dml0LWZ5cy04NTox"
   },
   {
-    "id": "vit-fys-86",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva står forkortelsen HTTP for på internett?",
-    "options": [
-      "Host Transfer Text Protocol",
-      "Hyperlink Text Tracking Program",
-      "Hypertext Transfer Protocol",
-      "High Tech Transmission Process"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy04Njoy"
-  },
-  {
     "id": "vit-fys-87",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvem regnes som oppfinneren av World Wide Web (WWW) i 1989?",
     "options": [
       "Tim Berners-Lee",
@@ -5420,7 +5294,7 @@
   {
     "id": "vit-fys-88",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Teknologi",
     "question": "Hvilken norsk oppfinner patenterte sprayboksen i 1927?",
     "options": [
       "Sam Eyde",
@@ -5432,79 +5306,9 @@
     "answerToken": "dml0LWZ5cy04ODox"
   },
   {
-    "id": "vit-fys-89",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva er det kjemiske symbolet for jern?",
-    "options": [
-      "Ir",
-      "Jn",
-      "Fe",
-      "Pb"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy04OToy"
-  },
-  {
-    "id": "vit-fys-90",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hvilken enhet brukes til å måle elektrisk motstand?",
-    "options": [
-      "Ampere",
-      "Hertz",
-      "Volt",
-      "Ohm"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05MDoz"
-  },
-  {
-    "id": "vit-fys-91",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva er kjemisk formel for vanlig bordsalt (natriumklorid)?",
-    "options": [
-      "NaCl",
-      "KCl",
-      "CO2",
-      "H2O"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05MTow"
-  },
-  {
-    "id": "vit-fys-92",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva måles i enheten hertz (Hz)?",
-    "options": [
-      "Trykk",
-      "Energi",
-      "Frekvens",
-      "Temperatur"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05Mjoy"
-  },
-  {
-    "id": "vit-fys-93",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hvilken partikkel i et atom har negativ elektrisk ladning?",
-    "options": [
-      "Proton",
-      "Nøytron",
-      "Kjerne",
-      "Elektron"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05Mzoz"
-  },
-  {
     "id": "vit-fys-94",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvem oppfant dynamitten?",
     "options": [
       "Nikola Tesla",
@@ -5516,79 +5320,9 @@
     "answerToken": "dml0LWZ5cy05NDox"
   },
   {
-    "id": "vit-fys-95",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva står forkortelsen LED for?",
-    "options": [
-      "Laser Electronic Device",
-      "Light Energy Driver",
-      "Low Energy Display",
-      "Light Emitting Diode"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05NToz"
-  },
-  {
-    "id": "vit-fys-96",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hvilket grunnstoff er hovedbestanddelen i blyantbly (grafitt) og diamanter?",
-    "options": [
-      "Karbon",
-      "Bly",
-      "Silisium",
-      "Grafittium"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05Njow"
-  },
-  {
-    "id": "vit-fys-97",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva er det absolutte nullpunkt i grader celsius (omtrentlig)?",
-    "options": [
-      "-196 °C",
-      "-459,67 °C",
-      "-100 °C",
-      "-273,15 °C"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05Nzoz"
-  },
-  {
-    "id": "vit-fys-98",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hvor mange bits er det i én byte?",
-    "options": [
-      "4",
-      "32",
-      "8",
-      "16"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05ODoy"
-  },
-  {
-    "id": "vit-fys-99",
-    "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
-    "question": "Hva står forkortelsen GPS for?",
-    "options": [
-      "Global Planet Search",
-      "Geo Point Satellite",
-      "Global Positioning System",
-      "General Path Service"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "dml0LWZ5cy05OToy"
-  },
-  {
     "id": "vit-fys-100",
     "category": "Vitenskap & Natur",
-    "subcategory": "Fysikk, kjemi & teknologi",
+    "subcategory": "Fysikk & Kjemi",
     "question": "Hvem var den første kvinnen som vant en nobelpris, og den eneste som har vunnet i både fysikk og kjemi?",
     "options": [
       "Rosalind Franklin",
@@ -5598,5 +5332,1671 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "dml0LWZ5cy0xMDA6Mw=="
+  },
+  {
+    "id": "vit-fk-1",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken britisk vitenskapsmann formulerte de tre bevegelseslovene og tyngdeloven?",
+    "options": [
+      "Albert Einstein",
+      "Isaac Newton",
+      "Michael Faraday",
+      "Galileo Galilei"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTE6MQ=="
+  },
+  {
+    "id": "vit-fk-2",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket grunnstoff har det kjemiske symbolet He?",
+    "options": [
+      "Helium",
+      "Hydrogen",
+      "Hafnium",
+      "Holmium"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTI6MA=="
+  },
+  {
+    "id": "vit-fk-3",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken gass trenger mennesker og dyr for å puste, og utgjør ca. 21 % av luften?",
+    "options": [
+      "Argon",
+      "Karbondioksid",
+      "Nitrogen",
+      "Oksygen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTM6Mw=="
+  },
+  {
+    "id": "vit-fk-4",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket metall har det kjemiske symbolet Pb?",
+    "options": [
+      "Fosfor",
+      "Palladium",
+      "Bly",
+      "Platina"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTQ6Mg=="
+  },
+  {
+    "id": "vit-fk-5",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles partikkelen i atomkjernen som ikke har noen elektrisk ladning (nøytral)?",
+    "options": [
+      "Elektron",
+      "Proton",
+      "Nøytron",
+      "Foton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTU6Mg=="
+  },
+  {
+    "id": "vit-fk-6",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken russer laget det første periodesystemet over grunnstoffene i 1869?",
+    "options": [
+      "Dmitrij Mendelejev",
+      "Sergej Koroljov",
+      "Mikhail Lomonosov",
+      "Ivan Pavlov"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTY6MA=="
+  },
+  {
+    "id": "vit-fk-7",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken farge får en væske med pH over 7 på pH-skalaen (en base, som såpe eller lut)?",
+    "options": [
+      "Basisk (alkalisk)",
+      "Nøytral",
+      "Radioaktiv",
+      "Sur"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTc6MA=="
+  },
+  {
+    "id": "vit-fk-8",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles legeringen som lages ved å blande kobber og tinn?",
+    "options": [
+      "Messing",
+      "Bronse",
+      "Stål",
+      "Tinnfolie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTg6MQ=="
+  },
+  {
+    "id": "vit-fk-9",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles legeringen av kobber og sink som ofte brukes i messinginstrumenter og dørhåndtak?",
+    "options": [
+      "Aluminium",
+      "Bronse",
+      "Stål",
+      "Messing"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTk6Mw=="
+  },
+  {
+    "id": "vit-fk-10",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva heter den kjente greske tenkeren som ropte «Eureka!» da han oppdaget oppdriften i badekaret?",
+    "options": [
+      "Aristoteles",
+      "Arkimedes",
+      "Evklid",
+      "Pytagoras"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTEwOjE="
+  },
+  {
+    "id": "vit-fk-11",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles prosessen der et stoff går fra gass til væske (for eksempel dugg eller vanndamp på et kaldt speil)?",
+    "options": [
+      "Kondensasjon",
+      "Fordampning",
+      "Smelting",
+      "Sublimasjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTExOjA="
+  },
+  {
+    "id": "vit-fk-12",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken norsk vitenskapsmann forsket på nordlyset og var med på å utvikle kunstgjødsel sammen med Sam Eyde?",
+    "options": [
+      "Vilhelm Bjerknes",
+      "Kristian Birkeland",
+      "Lars Onsager",
+      "Odd Hassel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTEyOjE="
+  },
+  {
+    "id": "vit-fk-13",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket grunnstoff er det vanligste i jordskorpen målt etter vekt (ca. 46 %)?",
+    "options": [
+      "Jern",
+      "Oksygen",
+      "Aluminium",
+      "Silisium"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTEzOjE="
+  },
+  {
+    "id": "vit-fk-14",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken italiensk fysiker og astronom forbedret kikkertens forstørrelse og oppdaget Jupiters fire største måner?",
+    "options": [
+      "Nikolaus Kopernikus",
+      "Giordano Bruno",
+      "Galileo Galilei",
+      "Johannes Kepler"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTE0OjI="
+  },
+  {
+    "id": "vit-fk-15",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles en kjemisk reaksjon som avgir varme til omgivelsene (som når tre brenner)?",
+    "options": [
+      "Endoterm reaksjon",
+      "Oksidasjon alene",
+      "Elektrolyse",
+      "Eksoterm reaksjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTE1OjM="
+  },
+  {
+    "id": "vit-fk-16",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket grunnstoff har det kjemiske symbolet Ca og gjør bein og tenner sterke?",
+    "options": [
+      "Kalium",
+      "Klor",
+      "Kalsium",
+      "Karbon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTE2OjI="
+  },
+  {
+    "id": "vit-fk-17",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken farge har flammen når man brenner natrium (bordsalt) i en gassbrenner?",
+    "options": [
+      "Grønn",
+      "Lilla",
+      "Gul-oransje",
+      "Blå"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTE3OjI="
+  },
+  {
+    "id": "vit-fk-18",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken dansk fysiker utviklet atommodellen der elektroner går i faste baner/skall rundt kjernen?",
+    "options": [
+      "Tycho Brahe",
+      "Niels Bohr",
+      "Hans Christian Ørsted",
+      "Ole Rømer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTE4OjE="
+  },
+  {
+    "id": "vit-fk-19",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva heter den tynne hinna på toppen av vann som gjør at enkelte insekter (vannløpere) kan gå på vannet?",
+    "options": [
+      "Osmose",
+      "Kapillarkraft",
+      "Overflatespenning",
+      "Viskositet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTE5OjI="
+  },
+  {
+    "id": "vit-fk-20",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken norsk fysiker og kjemiker vant Nobelprisen i kjemi i 1969 for studier av molekylers tredimensjonale form?",
+    "options": [
+      "Ivar Giaever",
+      "Edvard Moser",
+      "Lars Onsager",
+      "Odd Hassel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTIwOjM="
+  },
+  {
+    "id": "vit-tek-1",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter det mest kjente tekstbaserte AI-verktøyet (chatboten) som OpenAI lanserte i november 2022?",
+    "options": [
+      "ChatGPT",
+      "Siri",
+      "Watson",
+      "Midjourney"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xOjA="
+  },
+  {
+    "id": "vit-tek-2",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «LLM» for innen moderne kunstig intelligens?",
+    "options": [
+      "Large Language Model",
+      "Linear Logic Machine",
+      "Local Learning Module",
+      "Long Link Memory"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yOjA="
+  },
+  {
+    "id": "vit-tek-3",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter den berømte testen fra 1950 der et menneske prøver å avgjøre om det chatter med en maskin eller et menneske?",
+    "options": [
+      "Von Neumann-testen",
+      "Captchatesten",
+      "Moores lov",
+      "Turingtesten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zOjM="
+  },
+  {
+    "id": "vit-tek-4",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «CAPTCHA» (bokstavene eller bildene du må klikke på for å bevise at du ikke er en robot) opprinnelig for?",
+    "options": [
+      "Cyber Authentication Protocol For Human Access",
+      "Completely Automated Public Turing test to tell Computers and Humans Apart",
+      "Computer Anti-Phishing Token Check Algorithm",
+      "Central Access Protection To Check Human Activity"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00OjE="
+  },
+  {
+    "id": "vit-tek-5",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilket programmeringsspråk er oppkalt etter den britiske humorgruppen «Monty Python»?",
+    "options": [
+      "C++",
+      "Python",
+      "Ruby",
+      "Java"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01OjE="
+  },
+  {
+    "id": "vit-tek-6",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken kaffe-øy eller kaffetype har gitt navn til programmeringsspråket «Java»?",
+    "options": [
+      "Mocha",
+      "Java (kaffe fra øya Java)",
+      "Espresso",
+      "Sumatra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02OjE="
+  },
+  {
+    "id": "vit-tek-7",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles en feil i et dataprogram, oppkalt etter et insekt som en gang satte seg fast i en tidlig datamaskin?",
+    "options": [
+      "Glitch",
+      "Crash",
+      "Patch",
+      "Bug"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03OjM="
+  },
+  {
+    "id": "vit-tek-8",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvem regnes ofte som verdens første dataprogrammerer på 1800-tallet, etter å ha skrevet en algoritme for Charles Babbages mekaniske maskin?",
+    "options": [
+      "Ada Lovelace",
+      "Alan Turing",
+      "Grace Hopper",
+      "Margaret Hamilton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay04OjA="
+  },
+  {
+    "id": "vit-tek-9",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilket selskap står bak operativsystemet Windows?",
+    "options": [
+      "Apple",
+      "Google",
+      "Microsoft",
+      "IBM"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay05OjI="
+  },
+  {
+    "id": "vit-tek-10",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilket dyr er maskoten (Tux) til det åpne operativsystemet Linux?",
+    "options": [
+      "Kamelen",
+      "Rev",
+      "Pingvin",
+      "Gnu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xMDoy"
+  },
+  {
+    "id": "vit-tek-11",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvem utviklet den første kjernen til Linux i 1991 mens han studerte i Helsingfors?",
+    "options": [
+      "Linus Torvalds",
+      "Dennis Ritchie",
+      "Ken Thompson",
+      "Richard Stallman"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xMTow"
+  },
+  {
+    "id": "vit-tek-12",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter verdens mest brukte versjonskontrollsystem for kildekode, også skapt av Linus Torvalds?",
+    "options": [
+      "Mercurial",
+      "Docker",
+      "Git",
+      "SVN"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xMjoy"
+  },
+  {
+    "id": "vit-tek-13",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «IP» for i «IP-adresse»?",
+    "options": [
+      "Internet Protocol",
+      "Information Path",
+      "Internal Port",
+      "Instant Packet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xMzow"
+  },
+  {
+    "id": "vit-tek-14",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter systemet på internett som oversetter lesbare domenenavn (som nrk.no) til IP-adresser?",
+    "options": [
+      "DHCP",
+      "FTP",
+      "SSH",
+      "DNS (Domain Name System)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xNDoz"
+  },
+  {
+    "id": "vit-tek-15",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva betyr «S»-en i «HTTPS» sammenlignet med «HTTP»?",
+    "options": [
+      "Speed",
+      "Server",
+      "Standard",
+      "Secure (kryptert forbindelse)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xNToz"
+  },
+  {
+    "id": "vit-tek-16",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter den lille tekstfilen som nettsider lagrer i nettleseren din for å huske innlogging eller handlekurv?",
+    "options": [
+      "Token",
+      "Cache",
+      "Script",
+      "Cookie (informasjonskapsel)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xNjoz"
+  },
+  {
+    "id": "vit-tek-17",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «GPU» for i en datamaskin (opprinnelig for grafikk, nå også sentral for AI)?",
+    "options": [
+      "General Power Unit",
+      "Global Program Utility",
+      "Grid Processing Unit",
+      "Graphics Processing Unit"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xNzoz"
+  },
+  {
+    "id": "vit-tek-18",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken brikkprodusent har blitt et av verdens mest verdifulle selskaper fordi GPU-ene deres driver det meste av moderne AI-trening?",
+    "options": [
+      "Nvidia",
+      "Intel",
+      "Texas Instruments",
+      "Qualcomm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xODow"
+  },
+  {
+    "id": "vit-tek-19",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva het den første verdensomspennende datanettverk-forløperen til internett, utviklet av det amerikanske forsvaret på slutten av 1960-tallet?",
+    "options": [
+      "Usenet",
+      "NSFNET",
+      "Intranet",
+      "ARPANET"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0xOToz"
+  },
+  {
+    "id": "vit-tek-20",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «SMS» for på mobiltelefoner?",
+    "options": [
+      "Standard Messaging Signal",
+      "Simple Mobile System",
+      "Short Message Service",
+      "Swift Mail Service"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yMDoy"
+  },
+  {
+    "id": "vit-tek-21",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken norsk eller nordisk oppfinnelse er NMT og GSM-mobilnettene, men hvilket finsk selskap dominerte mobilmarkedet på 1990- og 2000-tallet med modeller som 3310?",
+    "options": [
+      "Motorola",
+      "Ericsson",
+      "Siemens",
+      "Nokia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yMToz"
+  },
+  {
+    "id": "vit-tek-22",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken oppfinnelse fra 1947 ved Bell Labs gjorde det mulig å lage små elektroniske kretser i stedet for store radiorør?",
+    "options": [
+      "Spole",
+      "Kondensatoren",
+      "Transistoren",
+      "Batteriet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yMjoy"
+  },
+  {
+    "id": "vit-tek-23",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles «Moores lov» i dataverdenen?",
+    "options": [
+      "At internett alltid dobler hastigheten hvert år",
+      "At antall transistorer på en databrikke dobles omtrent hvert annet år",
+      "At programvare alltid blir tregere enn maskinvaren",
+      "At batterier varer halvparten så lenge etter to år"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yMzox"
+  },
+  {
+    "id": "vit-tek-24",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter det åpne nettleksikonet som ble lansert i 2001 av Jimmy Wales og Larry Sanger?",
+    "options": [
+      "Britannica Online",
+      "Wikileaks",
+      "Encarta",
+      "Wikipedia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yNDoz"
+  },
+  {
+    "id": "vit-tek-25",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken norsk oppfinner tok patent på den velkjente bindersen i 1899/1901?",
+    "options": [
+      "Ole Evinrude",
+      "Erik Rotheim",
+      "Johan Vaaler",
+      "Kristian Birkeland"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yNToy"
+  },
+  {
+    "id": "vit-fk-21",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket grunnstoff har det kjemiske symbolet C?",
+    "options": [
+      "Klor",
+      "Kobber",
+      "Karbon",
+      "Kalsium"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTIxOjI="
+  },
+  {
+    "id": "vit-fk-22",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket grunnstoff har det kjemiske symbolet N?",
+    "options": [
+      "Nitrogen",
+      "Nikkel",
+      "Natrium",
+      "Neon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTIyOjA="
+  },
+  {
+    "id": "vit-fk-23",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva er den kjemiske formelen for gassen karbondioksid?",
+    "options": [
+      "CH₄",
+      "CO",
+      "CO₂",
+      "O₂"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTIzOjI="
+  },
+  {
+    "id": "vit-fk-24",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken gass lukter ingenting og er hovedbestanddelen i naturgass (kjemisk formel CH₄)?",
+    "options": [
+      "Helium",
+      "Hydrogen",
+      "Propan",
+      "Metan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTI0OjM="
+  },
+  {
+    "id": "vit-fk-25",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles det når et materiale ikke slipper gjennom elektrisk strøm (for eksempel plast eller gummi)?",
+    "options": [
+      "Leder",
+      "Halvleder",
+      "Superleder",
+      "Isolator"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTI1OjM="
+  },
+  {
+    "id": "vit-fk-26",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva måler man med enheten «kelvin» (K)?",
+    "options": [
+      "Lysstyrke",
+      "Trykk",
+      "Temperatur",
+      "Strømstyrke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTI2OjI="
+  },
+  {
+    "id": "vit-fk-27",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken farge får en gjenstand hvis den absorberer alt synlig lys og ikke reflekterer noe?",
+    "options": [
+      "Svart",
+      "Gjennomsiktig",
+      "Grå",
+      "Hvit"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTI3OjA="
+  },
+  {
+    "id": "vit-fk-28",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken syre brukes i vanlig husholdningseddik?",
+    "options": [
+      "Svovelsyre",
+      "Eddiksyre",
+      "Sitronsyre",
+      "Saltsyre"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTI4OjE="
+  },
+  {
+    "id": "vit-fk-29",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva heter den kraftige syren som ofte finnes i bilbatterier?",
+    "options": [
+      "Melkesyre",
+      "Svovelsyre",
+      "Eddiksyre",
+      "Karbonsyre"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTI5OjE="
+  },
+  {
+    "id": "vit-fk-30",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles den typen kjemisk stoff som øker farten på en kjemisk reaksjon uten å bli brukt opp selv?",
+    "options": [
+      "Reaktant",
+      "Isotop",
+      "Katalysator",
+      "Løsemiddel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTMwOjI="
+  },
+  {
+    "id": "vit-fk-31",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken norsk-amerikansk forsker vant Nobelprisen i kjemi i 1968 for sitt arbeid med termodynamikk?",
+    "options": [
+      "Odd Hassel",
+      "Ivar Giæver",
+      "Kristian Birkeland",
+      "Lars Onsager"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTMxOjM="
+  },
+  {
+    "id": "vit-fk-32",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken norsk-amerikansk fysiker vant Nobelprisen i fysikk i 1973 for oppdagelsen av tunneleffekten i superledere?",
+    "options": [
+      "Ivar Giæver",
+      "Odd Hassel",
+      "Lars Onsager",
+      "Vilhelm Bjerknes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTMyOjA="
+  },
+  {
+    "id": "vit-fk-33",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles det når vannmolekyler trekker seg oppover i smale rør (for eksempel fra røttene opp i et tre)?",
+    "options": [
+      "Kapillarkraft",
+      "Sentrifugalkraft",
+      "Gravitasjon",
+      "Magnetisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTMzOjA="
+  },
+  {
+    "id": "vit-fk-34",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken gass brukes til å lage kullsyre i brus og mineralvann?",
+    "options": [
+      "Karbondioksid",
+      "Oksygen",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTM0OjA="
+  },
+  {
+    "id": "vit-fk-35",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles varianter av samme grunnstoff som har likt antall protoner, men ulikt antall nøytroner (som karbon-14)?",
+    "options": [
+      "Isotoper",
+      "Ioner",
+      "Molekyler",
+      "Polymerer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTM1OjA="
+  },
+  {
+    "id": "vit-fk-36",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva kalles et atom eller molekyl som har fått elektrisk ladning fordi det har mistet eller tatt opp ett eller flere elektroner?",
+    "options": [
+      "Ion",
+      "Nøytron",
+      "Isotop",
+      "Foton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTM2OjA="
+  },
+  {
+    "id": "vit-fk-37",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilket metall er lett, ruster ikke på samme måte som jern, og brukes mye i brusbokser og fly?",
+    "options": [
+      "Sink",
+      "Aluminium",
+      "Bly",
+      "Nikkel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTM3OjE="
+  },
+  {
+    "id": "vit-fk-38",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvilken edelgass er det nest letteste grunnstoffet i universet og dannes i solen når hydrogen smelter sammen?",
+    "options": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Krypton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTM4OjA="
+  },
+  {
+    "id": "vit-fk-39",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva skjer med volumet av rent vann når det fryser til is?",
+    "options": [
+      "Det utvider seg (tar større plass)",
+      "Det krymper",
+      "Det forblir helt likt",
+      "Det fordamper først"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTM5OjA="
+  },
+  {
+    "id": "vit-fk-40",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hva heter den italienske fysikeren som oppfant det første elektriske batteriet (voltasøylen) rundt år 1800?",
+    "options": [
+      "André-Marie Ampère",
+      "Georg Ohm",
+      "Michael Faraday",
+      "Alessandro Volta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTQwOjM="
+  },
+  {
+    "id": "vit-fk-41",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Fysikk & Kjemi",
+    "question": "Hvem oppdaget elektromagnetisk induksjon, som gjorde elektriske generatorer og transformatorer mulige?",
+    "options": [
+      "Michael Faraday",
+      "Robert Boyle",
+      "Isaac Newton",
+      "Antoine Lavoisier"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LWZrLTQxOjA="
+  },
+  {
+    "id": "vit-tek-26",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter Googles egen AI-assistent og språkmodell som konkurrerer med ChatGPT?",
+    "options": [
+      "Claude",
+      "Gemini",
+      "Copilot",
+      "Llama"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yNjox"
+  },
+  {
+    "id": "vit-tek-27",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter AI-verktøyet som Microsoft har bygget inn i Office/365 og Windows?",
+    "options": [
+      "Cortana",
+      "Copilot",
+      "Siri",
+      "Alexa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yNzox"
+  },
+  {
+    "id": "vit-tek-28",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles det når en AI-modell dikter opp falske fakta som høres helt troverdige ut?",
+    "options": [
+      "Kompilering",
+      "Kryptering",
+      "Hallusinasjon",
+      "Overfitting"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yODoy"
+  },
+  {
+    "id": "vit-tek-29",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles instruksjonen eller spørsmålet du skriver inn til en AI-modell for å få et svar eller et bilde?",
+    "options": [
+      "Query",
+      "Cookie",
+      "Prompt",
+      "Script"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0yOToy"
+  },
+  {
+    "id": "vit-tek-30",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles falske videoer eller lydopptak laget med kunstig intelligens der en persons ansikt eller stemme etterlignes?",
+    "options": [
+      "Spam",
+      "Malware",
+      "Phishing",
+      "Deepfake"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zMDoz"
+  },
+  {
+    "id": "vit-tek-31",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken norsk eller internasjonal sjakk-AI fra DeepMind slo andre sjakkprogrammer etter å ha lært spillet helt på egen hånd i 2017?",
+    "options": [
+      "AlphaZero",
+      "Watson",
+      "Deep Blue",
+      "Stockfish"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zMTow"
+  },
+  {
+    "id": "vit-tek-32",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva het IBMs superdatamaskin som slo verdensmesteren i sjakk, Garri Kasparov, i 1997?",
+    "options": [
+      "Watson",
+      "AlphaGo",
+      "Deep Blue",
+      "ENIAC"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zMjoy"
+  },
+  {
+    "id": "vit-tek-33",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilket programmeringsspråk brukes i nesten alle nettlesere for å gjøre nettsider interaktive?",
+    "options": [
+      "SQL",
+      "JavaScript",
+      "Swift",
+      "C#"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zMzox"
+  },
+  {
+    "id": "vit-tek-34",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva brukes språket «CSS» til når man lager nettsider?",
+    "options": [
+      "Utseende, farger og layout",
+      "Database-lagring",
+      "Maskinlæring",
+      "Server-sikkerhet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zNDow"
+  },
+  {
+    "id": "vit-tek-35",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «SQL» for når man henter ut data fra databaser?",
+    "options": [
+      "Standard Queue Link",
+      "Structured Query Language",
+      "System Quality Layer",
+      "Simple Quick Logic"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zNTox"
+  },
+  {
+    "id": "vit-tek-36",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles et program som oversetter kildekode skrevet av mennesker til maskinkode før programmet kjøres?",
+    "options": [
+      "Ruter",
+      "Brannmur",
+      "Nettleser",
+      "Kompilator"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zNjoz"
+  },
+  {
+    "id": "vit-tek-37",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «API» for i programvareutvikling?",
+    "options": [
+      "Advanced Protocol Index",
+      "Application Programming Interface",
+      "Automated Program Integration",
+      "App Performance Indicator"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zNzox"
+  },
+  {
+    "id": "vit-tek-38",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles plattformen der utviklere over hele verden lagrer og deler Git-kodeprosjekter (eies av Microsoft siden 2018)?",
+    "options": [
+      "CodePen",
+      "GitHub",
+      "Stack Overflow",
+      "Docker Hub"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zODox"
+  },
+  {
+    "id": "vit-tek-39",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter Apples programmeringsspråk som brukes til å lage apper for iPhone og Mac?",
+    "options": [
+      "Kotlin",
+      "Swift",
+      "Rust",
+      "Dart"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay0zOTox"
+  },
+  {
+    "id": "vit-tek-40",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken norsk IT-oppfinnelse fra 1960-tallet (av Ole-Johan Dahl og Kristen Nygaard) la grunnlaget for objektorientert programmering?",
+    "options": [
+      "Pascal",
+      "Fortran",
+      "COBOL",
+      "Simula"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00MDoz"
+  },
+  {
+    "id": "vit-tek-41",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken nordmann oppfant CSS (Cascading Style Sheets) i 1994 mens han jobbet ved CERN med Tim Berners-Lee?",
+    "options": [
+      "Håkon Wium Lie",
+      "Geir Ivarsøy",
+      "Gisle Hannemyr",
+      "Jon Stephenson von Tetzchner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00MTow"
+  },
+  {
+    "id": "vit-tek-42",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken norsk nettleser ble startet i 1994/1995 som et forskningsprosjekt i Telenor?",
+    "options": [
+      "Brave",
+      "Vivaldi",
+      "Mosaic",
+      "Opera"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00Mjoz"
+  },
+  {
+    "id": "vit-tek-43",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles svindelmetoden der noen sender falske e-poster eller SMS-er som ser ut som de kommer fra banken eller Posten for å stjele passord?",
+    "options": [
+      "DDoS",
+      "Phishing (nettfiske)",
+      "Ransomware",
+      "Brute force"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00Mzox"
+  },
+  {
+    "id": "vit-tek-44",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles skadelig programvare som krypterer alle filene dine og krever løsepenger for å låse dem opp?",
+    "options": [
+      "Spyware",
+      "Trojansk hest",
+      "Adware",
+      "Ransomware (løsepengevirus)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00NDoz"
+  },
+  {
+    "id": "vit-tek-45",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står «2FA» for når det gjelder digital sikkerhet på kontoer?",
+    "options": [
+      "Trådløs fast aksess",
+      "Tidsbegrenset filadgang",
+      "Tofaktorautentisering",
+      "To-fils-arkivering"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00NToy"
+  },
+  {
+    "id": "vit-tek-46",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva betyr «open source» (åpen kildekode) i programvare?",
+    "options": [
+      "At det bare fungerer på én type maskin",
+      "At det ikke krever passord",
+      "At kildekoden er offentlig tilgjengelig så alle kan lese, bruke og bidra til den",
+      "At programmet bare kan kjøres på internett"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00Njoy"
+  },
+  {
+    "id": "vit-tek-47",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles teknologien bak Bitcoin og mange andre kryptovalutaer, der transaksjoner lagres i en kjede av blokker?",
+    "options": [
+      "Kvantedatabehandling",
+      "Skylagring",
+      "Mesh-nettverk",
+      "Blokkjede (blockchain)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00Nzoz"
+  },
+  {
+    "id": "vit-tek-48",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter verdens første kommersielle nettleser med grafisk grensesnitt som gjorde internett populært i 1993?",
+    "options": [
+      "Internet Explorer",
+      "Mosaic (senere Netscape)",
+      "Safari",
+      "Chrome"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00ODox"
+  },
+  {
+    "id": "vit-tek-49",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken søkemotor ble grunnlagt av Larry Page og Sergey Brin i 1998?",
+    "options": [
+      "Bing",
+      "Yahoo",
+      "AltaVista",
+      "Google"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay00OToz"
+  },
+  {
+    "id": "vit-tek-50",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva het verdens aller første datamus-oppfinnelse fra 1960-tallet (laget av Douglas Engelbart), som var laget av et spesielt materiale?",
+    "options": [
+      "Glass",
+      "Tre (en liten trekloss med to hjul)",
+      "Bakelitt",
+      "Aluminium"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01MDox"
+  },
+  {
+    "id": "vit-tek-51",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva het den første mekaniske trykkpressen med løse typer i Europa rundt 1450, oppfunnet av Johannes Gutenberg?",
+    "options": [
+      "Dampmaskinen",
+      "Telegrafen",
+      "Boktrykkerkunsten (trykkpressen)",
+      "Spinning Jenny"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01MToy"
+  },
+  {
+    "id": "vit-tek-52",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvem oppfant morsekoden og var sentral i utviklingen av den elektriske telegrafen på 1830- og 40-tallet?",
+    "options": [
+      "Thomas Edison",
+      "Guglielmo Marconi",
+      "Alexander Graham Bell",
+      "Samuel Morse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01Mjoz"
+  },
+  {
+    "id": "vit-tek-53",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken italiensk oppfinner regnes som pioneren bak trådløs radiotelegrafi (radioen) rundt 1895?",
+    "options": [
+      "John Logie Baird",
+      "Guglielmo Marconi",
+      "Heinrich Hertz",
+      "Nikola Tesla"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01Mzox"
+  },
+  {
+    "id": "vit-tek-54",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva het verdens første kommersielle bildegenereringsverktøy (eller et av de mest kjente) der man skriver tekst for å lage AI-bilder?",
+    "options": [
+      "Midjourney (og DALL-E)",
+      "ChatGPT 3.5",
+      "Photoshop 1.0",
+      "Blender"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01NDow"
+  },
+  {
+    "id": "vit-tek-55",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter AI-selskapet som står bak chatboten «Claude»?",
+    "options": [
+      "DeepMind",
+      "OpenAI",
+      "Meta",
+      "Anthropic"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01NToz"
+  },
+  {
+    "id": "vit-tek-56",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles det når en datamaskin eller AI lærer mønstre fra store mengder data uten å være eksplisitt programmert for hvert tilfelle?",
+    "options": [
+      "Overklokking",
+      "Kompilering",
+      "Kryptering",
+      "Maskinlæring"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01Njoz"
+  },
+  {
+    "id": "vit-tek-57",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter programmeringsspråket skapt av Microsoft-utvikleren Anders Hejlsberg som legger typer oppå JavaScript?",
+    "options": [
+      "ActionScript",
+      "CoffeeScript",
+      "Dart",
+      "TypeScript"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01Nzoz"
+  },
+  {
+    "id": "vit-tek-58",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva betyr forkortelsen «JSON» som ofte brukes til å sende data mellom nettsider og servere?",
+    "options": [
+      "Just Simple Online Notes",
+      "JavaScript Object Notation",
+      "Joined System Object Name",
+      "Java Standard Output Network"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01ODox"
+  },
+  {
+    "id": "vit-tek-59",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva er en «loop» (løkke) i programmering?",
+    "options": [
+      "En feil som får programmet til å stoppe",
+      "En sikkerhetskopi av koden",
+      "Et passordfelt",
+      "En kodeblokk som gjentas flere ganger så lenge en betingelse er oppfylt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay01OToz"
+  },
+  {
+    "id": "vit-tek-60",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles en funksjon eller verdi som bare kan være enten «sann» (true) eller «usann» (false) i koding?",
+    "options": [
+      "Float",
+      "String",
+      "Integer",
+      "Boolean (boolsk verdi)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02MDoz"
+  },
+  {
+    "id": "vit-tek-61",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står «IoT» for når kjøleskap, lamper og varmepumper kobles til internett?",
+    "options": [
+      "Internet of Things (Tingenes internett)",
+      "Input Output Technology",
+      "Internal Online Transfer",
+      "Integrated Office Tools"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02MTow"
+  },
+  {
+    "id": "vit-tek-62",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken trådløs teknologi med svært kort rekkevidde (noen centimeter) brukes når du «tæpper» bankkortet eller mobilen i butikken?",
+    "options": [
+      "Bluetooth",
+      "Infrared",
+      "NFC (Near Field Communication)",
+      "5G"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02Mjoy"
+  },
+  {
+    "id": "vit-tek-63",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «VR» for når man tar på seg briller og går inn i en dataskapt 3D-verden?",
+    "options": [
+      "Voice Recognition",
+      "Virtual Reality (virtuell virkelighet)",
+      "Video Resolution",
+      "Visual Rendering"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02Mzox"
+  },
+  {
+    "id": "vit-tek-64",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva er forskjellen på «AR» (Augmented Reality) og «VR»?",
+    "options": [
+      "AR har ingen skjerm",
+      "AR er kun for lyd",
+      "AR legger digitale elementer oppå den virkelige verden (som Pokémon GO)",
+      "AR fungerer bare uten strøm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02NDoy"
+  },
+  {
+    "id": "vit-tek-65",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken skotsk ingeniør skapte på 1700-tallet en mye mer effektiv dampmaskin med separat kondensator som satte fart på den industrielle revolusjonen?",
+    "options": [
+      "Thomas Newcomen",
+      "Richard Trevithick",
+      "James Watt",
+      "George Stephenson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02NToy"
+  },
+  {
+    "id": "vit-tek-66",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvem regnes som telefonens oppfinner etter å ha tatt patent på den i 1876?",
+    "options": [
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Alexander Graham Bell",
+      "Antonio Meucci"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02Njoy"
+  },
+  {
+    "id": "vit-tek-67",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken type elektrisk strøm kjempet Nikola Tesla og George Westinghouse for i «strømkrigen» mot Thomas Edisons likestrøm?",
+    "options": [
+      "Vekselstrøm (AC)",
+      "Likestrøm (DC)",
+      "Solcellestrøm",
+      "Statisk elektrisitet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02Nzow"
+  },
+  {
+    "id": "vit-tek-68",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva het datamaskinen som ble utviklet i USA i 1945 og ofte regnes som en av verdens første programmerbare elektroniske stormaskiner?",
+    "options": [
+      "Altair 8800",
+      "Macintosh",
+      "ENIAC",
+      "Commodore 64"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02ODoy"
+  },
+  {
+    "id": "vit-tek-69",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken hjemmedatamaskin fra 1982 ble verdens mestselgende enkeltmodell med sine brune taster og blå startskjerm?",
+    "options": [
+      "Amiga 500",
+      "Commodore 64",
+      "ZX Spectrum",
+      "Apple II"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay02OTox"
+  },
+  {
+    "id": "vit-tek-70",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter lagringsmediet av plast i kvadratisk plastcover som ble brukt til å lagre små filer på 1980- og 90-tallet (og som fortsatt er «Lagre»-ikonet i mange programmer)?",
+    "options": [
+      "Kassett",
+      "Minnepenn",
+      "Diskett (floppy disk)",
+      "CD-ROM"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03MDoy"
+  },
+  {
+    "id": "vit-tek-71",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva står forkortelsen «DVD» opprinnelig for?",
+    "options": [
+      "Dual Virtual Disk",
+      "Direct Video Drive",
+      "Digital Versatile Disc (eller Digital Video Disc)",
+      "Dynamic Visual Data"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03MToy"
+  },
+  {
+    "id": "vit-tek-72",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter teknologien der digitale filer lagres og kjøres på servere via internett i stedet for lokalt på din egen harddisk?",
+    "options": [
+      "Bluetooth",
+      "Skylagring / nettskyen (Cloud)",
+      "Intranett",
+      "Lokal cache"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03Mjox"
+  },
+  {
+    "id": "vit-tek-73",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter den norske teknologiske løsningen for sikker elektronisk innlogging og signering som nesten alle voksne i Norge bruker i nettbank og på offentlige sider?",
+    "options": [
+      "BankID",
+      "Altinn",
+      "Vipps",
+      "MinID"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03Mzow"
+  },
+  {
+    "id": "vit-tek-74",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva heter datamaskintypen som bruker kvantemekanikk (qubits) i stedet for vanlige 0-er og 1-ere for å løse ekstremt komplekse beregninger?",
+    "options": [
+      "Mainframe",
+      "Superdatamaskin",
+      "Kvantedatamaskin",
+      "Analog datamaskin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03NDoy"
+  },
+  {
+    "id": "vit-tek-75",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles en 3D-skriverprosess der en gjenstand bygges opp lag for lag fra en digital modell?",
+    "options": [
+      "CNC-fresing",
+      "Laserskjæring",
+      "Støping",
+      "3D-printing (additiv produksjon)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03NToz"
+  },
+  {
+    "id": "vit-tek-76",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hvilken elbilprodusent har laget batterifabrikker kalt «Gigafactory» og lansert selvkjøringsprogramvaren «Autopilot»?",
+    "options": [
+      "Rivian",
+      "BYD",
+      "Polestar",
+      "Tesla"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03Njoz"
+  },
+  {
+    "id": "vit-tek-77",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva kalles det når strøm produseres direkte fra sollys ved hjelp av halvledermaterialer som silisium?",
+    "options": [
+      "Solceller (solcellepanel)",
+      "Vindturbin",
+      "Brenselcelle",
+      "Varmepumpe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03Nzow"
+  },
+  {
+    "id": "vit-tek-78",
+    "category": "Vitenskap & Natur",
+    "subcategory": "Teknologi",
+    "question": "Hva het den første nettsiden i verden (publisert av Tim Berners-Lee i 1991), som handlet om hvordan World Wide Web fungerte?",
+    "options": [
+      "www.nasa.gov",
+      "www.google.com",
+      "home.mit.edu",
+      "info.cern.ch"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "dml0LXRlay03ODoz"
   }
 ]

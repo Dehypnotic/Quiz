@@ -4198,5 +4198,1405 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "bGl0LWt1bnN0LTEwMDox"
+  },
+  {
+    "id": "lit-teg-1",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter de tre nevøene til Donald Duck?",
+    "options": [
+      "Ole, Dole og Doffen",
+      "Klara, Klok og Kvak",
+      "Pelle, Palle og Polle",
+      "Snipp, Snapp og Snute"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xOjA="
+  },
+  {
+    "id": "lit-teg-2",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter byen der Donald Duck og Onkel Skrue bor på norsk?",
+    "options": [
+      "Gåseby",
+      "Museby",
+      "Fjærby",
+      "Andeby"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yOjM="
+  },
+  {
+    "id": "lit-teg-3",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilket registreringsnummer har bilen til Donald Duck (en rød 1934 Belchfire Runabout)?",
+    "options": [
+      "313",
+      "333",
+      "113",
+      "717"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zOjA="
+  },
+  {
+    "id": "lit-teg-4",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den aller første mynten Onkel Skrue tjente, som han oppbevarer under en glasskuppel i pengebingen?",
+    "options": [
+      "Gullkronen",
+      "Lykketiøringen (nummer én-tiøringen)",
+      "Sølvskillingen",
+      "Klondike-mynten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00OjE="
+  },
+  {
+    "id": "lit-teg-5",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den italienske heksen som bor ved vulkanen Vesuv og stadig prøver å stjele Onkel Skrues lykketiøring?",
+    "options": [
+      "Magica fra Tryll",
+      "Hexia de Trick",
+      "Gunda",
+      "Madam Mim"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01OjA="
+  },
+  {
+    "id": "lit-teg-6",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter forbryterbanden i Andeby som alltid har fangenummere på brystet (176-167 osv.) og prøver å rane pengebingen?",
+    "options": [
+      "Svarteper-banden",
+      "Røvergjengen",
+      "B-gjengen",
+      "A-gjengen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02OjI="
+  },
+  {
+    "id": "lit-teg-7",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den eksentriske oppfinneren i Andeby som har en liten lyspærefigur som hjelper?",
+    "options": [
+      "Bestemor Duck",
+      "Petter Smart",
+      "Fetter Anton",
+      "Anton Duck"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03OjE="
+  },
+  {
+    "id": "lit-teg-8",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den lille hjelperen til Petter Smart som har en lyspære til hode?",
+    "options": [
+      "Lille Hjelper",
+      "Blinken",
+      "Gnisten",
+      "Lynet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04OjA="
+  },
+  {
+    "id": "lit-teg-9",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Donald Ducks ekstremt heldige fetter, som alltid vinner alt uten å løfte en finger?",
+    "options": [
+      "Fetter Kvak",
+      "Fetter Kløne",
+      "Fetter Anton",
+      "Fetter Guffen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05OjI="
+  },
+  {
+    "id": "lit-teg-10",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den alltid trøtte og sultne gårdsgutten hos Bestemor Duck?",
+    "options": [
+      "Bølgen",
+      "Klodrik",
+      "Anton",
+      "Guffen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xMDoz"
+  },
+  {
+    "id": "lit-teg-11",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter speiderorganisasjonen som Ole, Dole og Doffen er medlem av, og som har en bok med svar på alt?",
+    "options": [
+      "Andespeiderne",
+      "Hakkespettene",
+      "Skogsspeiderne",
+      "Uglespeiderne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xMTox"
+  },
+  {
+    "id": "lit-teg-12",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken berømt amerikansk tegneserieskaper skapte Onkel Skrue, Petter Smart og B-gjengen på 1940- og 50-tallet?",
+    "options": [
+      "Carl Barks",
+      "Don Rosa",
+      "Walt Disney",
+      "Floyd Gottfredson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xMjow"
+  },
+  {
+    "id": "lit-teg-13",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken tegner og forfatter er berømt for serien «Skrues liv og levnet» (Her er ditt liv, Skrue)?",
+    "options": [
+      "Don Rosa",
+      "Vicar",
+      "Marco Rota",
+      "Carl Barks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xMzow"
+  },
+  {
+    "id": "lit-teg-14",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "I hvilket gullgraverområde i Canada fant Onkel Skrue den store gullklumpen som startet formuen hans?",
+    "options": [
+      "California",
+      "Klondike",
+      "Alaska",
+      "Sibir"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xNDox"
+  },
+  {
+    "id": "lit-teg-15",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Onkel Skrues argeste rival og verdens nest rikeste and, som bor i Sør-Afrika?",
+    "options": [
+      "Rikerud",
+      "Svarteper",
+      "Gulbrand Gråstein",
+      "Krokus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xNToy"
+  },
+  {
+    "id": "lit-teg-16",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter hunden til Mikke Mus?",
+    "options": [
+      "Pluto",
+      "Tassen",
+      "Bolivar",
+      "Langbein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xNjow"
+  },
+  {
+    "id": "lit-teg-17",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvem er Mikke Mus’ keitete, men gode venn som snakker litt rart og spiser superpeanøtter når han blir Super-Langbein?",
+    "options": [
+      "Politiimester Fiks",
+      "Langbein",
+      "Klodrik",
+      "Klaus Knegg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xNzox"
+  },
+  {
+    "id": "lit-teg-18",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den store, skumle hovedfienden til Mikke Mus som ofte samarbeider med Spøkelseskladden?",
+    "options": [
+      "Rikerud",
+      "Ørnulf Ørn",
+      "Svarteper",
+      "Gulbrand Gråstein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xODoy"
+  },
+  {
+    "id": "lit-teg-19",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter de to små, ertende ekornene i Disney-universet som stadig driver Donald til vanvidd?",
+    "options": [
+      "Tom og Jerry",
+      "Ole og Dole",
+      "Snipp og Snapp",
+      "Knoll og Tott"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xOToy"
+  },
+  {
+    "id": "lit-teg-20",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter kjæresten til Donald Duck?",
+    "options": [
+      "Bestemor Duck",
+      "Minni Mus",
+      "Dolly Duck",
+      "Klara Ku"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yMDoy"
+  },
+  {
+    "id": "lit-teg-21",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter superhelt-alteregoet til Donald Duck når han tar på seg maske, kappe og kjører en spesiell 313?",
+    "options": [
+      "Lynvingen",
+      "Maske-anden",
+      "Super-Donald",
+      "Fantonald"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yMToz"
+  },
+  {
+    "id": "lit-teg-22",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Donald Ducks klønete fetter som bruker rød lue og briller, og som dukker opp i nyere Donald-historier?",
+    "options": [
+      "Kwak",
+      "Fetter Anton",
+      "Fetter Klodrik",
+      "Guffen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yMjoy"
+  },
+  {
+    "id": "lit-teg-23",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken ukedag kom bladet «Donald Duck & Co» tradisjonelt i postkassen til norske abonnenter i mange tiår?",
+    "options": [
+      "Lørdag",
+      "Søndag",
+      "Mandag",
+      "Tirsdag (eller onsdag i enkelte perioder)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yMzoz"
+  },
+  {
+    "id": "lit-teg-24",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den kjente ku-venninnen til Minni Mus og Klara? (Ofte sammen med Klaus Knegg)",
+    "options": [
+      "Klara Ku",
+      "Dolly Duck",
+      "Gunda",
+      "Magica"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yNDow"
+  },
+  {
+    "id": "lit-teg-25",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den mystiske, kappekledde skurken i Mikke Mus-historiene som legger igjen svarte blekkflekker som visittkort?",
+    "options": [
+      "Spøkelseskladden",
+      "Svarteper",
+      "Magica fra Tryll",
+      "Dr. X"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yNTow"
+  },
+  {
+    "id": "lit-teg-26",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter hodeskallehulen der Fantomet bor i jungelen i Bengalla?",
+    "options": [
+      "Jernhulen",
+      "Dragegrotten",
+      "Ørneborgen",
+      "Hodeskallehulen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yNjoz"
+  },
+  {
+    "id": "lit-teg-27",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den hvite hesten til Fantomet?",
+    "options": [
+      "Jolly Jumper",
+      "Tornado",
+      "Silver",
+      "Hero"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yNzoz"
+  },
+  {
+    "id": "lit-teg-28",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter ulven (egentlig fjellulven) som er Fantomets trofaste følgesvenn?",
+    "options": [
+      "Fido",
+      "Fantom",
+      "Ulv (Devil)",
+      "Tassen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yODoy"
+  },
+  {
+    "id": "lit-teg-29",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilket kjent kallenavn har Fantomet, som gir inntrykk av at samme mann har levd i over 400 år?",
+    "options": [
+      "Jungelens skygge",
+      "Mannen i mørket",
+      "Den udødelige",
+      "Ånden som går"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0yOToz"
+  },
+  {
+    "id": "lit-teg-30",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilket merke etterlater Fantomets «onde merke» når han slår en skurk med ringen på høyre hånd?",
+    "options": [
+      "Hodeskallemerket",
+      "Lynet",
+      "Det gode merket",
+      "Korset"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zMDow"
+  },
+  {
+    "id": "lit-teg-31",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den unge kiowa-høvdingen i tegneserien «Sølvpilen», som var svært populær i Norge på 1970- og 80-tallet?",
+    "options": [
+      "Røde Ørn",
+      "Hvite Fjær",
+      "Tordenkilen",
+      "Sølvpilen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zMToz"
+  },
+  {
+    "id": "lit-teg-32",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den lille, tamme pumaen til Sølvpilen?",
+    "options": [
+      "Månestråle",
+      "Puma",
+      "Tinka",
+      "Falk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zMjoy"
+  },
+  {
+    "id": "lit-teg-33",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Sølvpilens hvite venn og følgesvenn i serien?",
+    "options": [
+      "Kit",
+      "Tiger",
+      "Carson",
+      "Falk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zMzoz"
+  },
+  {
+    "id": "lit-teg-34",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den kjente italienske westernhelten i tegneserieblader som fortsatt utgis i Norge, og som er blodbror til navajoene?",
+    "options": [
+      "Morgan Kane",
+      "Tex Willer",
+      "Lucky Luke",
+      "Sølvpilen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zNDox"
+  },
+  {
+    "id": "lit-teg-35",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter de to trofaste følgesvennene til Tex Willer ved siden av sønnen Kit Willer?",
+    "options": [
+      "Kit Carson og Tiger Jack",
+      "Averell og Joe",
+      "Rantanplan og Jolly Jumper",
+      "Dalton-brødrene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zNTow"
+  },
+  {
+    "id": "lit-teg-36",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken liten galler i den franske tegneserien har en stor, sterk bestevenn som bærer bautasteiner?",
+    "options": [
+      "Lucky Luke",
+      "Asterix",
+      "Tintin",
+      "Viggo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zNjox"
+  },
+  {
+    "id": "lit-teg-37",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvorfor trenger ikke Obelix å drikke av styrkedråpene i «Asterix»?",
+    "options": [
+      "Han falt i gryta med styrkedråper som liten",
+      "Han spiser bare villsvin",
+      "Han har en magisk amulett",
+      "Han er født halvt kjempe"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zNzow"
+  },
+  {
+    "id": "lit-teg-38",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den lille hvite hunden til Obelix?",
+    "options": [
+      "Terry",
+      "Pluto",
+      "Rantanplan",
+      "Idefix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zODoz"
+  },
+  {
+    "id": "lit-teg-39",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den unge belgiske journalisten med sleik som reiser verden rundt med hunden Terry (Milou)?",
+    "options": [
+      "Sprint",
+      "Tintin",
+      "Blake",
+      "Asterix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0zOTox"
+  },
+  {
+    "id": "lit-teg-40",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den temperamentsfulle sjøkapteinen som er Tintins beste venn og alltid banner med ord som «Krabat og kaviar!» og «Tusen millioner granater!»?",
+    "options": [
+      "Dupond og Dupont",
+      "Castafiore",
+      "Professor Tournesol",
+      "Kaptein Haddock"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00MDoz"
+  },
+  {
+    "id": "lit-teg-41",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter de to nesten identiske detektivene med bowlerhatt og bart i Tintin-bøkene?",
+    "options": [
+      "Knoll og Tott",
+      "Snipp og Snapp",
+      "Dupond og Dupont",
+      "Piff og Paff"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00MToy"
+  },
+  {
+    "id": "lit-teg-42",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken belgisk tegneserieskaper (egentlig Georges Remi) skapte Tintin?",
+    "options": [
+      "Uderzo",
+      "Morris",
+      "Franquin",
+      "Hergé"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00Mjoz"
+  },
+  {
+    "id": "lit-teg-43",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvem er cowboyen som «trekker raskere enn sin egen skygge»?",
+    "options": [
+      "Roy Rogers",
+      "Buffalo Bill",
+      "Tex Willer",
+      "Lucky Luke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00Mzoz"
+  },
+  {
+    "id": "lit-teg-44",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den snakkende, kloke hvite hesten til Lucky Luke?",
+    "options": [
+      "Jolly Jumper",
+      "Hero",
+      "Rantanplan",
+      "Tornado"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00NDow"
+  },
+  {
+    "id": "lit-teg-45",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter de fire forbryterbrødrene som alltid rømmer fra fengsel og blir fanget igjen av Lucky Luke?",
+    "options": [
+      "Brødrene Løvehjerte",
+      "James-brødrene",
+      "B-gjengen",
+      "Dalton-brødrene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00NToz"
+  },
+  {
+    "id": "lit-teg-46",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken farge har de små skogsvesenene «Smurfene»?",
+    "options": [
+      "Gul",
+      "Blå",
+      "Lilla",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00Njox"
+  },
+  {
+    "id": "lit-teg-47",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den onde trollmannen som alltid prøver å fange Smurfene sammen med katten Azrael?",
+    "options": [
+      "Saruman",
+      "Gammelsmurf",
+      "Gargamel",
+      "Voldemort"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00Nzoy"
+  },
+  {
+    "id": "lit-teg-48",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den ekstremt late kontorarbeideren i André Franquins belgiske tegneserie som alltid finner på ville oppfinnelser på forlaget?",
+    "options": [
+      "Marsupilami",
+      "Kvikk",
+      "Sprint",
+      "Viggo (Gaston Lagaffe)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00ODoz"
+  },
+  {
+    "id": "lit-teg-49",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den gule, prikkete jungelskapningen med kjempelang hale som først dukket opp i «Sprint»?",
+    "options": [
+      "Rantanplan",
+      "Snøfte Smith",
+      "Marsupilami",
+      "Idefix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy00OToy"
+  },
+  {
+    "id": "lit-teg-50",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Fantomets kone som han har tvillingene Kit og Heloise sammen med?",
+    "options": [
+      "Lois Lane",
+      "Sala Palmer (Diana)",
+      "Dale Arden",
+      "Dolly"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01MDox"
+  },
+  {
+    "id": "lit-teg-51",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter de to rampete brødrene som alltid gjør pek mot Kapteinen og Fia i et av verdens eldste julehefter?",
+    "options": [
+      "Piff og Paff",
+      "Snipp og Snapp",
+      "Knoll og Tott",
+      "Ole og Dole"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01MToy"
+  },
+  {
+    "id": "lit-teg-52",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva spiser sjømannen Skippern for å få kjempekrefter når han skal banke opp Brutus?",
+    "options": [
+      "Bønner",
+      "Gulrøtter",
+      "Spinat",
+      "Havregryn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01Mjoy"
+  },
+  {
+    "id": "lit-teg-53",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter kjæresten til Skippern?",
+    "options": [
+      "Dolly",
+      "Blondie",
+      "Olivia",
+      "Helga"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01Mzoy"
+  },
+  {
+    "id": "lit-teg-54",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter gutten med den runde hatten og sikksakk-genseren som eier hunden Snoopy i «Knøttene»?",
+    "options": [
+      "Schroeder",
+      "Charlie Brown (Baltazar)",
+      "Linus",
+      "Tommy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01NDox"
+  },
+  {
+    "id": "lit-teg-55",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva slags hunderase er Snoopy i «Knøttene»?",
+    "options": [
+      "Dachs",
+      "Terrier",
+      "Beagle",
+      "Puddel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01NToy"
+  },
+  {
+    "id": "lit-teg-56",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den lille gule fuglen som er Snoopys beste venn i «Knøttene»?",
+    "options": [
+      "Pip",
+      "Woodstock",
+      "Pippi",
+      "Tweety"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01Njox"
+  },
+  {
+    "id": "lit-teg-57",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter tegneserieskaperen bak «Knøttene» (Peanuts)?",
+    "options": [
+      "Mort Walker",
+      "Jim Davis",
+      "Bill Watterson",
+      "Charles M. Schulz"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01Nzoz"
+  },
+  {
+    "id": "lit-teg-58",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den late, trege soldaten i «Billy» (Beetle Bailey) som alltid drar hatten ned over øynene?",
+    "options": [
+      "Sersjant Snorkel",
+      "Billy",
+      "Plato",
+      "General Halvdan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01ODox"
+  },
+  {
+    "id": "lit-teg-59",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter hunden til sersjant Snorkel i «Billy»?",
+    "options": [
+      "Otto",
+      "Fido",
+      "Pluto",
+      "Rex"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy01OTow"
+  },
+  {
+    "id": "lit-teg-60",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter kona til den litt klønete vikingen Hårek (Hägar the Horrible)?",
+    "options": [
+      "Gyda (Helga)",
+      "Bettan",
+      "Signe",
+      "Frøya"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02MDow"
+  },
+  {
+    "id": "lit-teg-61",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter ektemannen til Blondie, som alltid har det travelt om morgenen og lager gigantiske sandwich-er?",
+    "options": [
+      "Hårek",
+      "Baltazar",
+      "Finbeck",
+      "Dagobert"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02MToz"
+  },
+  {
+    "id": "lit-teg-62",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva er favorittretten til den oransje, late katten Pusur (Garfield)?",
+    "options": [
+      "Lasagne",
+      "Spaghetti",
+      "Pizza",
+      "Taco"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02Mjow"
+  },
+  {
+    "id": "lit-teg-63",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken ukedag hater Pusur (Garfield) mer enn noe annet?",
+    "options": [
+      "Mandag",
+      "Fredag",
+      "Onsdag",
+      "Tirsdag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02Mzow"
+  },
+  {
+    "id": "lit-teg-64",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den glade, litt dumme hunden som bor sammen med Pusur og eieren Jon?",
+    "options": [
+      "Jølle (Odie)",
+      "Buster",
+      "Otto",
+      "Pluto"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02NDow"
+  },
+  {
+    "id": "lit-teg-65",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den seks år gamle gutten med vill fantasi som har et tøydyr-tiger som blir levende i «Tommy og Tigern»?",
+    "options": [
+      "Tommy (Calvin)",
+      "Dennis",
+      "Emil",
+      "Billy"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02NTow"
+  },
+  {
+    "id": "lit-teg-66",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvem skapte tegneserien «Tommy og Tigern» (Calvin and Hobbes)?",
+    "options": [
+      "Charles M. Schulz",
+      "Jim Davis",
+      "Gary Larson",
+      "Bill Watterson"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02Njoz"
+  },
+  {
+    "id": "lit-teg-67",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter det norske juleheftet og avisstripen med et litt eldre ektepar der hun er høy og streng og han elsker kål og flesk?",
+    "options": [
+      "Nr. 91 Stomperud",
+      "Smørbukk",
+      "Fiinbeck og Fia",
+      "Blondie"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02Nzoy"
+  },
+  {
+    "id": "lit-teg-68",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter det helnorske juleheftet om soldaten som alltid prøver å komme hjem til jul på permisjon?",
+    "options": [
+      "Smørbukk",
+      "Nr. 91 Stomperud",
+      "Vangsgutane",
+      "Tuss og Troll"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02ODox"
+  },
+  {
+    "id": "lit-teg-69",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den klassiske amerikanske tegneserien om «Snøfte Smith» (Barney Google and Snuffy Smith) som bor i en liten fjellbygd?",
+    "options": [
+      "Snøfte Smith",
+      "Bizarro",
+      "Zits",
+      "Hårek"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy02OTow"
+  },
+  {
+    "id": "lit-teg-70",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den enruters humorserien skapt av Gary Larson, ofte med snakkende kyr, forskere og merkelige situasjoner?",
+    "options": [
+      "Dilbert",
+      "Wumo",
+      "The Far Side (Larsons gale verden)",
+      "Bizarro"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03MDoy"
+  },
+  {
+    "id": "lit-teg-71",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Frode Øverlis svært populære norske tegneserie om en fotballgal, Liverpool-elskende bussjåfør og familiefar?",
+    "options": [
+      "Nemi",
+      "Kollektivet",
+      "Pondus",
+      "Lunch"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03MToy"
+  },
+  {
+    "id": "lit-teg-72",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Pondus’ beste venn som jobber i platebutikk, elsker heavy metal og sjelden har flaks på byen?",
+    "options": [
+      "Ivar",
+      "Jokke",
+      "Påsan",
+      "Turid-Laila"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03Mjox"
+  },
+  {
+    "id": "lit-teg-73",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvem har skapt den norske tegneserien «Nemi» om den svarthårede goth-jenta?",
+    "options": [
+      "Torbjørn Lien",
+      "Børge Lund",
+      "Lise Myhre",
+      "Frode Øverli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03Mzoy"
+  },
+  {
+    "id": "lit-teg-74",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Børge Lunds norske kontortegneserie med Kjell som stadig prøver å slippe unna arbeid?",
+    "options": [
+      "Lunch",
+      "Dunce",
+      "Rutetid",
+      "Pondus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03NDow"
+  },
+  {
+    "id": "lit-teg-75",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den rampete lille gutten i amerikansk tegneserie og film som stadig gjør naboen herr Wilson fortvilet?",
+    "options": [
+      "Dennis (Dennis the Menace)",
+      "Knoll",
+      "Tommy",
+      "Emil"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03NTow"
+  },
+  {
+    "id": "lit-teg-76",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Supermanns sivile identitet når han jobber som journalist i avisen Daily Planet?",
+    "options": [
+      "Clark Kent",
+      "Bruce Wayne",
+      "Peter Parker",
+      "Barry Allen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03Njow"
+  },
+  {
+    "id": "lit-teg-77",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter hjemplaneten som Supermann ble sendt fra som spedbarn før den gikk under?",
+    "options": [
+      "Asgard",
+      "Titan",
+      "Mars",
+      "Krypton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03Nzoz"
+  },
+  {
+    "id": "lit-teg-78",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilket grønt stoff fra hjemplaneten gjør Supermann svak og tar fra ham kreftene?",
+    "options": [
+      "Kryptonitt",
+      "Uran",
+      "Adamantium",
+      "Vibranium"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03ODow"
+  },
+  {
+    "id": "lit-teg-79",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter byen der Batman bekjemper kriminalitet?",
+    "options": [
+      "Metropolis",
+      "Gotham City",
+      "Star City",
+      "Central City"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy03OTox"
+  },
+  {
+    "id": "lit-teg-80",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den trofaste butleren til Bruce Wayne (Batman)?",
+    "options": [
+      "Jeeves",
+      "Jarvis",
+      "Alfred Pennyworth",
+      "Gordon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04MDoy"
+  },
+  {
+    "id": "lit-teg-81",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den unge gutten som ble bitt av en radioaktiv edderkopp og ble til Spider-Man?",
+    "options": [
+      "Peter Parker",
+      "Matt Murdock",
+      "Steve Rogers",
+      "Tony Stark"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04MTow"
+  },
+  {
+    "id": "lit-teg-82",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den kjente tegneserieskaperen og forfatteren som var med på å skape Spider-Man, X-Men, Hulken og Iron Man for Marvel?",
+    "options": [
+      "Stan Lee",
+      "Bob Kane",
+      "Joe Shuster",
+      "Jack Kirby alene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04Mjow"
+  },
+  {
+    "id": "lit-teg-83",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken farge får forskeren Bruce Banner når han blir sint og forvandler seg til Hulken?",
+    "options": [
+      "Grønn",
+      "Rød",
+      "Oransje",
+      "Blå"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04Mzow"
+  },
+  {
+    "id": "lit-teg-84",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Donald Ducks rike rival fra Andeby (i tillegg til Gulbrand Gråstein) som bruker bowlerhatt og ofte kappes med Skrue i forretninger?",
+    "options": [
+      "John D. Rikerud",
+      "Svarteper",
+      "B-gjengen",
+      "Fetter Anton"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04NDow"
+  },
+  {
+    "id": "lit-teg-85",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Bestemor Ducks egentlige fornavn i Donald Duck-historiene?",
+    "options": [
+      "Dolly",
+      "Hilda",
+      "Anna (Elvira Duck)",
+      "Gunda"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04NToy"
+  },
+  {
+    "id": "lit-teg-86",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hvilken skotsk by er Onkel Skrue McDuck født og oppvokst i?",
+    "options": [
+      "Aberdeen",
+      "Edinburgh",
+      "Glasgow",
+      "Dundee"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04Njoy"
+  },
+  {
+    "id": "lit-teg-87",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter hunden til Donald Duck (som egentlig tilhører naboene, eller som Donald må passe på) – en stor sanktbernhardshund?",
+    "options": [
+      "Pluto",
+      "Fido",
+      "Tassen",
+      "Bolivar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04Nzoz"
+  },
+  {
+    "id": "lit-teg-88",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter politimesteren i Museby som Mikke Mus ofte hjelper med å løse mysterier?",
+    "options": [
+      "Kommissær Gordon",
+      "Sheriff Woody",
+      "Inspektør Gadget",
+      "Politimester Fiks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04ODoz"
+  },
+  {
+    "id": "lit-teg-89",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter tryllekunstneren i den klassiske avisstripen skapt av Lee Falk (samme skaper som «Fantomet»)?",
+    "options": [
+      "Mandrake (Mandrake the Magician)",
+      "Lyn Gordon",
+      "Modesty Blaise",
+      "Agent X9"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy04OTow"
+  },
+  {
+    "id": "lit-teg-90",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den britiske kvinnelige spionen og eventyreren i tegneserien skapt av Peter O’Donnell, som ofte jobber med Willie Garvin?",
+    "options": [
+      "Natasha Romanoff",
+      "Lara Croft",
+      "Vesper Lynd",
+      "Modesty Blaise"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05MDoz"
+  },
+  {
+    "id": "lit-teg-91",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter science fiction-helten fra 1930-tallet som reiser til planeten Mongo for å stoppe keiser Ming sammen med Dale Arden?",
+    "options": [
+      "Lyn Gordon (Flash Gordon)",
+      "Kaptein Marvel",
+      "Supermann",
+      "Buck Rogers"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05MTow"
+  },
+  {
+    "id": "lit-teg-92",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den kjente norske julehefte-gutten med stor styrke og godhjertet vesen som er skapt etter Asbjørnsen og Moes eventyr?",
+    "options": [
+      "Smørbukk",
+      "Tuss og Troll",
+      "Stomperud",
+      "Vangsgutane"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05Mjow"
+  },
+  {
+    "id": "lit-teg-93",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den svært sterke, svenske tegneseriebjørnen som får superkrefter av å spise dunderhonning?",
+    "options": [
+      "Bamse",
+      "Ole Brumm",
+      "Petter",
+      "Pelle Svanslös"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05Mzow"
+  },
+  {
+    "id": "lit-teg-94",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den belgiske tegneserien om to britiske etterforskere (en etterretningsmann og en fysikkprofessor) skapt av Edgar P. Jacobs?",
+    "options": [
+      "Dupond og Dupont",
+      "Tintin",
+      "Sprint og Kvikk",
+      "Blake og Mortimer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05NDoz"
+  },
+  {
+    "id": "lit-teg-95",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den klassiske norske tegneserien skapt av Christopher Nielsen om en ganske herjet familie og miljøet rundt dem?",
+    "options": [
+      "Lunch",
+      "Pondus",
+      "Nemi",
+      "To trøtte typer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05NToz"
+  },
+  {
+    "id": "lit-teg-96",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den grønne, skapningsaktige hunden til Lucky Luke som regnes som verdens dummeste hund?",
+    "options": [
+      "Jølle",
+      "Snoopy",
+      "Idefix",
+      "Rantanplan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05Njoz"
+  },
+  {
+    "id": "lit-teg-97",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter landsbyens sure, tone-døve skald i «Asterix» som alltid blir bundet fast til et tre under avslutningsfesten?",
+    "options": [
+      "Trubadurix",
+      "Obelix",
+      "Majestix",
+      "Miraculix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05Nzow"
+  },
+  {
+    "id": "lit-teg-98",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter høvdingen i Asterix’ galliske landsby som blir båret rundt på et skjold?",
+    "options": [
+      "Majestix",
+      "Prolix",
+      "Miraculix",
+      "Armamix"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05ODow"
+  },
+  {
+    "id": "lit-teg-99",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter den verdensberømte japanske tegneserieformen som leses fra høyre mot venstre?",
+    "options": [
+      "Manhwa",
+      "Manga",
+      "Bandes dessinées",
+      "Anime"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy05OTox"
+  },
+  {
+    "id": "lit-teg-100",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Tegneserier",
+    "question": "Hva heter Andebys egen søppelhåndterings- eller pengeslukende skattkammerbygning på Killmotor Hill der Onkel Skrue bader i penger?",
+    "options": [
+      "Pengebingen",
+      "Myntslottet",
+      "Skruetårnet",
+      "Gulltårnet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bGl0LXRlZy0xMDA6MA=="
   }
 ]
