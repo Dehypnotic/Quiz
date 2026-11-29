@@ -2,7 +2,7 @@
   {
     "id": "lit-myt-1",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter hammeren til tordenguden Tor i norrøn mytologi?",
     "options": [
       "Gungne",
@@ -16,7 +16,7 @@
   {
     "id": "lit-myt-2",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er den øverste guden i norrøn mytologi, som har to ravner kalt Hugin og Munin?",
     "options": [
       "Tor",
@@ -30,7 +30,7 @@
   {
     "id": "lit-myt-3",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den åttebeinte hesten til Odin?",
     "options": [
       "Sleipner",
@@ -44,7 +44,7 @@
   {
     "id": "lit-myt-4",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er den øverste guden (himmel- og tordenguden) i gresk mytologi?",
     "options": [
       "Poseidon",
@@ -58,7 +58,7 @@
   {
     "id": "lit-myt-5",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter verdens tre (verdenstreet) i norrøn mytologi?",
     "options": [
       "Valhall",
@@ -72,7 +72,7 @@
   {
     "id": "lit-myt-6",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er havets gud i gresk mytologi, ofte avbildet med en trefork?",
     "options": [
       "Zevs",
@@ -86,7 +86,7 @@
   {
     "id": "lit-myt-7",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hva heter den hellige boken i islam?",
     "options": [
       "Toraen",
@@ -100,7 +100,7 @@
   {
     "id": "lit-myt-8",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter verdens ende og det store slaget mellom gudene og jotnene i norrøn mytologi?",
     "options": [
       "Valhall",
@@ -114,7 +114,7 @@
   {
     "id": "lit-myt-9",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er kjærlighetens og skjønnhetens gudinne i gresk mytologi?",
     "options": [
       "Athene",
@@ -128,7 +128,7 @@
   {
     "id": "lit-myt-10",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Kristendom",
     "question": "Hvilken religion er størst i verden målt i antall tilhengere?",
     "options": [
       "Islam",
@@ -142,7 +142,7 @@
   {
     "id": "lit-myt-11",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter regnbuebroen som forbinder menneskenes verden (Midgard) med gudenes verden (Åsgard)?",
     "options": [
       "Bifrost",
@@ -156,7 +156,7 @@
   {
     "id": "lit-myt-12",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem var den greske helten som bare hadde ett sårbart punkt på kroppen – hælen sin?",
     "options": [
       "Odyssevs",
@@ -170,7 +170,7 @@
   {
     "id": "lit-myt-13",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hva heter den hellige byen som både jøder, kristne og muslimer regner som sentral?",
     "options": [
       "Mekka",
@@ -184,7 +184,7 @@
   {
     "id": "lit-myt-14",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er den listige guden i norrøn mytologi som ofte skaper problemer for æsene?",
     "options": [
       "Balder",
@@ -198,7 +198,7 @@
   {
     "id": "lit-myt-15",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvilket fabeldyr i gresk mytologi hadde slanger som hår og gjorde folk til stein hvis de så på henne?",
     "options": [
       "Sfinksen",
@@ -212,7 +212,7 @@
   {
     "id": "lit-myt-16",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Østlige religioner",
     "question": "Hvem regnes som grunnleggeren av buddhismen?",
     "options": [
       "Konfucius",
@@ -226,7 +226,7 @@
   {
     "id": "lit-myt-17",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter gildehallen i Åsgard der falne krigere (einherjene) kommer etter døden?",
     "options": [
       "Folkvang",
@@ -240,7 +240,7 @@
   {
     "id": "lit-myt-18",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er den romerske motparten til den greske kjærlighetsgudinnen Afrodite?",
     "options": [
       "Juno",
@@ -254,7 +254,7 @@
   {
     "id": "lit-myt-19",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hva heter den jødiske lysfesten som feires i november eller desember med å tenne en åttearmet lysestake?",
     "options": [
       "Pesach",
@@ -268,7 +268,7 @@
   {
     "id": "lit-myt-20",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den enorme ulven i norrøn mytologi som biter av hånden til guden Tyr?",
     "options": [
       "Garm",
@@ -282,7 +282,7 @@
   {
     "id": "lit-myt-21",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem åpnet en forbudt krukke (ofte kalt en eske) som slapp alle verdens ulykker ut?",
     "options": [
       "Helena",
@@ -296,7 +296,7 @@
   {
     "id": "lit-myt-22",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hvor mange bud inneholder De ti bud i Bibelen?",
     "options": [
       "8",
@@ -310,7 +310,7 @@
   {
     "id": "lit-myt-23",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er dødsrikets gud i gresk mytologi?",
     "options": [
       "Poseidon",
@@ -324,7 +324,7 @@
   {
     "id": "lit-myt-24",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hvilken høytid feirer muslimer ved avslutningen av fastemåneden ramadan?",
     "options": [
       "Eid al-Fitr",
@@ -338,7 +338,7 @@
   {
     "id": "lit-myt-25",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem var den første mannen og den første kvinnen i norrøn mytologi?",
     "options": [
       "Adam og Eva",
@@ -352,7 +352,7 @@
   {
     "id": "lit-myt-26",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den enorme sjøormen som ligger rundt hele verden i norrøn mytologi?",
     "options": [
       "Nidhogg",
@@ -366,7 +366,7 @@
   {
     "id": "lit-myt-27",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er visdommens og krigskunstens gudinne i gresk mytologi (som byen Athen er oppkalt etter)?",
     "options": [
       "Hera",
@@ -380,7 +380,7 @@
   {
     "id": "lit-myt-28",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hva heter den hellige boken i jødedommen (de fem Mosebøkene)?",
     "options": [
       "Koranen",
@@ -394,7 +394,7 @@
   {
     "id": "lit-myt-29",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er gudinnen for kjærlighet og fruktbarhet i norrøn mytologi (av vanenes ætt)?",
     "options": [
       "Frigg",
@@ -408,7 +408,7 @@
   {
     "id": "lit-myt-30",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den trehodede hunden som vokter inngangen til dødsriket i gresk mytologi?",
     "options": [
       "Minotauros",
@@ -422,7 +422,7 @@
   {
     "id": "lit-myt-31",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Kristendom",
     "question": "Hvor mange disipler hadde Jesus nærmest seg (de tolv apostlene)?",
     "options": [
       "10",
@@ -436,7 +436,7 @@
   {
     "id": "lit-myt-32",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den norrøne guden som vokter Bifrost og kan høre gresset gro?",
     "options": [
       "Tyr",
@@ -450,7 +450,7 @@
   {
     "id": "lit-myt-33",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem var den greske helten som måtte utføre tolv storverk (blant annet å drepe den nemeiske løven)?",
     "options": [
       "Akilles",
@@ -464,7 +464,7 @@
   {
     "id": "lit-myt-34",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hva heter den viktigste pilegrimsbyen i islam (dit muslimer vender seg i bønn)?",
     "options": [
       "Medina",
@@ -478,7 +478,7 @@
   {
     "id": "lit-myt-35",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er den romerske motparten til den greske guden Zevs?",
     "options": [
       "Mars",
@@ -492,7 +492,7 @@
   {
     "id": "lit-myt-36",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter de gylne eplene i norrøn mytologi som holder gudene evig unge, og hvem vokter dem?",
     "options": [
       "Frøya",
@@ -506,7 +506,7 @@
   {
     "id": "lit-myt-37",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Østlige religioner",
     "question": "Hvilken elv i India regnes som hellig i hinduismen?",
     "options": [
       "Indus",
@@ -520,7 +520,7 @@
   {
     "id": "lit-myt-38",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er budbringeren blant de greske gudene, kjent for sine bevingede sandaler?",
     "options": [
       "Apollon",
@@ -534,7 +534,7 @@
   {
     "id": "lit-myt-39",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Østlige religioner",
     "question": "Hva heter den største lysfesten i hinduismen?",
     "options": [
       "Holi",
@@ -548,7 +548,7 @@
   {
     "id": "lit-myt-40",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvilken ukedag er oppkalt etter den norrøne guden Tor?",
     "options": [
       "Tirsdag",
@@ -562,7 +562,7 @@
   {
     "id": "lit-myt-41",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem fløy for nær solen med vinger festet med voks, slik at voksen smeltet og han falt i havet?",
     "options": [
       "Daidalos",
@@ -576,7 +576,7 @@
   {
     "id": "lit-myt-42",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Kristendom",
     "question": "Hva heter den katolske kirkens øverste leder, som bor i Vatikanet?",
     "options": [
       "Erkebiskopen",
@@ -590,7 +590,7 @@
   {
     "id": "lit-myt-43",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den vakre og gode guden i norrøn mytologi som ble drept av en pil laget av misteltein?",
     "options": [
       "Hod",
@@ -604,7 +604,7 @@
   {
     "id": "lit-myt-44",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem var den greske kongen av Itaka som brukte ti år på å komme seg hjem etter Trojakrigen?",
     "options": [
       "Agamemnon",
@@ -618,7 +618,7 @@
   {
     "id": "lit-myt-45",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den egyptiske solguden med falkehode?",
     "options": [
       "Anubis",
@@ -632,7 +632,7 @@
   {
     "id": "lit-myt-46",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvilken ukedag er oppkalt etter Odin?",
     "options": [
       "Tirsdag",
@@ -646,7 +646,7 @@
   {
     "id": "lit-myt-47",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter fabeldyret i gresk mytologi som er halvt menneske og halvt hest?",
     "options": [
       "Minotauros",
@@ -660,7 +660,7 @@
   {
     "id": "lit-myt-48",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Kristendom",
     "question": "Hvilken reformasjon på 1500-tallet ble startet av Martin Luther i Tyskland?",
     "options": [
       "Motreformasjonen",
@@ -674,7 +674,7 @@
   {
     "id": "lit-myt-49",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den bevingede hesten i gresk mytologi?",
     "options": [
       "Sleipner",
@@ -688,7 +688,7 @@
   {
     "id": "lit-myt-50",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Kristendom",
     "question": "Hvor mange dager varer fasten før påske i kristen tradisjon (fra askeonsdag til påskeaften, unntatt søndagene)?",
     "options": [
       "30 dager",
@@ -702,7 +702,7 @@
   {
     "id": "lit-myt-51",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er krigens gud i norrøn mytologi (som tirsdag er oppkalt etter)?",
     "options": [
       "Tor",
@@ -716,7 +716,7 @@
   {
     "id": "lit-myt-52",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter gudinnen for ekteskap og familie i gresk mytologi, som er gift med Zevs?",
     "options": [
       "Athene",
@@ -730,7 +730,7 @@
   {
     "id": "lit-myt-53",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvilken ukedag er oppkalt etter den norrøne gudinnen Frigg (eller Frøya)?",
     "options": [
       "Torsdag",
@@ -744,7 +744,7 @@
   {
     "id": "lit-myt-54",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den greske guden for vin og fest?",
     "options": [
       "Apollon",
@@ -758,7 +758,7 @@
   {
     "id": "lit-myt-55",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter dødsriket i norrøn mytologi, styrt av Lokis datter?",
     "options": [
       "Valhall",
@@ -772,7 +772,7 @@
   {
     "id": "lit-myt-56",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hvem var den første profeten i islam (grunnleggeren)?",
     "options": [
       "Abraham",
@@ -786,7 +786,7 @@
   {
     "id": "lit-myt-57",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter de kvinnelige krigsvesenene i norrøn mytologi som henter falne krigere til Valhall?",
     "options": [
       "Nornene",
@@ -800,7 +800,7 @@
   {
     "id": "lit-myt-58",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den enøyde kjempen i gresk mytologi som Odyssevs lurte?",
     "options": [
       "Minotauros",
@@ -814,7 +814,7 @@
   {
     "id": "lit-myt-59",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Østlige religioner",
     "question": "Hva heter den hellige byen for sikher i India, der Det gylne tempelet ligger?",
     "options": [
       "Varanasi",
@@ -828,7 +828,7 @@
   {
     "id": "lit-myt-60",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er solens, musikkens og spådomskunstens gud i gresk mytologi?",
     "options": [
       "Hermes",
@@ -842,7 +842,7 @@
   {
     "id": "lit-myt-61",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den romerske guden for kjærlighet (ofte avbildet som en liten gutt med pil og bue)?",
     "options": [
       "Mars",
@@ -856,7 +856,7 @@
   {
     "id": "lit-myt-62",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Østlige religioner",
     "question": "Hvilken religion har «Karma» og «Reinkarnasjon» (gjenfødelse) som sentrale begreper (sammen med buddhismen)?",
     "options": [
       "Kristendommen",
@@ -870,7 +870,7 @@
   {
     "id": "lit-myt-63",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter brønnen under Yggdrasil der Odin ofret det ene øyet sitt for å få visdom?",
     "options": [
       "Urds brønn",
@@ -884,7 +884,7 @@
   {
     "id": "lit-myt-64",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter uhyret i gresk mytologi som var halvt menneske og halvt okse, og bodde i Labyrinten på Kreta?",
     "options": [
       "Kentaur",
@@ -898,7 +898,7 @@
   {
     "id": "lit-myt-65",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Kristendom",
     "question": "Hvilken høytid i kristendommen feires til minne om Jesu oppstandelse?",
     "options": [
       "Jul",
@@ -912,7 +912,7 @@
   {
     "id": "lit-myt-66",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter de tre skjebnegudinnene i norrøn mytologi (Urd, Verdande og Skuld)?",
     "options": [
       "Valkyrjene",
@@ -926,7 +926,7 @@
   {
     "id": "lit-myt-67",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hvem er jaktens og månens gudinne i gresk mytologi?",
     "options": [
       "Hera",
@@ -940,7 +940,7 @@
   {
     "id": "lit-myt-68",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hva heter den fastende måneden i islam?",
     "options": [
       "Shawwal",
@@ -954,7 +954,7 @@
   {
     "id": "lit-myt-69",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter skipet i norrøn mytologi som er laget av døde menns negler og skal seile under Ragnarok?",
     "options": [
       "Skibladner",
@@ -968,7 +968,7 @@
   {
     "id": "lit-myt-70",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter fjellet i Hellas der de tolv olympiske gudene bodde?",
     "options": [
       "Parnassos",
@@ -982,7 +982,7 @@
   {
     "id": "lit-myt-71",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hvem var den første mannen og kvinnen i Bibelen?",
     "options": [
       "Abraham og Sara",
@@ -996,7 +996,7 @@
   {
     "id": "lit-myt-72",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den egyptiske guden for balsamering og de døde, ofte avbildet med sjakalhode?",
     "options": [
       "Ra",
@@ -1010,7 +1010,7 @@
   {
     "id": "lit-myt-73",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den greske gudinnen for jordbruk og årstider?",
     "options": [
       "Artemis",
@@ -1024,7 +1024,7 @@
   {
     "id": "lit-myt-74",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter den store fuglen i mytologien som brenner opp og gjenoppstår fra sin egen aske?",
     "options": [
       "Griff",
@@ -1038,7 +1038,7 @@
   {
     "id": "lit-myt-75",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Kristendom",
     "question": "Hva heter kirkesamfunnet som flest nordmenn tilhører?",
     "options": [
       "Den katolske kirke",
@@ -1050,149 +1050,9 @@
     "answerToken": "bGl0LW15dC03NTox"
   },
   {
-    "id": "lit-myte-76",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter ravnene til Odin i norrøn mytologi?",
-    "options": [
-      "Gere og Freke",
-      "Tanngrisnir og Tanngnjost",
-      "Hugin og Munin",
-      "Skinfakse og Rimfakse"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzY6Mg=="
-  },
-  {
-    "id": "lit-myte-77",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter Tors hammer i norrøn mytologi?",
-    "options": [
-      "Gram",
-      "Draupner",
-      "Gungnir",
-      "Mjølner"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzc6Mw=="
-  },
-  {
-    "id": "lit-myte-78",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter verdenstreet i norrøn mytologi?",
-    "options": [
-      "Midgard",
-      "Bifrost",
-      "Yggdrasil",
-      "Valhall"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzg6Mg=="
-  },
-  {
-    "id": "lit-myte-79",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter regnbuebroen som forbinder menneskenes verden med gudenes verden i norrøn mytologi?",
-    "options": [
-      "Gjallarbrua",
-      "Bifrost",
-      "Asgard",
-      "Yggdrasil"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtNzk6MQ=="
-  },
-  {
-    "id": "lit-myte-80",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvilken norrøn gud vokter Bifrost og kan høre gresset gro?",
-    "options": [
-      "Brage",
-      "Heimdall",
-      "Ty",
-      "Balder"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODA6MQ=="
-  },
-  {
-    "id": "lit-myte-81",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter Odins åttebeinte hest?",
-    "options": [
-      "Svadilfare",
-      "Grane",
-      "Gullfakse",
-      "Sleipner"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODE6Mw=="
-  },
-  {
-    "id": "lit-myte-82",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvilken gudinne i norrøn mytologi rår over de døde i dødsriket Helheim?",
-    "options": [
-      "Frigg",
-      "Hel",
-      "Frøya",
-      "Idunn"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODI6MQ=="
-  },
-  {
-    "id": "lit-myte-83",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvem er gudinnen for kjærlighet og fruktbarhet i gresk mytologi?",
-    "options": [
-      "Artemis",
-      "Hera",
-      "Atene",
-      "Afrodite"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODM6Mw=="
-  },
-  {
-    "id": "lit-myte-84",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter gudenes konge og tordengud i gresk mytologi?",
-    "options": [
-      "Poseidon",
-      "Apollon",
-      "Hades",
-      "Zevs"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODQ6Mw=="
-  },
-  {
-    "id": "lit-myte-85",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvem er havets gud i gresk mytologi?",
-    "options": [
-      "Zevs",
-      "Hermes",
-      "Poseidon",
-      "Hades"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODU6Mg=="
-  },
-  {
     "id": "lit-myte-86",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Mytologi",
     "question": "Hva heter fergemannen som frakter de døde over elven Styx i gresk mytologi?",
     "options": [
       "Hermes",
@@ -1204,163 +1064,9 @@
     "answerToken": "bGl0LW15dGUtODY6Mg=="
   },
   {
-    "id": "lit-myte-87",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvilket fabeldyr i gresk mytologi var halvt menneske og halvt okse og bodde i en labyrint på Kreta?",
-    "options": [
-      "Satyr",
-      "Minotauros",
-      "Kentaur",
-      "Pegasus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODc6MQ=="
-  },
-  {
-    "id": "lit-myte-88",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvem fløy for nær solen med vinger laget av fjær og voks?",
-    "options": [
-      "Ikaros",
-      "Persevs",
-      "Thesevs",
-      "Daidalos"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODg6MA=="
-  },
-  {
-    "id": "lit-myte-89",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter den egyptiske solguden?",
-    "options": [
-      "Ra",
-      "Anubis",
-      "Horus",
-      "Osiris"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtODk6MA=="
-  },
-  {
-    "id": "lit-myte-90",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvilken egyptisk gud blir ofte avbildet med sjakalhode?",
-    "options": [
-      "Set",
-      "Tot",
-      "Anubis",
-      "Horus"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTA6Mg=="
-  },
-  {
-    "id": "lit-myte-91",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter den hellige skriften i islam?",
-    "options": [
-      "Toraen",
-      "Koranen",
-      "Bibelen",
-      "Vedaene"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTE6MQ=="
-  },
-  {
-    "id": "lit-myte-92",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter fastemåneden i islam?",
-    "options": [
-      "Muharram",
-      "Ramadan",
-      "Eid al-fitr",
-      "Hajj"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTI6MQ=="
-  },
-  {
-    "id": "lit-myte-93",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter den jødiske lysfesten som feires i åtte dager?",
-    "options": [
-      "Jom kippur",
-      "Purim",
-      "Pesach",
-      "Hanukka"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTM6Mw=="
-  },
-  {
-    "id": "lit-myte-94",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvem grunnla buddhismen?",
-    "options": [
-      "Laozi",
-      "Konfutse",
-      "Guru Nanak",
-      "Siddhartha Gautama"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTQ6Mw=="
-  },
-  {
-    "id": "lit-myte-95",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hvilken elv regnes som spesielt hellig innen hinduismen?",
-    "options": [
-      "Indus",
-      "Ganges",
-      "Nilen",
-      "Brahmaputra"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTU6MQ=="
-  },
-  {
-    "id": "lit-myte-96",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter den katolske kirkens øverste leder?",
-    "options": [
-      "Paven",
-      "Patriarken",
-      "Erkebiskopen",
-      "Kardinalen"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTY6MA=="
-  },
-  {
-    "id": "lit-myte-97",
-    "category": "Mytologi & religion",
-    "subcategory": "Generelt",
-    "question": "Hva heter de tolv nærmeste følgesvennene til Jesus i Det nye testamentet?",
-    "options": [
-      "Fariseerne",
-      "Patriarkene",
-      "Disiplene",
-      "Profetene"
-    ],
-    "addedAt": "2026-11-25",
-    "answerToken": "bGl0LW15dGUtOTc6Mg=="
-  },
-  {
     "id": "lit-myte-98",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hvem bygget ifølge Bibelen en ark for å overleve storflommen?",
     "options": [
       "Abraham",
@@ -1374,7 +1080,7 @@
   {
     "id": "lit-myte-99",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Jødedom, GT & Islam",
     "question": "Hvem slo ihjel kjempen Goliat med en slynge og en stein ifølge Det gamle testamentet?",
     "options": [
       "Salomo",
@@ -1388,7 +1094,7 @@
   {
     "id": "lit-myte-100",
     "category": "Mytologi & religion",
-    "subcategory": "Generelt",
+    "subcategory": "Østlige religioner",
     "question": "Hva heter det japanske nasjonale trossystemet som legger vekt på ånder i naturen (kami)?",
     "options": [
       "Taoisme",
@@ -1398,5 +1104,5899 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "bGl0LW15dGUtMTAwOjM="
+  },
+  {
+    "id": "myr-kri-1",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "I hvilken by ble Jesus født ifølge evangeliene?",
+    "options": [
+      "Nasaret",
+      "Jerusalem",
+      "Betlehem",
+      "Kapernaum"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xOjI="
+  },
+  {
+    "id": "myr-kri-2",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvem var moren til Jesus?",
+    "options": [
+      "Maria Magdalena",
+      "Maria",
+      "Marta",
+      "Elisabet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yOjE="
+  },
+  {
+    "id": "myr-kri-3",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken disippel forrådte Jesus for 30 sølvpenger?",
+    "options": [
+      "Andreas",
+      "Judas Iskariot",
+      "Tomas",
+      "Peter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zOjE="
+  },
+  {
+    "id": "myr-kri-4",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken disippel fornektet Jesus tre ganger før hanen gol?",
+    "options": [
+      "Matteus",
+      "Peter",
+      "Jakob",
+      "Johannes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00OjE="
+  },
+  {
+    "id": "myr-kri-5",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter de fire bøkene i Det nye testamentet som forteller om Jesu liv og lære?",
+    "options": [
+      "Apostlenes gjerninger",
+      "Salmene",
+      "Johannes’ åpenbaring",
+      "Evangeliene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01OjM="
+  },
+  {
+    "id": "myr-kri-6",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken kristen høytid feires ti dager etter Kristi himmelfartsdag, til minne om Den hellige ånd?",
+    "options": [
+      "Påske",
+      "Allehelgensdag",
+      "Advent",
+      "Pinse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02OjM="
+  },
+  {
+    "id": "myr-kri-7",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken søndag innleder den stille uke før påske, til minne om Jesu inntog i Jerusalem?",
+    "options": [
+      "Langfredag",
+      "Påskedag",
+      "Palmesøndag",
+      "Skjærtorsdag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03OjI="
+  },
+  {
+    "id": "myr-kri-8",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva minnes kristne på skjærtorsdag?",
+    "options": [
+      "Jesu korsfestelse",
+      "Jesu siste måltid med disiplene",
+      "Jesu oppstandelse",
+      "Jesu dåp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04OjE="
+  },
+  {
+    "id": "myr-kri-9",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket kjent verk av Leonardo da Vinci skildrer Jesu siste måltid?",
+    "options": [
+      "Nattverden",
+      "Bergprekenen",
+      "Mona Lisa",
+      "Bebudelsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS05OjA="
+  },
+  {
+    "id": "myr-kri-10",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles de to sakramentene i Den norske kirke?",
+    "options": [
+      "Nattverd og ekteskap",
+      "Dåp og nattverd",
+      "Dåp og konfirmasjon",
+      "Skriftemål og dåp"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xMDox"
+  },
+  {
+    "id": "myr-kri-11",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvem døpte Jesus i elven Jordan?",
+    "options": [
+      "Simon Peter",
+      "Johannes døperen",
+      "Apostelen Johannes",
+      "Paulus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xMTox"
+  },
+  {
+    "id": "myr-kri-12",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken apostel skrev mange av brevene i Det nye testamentet etter å ha omvendt seg på veien til Damaskus?",
+    "options": [
+      "Paulus",
+      "Lukas",
+      "Peter",
+      "Markus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xMjow"
+  },
+  {
+    "id": "myr-kri-13",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter den største kristne kirkeretningen i verden målt i antall medlemmer?",
+    "options": [
+      "Den ortodokse kirke",
+      "Protestantismen",
+      "Den katolske kirke",
+      "Den anglikanske kirke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xMzoy"
+  },
+  {
+    "id": "myr-kri-14",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket år hengte Martin Luther ifølge tradisjonen opp sine 95 teser i Wittenberg?",
+    "options": [
+      "1618",
+      "1517",
+      "1492",
+      "1537"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xNDox"
+  },
+  {
+    "id": "myr-kri-15",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter Norges største middelalderkatedral, bygget over graven til Olav den hellige?",
+    "options": [
+      "Stavanger domkirke",
+      "Oslo domkirke",
+      "Nidarosdomen",
+      "Bergen domkirke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xNToy"
+  },
+  {
+    "id": "myr-kri-16",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter bønnen Jesus lærte disiplene, som begynner med «Vår Far i himmelen» (Fader vår)?",
+    "options": [
+      "Fader vår",
+      "Ave Maria",
+      "Trosbekjennelsen",
+      "Velsignelsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xNjow"
+  },
+  {
+    "id": "myr-kri-17",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken dag i desember feires Lucia til minne om en tidlig kristen martyr?",
+    "options": [
+      "13. desember",
+      "6. desember",
+      "21. desember",
+      "24. desember"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xNzow"
+  },
+  {
+    "id": "myr-kri-18",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva betyr ordet «advent»?",
+    "options": [
+      "Ankomst / komme",
+      "Lysfest",
+      "Ventetid",
+      "Faste"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xODow"
+  },
+  {
+    "id": "myr-kri-19",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken disippel tvilte på at Jesus hadde stått opp fra de døde før han fikk se sårmerkene?",
+    "options": [
+      "Tomas",
+      "Filip",
+      "Bartolomeus",
+      "Judas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0xOTow"
+  },
+  {
+    "id": "myr-kri-20",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter den lille staten midt i Roma der paven har sitt sete?",
+    "options": [
+      "Monaco",
+      "Malta",
+      "Vatikanstaten",
+      "San Marino"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yMDoy"
+  },
+  {
+    "id": "myr-kri-21",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvem var den første kristne kongen i Norge som regnes som rikets evige konge og helgen etter slaget på Stiklestad?",
+    "options": [
+      "Olav Tryggvason",
+      "Harald Hardråde",
+      "Olav den hellige",
+      "Håkon den gode"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yMToy"
+  },
+  {
+    "id": "myr-kri-22",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter den greske/ortodokse og katolske tradisjonens betegnelse på hellige bilder av Jesus, Maria eller helgener?",
+    "options": [
+      "Ikoner",
+      "Relikvier",
+      "Mosaikker",
+      "Fresker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yMjow"
+  },
+  {
+    "id": "myr-kri-23",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken norsk lekmannspredikant reiste rundt i Norge på slutten av 1700- og begynnelsen av 1800-tallet og skapte en stor vekkelse?",
+    "options": [
+      "Johan Nordahl Brun",
+      "Hans Nielsen Hauge",
+      "Ole Hallesby",
+      "Petter Dass"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yMzox"
+  },
+  {
+    "id": "myr-kri-24",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter den siste boken i Det nye testamentet?",
+    "options": [
+      "Johannes’ åpenbaring",
+      "Apostlenes gjerninger",
+      "Romerbrevet",
+      "Hebreerbrevet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yNDow"
+  },
+  {
+    "id": "myr-kri-25",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket dyr symboliserer ofte Den hellige ånd i kristen kunst?",
+    "options": [
+      "Lam",
+      "Due",
+      "Løve",
+      "Fisk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yNTox"
+  },
+  {
+    "id": "myr-jgi-1",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvem ledet israelittene ut av slaveriet i Egypt ifølge Det gamle testamentet?",
+    "options": [
+      "Abraham",
+      "Josva",
+      "David",
+      "Moses"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xOjM="
+  },
+  {
+    "id": "myr-jgi-2",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket fjell fikk Moses steintavlene med De ti bud på?",
+    "options": [
+      "Ararat",
+      "Karmel-fjellet",
+      "Oljeberget",
+      "Sinai-fjellet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yOjM="
+  },
+  {
+    "id": "myr-jgi-3",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter gudshuset i jødedommen?",
+    "options": [
+      "Tempel",
+      "Moské",
+      "Katedral",
+      "Synagoge"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zOjM="
+  },
+  {
+    "id": "myr-jgi-4",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter gudshuset i islam?",
+    "options": [
+      "Moské",
+      "Minaret",
+      "Synagoge",
+      "Kaaba"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00OjA="
+  },
+  {
+    "id": "myr-jgi-5",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles hviledagen i jødedommen, som varer fra fredag kveld til lørdag kveld?",
+    "options": [
+      "Jom kippur",
+      "Kosher",
+      "Pesach",
+      "Sabbat"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01OjM="
+  },
+  {
+    "id": "myr-jgi-6",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den jødiske sekstakkede stjernen som er et kjent symbol for jødedommen?",
+    "options": [
+      "Menora",
+      "Davidsstjernen",
+      "Salomos segl",
+      "Kippa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02OjE="
+  },
+  {
+    "id": "myr-jgi-7",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket symbol forbindes oftest med islam, ofte sammen med en stjerne?",
+    "options": [
+      "Korset",
+      "Lotusblomsten",
+      "Hjulet",
+      "Halvmånen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03OjM="
+  },
+  {
+    "id": "myr-jgi-8",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvor mange ganger om dagen ber praktiserende muslimer de faste tidebønnene (salah)?",
+    "options": [
+      "Tre",
+      "Fem",
+      "To",
+      "Sju"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04OjE="
+  },
+  {
+    "id": "myr-jgi-9",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles pilegrimsreisen til Mekka som alle muslimer med helse og råd bør gjennomføre én gang i livet?",
+    "options": [
+      "Shahada",
+      "Hajj",
+      "Zakat",
+      "Sawm"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS05OjE="
+  },
+  {
+    "id": "myr-jgi-10",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den terningformede helligdommen midt i Den store moskeen i Mekka?",
+    "options": [
+      "Al-Aqsa",
+      "Medina",
+      "Kaaba",
+      "Klippedomen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xMDoy"
+  },
+  {
+    "id": "myr-jgi-11",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvem regnes som stamfar til både jødedommen, kristendommen og islam?",
+    "options": [
+      "Abraham",
+      "Jakob",
+      "Salomo",
+      "Isak"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xMTow"
+  },
+  {
+    "id": "myr-jgi-12",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken sønn av kong David var kjent for sin store visdom og for å ha bygget det første tempelet i Jerusalem?",
+    "options": [
+      "Salomo",
+      "Jonatan",
+      "Saul",
+      "Absalom"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xMjow"
+  },
+  {
+    "id": "myr-jgi-13",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles jødiske matregler (tillatt mat)?",
+    "options": [
+      "Kosher",
+      "Matza",
+      "Halal",
+      "Haram"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xMzow"
+  },
+  {
+    "id": "myr-jgi-14",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles muslimske matregler for det som er tillatt å spise?",
+    "options": [
+      "Sura",
+      "Imam",
+      "Halal",
+      "Kosher"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xNDoy"
+  },
+  {
+    "id": "myr-jgi-15",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den jødiske religiøse lederen og skriftlærde?",
+    "options": [
+      "Prest",
+      "Muezzin",
+      "Imam",
+      "Rabbiner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xNToz"
+  },
+  {
+    "id": "myr-jgi-16",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter bønnelederen i en moské?",
+    "options": [
+      "Imam",
+      "Kalif",
+      "Sjeik",
+      "Rabbiner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xNjow"
+  },
+  {
+    "id": "myr-jgi-17",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken profet ble slukt av en stor fisk (ofte kalt hval) i Det gamle testamentet?",
+    "options": [
+      "Jesaja",
+      "Daniel",
+      "Elia",
+      "Jona"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xNzoz"
+  },
+  {
+    "id": "myr-jgi-18",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvem ble kastet i løvehulen, men overlevde fordi Gud beskyttet ham?",
+    "options": [
+      "Job",
+      "Samson",
+      "Josef",
+      "Daniel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xODoz"
+  },
+  {
+    "id": "myr-jgi-19",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken bibelsk figur hadde sin enorme styrke i det lange håret sitt til Delila klipte det av?",
+    "options": [
+      "Samson",
+      "David",
+      "Goliat",
+      "Saul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0xOTow"
+  },
+  {
+    "id": "myr-jgi-20",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter de to største retningene innen islam?",
+    "options": [
+      "Ortodoks og reform",
+      "Mahayana og theravada",
+      "Katolsk og protestantisk",
+      "Sunni og sjia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yMDoz"
+  },
+  {
+    "id": "myr-jgi-21",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den hellige dagen i jødedommen som regnes som den store forsoningsdagen?",
+    "options": [
+      "Jom kippur",
+      "Purim",
+      "Sukkot",
+      "Rosh hashana"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yMTow"
+  },
+  {
+    "id": "myr-jgi-22",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den restende muren av det gamle tempelet i Jerusalem som er et svært viktig bønnested for jøder?",
+    "options": [
+      "Klippedomen",
+      "Hadrians mur",
+      "Damaskusporten",
+      "Vestmuren (Klagemuren)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yMjoz"
+  },
+  {
+    "id": "myr-jgi-23",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket tårn i Babylon ville menneskene bygge helt opp til himmelen i Første Mosebok?",
+    "options": [
+      "Ninives tårn",
+      "Sions tårn",
+      "Jerikos tårn",
+      "Babels tårn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yMzoz"
+  },
+  {
+    "id": "myr-jgi-24",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter det høye tårnet ved en moské der det ropes ut til bønn?",
+    "options": [
+      "Minaret",
+      "Kuppel",
+      "Minbar",
+      "Mihrab"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yNDow"
+  },
+  {
+    "id": "myr-jgi-25",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvem fikk en fargerik kjortel av faren sin og ble solgt som slave til Egypt av brødrene sine?",
+    "options": [
+      "Ruben",
+      "Benjamin",
+      "Esau",
+      "Josef"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yNToz"
+  },
+  {
+    "id": "myr-ost-1",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva betyr tittelen «Buddha»?",
+    "options": [
+      "Læremesteren",
+      "Den oppvåknede",
+      "Den utvalgte",
+      "Den allmektige"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xOjE="
+  },
+  {
+    "id": "myr-ost-2",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles målet i buddhismen der man bryter ut av gjenfødelsens kretsløp og oppnår fullkommen fred?",
+    "options": [
+      "Dharma",
+      "Samsara",
+      "Nirvana",
+      "Karma"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yOjI="
+  },
+  {
+    "id": "myr-ost-3",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles den åndelige lederen innen tibetansk buddhisme?",
+    "options": [
+      "Bodhisattva",
+      "Dalai Lama",
+      "Swami",
+      "Guru"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zOjE="
+  },
+  {
+    "id": "myr-ost-4",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket dyr regnes som spesielt hellig innen hinduismen?",
+    "options": [
+      "Elefanten",
+      "Kua",
+      "Apen",
+      "Tigeren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00OjE="
+  },
+  {
+    "id": "myr-ost-5",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken indisk gud i hinduismen har elefanthode?",
+    "options": [
+      "Shiva",
+      "Brahma",
+      "Vishnu",
+      "Ganesha"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01OjM="
+  },
+  {
+    "id": "myr-ost-6",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den hellige lyden og symbolet som ofte brukes ved bønn og meditasjon i hinduisme og buddhisme?",
+    "options": [
+      "Tao",
+      "Zen",
+      "Om (Aum)",
+      "Yin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02OjI="
+  },
+  {
+    "id": "myr-ost-7",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken religion ble grunnlagt av Guru Nanak i Punjab-regionen på 1400-tallet?",
+    "options": [
+      "Jainisme",
+      "Sikhisme",
+      "Buddhisme",
+      "Hinduisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03OjE="
+  },
+  {
+    "id": "myr-ost-8",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket hodeplagg er mange mannlige sikher kjent for å bære som et religiøst symbol?",
+    "options": [
+      "Turban",
+      "Fes",
+      "Kalott",
+      "Kippa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04OjA="
+  },
+  {
+    "id": "myr-ost-9",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det kjente kinesiske symbolet med en svart og en hvit halvdel som representerer motsetninger i balanse?",
+    "options": [
+      "Yin og yang",
+      "Swastika",
+      "Mandala",
+      "Lotus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC05OjA="
+  },
+  {
+    "id": "myr-ost-10",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Under hvilket tre skal Siddhartha Gautama ha sittet da han oppnådde opplysning?",
+    "options": [
+      "Eiketreet",
+      "Bodhi-treet (fiken)",
+      "Bambustreet",
+      "Banyantreet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xMDox"
+  },
+  {
+    "id": "myr-ost-11",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter fargefesten i hinduismen der folk kaster farget pulver og vann på hverandre om våren?",
+    "options": [
+      "Vesak",
+      "Diwali",
+      "Holi",
+      "Navratri"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xMToy"
+  },
+  {
+    "id": "myr-ost-12",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles gjenfødelsens evige kretsløp i hinduisme og buddhisme?",
+    "options": [
+      "Samsara",
+      "Nirvana",
+      "Moksha",
+      "Zen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xMjow"
+  },
+  {
+    "id": "myr-ost-13",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken gammel kinesisk tenker la grunnlaget for konfutsianismen?",
+    "options": [
+      "Laozi",
+      "Mencius",
+      "Konfutse",
+      "Sun Tzu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xMzoy"
+  },
+  {
+    "id": "myr-ost-14",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den japanske retningen av buddhisme som legger stor vekt på stille meditasjon og enkle hager?",
+    "options": [
+      "Theravada",
+      "Tantrisk buddhisme",
+      "Shingon",
+      "Zen-buddhisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xNDoz"
+  },
+  {
+    "id": "myr-ost-15",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken by i India ved elven Ganges regnes som den helligste byen i hinduismen?",
+    "options": [
+      "Mumbai",
+      "Varanasi",
+      "Jaipur",
+      "Kolkata"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xNTox"
+  },
+  {
+    "id": "myr-ost-16",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter de eldste hellige tekstene i hinduismen?",
+    "options": [
+      "Vedaene",
+      "Guru Granth Sahib",
+      "Tripitaka",
+      "Tao Te Ching"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xNjow"
+  },
+  {
+    "id": "myr-ost-17",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken indisk praksis for kropp og sinn har røtter i hinduismen og brukes i dag over hele verden til trening og avspenning?",
+    "options": [
+      "Tai chi",
+      "Yoga",
+      "Akupunktur",
+      "Pilates"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xNzox"
+  },
+  {
+    "id": "myr-ost-18",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter de tre hovedgudene i hinduismen (Trimurti)?",
+    "options": [
+      "Rama, Hanuman og Lakshmi",
+      "Indra, Agni og Surya",
+      "Brahma, Vishnu og Shiva",
+      "Ganesha, Krishna og Kali"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xODoy"
+  },
+  {
+    "id": "myr-ost-19",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken blomst vokser opp av gjørme og er et viktig symbol på renhet i buddhisme og hinduisme?",
+    "options": [
+      "Jasminen",
+      "Kirsebærblomsten",
+      "Lotusblomsten",
+      "Orkideen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0xOToy"
+  },
+  {
+    "id": "myr-ost-20",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken stor asiatisk filosofi eller religion tar utgangspunkt i «Dao» (Veien) og naturens flyt?",
+    "options": [
+      "Sikhisme",
+      "Jainisme",
+      "Zoroastrisme",
+      "Taoisme (Daoisme)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yMDoz"
+  },
+  {
+    "id": "myr-ost-21",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det buddhistiske symbolet med åtte eiker som står for Den edle åttedelte veien?",
+    "options": [
+      "Mandala",
+      "Livets tre",
+      "Dharmahjulet",
+      "Stupa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yMToy"
+  },
+  {
+    "id": "myr-ost-22",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "I hvilket land oppsto buddhismen (i dagens grenseområde mot Nepal)?",
+    "options": [
+      "Kina",
+      "Thailand",
+      "India (og Nepal)",
+      "Japan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yMjoy"
+  },
+  {
+    "id": "myr-ost-23",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles en buddhistisk bygning eller gravhaug som inneholder relikvier?",
+    "options": [
+      "Ziggurat",
+      "Moské",
+      "Stupa (eller pagode)",
+      "Synagoge"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yMzoy"
+  },
+  {
+    "id": "myr-ost-24",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken indisk religion er særlig kjent for prinsippet om streng ikke-vold (ahimsa) mot alle levende vesener?",
+    "options": [
+      "Shintoisme",
+      "Taoisme",
+      "Jainisme",
+      "Konfutsianisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yNDoy"
+  },
+  {
+    "id": "myr-ost-25",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter portene med to tverrbjelker som markerer inngangen til en hellig shinto-helligdom i Japan?",
+    "options": [
+      "Origami",
+      "Tori",
+      "Torii",
+      "Bonsai"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yNToy"
+  },
+  {
+    "id": "myr-myt-1",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem var den vakre kvinnen som utløste Trojakrigen da hun ble bortført av Paris?",
+    "options": [
+      "Klytaimnestra",
+      "Penelope",
+      "Kassandra",
+      "Helena av Troja"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xOjM="
+  },
+  {
+    "id": "myr-myt-2",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvordan kom grekerne seg inn i byen Troja etter ti års beleiring?",
+    "options": [
+      "Forkledd som handelsmenn",
+      "Over bymuren med stiger",
+      "Gjennom en hemmelig tunnel",
+      "Inni en stor trehest"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yOjM="
+  },
+  {
+    "id": "myr-myt-3",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter den greske kongen som fikk ønsket sitt oppfylt om at alt han rørte ved skulle bli til gull?",
+    "options": [
+      "Kong Minos",
+      "Kong Midas",
+      "Kong Kreon",
+      "Kong Sisyfos"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zOjE="
+  },
+  {
+    "id": "myr-myt-4",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem ble straffet i gresk mytologi til å rulle en tung stein opp et fjell i all evighet, bare for at den rullet ned igjen?",
+    "options": [
+      "Prometheus",
+      "Sisyfos",
+      "Tantalos",
+      "Atlas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00OjE="
+  },
+  {
+    "id": "myr-myt-5",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken titan ble dømt til å bære himmelhvelvingen på skuldrene sine?",
+    "options": [
+      "Hyperion",
+      "Prometheus",
+      "Kronos",
+      "Atlas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC01OjM="
+  },
+  {
+    "id": "myr-myt-6",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem stjal ilden fra gudene og ga den til menneskene i gresk mytologi?",
+    "options": [
+      "Prometheus",
+      "Hermes",
+      "Apollon",
+      "Hefaistos"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC02OjA="
+  },
+  {
+    "id": "myr-myt-7",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem forelsket seg i sitt eget speilbilde i vannet til han visnet bort og ble til en blomst?",
+    "options": [
+      "Orfevs",
+      "Adonis",
+      "Narkissos",
+      "Hyakinthos"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC03OjI="
+  },
+  {
+    "id": "myr-myt-8",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het de lokkende vesenene i gresk mytologi som sang så vakkert at sjøfolk styrte skipene sine på grunn?",
+    "options": [
+      "Sirenene",
+      "Harpyiene",
+      "Musene",
+      "Nymfene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC04OjA="
+  },
+  {
+    "id": "myr-myt-9",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem var den greske guden for smedkunst og ild, som var gift med Afrodite?",
+    "options": [
+      "Dionysos",
+      "Hefaistos",
+      "Hermes",
+      "Ares"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC05OjE="
+  },
+  {
+    "id": "myr-myt-10",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter den romerske motparten til den greske krigsguden Ares (som planeten er oppkalt etter)?",
+    "options": [
+      "Merkur",
+      "Saturn",
+      "Jupiter",
+      "Mars"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xMDoz"
+  },
+  {
+    "id": "myr-myt-11",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter den romerske motparten til den greske havguden Poseidon?",
+    "options": [
+      "Pluto",
+      "Vulkan",
+      "Bacchus",
+      "Neptun"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xMToz"
+  },
+  {
+    "id": "myr-myt-12",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilke to brødre skal ifølge romersk mytologi ha blitt oppfostret av en ulvinne og grunnlagt Roma?",
+    "options": [
+      "Romulus og Remus",
+      "Castor og Pollux",
+      "Aeneas og Askanios",
+      "Brutus og Cassius"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xMjow"
+  },
+  {
+    "id": "myr-myt-13",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken gresk helt drepte Minotauros i labyrinten på Kreta ved hjelp av Ariadnes tråd?",
+    "options": [
+      "Bellerofon",
+      "Thesevs",
+      "Jason",
+      "Persevs"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xMzox"
+  },
+  {
+    "id": "myr-myt-14",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken gresk helt hogget hodet av Medusa ved å se på henne gjennom sitt blankpolerte skjold?",
+    "options": [
+      "Thesevs",
+      "Persevs",
+      "Akilles",
+      "Herakles"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xNDox"
+  },
+  {
+    "id": "myr-myt-15",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem var guden for skaldskap og diktning i norrøn mytologi?",
+    "options": [
+      "Brage",
+      "Forsete",
+      "Heimdall",
+      "Vidar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xNTow"
+  },
+  {
+    "id": "myr-myt-16",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter de to geitene som trekker Tors vogn over himmelen?",
+    "options": [
+      "Hugin og Munin",
+      "Gere og Freke",
+      "Tanngrisnir og Tanngnjost",
+      "Skinfakse og Rimfakse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xNjoy"
+  },
+  {
+    "id": "myr-myt-17",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter Odins magiske spyd som aldri bommer på målet sitt?",
+    "options": [
+      "Gungnir",
+      "Mjølner",
+      "Skidbladnir",
+      "Gram"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xNzow"
+  },
+  {
+    "id": "myr-myt-18",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter Odins hustru og dronningen blant æsene i norrøn mytologi?",
+    "options": [
+      "Frigg",
+      "Siv",
+      "Skade",
+      "Frøya"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xODow"
+  },
+  {
+    "id": "myr-myt-19",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter de to ulvene som sitter ved Odins føtter?",
+    "options": [
+      "Hugin og Munin",
+      "Gere og Freke",
+      "Hati og Skoll",
+      "Fenris og Skoll"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0xOTox"
+  },
+  {
+    "id": "myr-myt-20",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter Tors kone, som hadde hår av ekte gull laget av dvergene etter at Loke klipte det av?",
+    "options": [
+      "Frøya",
+      "Idunn",
+      "Siv",
+      "Nanna"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yMDoy"
+  },
+  {
+    "id": "myr-myt-21",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem er dødsrikets og underverdenens hersker i egyptisk mytologi, gift med Isis?",
+    "options": [
+      "Set",
+      "Osiris",
+      "Tot",
+      "Horus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yMTox"
+  },
+  {
+    "id": "myr-myt-22",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken egyptisk gudinne var gudinnen for magi, helbredelse og moderskap?",
+    "options": [
+      "Bastet",
+      "Isis",
+      "Nefertiti",
+      "Hathor"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yMjox"
+  },
+  {
+    "id": "myr-myt-23",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilket fabeldyr i Egypt har kropp som en løve og hode som et menneske?",
+    "options": [
+      "Griff",
+      "Mantikora",
+      "Kimære",
+      "Sfinks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yMzoz"
+  },
+  {
+    "id": "myr-myt-24",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter den egyptiske kattegudinnen for hjem, fruktbarhet og beskyttelse?",
+    "options": [
+      "Nut",
+      "Maat",
+      "Sekhmet",
+      "Bastet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yNDoz"
+  },
+  {
+    "id": "myr-myt-25",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem var den blinde guden i norrøn mytologi som ble lurt av Loke til å skyte Balder med en mistelteinpil?",
+    "options": [
+      "Våle",
+      "Hod",
+      "Hermod",
+      "Ull"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yNTox"
+  },
+  {
+    "id": "myr-nat-1",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles troen på at alt i naturen – som trær, steiner, elver og dyr – har en sjel eller ånd?",
+    "options": [
+      "Panteisme",
+      "Animisme",
+      "Deisme",
+      "Monoteisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xOjE="
+  },
+  {
+    "id": "myr-nat-2",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles den religiøse spesialisten i mange urfolkskulturer som kommuniserer med åndeverdenen, ofte ved hjelp av tromme?",
+    "options": [
+      "Druide",
+      "Orakel",
+      "Sjaman (eller noaide)",
+      "Prest"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yOjI="
+  },
+  {
+    "id": "myr-nat-3",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter sjamanen i tradisjonell samisk religion?",
+    "options": [
+      "Seidr",
+      "Noaide",
+      "Runebomme",
+      "Volve"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zOjE="
+  },
+  {
+    "id": "myr-nat-4",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket instrument brukte den samiske noaiden for å komme i transe og reise mellom verdener?",
+    "options": [
+      "Munnharpe",
+      "Runebomme (sjaman-tromme)",
+      "Lur",
+      "Fløyte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00OjE="
+  },
+  {
+    "id": "myr-nat-5",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken sør-amerikansk høykultur i Andesfjellene dyrket solguden Inti?",
+    "options": [
+      "Aztekerne",
+      "Mayaene",
+      "Inkariket",
+      "Olmekerne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01OjI="
+  },
+  {
+    "id": "myr-nat-6",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken mesoamerikansk sivilisasjon var kjent for sin svært presise kalender som skapte bekymring rundt år 2012?",
+    "options": [
+      "Inkaene",
+      "Zapotekerne",
+      "Mayaene",
+      "Tolttekerne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02OjI="
+  },
+  {
+    "id": "myr-nat-7",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva het den fjærkledde slangeguden som var viktig for både aztekere og mayaer?",
+    "options": [
+      "Viracocha",
+      "Inti",
+      "Quetzalcoatl (Kukulkan)",
+      "Tlaloc"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03OjI="
+  },
+  {
+    "id": "myr-nat-8",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvor mange stjernetegn (dyrekretsens tegn) finnes det i klassisk vestlig astrologi?",
+    "options": [
+      "13",
+      "12",
+      "10",
+      "8"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04OjE="
+  },
+  {
+    "id": "myr-nat-9",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter kortstokken med 78 billedkort som ofte brukes til spådom og selvrefleksjon innen nyåndelighet?",
+    "options": [
+      "Tarotkort",
+      "Zenerkort",
+      "Orakelkort",
+      "Runekort"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05OjA="
+  },
+  {
+    "id": "myr-nat-10",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter samlebetegnelsen for den moderne, vestlige nyåndelige bevegelsen som vokste frem fra 1960- og 70-tallet?",
+    "options": [
+      "New Age",
+      "Pietisme",
+      "Scholastikk",
+      "Humanisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xMDow"
+  },
+  {
+    "id": "myr-nat-11",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvor mange hovedchakraer (energisentre i kroppen) regner man vanligvis med i moderne yoga- og New Age-tradisjon?",
+    "options": [
+      "12",
+      "5",
+      "7",
+      "9"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xMToy"
+  },
+  {
+    "id": "myr-nat-12",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles det usynlige energifeltet som noen mener omgir alle levende vesener og kan sees i ulike farger?",
+    "options": [
+      "Mantra",
+      "Nirvana",
+      "Aura",
+      "Karma"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xMjoy"
+  },
+  {
+    "id": "myr-nat-13",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den moderne naturreligionen som har røtter i før-kristen heksetro og feirer årstidenes syklus?",
+    "options": [
+      "Bahai",
+      "Scientologi",
+      "Wicca",
+      "Rastafari"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xMzoy"
+  },
+  {
+    "id": "myr-nat-14",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva het de gamle keltiske prestene og vismennene i Storbritannia og Gallia som blant annet samlet misteltein?",
+    "options": [
+      "Barder",
+      "Volver",
+      "Runemestere",
+      "Druider"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xNDoz"
+  },
+  {
+    "id": "myr-nat-15",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket kjent steinanlegg i England blir hvert år samlingssted for nyhedninger og turister ved sommersolverv?",
+    "options": [
+      "Carnac",
+      "Newgrange",
+      "Avebury",
+      "Stonehenge"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xNToz"
+  },
+  {
+    "id": "myr-nat-16",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket sagnomsust vesen i norsk folketro bor i fossefall og elver og spiller fele for å lokke folk uti?",
+    "options": [
+      "Nøkken",
+      "Huldra",
+      "Fossegrimen (eller Nøkken)",
+      "Draugen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xNjow"
+  },
+  {
+    "id": "myr-nat-17",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket kvinnelig vesen i norsk folketro ser vakker ut forfra, men har en kuhale bak?",
+    "options": [
+      "Tusse",
+      "Nøkken",
+      "Mara",
+      "Huldra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xNzoz"
+  },
+  {
+    "id": "myr-nat-18",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gamle norske/nordiske tradisjonen der man satte ut grøt på låven til jul for å holde seg inne med gårdens vokter?",
+    "options": [
+      "Draugen",
+      "Bergtrollet",
+      "Fjøsnissen",
+      "Nøkken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xODoy"
+  },
+  {
+    "id": "myr-nat-19",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gamle skotske og britiske sjøormen som ifølge sagn skal bo i en innsjø i Skottland?",
+    "options": [
+      "Leviatan",
+      "Loch Ness-monsteret (Nessie)",
+      "Selma",
+      "Kraken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xOTox"
+  },
+  {
+    "id": "myr-nat-20",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den japanske energibehandlingsformen der man legger hendene på eller rett over kroppen for å overføre livsenergi?",
+    "options": [
+      "Reiki",
+      "Shiatsu",
+      "Qi gong",
+      "Akupressur"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yMDow"
+  },
+  {
+    "id": "myr-nat-21",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles en utskåret trestamme hos urfolk på USAs og Canadas nordvestkyst som viser slekt, dyr og ånder?",
+    "options": [
+      "Totempåle",
+      "Medisinhjul",
+      "Tipi",
+      "Drømmefanger"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yMTow"
+  },
+  {
+    "id": "myr-nat-22",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den lille ringen med nett og fjær fra nordamerikansk urfolkstradisjon som skal fange vonde drømmer om natten?",
+    "options": [
+      "Amulet",
+      "Drømmefanger",
+      "Totem",
+      "Talisman"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yMjox"
+  },
+  {
+    "id": "myr-nat-23",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken kinesisk lære handler om å innrede hjem og omgivelser i harmoni med energistrømmer (chi)?",
+    "options": [
+      "Tai chi",
+      "Qigong",
+      "I Ching",
+      "Feng shui"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yMzoz"
+  },
+  {
+    "id": "myr-nat-24",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles det i nyåndelighet når man tror man har levd tidligere liv på jorden?",
+    "options": [
+      "Astralreise",
+      "Telepati",
+      "Reinkarnasjon (tidligere liv)",
+      "Klarsyn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yNDoy"
+  },
+  {
+    "id": "myr-nat-25",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles læren eller troen på at stjernenes og planetenes plassering ved fødselen påvirker personlighet og skjebne?",
+    "options": [
+      "Numerologi",
+      "Astrologi",
+      "Astronomi",
+      "Alkymi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yNTox"
+  },
+  {
+    "id": "myr-kri-26",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles de tre vise menn eller stjernetyderne som kom med gaver til Jesusbarnet?",
+    "options": [
+      "Abraham, Isak og Jakob",
+      "Matteus, Markus og Lukas",
+      "Peter, Jakob og Johannes",
+      "Kaspar, Melkior og Baltasar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yNjoz"
+  },
+  {
+    "id": "myr-kri-27",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilke tre gaver hadde de vise menn med seg til Jesusbarnet?",
+    "options": [
+      "Gull, røkelse og myrra",
+      "Gull, silke og krydder",
+      "Sølv, vin og olje",
+      "Brød, salt og røkelse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yNzow"
+  },
+  {
+    "id": "myr-kri-28",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het mannen som var forlovet og gift med Jesu mor Maria?",
+    "options": [
+      "Sakarias",
+      "Lasarus",
+      "Josef",
+      "Simon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yODoy"
+  },
+  {
+    "id": "myr-kri-29",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvem ble ifølge Johannesevangeliet vekket opp fra de døde av Jesus etter å ha ligget fire dager i graven?",
+    "options": [
+      "Stefanus",
+      "Nikodemus",
+      "Lasarus",
+      "Sakeus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0yOToy"
+  },
+  {
+    "id": "myr-kri-30",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken liten toller klatret opp i et morbærfikentre for å se Jesus i Jeriko?",
+    "options": [
+      "Kornelius",
+      "Sakeus",
+      "Matteus",
+      "Bartimeus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zMDox"
+  },
+  {
+    "id": "myr-kri-31",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het den romerske stattholderen som dømte Jesus til korsfestelse og «vasket sine hender»?",
+    "options": [
+      "Herodes den store",
+      "Nero",
+      "Keiser Augustus",
+      "Pontius Pilatus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zMToz"
+  },
+  {
+    "id": "myr-kri-32",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter høyden utenfor Jerusalem der Jesus ble korsfestet?",
+    "options": [
+      "Sinai",
+      "Sion",
+      "Golgata",
+      "Tabor"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zMjoy"
+  },
+  {
+    "id": "myr-kri-33",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken dag i påskeuken minnes kristne at Jesus døde på korset?",
+    "options": [
+      "Påskeaften",
+      "Skjærtorsdag",
+      "Palmesøndag",
+      "Langfredag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zMzoz"
+  },
+  {
+    "id": "myr-kri-34",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter den kjente talen der Jesus blant annet sa «Salige er de fattige i ånden» og «Vend det andre kinnet til»?",
+    "options": [
+      "Bergprekenen",
+      "Avskjedstalen",
+      "Oljebergtalen",
+      "Pinseprekenen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zNDow"
+  },
+  {
+    "id": "myr-kri-35",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvem i lignelsen til Jesus stoppet og hjalp mannen som var blitt overfalt av røvere på veien til Jeriko?",
+    "options": [
+      "Presten fra Jerusalem",
+      "Den rike tolleren",
+      "Den barmhjertige samaritan",
+      "Den fortapte sønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zNToy"
+  },
+  {
+    "id": "myr-kri-36",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter den engelske kongen på 1500-tallet som brøt med paven og opprettet Den engelske kirke?",
+    "options": [
+      "Edvard VI",
+      "Jakob I",
+      "Vilhelm Erobreren",
+      "Henrik VIII"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zNjoz"
+  },
+  {
+    "id": "myr-kri-37",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles det når en troende blir tatt opp som voksen eller ungdom i kirken etter undervisning (vanlig i Norge rundt 14–15-årsalderen)?",
+    "options": [
+      "Konfirmasjon",
+      "Dåp",
+      "Vigsling",
+      "Ordinasjon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zNzow"
+  },
+  {
+    "id": "myr-kri-38",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken helgen fra Assisi i Italia er kjent som dyrenes og naturens vernehelgen og grunnla fransiskanerordenen?",
+    "options": [
+      "Augustin",
+      "Ignatius av Loyola",
+      "Frans av Assisi",
+      "Thomas Aquinas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zODoy"
+  },
+  {
+    "id": "myr-kri-39",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken nonne grunnla Missionaries of Charity i Kolkata i India og fikk Nobels fredspris i 1979?",
+    "options": [
+      "Hildegard av Bingen",
+      "Jeanne d’Arc",
+      "Mor Teresa",
+      "Birgitta av Vadstena"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS0zOToy"
+  },
+  {
+    "id": "myr-kri-40",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles hovedsetet til den østlig-ortodokse kirkens økumeniske patriark (historisk kjent som Konstantinopel)?",
+    "options": [
+      "Moskva",
+      "Athen",
+      "Alexandria",
+      "Istanbul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00MDoz"
+  },
+  {
+    "id": "myr-kri-41",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles den kristne høytiden som feires 40 dager etter påske, når Jesus ifølge Bibelen fór opp til himmelen?",
+    "options": [
+      "Pinse",
+      "Maria budskapsdag",
+      "Kristi himmelfartsdag",
+      "Trefoldighetssøndag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00MToy"
+  },
+  {
+    "id": "myr-kri-42",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter verdens største katolske kirke, som ligger på Petersplassen i Vatikanstaten?",
+    "options": [
+      "Laterankirken",
+      "Sagrada Família",
+      "Notre-Dame",
+      "Peterskirken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00Mjoz"
+  },
+  {
+    "id": "myr-kri-43",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken farge brukes tradisjonelt som liturgisk farge i kirken i adventstiden og fastetiden?",
+    "options": [
+      "Hvit",
+      "Lilla (fiolett)",
+      "Rød",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00Mzox"
+  },
+  {
+    "id": "myr-kri-44",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken liturgisk farge brukes i kirken på pinsedag?",
+    "options": [
+      "Svart",
+      "Grønn",
+      "Rød",
+      "Lilla"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00NDoy"
+  },
+  {
+    "id": "myr-kri-45",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het Jesu første under ifølge Johannesevangeliet, som skjedde i et bryllup i Kana?",
+    "options": [
+      "Han gikk på vannet",
+      "Han gjorde vann om til vin",
+      "Han helbredet en blind",
+      "Han mettet fem tusen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00NTox"
+  },
+  {
+    "id": "myr-kri-46",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter trosbekjennelsen som leses i gudstjenester i Den norske kirke og begynner med «Jeg tror på Gud Fader, den allmektige»?",
+    "options": [
+      "Den apostoliske trosbekjennelse",
+      "Barmen-erklæringen",
+      "Den athanasianske trosbekjennelse",
+      "Augsburg-bekjennelsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00Njow"
+  },
+  {
+    "id": "myr-kri-47",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken norsk stavkirke fra rundt 1180 er kjent for sine dragehoder og står på UNESCOs verdensarvliste?",
+    "options": [
+      "Heddal stavkirke",
+      "Urnes stavkirke",
+      "Hopperstad stavkirke",
+      "Borgund stavkirke"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00Nzox"
+  },
+  {
+    "id": "myr-kri-48",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken amerikansk baptistprest og borgerrettsforkjemper holdt talen «I Have a Dream» og fikk Nobels fredspris i 1964?",
+    "options": [
+      "Malcolm X",
+      "Desmond Tutu",
+      "Billy Graham",
+      "Martin Luther King jr."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00ODoz"
+  },
+  {
+    "id": "myr-kri-49",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken sørafrikansk anglikansk erkebiskop ledet Sannhets- og forsoningskommisjonen og vant Nobels fredspris i 1984?",
+    "options": [
+      "Desmond Tutu",
+      "Nelson Mandela",
+      "Allan Boesak",
+      "Albert Luthuli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS00OTow"
+  },
+  {
+    "id": "myr-kri-50",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken kjent julesalme ble skrevet i Østerrike i 1818 av Joseph Mohr og Franz Xaver Gruber?",
+    "options": [
+      "Jeg synger julekvad",
+      "Et barn er født i Betlehem",
+      "Deilig er jorden",
+      "Glade jul (Stille Nacht)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01MDoz"
+  },
+  {
+    "id": "myr-jgi-26",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het kona til Abraham som fødte Isak i høy alder?",
+    "options": [
+      "Rebekka",
+      "Rakel",
+      "Lea",
+      "Sara"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yNjoz"
+  },
+  {
+    "id": "myr-jgi-27",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het de to sønnene til Adam og Eva der den ene drepte den andre av sjalusi?",
+    "options": [
+      "Jakob og Esau",
+      "Moses og Aron",
+      "Kain og Abel",
+      "Isak og Ismael"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yNzoy"
+  },
+  {
+    "id": "myr-jgi-28",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken frukt forbys ikke ved navn i Bibelen, men avbildes nesten alltid som den forbudte frukten i Edens hage?",
+    "options": [
+      "Eple",
+      "Granateple",
+      "Fiken",
+      "Drue"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yODow"
+  },
+  {
+    "id": "myr-jgi-29",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken fugl sendte Noah ut fra arken som kom tilbake med et friskt olivenblad i nebbet?",
+    "options": [
+      "Ørn",
+      "Due",
+      "Svale",
+      "Ravn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0yOTox"
+  },
+  {
+    "id": "myr-jgi-30",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket tegn satte Gud på himmelen etter storflommen som løfte på at han aldri skulle ødelegge jorden med vann igjen?",
+    "options": [
+      "Regnbuen",
+      "Fullmånen",
+      "En komet",
+      "Nordlyset"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zMDow"
+  },
+  {
+    "id": "myr-jgi-31",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvor mange dager og netter regnet det over jorden mens Noah var i arken?",
+    "options": [
+      "7",
+      "12",
+      "40",
+      "100"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zMToy"
+  },
+  {
+    "id": "myr-jgi-32",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket hav delte Moses i to slik at israelittene kunne gå tørrskodd over da de flyktet fra Egypt?",
+    "options": [
+      "Middelhavet",
+      "Dødehavet",
+      "Rødehavet (Sivhavet)",
+      "Genesaretsjøen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zMjoy"
+  },
+  {
+    "id": "myr-jgi-33",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken bys murer falt sammen etter at israelittene marsjerte rundt den i sju dager og blåste i basuner?",
+    "options": [
+      "Jeriko",
+      "Betlehem",
+      "Damaskus",
+      "Babylon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zMzow"
+  },
+  {
+    "id": "myr-jgi-34",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het den tålmodige mannen i Det gamle testamentet som mistet alt han eide og fikk mange prøvelser, men ikke vendte seg bort fra Gud?",
+    "options": [
+      "Job",
+      "Esekiel",
+      "Jeremia",
+      "Nehemja"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zNDow"
+  },
+  {
+    "id": "myr-jgi-35",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles den lille runde kalotten mange jødiske menn bærer på hodet?",
+    "options": [
+      "Menora",
+      "Tallit",
+      "Kippa (yarmulke)",
+      "Tefillin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zNToy"
+  },
+  {
+    "id": "myr-jgi-36",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles overgangsseremonien når en jødisk gutt fyller 13 år og blir religiøst myndig?",
+    "options": [
+      "Kiddush",
+      "Bat mitzva",
+      "Brit mila",
+      "Bar mitzva"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zNjoz"
+  },
+  {
+    "id": "myr-jgi-37",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken jødisk høytid feires til minne om utferden fra Egypt, der man spiser usyret brød (matza)?",
+    "options": [
+      "Hanukka",
+      "Shavuot",
+      "Pesach (jødisk påske)",
+      "Purim"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zNzoy"
+  },
+  {
+    "id": "myr-jgi-38",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den sjuarmede lysestaken som er et eldgammelt symbol for jødedommen og staten Israel?",
+    "options": [
+      "Shofar",
+      "Chanukia",
+      "Menora",
+      "Mezuza"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zODoy"
+  },
+  {
+    "id": "myr-jgi-39",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den nest helligste byen i islam etter Mekka, der profeten Muhammed er gravlagt?",
+    "options": [
+      "Bagdad",
+      "Kairo",
+      "Medina",
+      "Jerusalem"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS0zOToy"
+  },
+  {
+    "id": "myr-jgi-40",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket språk er Koranen skrevet på?",
+    "options": [
+      "Hebraisk",
+      "Arameisk",
+      "Arabisk",
+      "Persisk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00MDoy"
+  },
+  {
+    "id": "myr-jgi-41",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles de fem grunnleggende pliktene i islam (trosbekjennelsen, bønnen, almissen, fasten og pilegrimsreisen)?",
+    "options": [
+      "Hadith",
+      "Sharia",
+      "Umma",
+      "Islams fem søyler"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00MToz"
+  },
+  {
+    "id": "myr-jgi-42",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken engel brakte ifølge islamsk tro åpenbaringene fra Gud (Allah) til profeten Muhammed?",
+    "options": [
+      "Israfil",
+      "Gabriel (Jibril)",
+      "Mikael",
+      "Rafael"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00Mjox"
+  },
+  {
+    "id": "myr-jgi-43",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles det når muslimer gir en fast andel av formuen sin til fattige og trengende?",
+    "options": [
+      "Zakat (almisse)",
+      "Shahada",
+      "Hajj",
+      "Ramadan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00Mzow"
+  },
+  {
+    "id": "myr-jgi-44",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken dag i uken er den viktigste felles bønndagen i islam (med fredagsbønn)?",
+    "options": [
+      "Torsdag",
+      "Søndag",
+      "Lørdag",
+      "Fredag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00NDoz"
+  },
+  {
+    "id": "myr-jgi-45",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter samlingen av fortellinger om hva profeten Muhammed sa og gjorde?",
+    "options": [
+      "Toraen",
+      "Talmud",
+      "Hadith",
+      "Koranen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00NToy"
+  },
+  {
+    "id": "myr-jgi-46",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den store jødiske skriftsamlingen som tolker og forklarer Toraen?",
+    "options": [
+      "Kabbala",
+      "Talmud",
+      "Psalteret",
+      "Midrash"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00Njox"
+  },
+  {
+    "id": "myr-jgi-47",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken ung jødisk jente skrev verdensberømt dagbok mens familien skjulte seg for nazistene i Amsterdam?",
+    "options": [
+      "Golda Meir",
+      "Hannah Arendt",
+      "Anne Frank",
+      "Edith Stein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00Nzoy"
+  },
+  {
+    "id": "myr-jgi-48",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het den modige jødiske dronningen i Persia som reddet folket sitt fra å bli utryddet (feires under Purim)?",
+    "options": [
+      "Mirjam",
+      "Debora",
+      "Rut",
+      "Ester"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00ODoz"
+  },
+  {
+    "id": "myr-jgi-49",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles islams største offerfest, som feires mot slutten av pilegrimsreisen hajj?",
+    "options": [
+      "Mawlid",
+      "Eid al-adha",
+      "Eid al-fitr",
+      "Ashura"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS00OTox"
+  },
+  {
+    "id": "myr-jgi-50",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den gylne kuppelbygningen på Tempelhøyden i Jerusalem som er et av islams mest kjente landemerker?",
+    "options": [
+      "Al-Aqsa-moskeen",
+      "Den blå moské",
+      "Klippedomen",
+      "Hagia Sofia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01MDoy"
+  },
+  {
+    "id": "myr-ost-26",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter de fire grunnleggende sannhetene om lidelse og veien ut av den i buddhismen?",
+    "options": [
+      "De fem søyler",
+      "De åtte velsignelser",
+      "De fire edle sannheter",
+      "De ti bud"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yNjoy"
+  },
+  {
+    "id": "myr-ost-27",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket begrep i både hinduisme og buddhisme betyr at alle handlinger får moralske følger i dette eller neste liv?",
+    "options": [
+      "Puja",
+      "Karma",
+      "Mantra",
+      "Dharma"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yNzox"
+  },
+  {
+    "id": "myr-ost-28",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles den gamle indiske samfunnsordningen med arvelige sosiale grupper (som brahmaner og kasteløse)?",
+    "options": [
+      "Kastesystemet",
+      "Klansystemet",
+      "Føydalismen",
+      "Standssamfunnet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yODow"
+  },
+  {
+    "id": "myr-ost-29",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken indisk leder brukte ikke-voldelig motstand (ahimsa/satyagraha) for å frigjøre India fra britisk styre?",
+    "options": [
+      "Jawaharlal Nehru",
+      "Mahatma Gandhi",
+      "Dalai Lama",
+      "Swami Vivekananda"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0yOTox"
+  },
+  {
+    "id": "myr-ost-30",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den hellige skriften i sikhismen, som behandles med samme respekt som en levende guru?",
+    "options": [
+      "Dhammapada",
+      "Bhagavad Gita",
+      "Vedaene",
+      "Guru Granth Sahib"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zMDoz"
+  },
+  {
+    "id": "myr-ost-31",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken gud i hinduismen er kjent for blå hud, å spille fløyte og å være en inkarnasjon (avatar) av Vishnu?",
+    "options": [
+      "Ganesha",
+      "Surya",
+      "Indra",
+      "Krishna"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zMToz"
+  },
+  {
+    "id": "myr-ost-32",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det kjente indiske diktet som er en del av eposet Mahabharata, der Krishna gir råd til krigeren Arjuna?",
+    "options": [
+      "Bhagavad Gita",
+      "Ramayana",
+      "Rigveda",
+      "Upanishadene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zMjow"
+  },
+  {
+    "id": "myr-ost-33",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken farge har ofte kappene til buddhistiske munker i land som Thailand og Sri Lanka?",
+    "options": [
+      "Blå",
+      "Svart",
+      "Grønn",
+      "Oransje / safrangul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zMzoz"
+  },
+  {
+    "id": "myr-ost-34",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det buddhistiske begrepet for et hellig ord eller en setning man gjentar under meditasjon?",
+    "options": [
+      "Mantra",
+      "Sutra",
+      "Mudra",
+      "Koan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zNDow"
+  },
+  {
+    "id": "myr-ost-35",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken religion er størst i Thailand, Myanmar og Kambodsja?",
+    "options": [
+      "Islam",
+      "Buddhisme",
+      "Hinduisme",
+      "Shintoisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zNTox"
+  },
+  {
+    "id": "myr-ost-36",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket land har verdens største andel hinduer (over 79 % av befolkningen)?",
+    "options": [
+      "Thailand",
+      "Sri Lanka",
+      "Indonesia",
+      "India (eller Nepal prosentvis)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zNjoz"
+  },
+  {
+    "id": "myr-ost-37",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket land er øya Bali en del av, som er berømt for sin fargerike form for hinduisme midt i et muslimsk flertallsland?",
+    "options": [
+      "Indonesia",
+      "Filippinene",
+      "Malaysia",
+      "Brunei"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zNzow"
+  },
+  {
+    "id": "myr-ost-38",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den store liggende eller sittende figuren man finner i nesten alle buddhistiske templer?",
+    "options": [
+      "Buddha-statue",
+      "Konfutse-statue",
+      "Ganesha-statue",
+      "Shiva-statue"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zODow"
+  },
+  {
+    "id": "myr-ost-39",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det sirkulære, symmetriske kunstverket av farget sand som tibetanske munker lager og deretter feier bort?",
+    "options": [
+      "Thangka",
+      "Origami",
+      "Sandmandala",
+      "Ikebana"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC0zOToy"
+  },
+  {
+    "id": "myr-ost-40",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles det å sette en liten rød prikk (tilaka/bindi) midt i pannen i hinduismen?",
+    "options": [
+      "Puja",
+      "Bindi / tilaka",
+      "Sari",
+      "Henna"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00MDox"
+  },
+  {
+    "id": "myr-ost-41",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvem regnes tradisjonelt som forfatteren av «Tao Te Ching», grunnboken i taoismen?",
+    "options": [
+      "Laozi",
+      "Zhuangzi",
+      "Siddhartha",
+      "Konfutse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00MTow"
+  },
+  {
+    "id": "myr-ost-42",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket japansk fjell regnes som hellig i både shintoisme og buddhisme?",
+    "options": [
+      "Fuji-fjellet (Mount Fuji)",
+      "Mount Aso",
+      "Mount Takao",
+      "Mount Kita"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00Mjow"
+  },
+  {
+    "id": "myr-ost-43",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles åndene eller guddommene som bor i naturen, dyr og forfedre i japansk shintoisme?",
+    "options": [
+      "Brahman",
+      "Deva",
+      "Kami",
+      "Asura"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00Mzoy"
+  },
+  {
+    "id": "myr-ost-44",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter tempelbygningen der sikher samles til bønn og felles gratis måltid (langar)?",
+    "options": [
+      "Vihara",
+      "Pagode",
+      "Gurdwara",
+      "Mandir"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00NDoy"
+  },
+  {
+    "id": "myr-ost-45",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles den rituelle tilbedelsen eller ofringen av blomster, frukt og røkelse i et hinduistisk hjem eller tempel?",
+    "options": [
+      "Moksha",
+      "Yoga",
+      "Samsara",
+      "Puja"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00NToz"
+  },
+  {
+    "id": "myr-ost-46",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den viktigste høytiden i buddhismen, som feirer Buddhas fødsel, opplysning og død?",
+    "options": [
+      "Holi",
+      "Vesak",
+      "Diwali",
+      "Obon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00Njox"
+  },
+  {
+    "id": "myr-ost-47",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den enorme tempelbyen i Kambodsja som opprinnelig ble bygget som hinduistisk tempel før det ble buddhistisk?",
+    "options": [
+      "Potalapalasset",
+      "Bagan",
+      "Angkor Wat",
+      "Borobudur"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00Nzoy"
+  },
+  {
+    "id": "myr-ost-48",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken konfutsiansk dyd legger særlig vekt på respekt for foreldre og forfedre?",
+    "options": [
+      "Askesen",
+      "Fasten",
+      "Almissen",
+      "Barnlig pietet (respekt for eldre)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00ODoz"
+  },
+  {
+    "id": "myr-ost-49",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den tykke, blide «latterbuddhaen» med stor mage som ofte sees i kinesiske restauranter og templer (egentlig Budai)?",
+    "options": [
+      "Leende Buddha (Budai)",
+      "Dalai Lama",
+      "Siddhartha",
+      "Shiva"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC00OTow"
+  },
+  {
+    "id": "myr-ost-50",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket begrep i hinduismen betyr frigjøring fra gjenfødelsens kretsløp (tilsvarende nirvana i buddhismen)?",
+    "options": [
+      "Moksha",
+      "Maya",
+      "Atman",
+      "Karma"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01MDow"
+  },
+  {
+    "id": "myr-myt-26",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter skipet i norrøn mytologi som alltid har medvind og kan brettes sammen så det får plass i en lomme?",
+    "options": [
+      "Gokstad",
+      "Naglfar",
+      "Skibladner (Skidbladnir)",
+      "Ormen Lange"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yNjoy"
+  },
+  {
+    "id": "myr-myt-27",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter de to ulvene som jager solen og månen over himmelen i norrøn mytologi?",
+    "options": [
+      "Skoll og Hati",
+      "Fenris og Garm",
+      "Gere og Freke",
+      "Hugin og Munin"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yNzow"
+  },
+  {
+    "id": "myr-myt-28",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter den store gullringen til Odin som drypper åtte nye ringer av samme vekt hver niende natt?",
+    "options": [
+      "Andvaranaut",
+      "Draupner",
+      "Gjallarhorn",
+      "Brisingamen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yODox"
+  },
+  {
+    "id": "myr-myt-29",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter hornet som Heimdall skal blåse i for å varsle at Ragnarok har begynt?",
+    "options": [
+      "Gjallarhorn",
+      "Mjølner",
+      "Gungnir",
+      "Bifrost"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0yOTow"
+  },
+  {
+    "id": "myr-myt-30",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter urkuen i norrøn skapelseshistorie som fødte jotnen Yme med melken sin?",
+    "options": [
+      "Heidrun",
+      "Audhumbla",
+      "Særimne",
+      "Ratatosk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zMDox"
+  },
+  {
+    "id": "myr-myt-31",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter grisen i Valhall som blir slaktet og spist hver kveld, men våkner levende igjen neste morgen?",
+    "options": [
+      "Gullinbursti",
+      "Tanngrisnir",
+      "Hildisvini",
+      "Særimne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zMToz"
+  },
+  {
+    "id": "myr-myt-32",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva heter ekornet som løper opp og ned langs Yggdrasil og bringer sladder mellom ørnen i toppen og dragen Nidhogg ved roten?",
+    "options": [
+      "Hugin",
+      "Dvalin",
+      "Veðrfölnir",
+      "Ratatosk"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zMjoz"
+  },
+  {
+    "id": "myr-myt-33",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken gresk helt seilte med skipet «Argo» sammen med argonautene for å finne Det gylne skinn?",
+    "options": [
+      "Jason",
+      "Odyssevs",
+      "Persevs",
+      "Thesevs"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zMzow"
+  },
+  {
+    "id": "myr-myt-34",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem spilte så vakkert på lyren sin i gresk mytologi at han fikk lov til å gå ned i dødsriket for å hente sin døde kone Eurydike?",
+    "options": [
+      "Orfevs",
+      "Apollon",
+      "Pan",
+      "Hermes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zNDow"
+  },
+  {
+    "id": "myr-myt-35",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het det flergiftige sjøuhyret med mange hoder i gresk mytologi der det vokste ut to nye hoder hver gang ett ble hogget av?",
+    "options": [
+      "Kimæren",
+      "Skylla",
+      "Karybdis",
+      "Hydra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zNToz"
+  },
+  {
+    "id": "myr-myt-36",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvem var den greske gudinnen for seier, som også har gitt navn til et kjent sportsmerke?",
+    "options": [
+      "Iris",
+      "Atene",
+      "Hebe",
+      "Nike"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zNjoz"
+  },
+  {
+    "id": "myr-myt-37",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het det halve menneske, halvt bukk-vesenet i gresk mytologi som spilte på panfløyte i skogene?",
+    "options": [
+      "Kyklop",
+      "Pan (eller satyr)",
+      "Triton",
+      "Kentaur"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zNzox"
+  },
+  {
+    "id": "myr-myt-38",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het de ni gudinnene i gresk mytologi som inspirerte kunst, musikk, diktning og vitenskap?",
+    "options": [
+      "Furiene",
+      "Musene",
+      "Nymfer",
+      "Gratier"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zODox"
+  },
+  {
+    "id": "myr-myt-39",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken romersk gud har to ansikter som ser både fremover og bakover i tid (og har gitt navn til januar)?",
+    "options": [
+      "Saturn",
+      "Merkur",
+      "Mars",
+      "Janus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC0zOToz"
+  },
+  {
+    "id": "myr-myt-40",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het den romerske motparten til den greske dødsrikeguden Hades?",
+    "options": [
+      "Vulkan",
+      "Bacchus",
+      "Pluto",
+      "Neptun"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00MDoy"
+  },
+  {
+    "id": "myr-myt-41",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het den romerske gudinnen for visdom og krigskunst, tilsvarende greske Atene?",
+    "options": [
+      "Diana",
+      "Juno",
+      "Minerva",
+      "Ceres"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00MToy"
+  },
+  {
+    "id": "myr-myt-42",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het den romerske gudinnen for jakt og månen, tilsvarende greske Artemis?",
+    "options": [
+      "Diana",
+      "Venus",
+      "Proserpina",
+      "Vesta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00Mjow"
+  },
+  {
+    "id": "myr-myt-43",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken egyptisk gud hadde falkehode og var himmelens og kongemaktens gud (kjent for sitt beskyttende øye)?",
+    "options": [
+      "Horus",
+      "Set",
+      "Sobek",
+      "Anubis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00Mzow"
+  },
+  {
+    "id": "myr-myt-44",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hvilken egyptisk gud ble avbildet med ibishode og var guden for visdom og skrivekunst?",
+    "options": [
+      "Ra",
+      "Ptah",
+      "Osiris",
+      "Tot"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00NDoz"
+  },
+  {
+    "id": "myr-myt-45",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het det berømte sverdet til kong Arthur i britiske sagn?",
+    "options": [
+      "Gram",
+      "Sting",
+      "Excalibur",
+      "Durandal"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00NToy"
+  },
+  {
+    "id": "myr-myt-46",
+    "category": "Mytologi & religion",
+    "subcategory": "Mytologi",
+    "question": "Hva het trollmannen og rådgiveren til kong Arthur?",
+    "options": [
+      "Lancelot",
+      "Gandalf",
+      "Merlin",
+      "Gawain"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW15dC00Njoy"
+  },
+  {
+    "id": "myr-nat-26",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken krigersk mesoamerikansk sivilisasjon hadde hovedstaden Tenochtitlan der Mexico by ligger i dag?",
+    "options": [
+      "Mayaene",
+      "Inkaene",
+      "Aztekerne",
+      "Olmekerne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yNjoy"
+  },
+  {
+    "id": "myr-nat-27",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken berømt fjellby i Peru ble bygget av inkaene på 1400-tallet og kalles ofte «Inkaenes tapte by»?",
+    "options": [
+      "Machu Picchu",
+      "Chichén Itzá",
+      "Teotihuacán",
+      "Tikal"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yNzow"
+  },
+  {
+    "id": "myr-nat-28",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva het inkaenes hovedstad i Peru?",
+    "options": [
+      "Cusco",
+      "Quito",
+      "La Paz",
+      "Lima"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yODow"
+  },
+  {
+    "id": "myr-nat-29",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken berømt mayaby på Yucatánhalvøya i Mexico er kjent for den store trappepyramiden El Castillo?",
+    "options": [
+      "Nazca",
+      "Chichén Itzá",
+      "Machu Picchu",
+      "Tenochtitlan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0yOTox"
+  },
+  {
+    "id": "myr-nat-30",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter de store geoglyfene (tegningene i ørkenen) i Peru som forestiller dyr og geometriske figurer sett fra luften?",
+    "options": [
+      "Stonehenge",
+      "Nazcalinjene",
+      "Påskeøya-statuene",
+      "Machu Picchu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zMDox"
+  },
+  {
+    "id": "myr-nat-31",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter de gigantiske steinhodene (statuene) på Påskeøya (Rapa Nui) som representerer forfedre?",
+    "options": [
+      "Moai",
+      "Dolmen",
+      "Menhir",
+      "Totem"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zMTow"
+  },
+  {
+    "id": "myr-nat-32",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket folk er urfolket på New Zealand, kjent for tradisjonelle tatoveringer (ta moko) og krigsdansen haka?",
+    "options": [
+      "Aboriginer",
+      "Samer",
+      "Maorier",
+      "Inuitter"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zMjoy"
+  },
+  {
+    "id": "myr-nat-33",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles skapelsesberetningen og den åndelige tidsoppfatningen til Australias urbefolkning (aboriginer)?",
+    "options": [
+      "Drømmetiden (The Dreaming)",
+      "Nirvana",
+      "Valhall",
+      "Animisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zMzow"
+  },
+  {
+    "id": "myr-nat-34",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken rød sandsteinsklippe i Australia (Ayers Rock) er et svært hellig sted for den lokale urbefolkningen?",
+    "options": [
+      "Blue Mountains",
+      "Kata Tjuta",
+      "Uluru",
+      "Kakadu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zNDoy"
+  },
+  {
+    "id": "myr-nat-35",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva het gudinnen for solen i tradisjonell samisk mytologi?",
+    "options": [
+      "Horagalles",
+      "Rana Niejta",
+      "Mádderáhkká",
+      "Beaivi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zNToz"
+  },
+  {
+    "id": "myr-nat-36",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles de hellige offersteinene eller fjellformasjonene i samisk naturreligion?",
+    "options": [
+      "Lavvu",
+      "Noaide",
+      "Sieidi",
+      "Goahti"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zNjoy"
+  },
+  {
+    "id": "myr-nat-37",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket sjøuhyre eller gjenferd i norsk folketro seiler i en halv båt og varsler død på havet?",
+    "options": [
+      "Havmannen",
+      "Nøkken",
+      "Draugen",
+      "Kraken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zNzoy"
+  },
+  {
+    "id": "myr-nat-38",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva het det overnaturlige vesenet i nordisk folketro som satt på brystet til sovende folk og ga dem onde drømmer?",
+    "options": [
+      "Huldra",
+      "Vetten",
+      "Bysen",
+      "Mara (derav mareritt)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zODoz"
+  },
+  {
+    "id": "myr-nat-39",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket treblad eller firblad regnes i folketroen som et sjeldent lykketegn hvis man finner det med fire blader?",
+    "options": [
+      "Misteltein",
+      "Firkløver",
+      "Løvetann",
+      "Hestekastanje"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0zOTox"
+  },
+  {
+    "id": "myr-nat-40",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket stjernetegn tilhører personer som er født rundt begynnelsen av april (21. mars – 19. april)?",
+    "options": [
+      "Tyren",
+      "Fiskene",
+      "Tvillingene",
+      "Væren"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00MDoz"
+  },
+  {
+    "id": "myr-nat-41",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilke fire klassiske elementer fordeles de tolv stjernetegnene i astrologien mellom?",
+    "options": [
+      "Ild, jord, luft og vann",
+      "Tre, metall, ild og vann",
+      "Lys, mørke, luft og jord",
+      "Sol, måne, vind og stein"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00MTow"
+  },
+  {
+    "id": "myr-nat-42",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles det i nyåndelighet når man tolker tall (som fødselsdato eller bokstaver i navnet) for å finne personlighetstrekk?",
+    "options": [
+      "Frenologi",
+      "Kabalistikk",
+      "Astrologi",
+      "Numerologi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00Mjoz"
+  },
+  {
+    "id": "myr-nat-43",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken lilla krystall (kvarts) er svært populær innen krystallhealing og sies å gi ro og bedre søvn?",
+    "options": [
+      "Rosenkvarts",
+      "Ametyst",
+      "Tigerøye",
+      "Obsidian"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00Mzox"
+  },
+  {
+    "id": "myr-nat-44",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken rosa stein er kjent som «kjærlighetssteinen» innen krystallhealing?",
+    "options": [
+      "Ametyst",
+      "Turkis",
+      "Rosenkvarts",
+      "Jade"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00NDoy"
+  },
+  {
+    "id": "myr-nat-45",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles tørkede bunter av urten salvie som brennes i nyåndelige ritualer for å «rense» et rom for dårlig energi?",
+    "options": [
+      "Aromaterapi",
+      "Potpourri",
+      "Smudging (røkelse / salviebunt)",
+      "Moxa"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00NToy"
+  },
+  {
+    "id": "myr-nat-46",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gamle spådomskunsten der man leser fremtiden eller personligheten ut fra linjene i håndflaten?",
+    "options": [
+      "Grafologi",
+      "Kiromanti (håndlesing)",
+      "Frenologi",
+      "Kartomanti"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00Njox"
+  },
+  {
+    "id": "myr-nat-47",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket enkelt redskap av to L-formede metallpinner eller en Y-formet kvist brukes til å lete etter vannårer eller energi i bakken?",
+    "options": [
+      "Ønskekvist",
+      "Runestav",
+      "Kompass",
+      "Pendel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00Nzow"
+  },
+  {
+    "id": "myr-nat-48",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles den gamle europeiske troen på at man må banke i bordet for å ikke friste skjebnen når man sier noe positivt?",
+    "options": [
+      "Spise på en hestesko",
+      "Kaste salt over skulderen",
+      "Krysse fingrene",
+      "Bank i bordet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00ODoz"
+  },
+  {
+    "id": "myr-nat-49",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva skal man ifølge gammel overtro gjøre hvis man søler salt på bordet for å avverge ulykke?",
+    "options": [
+      "Kaste en klype salt over venstre skulder",
+      "Vaske bordet med eddik",
+      "Snu tallerkenen opp ned",
+      "Banke tre ganger i veggen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC00OTow"
+  },
+  {
+    "id": "myr-nat-50",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter de åtte årstidsfestene i Wicca og moderne nyhedendom (som inkluderer solverv og jevndøgn)?",
+    "options": [
+      "Dyrekretsen",
+      "Månekalenderen",
+      "Årshjulet (sabbater)",
+      "Solsyklusen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01MDoy"
+  },
+  {
+    "id": "myr-kri-51",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken norsk julesalme har teksten «Deilig er jorden, prektig er Guds himmel»?",
+    "options": [
+      "Glade jul",
+      "Jeg er så glad hver julekveld",
+      "Deilig er jorden",
+      "Et barn er født i Betlehem"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01MToy"
+  },
+  {
+    "id": "myr-kri-52",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken by i Norge har en domkirke som regnes som landets eldste bevarte domkirke fra 1100-tallet?",
+    "options": [
+      "Tromsø",
+      "Kristiansand",
+      "Oslo",
+      "Stavanger (Stavanger domkirke)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01Mjoz"
+  },
+  {
+    "id": "myr-kri-53",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het den romerske keiseren som på 300-tallet gjorde kristendommen lovlig i Romerriket med Milano-ediktet?",
+    "options": [
+      "Konstantin den store",
+      "Nero",
+      "Augustus",
+      "Julius Cæsar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01Mzow"
+  },
+  {
+    "id": "myr-kri-54",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter de fire bøkene i Det nye testamentet skrevet av Matteus, Markus, Lukas og Johannes?",
+    "options": [
+      "Salmenes bok",
+      "De fire evangeliene",
+      "De fire profetene",
+      "Apostelbrevene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01NDox"
+  },
+  {
+    "id": "myr-kri-55",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket kjent ordtak eller bud fra Jesus sier at man skal gjøre mot andre slik man vil at andre skal gjøre mot en selv?",
+    "options": [
+      "Bergprekenen",
+      "Fader vår",
+      "Den gylne regel",
+      "Misjonsbefalingen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01NToy"
+  },
+  {
+    "id": "myr-kri-56",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter de tre viktigste kristne høytidene i kirkeåret?",
+    "options": [
+      "Jul, nyttår og sankthans",
+      "Advent, pinse og allehelgen",
+      "Påske, faste og olsok",
+      "Jul, påske og pinse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01Njoz"
+  },
+  {
+    "id": "myr-kri-57",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles søndagen etter langfredag da kristne feirer at Jesus sto opp fra de døde?",
+    "options": [
+      "Første påskedag",
+      "Skjærtorsdag",
+      "Pinsedag",
+      "Palmesøndag"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01Nzow"
+  },
+  {
+    "id": "myr-kri-58",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvem var den første kristne martyren i Det nye testamentet, som ble steinet i Jerusalem?",
+    "options": [
+      "Jakob",
+      "Peter",
+      "Stefanus",
+      "Paulus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01ODoy"
+  },
+  {
+    "id": "myr-kri-59",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het mannen fra Kyrene som ifølge evangeliene ble tvunget til å hjelpe Jesus med å bære korset?",
+    "options": [
+      "Josef fra Arimatea",
+      "Simon fra Kyrene",
+      "Nikodemus",
+      "Barabbas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS01OTox"
+  },
+  {
+    "id": "myr-kri-60",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken fange ble satt fri av Pontius Pilatus i stedet for Jesus?",
+    "options": [
+      "Lasarus",
+      "Barabbas",
+      "Kaifas",
+      "Herodes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02MDox"
+  },
+  {
+    "id": "myr-kri-61",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter det verdenskjente kapellet i Vatikanet der kardinalene samles for å velge ny pave?",
+    "options": [
+      "Peterskapellet",
+      "Laterankapellet",
+      "Det sixtinske kapell",
+      "San Marco"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02MToy"
+  },
+  {
+    "id": "myr-kri-62",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken farge har røyken fra pipen på Det sixtinske kapell når kardinalene har blitt enige om en ny pave?",
+    "options": [
+      "Blå",
+      "Gul",
+      "Svart",
+      "Hvit"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02Mjoz"
+  },
+  {
+    "id": "myr-kri-63",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles det religiøse samfunnet i Norge som er kjent for sine mange sosiale institusjoner og gjenbruksbutikker («Fretex»)?",
+    "options": [
+      "Pinsebevegelsen",
+      "Kirkens Bymisjon",
+      "Frelsesarmeen",
+      "Kvekerne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02Mzoy"
+  },
+  {
+    "id": "myr-kri-64",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken kristen retning er kjent for å ikke døpe spedbarn, men praktisere voksendåp (troendes dåp)?",
+    "options": [
+      "Lutheranere",
+      "Katolikker",
+      "Ortodokse",
+      "Baptister (og pinsevenner)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02NDoz"
+  },
+  {
+    "id": "myr-kri-65",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het den norske presten og dikteren som skrev «Nordlands Trompet» og mange salmer på 1600-tallet?",
+    "options": [
+      "Dorothe Engelbretsdatter",
+      "Thomas Kingo",
+      "Petter Dass",
+      "Johan Nordahl Brun"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02NToy"
+  },
+  {
+    "id": "myr-kri-66",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het munken som oversatte Bibelen til tysk mens han gjemte seg på borgen Wartburg på 1500-tallet?",
+    "options": [
+      "Jean Calvin",
+      "Erasmus av Rotterdam",
+      "Ulrich Zwingli",
+      "Martin Luther"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02Njoz"
+  },
+  {
+    "id": "myr-kri-67",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva betyr ordet «korsfestelse» som symbol i kristendommen?",
+    "options": [
+      "Jesu fødsel",
+      "Jesu død og frelse",
+      "Jesu dåp",
+      "Verdens skapelse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02Nzox"
+  },
+  {
+    "id": "myr-kri-68",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken kvinne var den første til å møte den oppstandne Jesus ved den tomme graven ifølge Johannesevangeliet?",
+    "options": [
+      "Marta",
+      "Maria Magdalena",
+      "Elisabet",
+      "Salome"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02ODox"
+  },
+  {
+    "id": "myr-kri-69",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles det når brød og vin deles ut i en kristen gudstjeneste til minne om Jesu siste måltid?",
+    "options": [
+      "Dåp",
+      "Nattverd",
+      "Konfirmasjon",
+      "Velsignelse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS02OTox"
+  },
+  {
+    "id": "myr-kri-70",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket land har den største katolske befolkningen i verden?",
+    "options": [
+      "Spania",
+      "Brasil",
+      "Polen",
+      "Italia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03MDox"
+  },
+  {
+    "id": "myr-kri-71",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het den franske bondejenta som hevdet hun hørte stemmer fra Gud, ledet franske styrker og senere ble helgenkåret?",
+    "options": [
+      "Teresa av Ávila",
+      "Katarina av Siena",
+      "Jeanne d’Arc",
+      "Maria Stuart"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03MToy"
+  },
+  {
+    "id": "myr-kri-72",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken dato feires Allehelgensdag i Den norske kirke (første søndag i november)?",
+    "options": [
+      "Første søndag i november",
+      "1. desember",
+      "31. oktober",
+      "29. juli"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03Mjow"
+  },
+  {
+    "id": "myr-kri-73",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken helgen er opprinnelsen til figuren Santa Claus (julenissen)?",
+    "options": [
+      "Sankt Frans",
+      "Sankt Georg",
+      "Sankt Peter",
+      "Sankt Nikolas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03Mzoz"
+  },
+  {
+    "id": "myr-kri-74",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles den gamle latinske bibeloversettelsen fra 300–400-tallet som lenge var standard i den katolske kirke?",
+    "options": [
+      "Septuaginta",
+      "Codex Sinaiticus",
+      "King James Version",
+      "Vulgata"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03NDoz"
+  },
+  {
+    "id": "myr-kri-75",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken kristen filosof og kirkefader skrev «Bekjennelser» (Confessiones) på slutten av 300-tallet?",
+    "options": [
+      "Augustin",
+      "Martin Luther",
+      "Frans av Assisi",
+      "Thomas Aquinas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03NTow"
+  },
+  {
+    "id": "myr-jgi-51",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het de to byene som ifølge Første Mosebok ble ødelagt av ild og svovel fra himmelen?",
+    "options": [
+      "Babylon og Ninive",
+      "Jeriko og Betlehem",
+      "Sodoma og Gomorra",
+      "Tyrus og Sidon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01MToy"
+  },
+  {
+    "id": "myr-jgi-52",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva ble Lots kone forvandlet til da hun snudde seg og så tilbake på ødeleggelsen av Sodoma?",
+    "options": [
+      "En stein",
+      "En fugl",
+      "En busk",
+      "En saltstøtte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01Mjoz"
+  },
+  {
+    "id": "myr-jgi-53",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het bruden til Isak som møtte tjeneren til Abraham ved brønnen?",
+    "options": [
+      "Sara",
+      "Rakel",
+      "Rebekka",
+      "Lea"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01Mzoy"
+  },
+  {
+    "id": "myr-jgi-54",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken av patriarkene i Det gamle testamentet drømte om en stige som nådde helt opp til himmelen?",
+    "options": [
+      "Esau",
+      "Isak",
+      "Abraham",
+      "Jakob"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01NDoz"
+  },
+  {
+    "id": "myr-jgi-55",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvor var det lille spedbarnet Moses gjemt i en sivkurv før faraos datter fant ham?",
+    "options": [
+      "I Rødehavet",
+      "I elven Jordan",
+      "I Eufrat",
+      "I elven Nilen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01NToz"
+  },
+  {
+    "id": "myr-jgi-56",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva brant uten å bli fortært da Gud talte til Moses i ørkenen?",
+    "options": [
+      "Et oliventre",
+      "En tornebusk",
+      "Et telt",
+      "En varde"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01Njox"
+  },
+  {
+    "id": "myr-jgi-57",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvor mange landeplager sendte Gud over Egypt før farao lot israelittene dra?",
+    "options": [
+      "7",
+      "10",
+      "3",
+      "12"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01Nzox"
+  },
+  {
+    "id": "myr-jgi-58",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het den første kongen av Israel, som regjerte før David?",
+    "options": [
+      "Samuel",
+      "Josva",
+      "Salomo",
+      "Saul"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01ODoz"
+  },
+  {
+    "id": "myr-jgi-59",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket folkeslag tilhørte kjempen Goliat?",
+    "options": [
+      "Assyrerne",
+      "Egypterne",
+      "Babylonerne",
+      "Filisterne"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS01OToz"
+  },
+  {
+    "id": "myr-jgi-60",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken kiste i Det gamle testamentet inneholdt steintavlene med De ti bud?",
+    "options": [
+      "Salomos skrin",
+      "Paktens ark",
+      "Noahs ark",
+      "Tempelkisten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02MDox"
+  },
+  {
+    "id": "myr-jgi-61",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het den første boken i Det gamle testamentet (og Toraen)?",
+    "options": [
+      "Første Mosebok",
+      "Jobs bok",
+      "Josva",
+      "Salmenes bok"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02MTow"
+  },
+  {
+    "id": "myr-jgi-62",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter det sprø, flate brødet som jøder spiser under påskehøytiden pesach?",
+    "options": [
+      "Pita",
+      "Bagel",
+      "Matza",
+      "Challah"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02Mjoy"
+  },
+  {
+    "id": "myr-jgi-63",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles det flettede brødet som ofte spises på sabbaten i jødiske hjem?",
+    "options": [
+      "Laffa",
+      "Brioche",
+      "Challah",
+      "Matza"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02Mzoy"
+  },
+  {
+    "id": "myr-jgi-64",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles det tradisjonelle bukkehornet som det blåses i under den jødiske nyttårsfeiringen Rosh Hashana?",
+    "options": [
+      "Tallit",
+      "Shofar",
+      "Mezuza",
+      "Menora"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02NDox"
+  },
+  {
+    "id": "myr-jgi-65",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den lille kapselen med en bønnerull som mange jøder fester på dørkarmen hjemme?",
+    "options": [
+      "Tefillin",
+      "Dreidel",
+      "Kippa",
+      "Mezuza"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02NToz"
+  },
+  {
+    "id": "myr-jgi-66",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken lille firkantet snurrebass leker barn med under den jødiske lysfesten hanukka?",
+    "options": [
+      "Dreidel",
+      "Trommel",
+      "Topp",
+      "Yoyo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02Njow"
+  },
+  {
+    "id": "myr-jgi-67",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket land har verdens største muslimske befolkning?",
+    "options": [
+      "Saudi-Arabia",
+      "Egypt",
+      "Indonesia",
+      "Tyrkia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02Nzoy"
+  },
+  {
+    "id": "myr-jgi-68",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter trosbekjennelsen i islam: «Det finnes ingen gud utenom Gud, og Muhammed er hans sendebud»?",
+    "options": [
+      "Salah",
+      "Zakat",
+      "Hajj",
+      "Shahada"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02ODoz"
+  },
+  {
+    "id": "myr-jgi-69",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles de 114 kapitlene i Koranen?",
+    "options": [
+      "Surer",
+      "Salmer",
+      "Vers",
+      "Hadither"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS02OTow"
+  },
+  {
+    "id": "myr-jgi-70",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken retning må muslimer vende seg mot når de ber?",
+    "options": [
+      "Mot Medina",
+      "Mot Mekka (Qibla)",
+      "Mot øst",
+      "Mot Jerusalem"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03MDox"
+  },
+  {
+    "id": "myr-jgi-71",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles bønnesteppet som mange muslimer bruker når de ber?",
+    "options": [
+      "Koranstativ",
+      "Hijab",
+      "Bønneteppe",
+      "Tasbih"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03MToy"
+  },
+  {
+    "id": "myr-jgi-72",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het den første kona til profeten Muhammed, som også var den første som trodde på budskapet hans?",
+    "options": [
+      "Khadija",
+      "Zainab",
+      "Fatima",
+      "Aisha"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03Mjow"
+  },
+  {
+    "id": "myr-jgi-73",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles den rituelle vasken muslimer gjør før tidebønnen?",
+    "options": [
+      "Adhan",
+      "Ijma",
+      "Halal",
+      "Wudu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03Mzoz"
+  },
+  {
+    "id": "myr-jgi-74",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter kalenderåret 622 e.Kr. i islamsk historie, da Muhammed utvandret fra Mekka til Medina?",
+    "options": [
+      "Ramadan",
+      "Badr",
+      "Miraj",
+      "Hijra (år 1 i islamsk kalender)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03NDoz"
+  },
+  {
+    "id": "myr-jgi-75",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den mystiske og åndelige retningen innen islam som er kjent for poesi og virvlende dervisjer?",
+    "options": [
+      "Sufisme",
+      "Wahhabisme",
+      "Sjia",
+      "Sunni"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03NTow"
+  },
+  {
+    "id": "myr-ost-51",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den åttedelte veien i buddhismen som viser hvordan man skal leve for å slippe fri fra lidelse?",
+    "options": [
+      "Den edle åttedelte veien",
+      "De fem forskrifter",
+      "De fire sannheter",
+      "Den gyldne middelvei"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01MTow"
+  },
+  {
+    "id": "myr-ost-52",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvor ble Siddhartha Gautama født (i dagens Nepal)?",
+    "options": [
+      "Bodh Gaya",
+      "Varanasi",
+      "Lumbini",
+      "Katmandu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01Mjoy"
+  },
+  {
+    "id": "myr-ost-53",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva var Siddhartha Gautamas sosiale status før han forlot palasset for å søke sannheten?",
+    "options": [
+      "Munk",
+      "Prins",
+      "Kjøpmann",
+      "Fisker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01Mzox"
+  },
+  {
+    "id": "myr-ost-54",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles de to hovedretningene innen buddhismen?",
+    "options": [
+      "Shaivisme og vaishnavisme",
+      "Zen og shinto",
+      "Theravada og mahayana",
+      "Sunni og sjia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01NDoy"
+  },
+  {
+    "id": "myr-ost-55",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken indisk keiser på 200-tallet f.Kr. konverterte til buddhismen og spredte den over store deler av Asia?",
+    "options": [
+      "Harsha",
+      "Ashoka",
+      "Akbar",
+      "Chandragupta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01NTox"
+  },
+  {
+    "id": "myr-ost-56",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket land lever den nåværende 14. Dalai Lama i eksil i?",
+    "options": [
+      "India (Dharamsala)",
+      "Nepal",
+      "Thailand",
+      "Japan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01Njow"
+  },
+  {
+    "id": "myr-ost-57",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles det i buddhismen når en opplyst skikkelse velger å utsette sin egen nirvana for å hjelpe alle andre vesener?",
+    "options": [
+      "Bodhisattva",
+      "Guru",
+      "Lama",
+      "Arhat"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01Nzow"
+  },
+  {
+    "id": "myr-ost-58",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den store buddhistiske tempelhelligdommen på Java i Indonesia som er verdens største buddhistiske monument?",
+    "options": [
+      "Prambanan",
+      "Shwedagon",
+      "Angkor Wat",
+      "Borobudur"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01ODoz"
+  },
+  {
+    "id": "myr-ost-59",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken hinduistisk gudinne er gudinne for rikdom, lykke og skjønnhet, og feires særlig under Diwali?",
+    "options": [
+      "Saraswati",
+      "Kali",
+      "Lakshmi",
+      "Parvati"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC01OToy"
+  },
+  {
+    "id": "myr-ost-60",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken hinduistisk gudinne er gudinne for kunnskap, musikk og kunst, ofte avbildet med strengeinstrumentet veena?",
+    "options": [
+      "Saraswati",
+      "Radha",
+      "Durga",
+      "Lakshmi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02MDow"
+  },
+  {
+    "id": "myr-ost-61",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvem er skaperguden i den hinduistiske treenigheten Trimurti?",
+    "options": [
+      "Indra",
+      "Vishnu",
+      "Brahma",
+      "Shiva"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02MToy"
+  },
+  {
+    "id": "myr-ost-62",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvem er opprettholderen og beskytteren i Trimurti (som tar form som Rama og Krishna)?",
+    "options": [
+      "Vishnu",
+      "Ganesha",
+      "Shiva",
+      "Brahma"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02Mjow"
+  },
+  {
+    "id": "myr-ost-63",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvem er både ødeleggeren og fornyeren i hinduismen, ofte avbildet som «Dansens herre» (Nataraja)?",
+    "options": [
+      "Brahma",
+      "Shiva",
+      "Vishnu",
+      "Agni"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02Mzox"
+  },
+  {
+    "id": "myr-ost-64",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den hjelpsomme apeguden i det indiske eposet Ramayana?",
+    "options": [
+      "Hanuman",
+      "Ganesha",
+      "Garuda",
+      "Nandi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02NDow"
+  },
+  {
+    "id": "myr-ost-65",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles en åndelig lærer eller veileder i hinduisme og sikhisme?",
+    "options": [
+      "Imam",
+      "Guru",
+      "Rabbiner",
+      "Lama"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02NTox"
+  },
+  {
+    "id": "myr-ost-66",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvor mange menneskelige guruer hadde sikhismen etter Guru Nanak og før den hellige skriften overtok?",
+    "options": [
+      "12 til sammen",
+      "7 til sammen",
+      "5 til sammen",
+      "10 til sammen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02Njoz"
+  },
+  {
+    "id": "myr-ost-67",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles det felles gratis kjøkkenet og måltidet i alle sikh-templer der alle er velkomne uansett bakgrunn?",
+    "options": [
+      "Prasad",
+      "Puja",
+      "Sangat",
+      "Langar"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02Nzoz"
+  },
+  {
+    "id": "myr-ost-68",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles en selvmotsigende gåte (som «Hva er lyden av én hånd som klapper?») brukt i zen-buddhismen?",
+    "options": [
+      "Mantra",
+      "Sutra",
+      "Mandala",
+      "Koan"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02ODoz"
+  },
+  {
+    "id": "myr-ost-69",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den japanske shinto-gudinnen for solen, som den japanske keiserfamilien tradisjonelt regnes å nedstamme fra?",
+    "options": [
+      "Susanoo",
+      "Inari",
+      "Amaterasu",
+      "Izanami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC02OToy"
+  },
+  {
+    "id": "myr-ost-70",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken kinesisk kampsport og helseøvelse med langsomme, flytende bevegelser har røtter i taoistisk filosofi?",
+    "options": [
+      "Tai chi",
+      "Judo",
+      "Taekwondo",
+      "Karate"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03MDow"
+  },
+  {
+    "id": "myr-ost-71",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles det å bøye seg frem med samlede håndflater foran brystet som hilsen i India og i hinduistisk/buddhistisk tradisjon?",
+    "options": [
+      "Shalom",
+      "Salaam",
+      "Konnichiwa",
+      "Namaste"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03MToz"
+  },
+  {
+    "id": "myr-ost-72",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles de små håndbevegelsene (som tommel mot pekefinger) som ofte sees på Buddha-statuer og i yoga?",
+    "options": [
+      "Mudra",
+      "Asana",
+      "Mantra",
+      "Chakra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03Mjow"
+  },
+  {
+    "id": "myr-ost-73",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken by i India er kjent for den store religiøse festivalen Kumbh Mela ved elvene Ganges og Yamuna?",
+    "options": [
+      "Hyderabad",
+      "Prayagraj (Allahabad)",
+      "Chennai",
+      "Bengaluru"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03Mzox"
+  },
+  {
+    "id": "myr-ost-74",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter de tibetanske bønnesylindrene som troende snurrer på mens de går rundt hellige steder?",
+    "options": [
+      "Sutra-rull",
+      "Stupa",
+      "Mantra-trommel",
+      "Bønnehjul (bønnemølle)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03NDoz"
+  },
+  {
+    "id": "myr-ost-75",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter de fargerike tøystykkene med bønner som henger i fjellpass og ved templer i Tibet og Nepal?",
+    "options": [
+      "Thangkaer",
+      "Mandalaer",
+      "Khatas",
+      "Bønneflagg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03NToz"
+  },
+  {
+    "id": "myr-nat-51",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket kjent nordamerikansk urfolk bygget kjegleformede telt kalt «tipi» på prærien?",
+    "options": [
+      "Prærieindianere (som Sioux/Lakota)",
+      "Mayaer",
+      "Inuitter",
+      "Irokesere"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01MTow"
+  },
+  {
+    "id": "myr-nat-52",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket dyr var hellig og livsviktig både materielt og åndelig for præriefolkene i Nord-Amerika?",
+    "options": [
+      "Elg",
+      "Ulv",
+      "Bjørn",
+      "Bison (bøffel)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01Mjoz"
+  },
+  {
+    "id": "myr-nat-53",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva het inkaenes «knuteskrift» av fargede snorer som ble brukt til regnskap og fortellinger?",
+    "options": [
+      "Quipu",
+      "Hieroglyfer",
+      "Runer",
+      "Kileskrift"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01Mzow"
+  },
+  {
+    "id": "myr-nat-54",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken drikk laget av kakaobønner ble brukt i hellige ritualer og som verdimål hos mayaer og aztekere?",
+    "options": [
+      "Mate",
+      "Te",
+      "Kaffe",
+      "Sjokolade (kakao)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01NDoz"
+  },
+  {
+    "id": "myr-nat-55",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles troen på at alt i naturen – hele universet – er ett med Gud eller det guddommelige?",
+    "options": [
+      "Monoteisme",
+      "Agnostisisme",
+      "Panteisme",
+      "Ateisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01NToy"
+  },
+  {
+    "id": "myr-nat-56",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles det når en person sies å kunne se eller merke ting som skal skje i fremtiden eller på avstand?",
+    "options": [
+      "Placebo",
+      "Hypnose",
+      "Telepati",
+      "Klarsyn (synskhet)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01Njoz"
+  },
+  {
+    "id": "myr-nat-57",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles evnen til å overføre tanker direkte fra sinn til sinn uten ord eller tegn?",
+    "options": [
+      "Telepati",
+      "Astrologi",
+      "Telekinese",
+      "Klarsyn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01Nzow"
+  },
+  {
+    "id": "myr-nat-58",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles det i nyåndelighet eller parapsykologi hvis noen påstås å kunne flytte gjenstander bare med tankekraft?",
+    "options": [
+      "Astralprojeksjon",
+      "Levitasjon",
+      "Telekinese (psykokinese)",
+      "Telepati"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01ODoy"
+  },
+  {
+    "id": "myr-nat-59",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles et personlig stjernetegn-kart som regner ut planetenes stilling nøyaktig da du ble født?",
+    "options": [
+      "Almanakk",
+      "Horoskop (fødselshoroskop)",
+      "Runekast",
+      "Tarotlegg"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC01OTox"
+  },
+  {
+    "id": "myr-nat-60",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket stjernetegn i dyrekretsen har skålenes vekt som symbol?",
+    "options": [
+      "Steinbukken",
+      "Vannmannen",
+      "Skorpionen",
+      "Vekten"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02MDoz"
+  },
+  {
+    "id": "myr-nat-61",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket stjernetegn representeres av en kentaur med pil og bue?",
+    "options": [
+      "Væren",
+      "Løven",
+      "Skytten",
+      "Krepsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02MToy"
+  },
+  {
+    "id": "myr-nat-62",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket uttrykk stammer fra astrologien og brukes om en ny tidsalder med fred og åndelig oppvåkning (kjent fra musikalen «Hair»)?",
+    "options": [
+      "Løvens tidsalder",
+      "Vannmannens tidsalder (Age of Aquarius)",
+      "Gullalderen",
+      "Fiskenes tidsalder"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02Mjox"
+  },
+  {
+    "id": "myr-nat-63",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles det gamle nordiske skriftsystemet av rette streker som også brukes i moderne nyåndelig spådom?",
+    "options": [
+      "Runer",
+      "Ogham",
+      "Hieroglyfer",
+      "Kileskrift"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02Mzow"
+  },
+  {
+    "id": "myr-nat-64",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gamle gjenstanden i folketroen (av jern, formet som en U) man henger over døren for å gi lykke?",
+    "options": [
+      "Anker",
+      "Kors",
+      "Amulett",
+      "Hestesko"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02NDoz"
+  },
+  {
+    "id": "myr-nat-65",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken ukedag og tallkombinasjon regnes tradisjonelt som en ulykkesdag i vestlig folketro?",
+    "options": [
+      "Mandag den 7.",
+      "Fredag den 13.",
+      "Tirsdag den 13.",
+      "Søndag den 13."
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02NTox"
+  },
+  {
+    "id": "myr-nat-66",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvor mange års ulykke får man ifølge gammel overtro hvis man knuser et speil?",
+    "options": [
+      "7 år",
+      "10 år",
+      "3 år",
+      "13 år"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02Njow"
+  },
+  {
+    "id": "myr-nat-67",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva skal man ifølge gammel overtro unngå å gå under for ikke å få ulykke?",
+    "options": [
+      "Et tre",
+      "En buegang",
+      "En bro",
+      "En stige"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02Nzoz"
+  },
+  {
+    "id": "myr-nat-68",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken farge på en katt som krysser veien foran deg regnes mange steder i Vesten som et uheldig (eller magisk) tegn?",
+    "options": [
+      "Grå katt",
+      "Svart katt",
+      "Hvit katt",
+      "Rød katt"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02ODox"
+  },
+  {
+    "id": "myr-nat-69",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles en samling av ritualer og magi som i dag praktiseres i moderne heksetro og naturspiritualitet?",
+    "options": [
+      "Stoisisme",
+      "Alkymi",
+      "Heksekunst / Wicca",
+      "Gnostisisme"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC02OToy"
+  },
+  {
+    "id": "myr-nat-70",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den åndelige praksisen der man øver på å rette oppmerksomheten mot øyeblikket uten å dømme (ofte brukt mot stress)?",
+    "options": [
+      "Astrologi",
+      "Mindfulness (oppmerksomt nærvær)",
+      "Suggestopedi",
+      "Hypnose"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03MDox"
+  },
+  {
+    "id": "myr-nat-71",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gamle greske og middelalderske læren om å finne «De vises stein» og gjøre uedle metaller til gull?",
+    "options": [
+      "Kjemi",
+      "Astrologi",
+      "Alkymi",
+      "Kabbala"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03MToy"
+  },
+  {
+    "id": "myr-nat-72",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles de store, ofte mystiske formasjonene som dukker opp i kornåkre og som noen knytter til UFO-er eller jordenergi?",
+    "options": [
+      "Kornsirkler",
+      "Leylinjer",
+      "Geoglyfer",
+      "Steinsirkler"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03Mjow"
+  },
+  {
+    "id": "myr-nat-73",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken gudinne eller moderfigur brukes i moderne naturfilosofi og nyåndelighet som navn på jorden som en levende organisme?",
+    "options": [
+      "Gaia (Moder Jord)",
+      "Frøya",
+      "Atene",
+      "Isis"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03Mzow"
+  },
+  {
+    "id": "myr-nat-74",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gamle tradisjonen i Vest-Afrika og Karibia (blant annet på Haiti) som kombinerer afrikansk åndetro med katolske elementer?",
+    "options": [
+      "Santería",
+      "Candomblé",
+      "Voodoo (Vodou)",
+      "Rastafari"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03NDoy"
+  },
+  {
+    "id": "myr-nat-75",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket sagnomsust vesen i nordamerikansk folketro beskrives som en stor, hårete menneskelignende skapning i skogene?",
+    "options": [
+      "Chupacabra",
+      "Yeti",
+      "Bigfoot (Sasquatch)",
+      "Wendigo"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03NToy"
+  },
+  {
+    "id": "myr-kri-76",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken apostel og lege regnes tradisjonelt som forfatteren av det tredje evangeliet og Apostlenes gjerninger?",
+    "options": [
+      "Lukas",
+      "Markus",
+      "Johannes",
+      "Matteus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03Njow"
+  },
+  {
+    "id": "myr-kri-77",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het Jesu bror (eller nære slektning) som ble leder for den første kristne menigheten i Jerusalem?",
+    "options": [
+      "Filip",
+      "Bartolomeus",
+      "Jakob",
+      "Andreas"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03Nzoy"
+  },
+  {
+    "id": "myr-kri-78",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles de tre store høytidsdagene mellom palmesøndag og påskedag (skjærtorsdag, langfredag og påskeaften)?",
+    "options": [
+      "Fastelavn",
+      "Adventstiden",
+      "Den stille uke (påsketriduum)",
+      "Pinseuken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03ODoy"
+  },
+  {
+    "id": "myr-kri-79",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva het det første stedet der Jesus gikk på vannet ifølge evangeliene?",
+    "options": [
+      "Dødehavet",
+      "Genesaretsjøen",
+      "Rødehavet",
+      "Middelhavet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS03OTox"
+  },
+  {
+    "id": "myr-kri-80",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvor mange brød og fisker hadde en liten gutt med seg da Jesus mettet fem tusen mennesker?",
+    "options": [
+      "Fem brød og to fisker",
+      "Tre brød og fem fisker",
+      "Tolv brød og sju fisker",
+      "Sju brød og tre fisker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04MDow"
+  },
+  {
+    "id": "myr-kri-81",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket kjent uttrykk fra Bibelen kommer av at Jesus sa «Den som er uten synd blant dere, kan kaste den første...»?",
+    "options": [
+      "Dommen",
+      "Steinen",
+      "Lansen",
+      "Pilen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04MTox"
+  },
+  {
+    "id": "myr-kri-82",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter den store katedralen i London som er hovedsete for den anglikanske kirken og der britiske monarker krones?",
+    "options": [
+      "Sacré-Cœur",
+      "Notre-Dame",
+      "Westminster Abbey (og St. Paul’s)",
+      "Köln-katedralen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04Mjoy"
+  },
+  {
+    "id": "myr-kri-83",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken norsk salmedikter og biskop skrev blant annet «Å leva, det er å elska»?",
+    "options": [
+      "Elias Blix",
+      "Anders Hovden",
+      "M.B. Landstad",
+      "Svein Ellingsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04Mzox"
+  },
+  {
+    "id": "myr-kri-84",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken tidligere pave (1978–2005) kom fra Polen og var den første ikke-italienske paven på over 450 år?",
+    "options": [
+      "Frans",
+      "Johannes Paul II",
+      "Benedikt XVI",
+      "Paul VI"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04NDox"
+  },
+  {
+    "id": "myr-kri-85",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket kontinent kom pave Frans (valgt i 2013) fra?",
+    "options": [
+      "Asia",
+      "Europa",
+      "Afrika",
+      "Sør-Amerika (Argentina)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04NToz"
+  },
+  {
+    "id": "myr-kri-86",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles det når en person i den katolske kirken lever i kloster og avlegger løfte om fattigdom, lydighet og kyskhet?",
+    "options": [
+      "Kantor",
+      "Diakon",
+      "Munk eller nonne",
+      "Kardinal"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04Njoy"
+  },
+  {
+    "id": "myr-kri-87",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilket trossamfunn har sitt hovedkvarter i Salt Lake City i Utah og er kjent for Mormons bok?",
+    "options": [
+      "Kvekerne",
+      "Jehovas vitner",
+      "Jesu Kristi kirke av siste dagers hellige (mormonere)",
+      "Syvendedagsadventistene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04Nzoy"
+  },
+  {
+    "id": "myr-kri-88",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva kalles den gamle kristne skikken med å bruke fastelavnsris og spise fastelavnsboller før fastetiden begynner?",
+    "options": [
+      "Allehelgen",
+      "Mikkelsmess",
+      "Fastelavn",
+      "Kyndelsmesse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04ODoy"
+  },
+  {
+    "id": "myr-kri-89",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter hagen ved Oljeberget i Jerusalem der Jesus ba kvelden før han ble arrestert?",
+    "options": [
+      "Getsemane",
+      "Betania",
+      "Eden",
+      "Golgata"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS04OTow"
+  },
+  {
+    "id": "myr-kri-90",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hvilken svensk helgen fra 1300-tallet grunnla Birgittinerordenen i Vadstena?",
+    "options": [
+      "Sankt Lucia",
+      "Sankta Sunniva",
+      "Sankt Hallvard",
+      "Den hellige Birgitta"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS05MDoz"
+  },
+  {
+    "id": "myr-kri-91",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter Oslos egen skytshelgen fra middelalderen, som også er avbildet på Oslos byvåpen?",
+    "options": [
+      "Olav den hellige",
+      "Sankta Sunniva",
+      "Sankt Hallvard",
+      "Sankt Magnus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS05MToy"
+  },
+  {
+    "id": "myr-kri-92",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "Hva heter øya på Vestlandet som er knyttet til legenden om den irske kongsdatteren Sankta Sunniva?",
+    "options": [
+      "Veøy",
+      "Selja",
+      "Karmøy",
+      "Moster"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS05Mjox"
+  },
+  {
+    "id": "myr-kri-93",
+    "category": "Mytologi & religion",
+    "subcategory": "Kristendom",
+    "question": "På hvilket sted på Bømlo i Sunnhordland ble kristendommen vedtatt som lov i Norge rundt år 1024?",
+    "options": [
+      "Stiklestad",
+      "Eidsvoll",
+      "Moster (Mosterhamn)",
+      "Avaldsnes"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWtyaS05Mzoy"
+  },
+  {
+    "id": "myr-jgi-76",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het faren til kong David i Det gamle testamentet?",
+    "options": [
+      "Aron",
+      "Isai",
+      "Saul",
+      "Samuel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03Njox"
+  },
+  {
+    "id": "myr-jgi-77",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva het bror til Moses som ble Israels første øversteprest?",
+    "options": [
+      "Kaleb",
+      "Aron",
+      "Levi",
+      "Josva"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03Nzox"
+  },
+  {
+    "id": "myr-jgi-78",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken israelittisk leder førte folket inn i det lovede land etter at Moses døde?",
+    "options": [
+      "Josva",
+      "Samson",
+      "Gideon",
+      "Samuel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03ODow"
+  },
+  {
+    "id": "myr-jgi-79",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilken kvinne i Dommernes bok var både profet og dommer i Israel?",
+    "options": [
+      "Rut",
+      "Ester",
+      "Debora",
+      "Batseba"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS03OToy"
+  },
+  {
+    "id": "myr-jgi-80",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles den gamle jødiske tradisjonen der man bruker et sjal med frynser i hjørnene under bønn?",
+    "options": [
+      "Kippa",
+      "Mezuza",
+      "Tallit",
+      "Challah"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04MDoy"
+  },
+  {
+    "id": "myr-jgi-81",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles overgangsseremonien for en jødisk jente når hun fyller 12 år?",
+    "options": [
+      "Sukkot",
+      "Pesach",
+      "Bat mitzva",
+      "Bar mitzva"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04MToy"
+  },
+  {
+    "id": "myr-jgi-82",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den jødiske løvhyttefesten som feires om høsten til minne om ørkenvandringen?",
+    "options": [
+      "Hanukka",
+      "Purim",
+      "Sukkot",
+      "Pesach"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04Mjoy"
+  },
+  {
+    "id": "myr-jgi-83",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter den jødiske gravplassen eller gudstjenestehuset i Oslo som ble åpnet i 1920 i Calmeyers gate / Bergstien?",
+    "options": [
+      "Oslo Domkirke",
+      "Synagogen i Oslo (Det Mosaiske Trossamfund)",
+      "Trondheim synagoge",
+      "Rabbanat-huset"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04Mzox"
+  },
+  {
+    "id": "myr-jgi-84",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva kalles de 33 eller 99 perlene på et muslimsk bønnekjede brukt til å telle Guds navn?",
+    "options": [
+      "Tasbih (misbaha)",
+      "Minbar",
+      "Adhan",
+      "Mihrab"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04NDow"
+  },
+  {
+    "id": "myr-jgi-85",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter bønneropet som kaller muslimer til bønn fra moskeen?",
+    "options": [
+      "Adhan",
+      "Wudu",
+      "Zakat",
+      "Sura"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04NTow"
+  },
+  {
+    "id": "myr-jgi-86",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter måltidet muslimer spiser etter solnedgang for å bryte fasten under ramadan?",
+    "options": [
+      "Iftar",
+      "Suhoor",
+      "Halal",
+      "Eid"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04Njow"
+  },
+  {
+    "id": "myr-jgi-87",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hva heter de store islamske lovreglene og etiske normene basert på Koranen og profetens eksempel?",
+    "options": [
+      "Umma",
+      "Jihad",
+      "Sunna",
+      "Sharia"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04Nzoz"
+  },
+  {
+    "id": "myr-jgi-88",
+    "category": "Mytologi & religion",
+    "subcategory": "Jødedom, GT & Islam",
+    "question": "Hvilket arabisk ord brukes i islam om det verdensomspennende fellesskapet av alle muslimer?",
+    "options": [
+      "Hadith",
+      "Umma",
+      "Imam",
+      "Caliph"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLWpnaS04ODox"
+  },
+  {
+    "id": "myr-ost-76",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det enorme palasset i Lhasa i Tibet som var Dalai Lamas historiske residens?",
+    "options": [
+      "Taj Mahal",
+      "Den forbudte by",
+      "Potalapalasset",
+      "Angkor Wat"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03Njoy"
+  },
+  {
+    "id": "myr-ost-77",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles de seks månedene eller fem tingene troende sikher bærer på kroppen (blant annet uklipt hår, kam og stålarmbånd)?",
+    "options": [
+      "De fire sannheter",
+      "De fem søyler",
+      "De fem K-er",
+      "De ti bud"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03Nzoy"
+  },
+  {
+    "id": "myr-ost-78",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken indisk elv renner gjennom Delhi og møter Ganges ved Prayagraj (og er også hellig i hinduismen)?",
+    "options": [
+      "Yamuna",
+      "Godavari",
+      "Brahmaputra",
+      "Indus"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03ODow"
+  },
+  {
+    "id": "myr-ost-79",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter de to store indiske helteeposene i hinduismen?",
+    "options": [
+      "Mahabharata og Ramayana",
+      "Tao og I Ching",
+      "Veda og Upanishad",
+      "Iliaden og Odysseen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC03OTow"
+  },
+  {
+    "id": "myr-ost-80",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter helten i eposet Ramayana som må redde sin kone Sita fra demonkongen Ravana?",
+    "options": [
+      "Arjuna",
+      "Krishna",
+      "Shiva",
+      "Rama"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04MDoz"
+  },
+  {
+    "id": "myr-ost-81",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket tall er spesielt hellig i buddhismen når det gjelder Buddhas tre juveler (Buddha, Dharma og Sangha)?",
+    "options": [
+      "7",
+      "8",
+      "12",
+      "3"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04MToz"
+  },
+  {
+    "id": "myr-ost-82",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva betyr «Sangha» i buddhismens tre juveler?",
+    "options": [
+      "Fellesskapet av munker, nonner og troende",
+      "Læren til Buddha",
+      "Den opplyste",
+      "Meditasjonsputen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04Mjow"
+  },
+  {
+    "id": "myr-ost-83",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles en japansk zen-hage som hovedsakelig består av raket grus eller sand og nøye plasserte steiner?",
+    "options": [
+      "Bonsai-hage",
+      "Shinto-lund",
+      "Steinhage (karesansui)",
+      "Kirsebærhage"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04Mzoy"
+  },
+  {
+    "id": "myr-ost-84",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken kinesisk spådomsbok («Forvandlingenes bok») har vært sentral i både konfutsianisme og taoisme?",
+    "options": [
+      "Art of War",
+      "I Ching (Yijing)",
+      "Tao Te Ching",
+      "Kamasutra"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04NDox"
+  },
+  {
+    "id": "myr-ost-85",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den gamle japanske tradisjonen der familier minnes og hedrer forfedrenes ånder om sommeren?",
+    "options": [
+      "Hanami",
+      "Setsubun",
+      "Shichi-Go-San",
+      "Obon"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04NToz"
+  },
+  {
+    "id": "myr-ost-86",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken farge eller blomst symboliserer ofte de mange små lyktene som tennes under Diwali-festen?",
+    "options": [
+      "Fakler av bambus",
+      "Leirelamper med olje (diya)",
+      "Elektriske stjerner",
+      "Vokslys i staker"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04Njox"
+  },
+  {
+    "id": "myr-ost-87",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det buddhistiske prinsippet om at man skal unngå både ekstrem luksus og ekstrem selvpining?",
+    "options": [
+      "Karma",
+      "Nirvana",
+      "Dharma",
+      "Den gyldne middelvei"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04Nzoz"
+  },
+  {
+    "id": "myr-ost-88",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter de filosofiske skriftene i hinduismen som utforsker forholdet mellom sjelen (Atman) og verdenssjelen (Brahman)?",
+    "options": [
+      "Sutraene",
+      "Hadith",
+      "Puranas",
+      "Upanishadene"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04ODoz"
+  },
+  {
+    "id": "myr-ost-89",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva kalles en buddhistisk eller hinduistisk fortelling eller hellig tekst på sanskrit/pali (ofte med Buddhas taler)?",
+    "options": [
+      "Koan",
+      "Sutra",
+      "Mantra",
+      "Tanka"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC04OTox"
+  },
+  {
+    "id": "myr-ost-90",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilket land har verdens største antall buddhister i absolutte tall?",
+    "options": [
+      "Kina",
+      "Sri Lanka",
+      "Japan",
+      "Thailand"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC05MDow"
+  },
+  {
+    "id": "myr-ost-91",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter det hellige dyret som guden Shiva ofte rir på i hinduismen?",
+    "options": [
+      "Elefanten Airavata",
+      "Musen",
+      "Oksen Nandi",
+      "Ørnen Garuda"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC05MToy"
+  },
+  {
+    "id": "myr-ost-92",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hva heter den gamle koreanske og kinesiske praksisen for å balansere kroppens livsenergi med pust og rolige bevegelser?",
+    "options": [
+      "Qigong",
+      "Sumo",
+      "Kendo",
+      "Origami"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC05Mjow"
+  },
+  {
+    "id": "myr-ost-93",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken gudinne i hinduismen har ofte ti armer og bekjemper demoner (feires under Durga Puja)?",
+    "options": [
+      "Saraswati",
+      "Sita",
+      "Durga",
+      "Lakshmi"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC05Mzoy"
+  },
+  {
+    "id": "myr-ost-94",
+    "category": "Mytologi & religion",
+    "subcategory": "Østlige religioner",
+    "question": "Hvilken berømt statue på øya Lantau i Hongkong forestiller en sittende Buddha i bronse?",
+    "options": [
+      "Ushiku Daibutsu",
+      "Leshan Giant Buddha",
+      "Kamakura Daibutsu",
+      "Tian Tan Buddha (Big Buddha)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW9zdC05NDoz"
+  },
+  {
+    "id": "myr-nat-76",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter det snømannlignende sagnvesenet i Himalaya som også kalles «Den avskyelige snømannen»?",
+    "options": [
+      "Kraken",
+      "Yeti",
+      "Chupacabra",
+      "Bigfoot"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03Njox"
+  },
+  {
+    "id": "myr-nat-77",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket stjernetegn representeres av en krabbe?",
+    "options": [
+      "Vannmannen",
+      "Fiskene",
+      "Skorpionen",
+      "Krepsen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03Nzoz"
+  },
+  {
+    "id": "myr-nat-78",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket stjernetegn tilhører de som er født i midten av august (23. juli – 22. august)?",
+    "options": [
+      "Løven",
+      "Skytten",
+      "Krepsen",
+      "Jomfruen"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03ODow"
+  },
+  {
+    "id": "myr-nat-79",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvor mange dyretegn finnes det i den tradisjonelle kinesiske astrologiske syklusen (som Dragens år og Kaninens år)?",
+    "options": [
+      "8",
+      "10",
+      "16",
+      "12"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC03OToz"
+  },
+  {
+    "id": "myr-nat-80",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gamle tradisjonen i nordisk folketro om små underjordiske vesener som bor i hauger og fjell?",
+    "options": [
+      "Tusser / haugfolk (vetter)",
+      "Engler",
+      "Kentaurer",
+      "Gorgoner"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04MDow"
+  },
+  {
+    "id": "myr-nat-81",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket tre eller busk skulle man ifølge gammel folketro helst ikke hugge ned fordi gårdens skytsånd bodde i det?",
+    "options": [
+      "Einerbusken",
+      "Granhekken",
+      "Epletreet",
+      "Vardetreet / tuntreet"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04MToz"
+  },
+  {
+    "id": "myr-nat-82",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den grønne steinen som tradisjonelt har blitt regnet som hellig og lykkebringende i Kina og hos maoriene på New Zealand?",
+    "options": [
+      "Rav",
+      "Granat",
+      "Jade",
+      "Onyks"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04Mjoy"
+  },
+  {
+    "id": "myr-nat-83",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den gule, forsteinede kvaen som ofte brukes i smykker og amuletter, blant annet ved Østersjøen?",
+    "options": [
+      "Korall",
+      "Perle",
+      "Kvarts",
+      "Rav"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04Mzoz"
+  },
+  {
+    "id": "myr-nat-84",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles en gjenstand som bæres for å beskytte mot ondskap eller bringe hell og lykke?",
+    "options": [
+      "Amulett (talisman)",
+      "Relikvie",
+      "Krystallkule",
+      "Pendel"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04NDow"
+  },
+  {
+    "id": "myr-nat-85",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles en liten vekt i en snor som holdes i hånden og svinger for å svare ja/nei i alternativ behandling og spådom?",
+    "options": [
+      "Pendel",
+      "Tarot",
+      "Kompass",
+      "Ønskekvist"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04NTow"
+  },
+  {
+    "id": "myr-nat-86",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken farge forbindes vanligvis med rotchakraet (det nederste chakraet) i moderne chakralære?",
+    "options": [
+      "Gul",
+      "Blå",
+      "Lilla",
+      "Rød"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04Njoz"
+  },
+  {
+    "id": "myr-nat-87",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken farge forbindes vanligvis med hjertechakraet i moderne chakralære?",
+    "options": [
+      "Rød",
+      "Indigo",
+      "Oransje",
+      "Grønn"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04Nzoz"
+  },
+  {
+    "id": "myr-nat-88",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket sagnomsust kontinent eller rike skal ifølge Platon ha sunket i havet på én dag og én natt?",
+    "options": [
+      "Avalon",
+      "El Dorado",
+      "Atlantis",
+      "Lemuria"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04ODoy"
+  },
+  {
+    "id": "myr-nat-89",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva het den mytiske «gullbyen» i Sør-Amerika som spanske oppdagere lette forgjeves etter på 1500-tallet?",
+    "options": [
+      "Machu Picchu",
+      "Tenochtitlan",
+      "Atlantis",
+      "El Dorado"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC04OToz"
+  },
+  {
+    "id": "myr-nat-90",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles den gamle britiske og irske legenden om en liten grønnkledd skomaker-alv som gjemmer en gryte med gull ved enden av regnbuen?",
+    "options": [
+      "Goblin",
+      "Leprechaun",
+      "Púca",
+      "Nisse"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05MDox"
+  },
+  {
+    "id": "myr-nat-91",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter den meksikanske høytiden i starten av november der familier minnes sine avdøde med fargerike altre og hodeskaller av sukker?",
+    "options": [
+      "Día de los Muertos (De dødes dag)",
+      "Las Posadas",
+      "Cinco de Mayo",
+      "Halloween"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05MTow"
+  },
+  {
+    "id": "myr-nat-92",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken keltisk høstfest fra Irland og Skottland er den direkte forløperen til dagens Halloween?",
+    "options": [
+      "Beltane",
+      "Samhain",
+      "Lughnasadh",
+      "Imbolc"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05Mjox"
+  },
+  {
+    "id": "myr-nat-93",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles det i nyåndelighet når man samles i en ring for å synge, meditere eller sende ut gode intensjoner ved fullmåne?",
+    "options": [
+      "Sabbatsfeiring",
+      "Fullmåneseremoni / månesirkel",
+      "Nattverd",
+      "Vekkelsesmøte"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05Mzox"
+  },
+  {
+    "id": "myr-nat-94",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilken plante brukes tradisjonelt i Sør-Amerika (av sjamaner i Amazonas) i seremonielle brygg?",
+    "options": [
+      "Eukalyptus",
+      "Ayahuasca",
+      "Aloe vera",
+      "Ginseng"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05NDox"
+  },
+  {
+    "id": "myr-nat-95",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles troen på at sjelen eller bevisstheten kan forlate den fysiske kroppen mens man drømmer eller mediterer?",
+    "options": [
+      "Hypnose",
+      "Søvnparalyse",
+      "Ut-av-kroppen-opplevelse (astralreise)",
+      "Déjà vu"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05NToy"
+  },
+  {
+    "id": "myr-nat-96",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva heter det kjente uttrykket for følelsen av at man allerede har opplevd akkurat denne situasjonen før?",
+    "options": [
+      "Déjà vu",
+      "Telepati",
+      "Klarsyn",
+      "Karma"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05Njow"
+  },
+  {
+    "id": "myr-nat-97",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles de usynlige «energibanene» i landskapet som noen mener forbinder gamle hellige steder som Stonehenge og kirker?",
+    "options": [
+      "Leylinjer",
+      "Isotermer",
+      "Ekliptikken",
+      "Meridianer"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05Nzow"
+  },
+  {
+    "id": "myr-nat-98",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles den gamle europeiske tradisjonen med å lese fremtiden i bunnfallet i en kaffekopp eller tekopp?",
+    "options": [
+      "Tarot",
+      "Frenologi",
+      "Numerologi",
+      "Kaffespåing / tebladlesing (tasseografi)"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05ODoz"
+  },
+  {
+    "id": "myr-nat-99",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hvilket sagnomsust sjøuhyre fra nordisk folketro er en gigantisk blekksprut som kunne trekke hele skip ned i dypet?",
+    "options": [
+      "Midgardsormen",
+      "Kraken",
+      "Draugen",
+      "Nøkken"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC05OTox"
+  },
+  {
+    "id": "myr-nat-100",
+    "category": "Mytologi & religion",
+    "subcategory": "Naturtro & nyåndelighet",
+    "question": "Hva kalles en samling av tre- eller metallrør som henger i hagen og gir beroligende lyd i vinden (ofte brukt i feng shui)?",
+    "options": [
+      "Bønnehjul",
+      "Drømmefanger",
+      "Vindspill (wind chime)",
+      "Gongong"
+    ],
+    "addedAt": "2026-11-29",
+    "answerToken": "bXlyLW5hdC0xMDA6Mg=="
   }
 ]
