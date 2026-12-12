@@ -5598,5 +5598,3505 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "bWF0LXNvdHQtMTAwOjA="
+  },
+  {
+    "id": "mat-verden-101",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer matretten «Banh mi» (fylt baguett med asiatisk fyll) opprinnelig fra?",
+    "options": [
+      "Thailand",
+      "Vietnam",
+      "Japan",
+      "Filippinene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDE6MQ=="
+  },
+  {
+    "id": "mat-verden-102",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva betyr det spanske uttrykket «Chili con carne» direkte oversatt?",
+    "options": [
+      "Chili med kjøtt",
+      "Chili med ost",
+      "Chili med bønner",
+      "Chili med ris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDI6MA=="
+  },
+  {
+    "id": "mat-verden-103",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den berømte kjøttretten «Boeuf Bourguignon» fra?",
+    "options": [
+      "Sveits",
+      "Belgia",
+      "Frankrike",
+      "Østerrike"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDM6Mg=="
+  },
+  {
+    "id": "mat-verden-104",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den runde, flate brødleiven fra Midtøsten som har en lomme i midten til fyll?",
+    "options": [
+      "Naan",
+      "Focaccia",
+      "Tortilla",
+      "Pitabrød"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDQ6Mw=="
+  },
+  {
+    "id": "mat-verden-105",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type pasta er formet som små sløyfer eller sommerfugler?",
+    "options": [
+      "Penne",
+      "Fusilli",
+      "Farfalle",
+      "Rigatoni"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDU6Mg=="
+  },
+  {
+    "id": "mat-verden-106",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den indiske linsegryten som ofte serveres med ris eller brød?",
+    "options": [
+      "Dal",
+      "Samosa",
+      "Raita",
+      "Chutney"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDY6MA=="
+  },
+  {
+    "id": "mat-verden-107",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket område regnes som opprinnelsesstedet for kaken «Pavlova», oppkalt etter en russisk ballerina?",
+    "options": [
+      "Russland",
+      "Frankrike",
+      "Storbritannia",
+      "Australia og New Zealand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDc6Mw=="
+  },
+  {
+    "id": "mat-verden-108",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den italienske salaten laget av tomater, mozzarella og fersk basilikum?",
+    "options": [
+      "Caprese",
+      "Waldorf",
+      "Cæsar",
+      "Niçoise"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDg6MA=="
+  },
+  {
+    "id": "mat-verden-109",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den berømte retten «Haggis» fra?",
+    "options": [
+      "Irland",
+      "Skottland",
+      "Wales",
+      "England"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMDk6MQ=="
+  },
+  {
+    "id": "mat-verden-110",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter de sprø, trekantede frityrstekte indiske pirogene med krydret fyll?",
+    "options": [
+      "Pakora",
+      "Chapati",
+      "Samosa",
+      "Papadam"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTA6Mg=="
+  },
+  {
+    "id": "mat-verden-111",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken grønnsak er hovedingrediensen i den kjente tyrkiske retten «Imam bayildi»?",
+    "options": [
+      "Squash",
+      "Paprika",
+      "Artisjokk",
+      "Aubergine"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTE6Mw=="
+  },
+  {
+    "id": "mat-verden-112",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den meksikanske sausen som lages av blant annet chili, krydder og usøtet sjokolade?",
+    "options": [
+      "Salsa verde",
+      "Mole",
+      "Pico de gallo",
+      "Adobo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTI6MQ=="
+  },
+  {
+    "id": "mat-verden-113",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken by regnes som stedet der moderne «Döner kebab» i brød ble popularisert på 1970-tallet?",
+    "options": [
+      "Istanbul",
+      "Wien",
+      "Berlin",
+      "London"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTM6Mg=="
+  },
+  {
+    "id": "mat-verden-114",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den amerikanske retten av svinekjøtt som stekes sakte til det kan rives fra hverandre med gaffel?",
+    "options": [
+      "Pulled pork",
+      "Beef jerky",
+      "Corned beef",
+      "Sloppy joe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTQ6MA=="
+  },
+  {
+    "id": "mat-verden-115",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den kjente krydderblandingen «Garam masala» fra?",
+    "options": [
+      "Marokko",
+      "Thailand",
+      "Libanon",
+      "India"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTU6Mw=="
+  },
+  {
+    "id": "mat-verden-116",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den japanske soyabønnepastaen som brukes som base i en populær tradisjonell suppe?",
+    "options": [
+      "Wasabi",
+      "Miso",
+      "Teriyaki",
+      "Mirin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTY6MQ=="
+  },
+  {
+    "id": "mat-verden-117",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken frukt gir den karakteristiske smaken til en amerikansk «Key Lime Pie»?",
+    "options": [
+      "Sitron",
+      "Appelsin",
+      "Lime",
+      "Grapefrukt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTc6Mg=="
+  },
+  {
+    "id": "mat-verden-118",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter det italienske flate brødet som bakes i langpanne med olivenolje, havsalt og ofte rosmarin?",
+    "options": [
+      "Ciabatta",
+      "Grissini",
+      "Panettone",
+      "Focaccia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTg6Mw=="
+  },
+  {
+    "id": "mat-verden-119",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer retten «Rösti» (stekt kake av revet potet) opprinnelig fra?",
+    "options": [
+      "Sveits",
+      "Østerrike",
+      "Tyskland",
+      "Nederland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMTk6MA=="
+  },
+  {
+    "id": "mat-verden-120",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den franske paien med egg, fløte og bacon, oppkalt etter regionen Lorraine?",
+    "options": [
+      "Soufflé",
+      "Quiche Lorraine",
+      "Frittata",
+      "Croque Monsieur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjA6MQ=="
+  },
+  {
+    "id": "mat-verden-121",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken ingrediens gir «Wasabi» sin sterke, stikkende smak som kjennes i nesen?",
+    "options": [
+      "En type pepper",
+      "En tørket chili",
+      "En japansk rotplante",
+      "En type ingefær"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjE6Mg=="
+  },
+  {
+    "id": "mat-verden-122",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter det kjente bakverket fra Belgia som består av dype ruter og ofte serveres med melis, bær eller krem?",
+    "options": [
+      "Belgisk vaffel",
+      "Churros",
+      "Beignet",
+      "Strudel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjI6MA=="
+  },
+  {
+    "id": "mat-verden-123",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken region kommer den kjente krydrede risretten «Jollof rice» fra?",
+    "options": [
+      "Karibia",
+      "Sørøst-Asia",
+      "Midtøsten",
+      "Vest-Afrika"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjM6Mw=="
+  },
+  {
+    "id": "mat-verden-124",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den greske retten der kjøtt grilles på små spyd, ofte servert med pitabrød?",
+    "options": [
+      "Spanakopita",
+      "Souvlaki",
+      "Dolma",
+      "Kleftiko"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjQ6MQ=="
+  },
+  {
+    "id": "mat-verden-125",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type ost brukes tradisjonelt på en klassisk italiensk «Pizza Napoletana»?",
+    "options": [
+      "Cheddar",
+      "Gorgonzola",
+      "Mozzarella",
+      "Ricotta"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjU6Mg=="
+  },
+  {
+    "id": "mat-norsk-101",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken norsk julekake stekes ikke i ovn, men lages av smeltet sjokolade, kokosfett og kjeks?",
+    "options": [
+      "Delfiakake",
+      "Fyrstekake",
+      "Kransekake",
+      "Sachertorte"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwMTow"
+  },
+  {
+    "id": "mat-norsk-102",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken kjøttype er hovedingrediensen i tradisjonelle norske medisterkaker på julaften?",
+    "options": [
+      "Lam",
+      "Svin",
+      "Storfe",
+      "Rein"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwMjox"
+  },
+  {
+    "id": "mat-norsk-103",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske julekaken som stekes i et spesielt jern med rutemønster og spises flat og sprø?",
+    "options": [
+      "Berlinerkrans",
+      "Sandkake",
+      "Goro",
+      "Sirupssnipp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwMzoy"
+  },
+  {
+    "id": "mat-norsk-104",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken varm bærdrikk er en norsk klassiker på termosen under skitur i fjellet?",
+    "options": [
+      "Blåbærsaft",
+      "Eplegløgg",
+      "Bringebærte",
+      "Solbærtoddy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwNDoz"
+  },
+  {
+    "id": "mat-norsk-105",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken ferskvannsfisk er det vanligst å fiske i norske fjellvann og steke i panne med rømme?",
+    "options": [
+      "Ørret",
+      "Torsk",
+      "Makrell",
+      "Sei"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwNTow"
+  },
+  {
+    "id": "mat-norsk-106",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken frukt dyrkes det aller mest av i Hardanger?",
+    "options": [
+      "Pære",
+      "Eple",
+      "Plomme",
+      "Kirsebær"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwNjox"
+  },
+  {
+    "id": "mat-norsk-107",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den danske retten av stekt svin med sprø svor, som tilsvarer norsk juleribbe?",
+    "options": [
+      "Medisterpølse",
+      "Frikadeller",
+      "Flæskesteg",
+      "Leverpostei"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwNzoy"
+  },
+  {
+    "id": "mat-norsk-108",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket norsk meieriprodukt lages av syrnet fløte og serveres ofte til vafler og rømmegrøt?",
+    "options": [
+      "Kesam",
+      "Kefir",
+      "Kulturmelk",
+      "Rømme"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwODoz"
+  },
+  {
+    "id": "mat-norsk-109",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken rotgrønnsak er hovedingrediensen i tradisjonelle norske lomper?",
+    "options": [
+      "Potet",
+      "Gulrot",
+      "Kålrot",
+      "Pastinakk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEwOTow"
+  },
+  {
+    "id": "mat-norsk-110",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken norsk blåmuggost fra Tingvollost ble kåret til verdens beste ost i 2016?",
+    "options": [
+      "Norvegia",
+      "Kraftkar",
+      "Ridderost",
+      "Selbu Blå"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExMDox"
+  },
+  {
+    "id": "mat-norsk-111",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter det harde, sprø brødet fullt av små hull som er en klassiker i både Norge og Sverige?",
+    "options": [
+      "Polarbrød",
+      "Kavring",
+      "Knekkebrød",
+      "Loff"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExMToy"
+  },
+  {
+    "id": "mat-norsk-112",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket nordisk land er spesielt kjent for det sterke lakrisgodteriet «Salmiakki»?",
+    "options": [
+      "Danmark",
+      "Island",
+      "Norge",
+      "Finland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExMjoz"
+  },
+  {
+    "id": "mat-norsk-113",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske kaken med mørdeigsbunn, makronfyll av mandler og gittermønster på toppen?",
+    "options": [
+      "Fyrstekake",
+      "Kvæfjordkake",
+      "Suksessterte",
+      "Delfiakake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExMzow"
+  },
+  {
+    "id": "mat-norsk-114",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske middagsretten av små kuler laget av fiskefarse, ofte servert i hvit saus med karri?",
+    "options": [
+      "Fiskekaker",
+      "Fiskeboller",
+      "Fiskegrateng",
+      "Plukkfisk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExNDox"
+  },
+  {
+    "id": "mat-norsk-115",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den tradisjonelle norske julebaksten med rosiner, sukat og kardemomme som spises i skiver med smør og brunost?",
+    "options": [
+      "Vørterkake",
+      "Kneippbrød",
+      "Julekake",
+      "Rundstykke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExNToy"
+  },
+  {
+    "id": "mat-norsk-116",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter det søtlige, krydrede norske brødet som bakes med maltekstrakt og ofte spises til jul?",
+    "options": [
+      "Rugbrød",
+      "Kneippbrød",
+      "Polarbrød",
+      "Vørterkake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExNjoz"
+  },
+  {
+    "id": "mat-norsk-117",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket bær brukes til syltetøyet som tradisjonelt serveres til kjøttkaker i brun saus i Norge?",
+    "options": [
+      "Tyttebær",
+      "Blåbær",
+      "Bringebær",
+      "Solbær"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExNzow"
+  },
+  {
+    "id": "mat-norsk-118",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den klassiske norske hverdagsretten av stekte kaker av kjøttdeig i brun saus med poteter og ertestuing?",
+    "options": [
+      "Karbonader",
+      "Kjøttkaker",
+      "Frikadeller",
+      "Medisterkaker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExODox"
+  },
+  {
+    "id": "mat-norsk-119",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken urt er viktigst når man lager tradisjonell nordisk «Gravlaks»?",
+    "options": [
+      "Persille",
+      "Basilikum",
+      "Dill",
+      "Koriander"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTExOToy"
+  },
+  {
+    "id": "mat-norsk-120",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter de små ringformede norske julekakene som dyppes i eggehvite og perlesukker før steking?",
+    "options": [
+      "Sandkake",
+      "Goro",
+      "Serinakake",
+      "Berlinerkrans"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyMDoz"
+  },
+  {
+    "id": "mat-norsk-121",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket skalldyr er Norge kjent for å fiske kaldtvannsvarianten av i Barentshavet, og som ofte spises med majones på loff?",
+    "options": [
+      "Reker",
+      "Hummer",
+      "Østers",
+      "Blåskjell"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyMTow"
+  },
+  {
+    "id": "mat-norsk-122",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den tradisjonelle danske retten av stekte kjøttkaker laget av svin og kalv?",
+    "options": [
+      "Köttbullar",
+      "Frikadeller",
+      "Karbonader",
+      "Medisterkaker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyMjox"
+  },
+  {
+    "id": "mat-norsk-123",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken norsk grønnsak kalles også «Nordens appelsin» fordi den er rik på C-vitamin?",
+    "options": [
+      "Gulrot",
+      "Potet",
+      "Kålrot",
+      "Nepe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyMzoy"
+  },
+  {
+    "id": "mat-norsk-124",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den enkle norske desserten av loffskiver dyppet i egg og melk og stekt i panne med sukker og kanel?",
+    "options": [
+      "Tilslørte bondepiker",
+      "Riskrem",
+      "Rømmegrøt",
+      "Arme riddere"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyNDoz"
+  },
+  {
+    "id": "mat-norsk-125",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket kjent norsk brød er oppkalt etter den tyske legen og presten Sebastian Kneipp?",
+    "options": [
+      "Kneippbrød",
+      "Rugbrød",
+      "Speltbrød",
+      "Grovbrød"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyNTow"
+  },
+  {
+    "id": "mat-drikke-101",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken farge har skallet på druene som brukes til å lage vanlig rødvin?",
+    "options": [
+      "Grønne druer",
+      "Blå druer",
+      "Gule druer",
+      "Hvite druer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDE6MQ=="
+  },
+  {
+    "id": "mat-drikke-102",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den klassiske drinken laget av vodka, ferskenlikør, appelsinjuice og tranebærjuice?",
+    "options": [
+      "Cosmopolitan",
+      "Tequila Sunrise",
+      "Sex on the Beach",
+      "Mai Tai"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDI6Mg=="
+  },
+  {
+    "id": "mat-drikke-103",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land kommer det kjente amerikanske ølmerket «Budweiser» fra?",
+    "options": [
+      "Tyskland",
+      "Tsjekkia",
+      "Canada",
+      "USA"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDM6Mw=="
+  },
+  {
+    "id": "mat-drikke-104",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den grønne brennevinen med smak av anis og malurt som var beryktet på 1800-tallet?",
+    "options": [
+      "Absint",
+      "Pastis",
+      "Chartreuse",
+      "Ouzo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDQ6MA=="
+  },
+  {
+    "id": "mat-drikke-105",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvor mange liter rommer en standard vinflaske?",
+    "options": [
+      "0,5 liter",
+      "0,75 liter",
+      "1,0 liter",
+      "1,5 liter"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDU6MQ=="
+  },
+  {
+    "id": "mat-drikke-106",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken drink lages av tequila, appelsinjuice og grenadine slik at fargen ligner en soloppgang?",
+    "options": [
+      "Paloma",
+      "Margarita",
+      "Tequila Sunrise",
+      "Bloody Maria"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDY6Mg=="
+  },
+  {
+    "id": "mat-drikke-107",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter det norske statlige selskapet som har enerett på salg av vin og brennevin til forbrukere?",
+    "options": [
+      "Systembolaget",
+      "Alko",
+      "Bryggeriforeningen",
+      "Vinmonopolet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDc6Mw=="
+  },
+  {
+    "id": "mat-drikke-108",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken øltype er kjent for å være nesten svart, med smak av brent malt, kaffe og sjokolade?",
+    "options": [
+      "Stout",
+      "Pilsner",
+      "Hveteøl",
+      "Saison"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDg6MA=="
+  },
+  {
+    "id": "mat-drikke-109",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken fransk vinregion er berømt for kraftige rødviner laget av Cabernet Sauvignon og Merlot?",
+    "options": [
+      "Alsace",
+      "Bordeaux",
+      "Loire",
+      "Beaujolais"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMDk6MQ=="
+  },
+  {
+    "id": "mat-drikke-110",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken av de fire klassiske ingrediensene i øl gir ølet sin bitterhet og friske aroma?",
+    "options": [
+      "Malt",
+      "Gjær",
+      "Humle",
+      "Vann"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTA6Mg=="
+  },
+  {
+    "id": "mat-drikke-111",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den klassiske tiki-drinken med rom, mandelsirup og limejuice?",
+    "options": [
+      "Mojito",
+      "Daiquiri",
+      "Zombie",
+      "Mai Tai"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTE6Mw=="
+  },
+  {
+    "id": "mat-drikke-112",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land forbindes aller mest med rødvinsdruen «Malbec» i dag, selv om den opprinnelig er fransk?",
+    "options": [
+      "Argentina",
+      "Chile",
+      "Sør-Afrika",
+      "Australia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTI6MA=="
+  },
+  {
+    "id": "mat-drikke-113",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den klassiske drinken laget av gin, limejuice og sukkerlake?",
+    "options": [
+      "Negroni",
+      "Gimlet",
+      "French 75",
+      "Aviation"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTM6MQ=="
+  },
+  {
+    "id": "mat-drikke-114",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken frukt lages det franske brennevinet «Calvados» av?",
+    "options": [
+      "Pære",
+      "Plomme",
+      "Eple",
+      "Drue"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTQ6Mg=="
+  },
+  {
+    "id": "mat-drikke-115",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den tyske øltypen som er lys, uklar og brygges med mye hvete?",
+    "options": [
+      "Bock",
+      "Altbier",
+      "Kölsch",
+      "Weissbier"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTU6Mw=="
+  },
+  {
+    "id": "mat-drikke-116",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land kommer ølmerkene «Asahi» og «Sapporo» fra?",
+    "options": [
+      "Japan",
+      "Kina",
+      "Sør-Korea",
+      "Thailand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTY6MA=="
+  },
+  {
+    "id": "mat-drikke-117",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den musserende vinen fra Frankrike som lages på samme måte som champagne, men utenfor Champagne-regionen?",
+    "options": [
+      "Prosecco",
+      "Crémant",
+      "Cava",
+      "Sekt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTc6MQ=="
+  },
+  {
+    "id": "mat-drikke-118",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken brennevinstype lages vanligvis av korn eller potet og er kjent for å være klar og nøytral på smak?",
+    "options": [
+      "Rom",
+      "Gin",
+      "Vodka",
+      "Whisky"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTg6Mg=="
+  },
+  {
+    "id": "mat-drikke-119",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den grønne eller gule franske urtelikøren som opprinnelig ble laget av munker?",
+    "options": [
+      "Cointreau",
+      "Grand Marnier",
+      "Drambuie",
+      "Chartreuse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMTk6Mw=="
+  },
+  {
+    "id": "mat-drikke-120",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken drink består av champagne, gin, sitronjuice og sukkerlake?",
+    "options": [
+      "French 75",
+      "Mimosa",
+      "Bellini",
+      "Kir Royale"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjA6MA=="
+  },
+  {
+    "id": "mat-drikke-121",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket treslag brukes nesten alltid til å lage vinfat som gir smak av vanilje og krydder?",
+    "options": [
+      "Furu",
+      "Eik",
+      "Bjørk",
+      "Gran"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjE6MQ=="
+  },
+  {
+    "id": "mat-drikke-122",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken drue brukes til å lage den lette og fruktige rødvinen «Beaujolais» i Frankrike?",
+    "options": [
+      "Syrah",
+      "Tempranillo",
+      "Gamay",
+      "Zinfandel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjI6Mg=="
+  },
+  {
+    "id": "mat-drikke-123",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den meksikanske øldrinken med øl, limejuice, salt og gjerne chilisaus?",
+    "options": [
+      "Paloma",
+      "Sangrita",
+      "Margarita",
+      "Michelada"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjM6Mw=="
+  },
+  {
+    "id": "mat-drikke-124",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land ligger øverst på listen over verdens største vinprodusenter målt i volum de fleste år, i tett kamp med Frankrike?",
+    "options": [
+      "Italia",
+      "Spania",
+      "USA",
+      "Argentina"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjQ6MA=="
+  },
+  {
+    "id": "mat-drikke-125",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter det kjente ølmerket fra Bergen som ble grunnlagt i 1877?",
+    "options": [
+      "Mack",
+      "Hansa",
+      "Frydenlund",
+      "Dahls"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjU6MQ=="
+  },
+  {
+    "id": "mat-sott-101",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den norske melkesjokoladen med biter av sprø krokan formet som en rull?",
+    "options": [
+      "Daim",
+      "Firkløver",
+      "Krokanrull",
+      "Stratos"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTAxOjI="
+  },
+  {
+    "id": "mat-sott-102",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter de små, mørke frøene som ofte drysses på rundstykker eller loff?",
+    "options": [
+      "Sesamfrø",
+      "Sennepsfrø",
+      "Linfrø",
+      "Valmuefrø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTAyOjM="
+  },
+  {
+    "id": "mat-sott-103",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter sjokoladebaren med kjeks og karamell trukket i melkesjokolade som kommer med to pinner i hver pakke?",
+    "options": [
+      "Twix",
+      "Mars",
+      "KitKat",
+      "Lion"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTAzOjA="
+  },
+  {
+    "id": "mat-sott-104",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva kalles bryggemetoden der man heller varmt vann sakte i sirkler over kaffe i et papirfilter?",
+    "options": [
+      "Kokekaffe",
+      "Håndbrygg (pour over)",
+      "Presskanne",
+      "Espressomaskin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTA0OjE="
+  },
+  {
+    "id": "mat-sott-105",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken urt har nåleformede blader, dufter av furu og passer spesielt godt til lam og ovnsbakte poteter?",
+    "options": [
+      "Basilikum",
+      "Koriander",
+      "Rosmarin",
+      "Mynte"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTA1OjI="
+  },
+  {
+    "id": "mat-sott-106",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den italienske kaffekannen av aluminium som settes rett på kokeplaten for å brygge sterk kaffe?",
+    "options": [
+      "Chemex",
+      "Aeropress",
+      "Sifon",
+      "Mokkabrygger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTA2OjM="
+  },
+  {
+    "id": "mat-sott-107",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket kjent norsk halspastillmerke ble lansert i 1930 og er oppkalt etter operasangeren Ivar F. Andresen?",
+    "options": [
+      "IFA",
+      "Dent",
+      "Doc",
+      "Läkerol"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTA3OjA="
+  },
+  {
+    "id": "mat-sott-108",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken søt, klebrig frukt vokser på palmetrær og brukes ofte i konfekt eller som naturlig søtning?",
+    "options": [
+      "Fiken",
+      "Daddel",
+      "Aprikos",
+      "Plomme"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTA4OjE="
+  },
+  {
+    "id": "mat-sott-109",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket krydder består av små gule eller brune frø og brukes mye til sylting og i sennep?",
+    "options": [
+      "Korianderfrø",
+      "Fennikelfrø",
+      "Sennepsfrø",
+      "Anisfrø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTA5OjI="
+  },
+  {
+    "id": "mat-sott-110",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter det kjente svenske skumgodteriet som markedsføres som «Sveriges mest kjøpte bil»?",
+    "options": [
+      "Polly",
+      "Bassetts",
+      "Gott & Blandat",
+      "Ahlgrens biler"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTEwOjM="
+  },
+  {
+    "id": "mat-sott-111",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken type sjokolade inneholder vanligvis minst 70 prosent kakao?",
+    "options": [
+      "Mørk sjokolade",
+      "Melkesjokolade",
+      "Hvit sjokolade",
+      "Ruby-sjokolade"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTExOjA="
+  },
+  {
+    "id": "mat-sott-112",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den sprø blandingen av smeltet sukker og hakkede mandler eller nøtter som ofte drysses på iskrem?",
+    "options": [
+      "Marsipan",
+      "Krokan",
+      "Marengs",
+      "Fondant"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTEyOjE="
+  },
+  {
+    "id": "mat-sott-113",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den kalde kaffedrikken der grovmalt kaffe trekker i kaldt vann i 12 til 24 timer?",
+    "options": [
+      "Frappé",
+      "Espresso tonic",
+      "Cold brew",
+      "Cortado"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTEzOjI="
+  },
+  {
+    "id": "mat-sott-114",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den kjente norske sjokoladebaren fra Nidar som har skumfyll med banansmak inni?",
+    "options": [
+      "Stratos",
+      "Cuba",
+      "Troika",
+      "Hobby"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTE0OjM="
+  },
+  {
+    "id": "mat-sott-115",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket krydder legges ofte helt ned i gryteretter og supper for å gi smak, før bladene tas ut før servering?",
+    "options": [
+      "Laurbærblad",
+      "Salvie",
+      "Oregano",
+      "Timian"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTE1OjA="
+  },
+  {
+    "id": "mat-sott-116",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter kaffen som kokes opp i en liten kjele med sukker og serveres med kaffegruten i koppen?",
+    "options": [
+      "Espresso",
+      "Tyrkisk kaffe",
+      "Americano",
+      "Kopi luwak"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTE2OjE="
+  },
+  {
+    "id": "mat-sott-117",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter det kandiserte sitrusskallet som ofte brukes i norsk julekake sammen med rosiner?",
+    "options": [
+      "Korinter",
+      "Dadler",
+      "Sukat",
+      "Fiken"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTE3OjI="
+  },
+  {
+    "id": "mat-sott-118",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den høye, luftige italienske julekaken som er fylt med rosiner og kandisert frukt?",
+    "options": [
+      "Tiramisu",
+      "Cannoli",
+      "Amaretti",
+      "Panettone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTE4OjM="
+  },
+  {
+    "id": "mat-sott-119",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken plante brukes til å lage den friske, koffeinfrie urteteen «Peppermyntete»?",
+    "options": [
+      "Mynte",
+      "Sitronmelisse",
+      "Kamille",
+      "Lavendel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTE5OjA="
+  },
+  {
+    "id": "mat-sott-120",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den svenske godteriposen fra Malaco som blander søtt, salt og surt vingummi og lakris?",
+    "options": [
+      "PimPim",
+      "Gott & Blandat",
+      "Bilar",
+      "Djungelvrål"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTIwOjE="
+  },
+  {
+    "id": "mat-sott-121",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken krydderblanding består vanligvis av tørket chili, spisskummen, oregano og hvitløk til tex-mex-mat?",
+    "options": [
+      "Karri",
+      "Garam masala",
+      "Chilipulver",
+      "Herbes de Provence"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTIxOjI="
+  },
+  {
+    "id": "mat-sott-122",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den søte væsken man lager ved å koke opp like deler sukker og vann til bruk i drinker og desserter?",
+    "options": [
+      "Karamell",
+      "Melis",
+      "Sirup",
+      "Sukkerlake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTIyOjM="
+  },
+  {
+    "id": "mat-sott-123",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken blomst brukes ofte til å lage en mild, beroligende urtete uten koffein?",
+    "options": [
+      "Kamille",
+      "Løvetann",
+      "Rose",
+      "Solsikke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTIzOjA="
+  },
+  {
+    "id": "mat-sott-124",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter de fargerike sjokoladelinsene med peanøtt eller sjokolade inni, kjent fra reklamer med snakkende figurer?",
+    "options": [
+      "Smarties",
+      "M&M's",
+      "M",
+      "Non Stop"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTI0OjE="
+  },
+  {
+    "id": "mat-sott-125",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket krydder har en søtlig lakrissmak og ser ut som en liten stjerne med åtte spisser?",
+    "options": [
+      "Nellik",
+      "Allehånde",
+      "Stjerneanis",
+      "Muskat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTI1OjI="
+  },
+  {
+    "id": "mat-verden-126",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den berømte kjøtt- og bønneretten «Feijoada» fra?",
+    "options": [
+      "Brasil",
+      "Mexico",
+      "Argentina",
+      "Spania"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjY6MA=="
+  },
+  {
+    "id": "mat-verden-127",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den italienske retten av kalveskiver rullet med spekeskinke og salvie, som betyr «hopp i munnen»?",
+    "options": [
+      "Ossobuco",
+      "Saltimbocca",
+      "Piccata",
+      "Bistecca"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjc6MQ=="
+  },
+  {
+    "id": "mat-verden-128",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type sjømat er hovedingrediensen i en tradisjonell fransk «Coquilles Saint-Jacques»?",
+    "options": [
+      "Blåskjell",
+      "Østers",
+      "Kamskjell",
+      "Sjøkreps"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjg6Mg=="
+  },
+  {
+    "id": "mat-verden-129",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den meksikanske retten der sprø maischips dekkes med smeltet ost, jalapeños og salsa?",
+    "options": [
+      "Quesadilla",
+      "Fajitas",
+      "Burrito",
+      "Nachos"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMjk6Mw=="
+  },
+  {
+    "id": "mat-verden-130",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken ingrediens gir portugisisk «Piri-piri» sin sterke smak?",
+    "options": [
+      "Chili",
+      "Pepper",
+      "Ingefær",
+      "Hvitløk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzA6MA=="
+  },
+  {
+    "id": "mat-verden-131",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den japanske retten av ris formet som en trekant eller ball, ofte pakket inn i tang med fyll inni?",
+    "options": [
+      "Maki",
+      "Onigiri",
+      "Gyoza",
+      "Edamame"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzE6MQ=="
+  },
+  {
+    "id": "mat-verden-132",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type bønne er «Edamame», som ofte serveres lettsaltet som forrett på sushirestauranter?",
+    "options": [
+      "Grønne bønner",
+      "Kikerter",
+      "Soyabønner",
+      "Sukkererter"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzI6Mg=="
+  },
+  {
+    "id": "mat-verden-133",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den klassiske britiske retten av stekte pølser og potetmos i brun løksaus?",
+    "options": [
+      "Toad in the hole",
+      "Bubble and squeak",
+      "Ploughman's lunch",
+      "Bangers and mash"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzM6Mw=="
+  },
+  {
+    "id": "mat-verden-134",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den kjente krydrede pølsen «Chorizo» opprinnelig fra?",
+    "options": [
+      "Spania",
+      "Italia",
+      "Tyskland",
+      "Frankrike"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzQ6MA=="
+  },
+  {
+    "id": "mat-verden-135",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den libanesiske salaten som hovedsakelig består av finhakket persille, mynte, tomat og bulgur?",
+    "options": [
+      "Fattoush",
+      "Tabbouleh",
+      "Baba ganoush",
+      "Muhammara"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzU6MQ=="
+  },
+  {
+    "id": "mat-verden-136",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken grønnsak er hovedingrediensen i den midtøstenske dippen «Baba ganoush»?",
+    "options": [
+      "Kikerter",
+      "Squash",
+      "Aubergine",
+      "Rødbete"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzY6Mg=="
+  },
+  {
+    "id": "mat-verden-137",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den italienske retten av risboller fylt med ost eller ragù som paneres og friteres?",
+    "options": [
+      "Cannoli",
+      "Bruschetta",
+      "Polenta",
+      "Arancini"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzc6Mw=="
+  },
+  {
+    "id": "mat-verden-138",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket kornslag brukes til å lage den italienske retten «Polenta»?",
+    "options": [
+      "Mais",
+      "Hvete",
+      "Bygg",
+      "Ris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzg6MA=="
+  },
+  {
+    "id": "mat-verden-139",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den amerikanske sandwichen med tynne skiver stekt biff og smeltet ost i avlangt brød, kjent fra Philadelphia?",
+    "options": [
+      "Reuben sandwich",
+      "Philly cheesesteak",
+      "Sloppy joe",
+      "Po' boy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xMzk6MQ=="
+  },
+  {
+    "id": "mat-verden-140",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken region kommer den kjente retten «Couscous» (dampede semulegryn) opprinnelig fra?",
+    "options": [
+      "Hellas",
+      "India",
+      "Nord-Afrika",
+      "Mexico"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDA6Mg=="
+  },
+  {
+    "id": "mat-verden-141",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter de kinesiske fylte deigputene som dampes eller stekes, og som kalles «Gyoza» i Japan?",
+    "options": [
+      "Vårruller",
+      "Banh bao",
+      "Nudler",
+      "Dumplings"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDE6Mw=="
+  },
+  {
+    "id": "mat-verden-142",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken fisk brukes tradisjonelt i dressingen til en ekte «Cæsarsalat»?",
+    "options": [
+      "Ansjos",
+      "Tunfisk",
+      "Laks",
+      "Sild"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDI6MA=="
+  },
+  {
+    "id": "mat-verden-143",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den berømte franske forretten av snegler bakt i hvitløk- og persillesmør?",
+    "options": [
+      "Foie gras",
+      "Escargots",
+      "Confit de canard",
+      "Steak tartare"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDM6MQ=="
+  },
+  {
+    "id": "mat-verden-144",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken region kommer den krydrede lammepølsen «Merguez» opprinnelig fra?",
+    "options": [
+      "Tyskland",
+      "Polen",
+      "Nord-Afrika",
+      "Italia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDQ6Mg=="
+  },
+  {
+    "id": "mat-verden-145",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den meksikanske retten der strimlet kjøtt, løk og paprika serveres rykende varmt sammen med varme tortillas?",
+    "options": [
+      "Tostadas",
+      "Tamales",
+      "Chilaquiles",
+      "Fajitas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDU6Mw=="
+  },
+  {
+    "id": "mat-verden-146",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den kjente tyske kaken med sjokoladebunn, pisket krem og kirsebær?",
+    "options": [
+      "Schwarzwaldkake",
+      "Sachertorte",
+      "Apfelstrudel",
+      "Stollen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDY6MA=="
+  },
+  {
+    "id": "mat-verden-147",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den berømte eplekaken «Apfelstrudel» opprinnelig fra?",
+    "options": [
+      "Frankrike",
+      "Østerrike",
+      "Sveits",
+      "Nederland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDc6MQ=="
+  },
+  {
+    "id": "mat-verden-148",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den thailandske salaten laget av strimlet grønn papaya, chili, lime og peanøtter?",
+    "options": [
+      "Larb",
+      "Massaman",
+      "Som tam",
+      "Satay"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDg6Mg=="
+  },
+  {
+    "id": "mat-verden-149",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land forbindes mest med grillspydene «Satay» servert med peanøttsaus?",
+    "options": [
+      "Japan",
+      "Sør-Korea",
+      "Vietnam",
+      "Indonesia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNDk6Mw=="
+  },
+  {
+    "id": "mat-verden-150",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den italienske ovnsretten med skiver av aubergine lagt lagvis med tomatsaus og ost?",
+    "options": [
+      "Melanzane alla Parmigiana",
+      "Caprese",
+      "Panzanella",
+      "Minestrone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTA6MA=="
+  },
+  {
+    "id": "mat-norsk-126",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske julekaken som stekes i små, riflede metallformer av mørdeig?",
+    "options": [
+      "Serinakake",
+      "Sandkake",
+      "Goro",
+      "Krumkake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyNjox"
+  },
+  {
+    "id": "mat-norsk-127",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken norsk fisk kalles ofte «havets sølv» og ble tidligere saltet i tønner i store mengder langs kysten?",
+    "options": [
+      "Makrell",
+      "Laks",
+      "Sild",
+      "Torsk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyNzoy"
+  },
+  {
+    "id": "mat-norsk-128",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken saus serveres tradisjonelt til norsk «Saltkjøtt»?",
+    "options": [
+      "Bearnaise",
+      "Peppersaus",
+      "Brun saus",
+      "Løksaus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyODoz"
+  },
+  {
+    "id": "mat-norsk-129",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske julekaken som formes som små kuler, trykkes flate med gaffel og toppes med perlesukker og mandler?",
+    "options": [
+      "Serinakake",
+      "Pepperkake",
+      "Berlinerkrans",
+      "Fattigmann"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEyOTow"
+  },
+  {
+    "id": "mat-norsk-130",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket kjent norsk pålegg på tube ble lansert av Kavli i 1957 og finnes blant annet med skinke og bacon?",
+    "options": [
+      "Kaviar",
+      "Smøreost",
+      "Leverpostei",
+      "Makrell i tomat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzMDox"
+  },
+  {
+    "id": "mat-norsk-131",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den tykke suppen av gule erter og salt svinekjøtt som har lang tradisjon i Norden?",
+    "options": [
+      "Sodd",
+      "Lapskaus",
+      "Ertesuppe",
+      "Fiskesuppe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzMToy"
+  },
+  {
+    "id": "mat-norsk-132",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilke fisketyper brukes vanligvis i tradisjonelle norske «Fiskekaker»?",
+    "options": [
+      "Laks og ørret",
+      "Makrell og sild",
+      "Ål og kveite",
+      "Hyse og sei"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzMjoz"
+  },
+  {
+    "id": "mat-norsk-133",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter det kjente danske smørbrødet med rødspettefilet, reker, kaviar og asparges?",
+    "options": [
+      "Stjerneskud",
+      "Dyrlægens natmad",
+      "Sol over Gudhjem",
+      "Pariserbøf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzMzow"
+  },
+  {
+    "id": "mat-norsk-134",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den islandske tradisjonsretten av fermentert håkjerring (hai)?",
+    "options": [
+      "Skyr",
+      "Hákarl",
+      "Hangikjöt",
+      "Plokkfiskur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzNDox"
+  },
+  {
+    "id": "mat-norsk-135",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske julemiddagen som består av ribbe, medisterkake og julepølse på samme tallerken?",
+    "options": [
+      "Julebord",
+      "Mølje",
+      "Juletallerken",
+      "Pinnekjøtt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzNToy"
+  },
+  {
+    "id": "mat-norsk-136",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken liten, avlang norsk potetsort med gul farge regnes som en delikatesse til rakfisk og pinnekjøtt?",
+    "options": [
+      "Beate",
+      "Kerrs Pink",
+      "Asterix",
+      "Mandelpotet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzNjoz"
+  },
+  {
+    "id": "mat-norsk-137",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den svenske klassiske pølsen oppkalt etter byen Falun?",
+    "options": [
+      "Falukorv",
+      "Isterband",
+      "Prinskorv",
+      "Kassler"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzNzow"
+  },
+  {
+    "id": "mat-norsk-138",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket norsk pålegg lages av lever fra gris og spekk, og stekes i form?",
+    "options": [
+      "Servelat",
+      "Leverpostei",
+      "Salami",
+      "Sylte"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzODox"
+  },
+  {
+    "id": "mat-norsk-139",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter det tradisjonelle norske julepålegget laget av kokt, krydret svinekjøtt som legges i press?",
+    "options": [
+      "Lammerull",
+      "Fenalår",
+      "Sylte",
+      "Morrpølse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTEzOToy"
+  },
+  {
+    "id": "mat-norsk-140",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den populære norske kaken som bakes med revne gulrøtter, kanel og ostekrem på toppen?",
+    "options": [
+      "Krydderkake",
+      "Eplekake",
+      "Banankake",
+      "Gulrotkake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0MDoz"
+  },
+  {
+    "id": "mat-norsk-141",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket tilbehør serveres klassisk til stekt makrell om sommeren i Norge?",
+    "options": [
+      "Agurksalat og rømme",
+      "Tyttebær og brun saus",
+      "Ertestuing og bacon",
+      "Sennepssaus og kålrot"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0MTow"
+  },
+  {
+    "id": "mat-norsk-142",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den luftige kakebunnen av egg og sukker som er grunnlaget i en norsk bløtkake?",
+    "options": [
+      "Mørdeig",
+      "Sukkerbrød",
+      "Butterdeig",
+      "Vannbakkels"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0Mjox"
+  },
+  {
+    "id": "mat-norsk-143",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske ferskosten fra Tine laget av geitemelk og fløte i en trekantet eller rund boks?",
+    "options": [
+      "Jarlsberg",
+      "Norvegia",
+      "Snøfrisk",
+      "Ridderost"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0Mzoy"
+  },
+  {
+    "id": "mat-norsk-144",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske påleggsrullen laget av krydret lammekjøtt som sys sammen og legges i press til jul?",
+    "options": [
+      "Fenalår",
+      "Pinnekjøtt",
+      "Fårikål",
+      "Lammerull"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0NDoz"
+  },
+  {
+    "id": "mat-norsk-145",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket land kommer den moderne «Kanelbollen» (kanelbulle) opprinnelig fra på 1920-tallet?",
+    "options": [
+      "Sverige",
+      "Danmark",
+      "Finland",
+      "Island"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0NTow"
+  },
+  {
+    "id": "mat-norsk-146",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter det norske bakverket av gjærdeig uten fyll, som ofte deles i to og fylles med krem og syltetøy i februar?",
+    "options": [
+      "Skolebolle",
+      "Fastelavnsbolle",
+      "Skillingsbolle",
+      "Berlinerbolle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0Njox"
+  },
+  {
+    "id": "mat-norsk-147",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilket surt, rødt bær brukes ofte til å lage gelé som serveres til viltkjøtt og stek i Norge?",
+    "options": [
+      "Jordbær",
+      "Bringebær",
+      "Rips",
+      "Kirsebær"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0Nzoy"
+  },
+  {
+    "id": "mat-norsk-148",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den svenske retten av pannekake stekt i langpanne med biter av stekt flesk oppi?",
+    "options": [
+      "Raggmunk",
+      "Kroppkakor",
+      "Palt",
+      "Fläskpannkaka"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0ODoz"
+  },
+  {
+    "id": "mat-norsk-149",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hva heter den norske halvfastosten som har en karakteristisk oransje skorpe og mild, rund smak?",
+    "options": [
+      "Ridderost",
+      "Jarlsberg",
+      "Norvegia",
+      "Nøkkelost"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE0OTow"
+  },
+  {
+    "id": "mat-norsk-150",
+    "category": "Mat & Drikke",
+    "subcategory": "Norsk & nordisk mat",
+    "question": "Hvilken type fisk er «Brisling», som i mange tiår ble lagt på hermetikkboks i Stavanger?",
+    "options": [
+      "En liten torskefisk",
+      "En liten sildefisk",
+      "En ferskvannsfisk",
+      "En flatfisk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LW5vcnNrLTE1MDox"
+  },
+  {
+    "id": "mat-drikke-126",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den franske aperitiffen som lages av hvitvin og solbærlikør?",
+    "options": [
+      "Mimosa",
+      "Bellini",
+      "Kir",
+      "Spritz"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjY6Mg=="
+  },
+  {
+    "id": "mat-drikke-127",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken drink består av bourbon, mynte, sukker og knust is, og er kjent fra hesteløpet Kentucky Derby?",
+    "options": [
+      "Old Fashioned",
+      "Whiskey Sour",
+      "Manhattan",
+      "Mint Julep"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjc6Mw=="
+  },
+  {
+    "id": "mat-drikke-128",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken frukt smaker likørene «Curaçao» og «Cointreau» av?",
+    "options": [
+      "Appelsin",
+      "Sitron",
+      "Eple",
+      "Fersken"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjg6MA=="
+  },
+  {
+    "id": "mat-drikke-129",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den klassiske drinken laget av gin, tørr vermut og en liten syltet løk i stedet for oliven?",
+    "options": [
+      "Dry Martini",
+      "Gibson",
+      "Negroni",
+      "Gimlet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMjk6MQ=="
+  },
+  {
+    "id": "mat-drikke-130",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land kommer det kjente ølmerket «Tiger Beer» fra?",
+    "options": [
+      "Thailand",
+      "Vietnam",
+      "Singapore",
+      "Japan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzA6Mg=="
+  },
+  {
+    "id": "mat-drikke-131",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den tyske loven fra 1516 som sier at øl bare skal brygges av vann, malt og humle?",
+    "options": [
+      "Bryggeriloven",
+      "Ølforordningen",
+      "Maltloven",
+      "Renhetsloven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzE6Mw=="
+  },
+  {
+    "id": "mat-drikke-132",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken type vin er den berømte «Sauternes» fra Bordeaux i Frankrike?",
+    "options": [
+      "Søt hvitvin",
+      "Tørr rødvin",
+      "Musserende rosévin",
+      "Tørr hvitvin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzI6MA=="
+  },
+  {
+    "id": "mat-drikke-133",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den meksikanske brennevinen som i likhet med tequila lages av agave, men ofte har en røykfylt smak?",
+    "options": [
+      "Pisco",
+      "Mezcal",
+      "Cachaça",
+      "Rom"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzM6MQ=="
+  },
+  {
+    "id": "mat-drikke-134",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilke to søramerikanske land strides om opphavsretten til druebrennevinet «Pisco»?",
+    "options": [
+      "Mexico og Cuba",
+      "Argentina og Brasil",
+      "Peru og Chile",
+      "Colombia og Ecuador"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzQ6Mg=="
+  },
+  {
+    "id": "mat-drikke-135",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den mørke, sterke belgiske øltypen som brygges av munker i klostre?",
+    "options": [
+      "Pilsner",
+      "Kölsch",
+      "Lager",
+      "Trappistøl"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzU6Mw=="
+  },
+  {
+    "id": "mat-drikke-136",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken fransk rødvinsdrue er kjent under navnet «Shiraz» i Australia?",
+    "options": [
+      "Syrah",
+      "Merlot",
+      "Grenache",
+      "Malbec"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzY6MA=="
+  },
+  {
+    "id": "mat-drikke-137",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva er den øvre grensen for alkoholprosent i «alkoholfri» drikke etter norsk lov?",
+    "options": [
+      "2,5 prosent",
+      "0,7 prosent",
+      "4,7 prosent",
+      "1,5 prosent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzc6MQ=="
+  },
+  {
+    "id": "mat-drikke-138",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter drinken som lages av vodka og kaffelikør uten fløte?",
+    "options": [
+      "Espresso Martini",
+      "Mudslide",
+      "Black Russian",
+      "B-52"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzg6Mg=="
+  },
+  {
+    "id": "mat-drikke-139",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den skotske honning- og urtelikøren som er basert på skotsk whisky?",
+    "options": [
+      "Baileys",
+      "Amaretto",
+      "Frangelico",
+      "Drambuie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xMzk6Mw=="
+  },
+  {
+    "id": "mat-drikke-140",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilken gresk hvitvin er kjent for å være tilsatt harpiks fra furutrær?",
+    "options": [
+      "Retsina",
+      "Ouzo",
+      "Assyrtiko",
+      "Mavrodaphne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDA6MA=="
+  },
+  {
+    "id": "mat-drikke-141",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter det kjente nordnorske bryggeriet i Tromsø som ble grunnlagt i 1877?",
+    "options": [
+      "Hansa",
+      "Mack",
+      "Aass",
+      "Ringnes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDE6MQ=="
+  },
+  {
+    "id": "mat-drikke-142",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land kommer det kjente ølmerket «Tsingtao» fra?",
+    "options": [
+      "Japan",
+      "Sør-Korea",
+      "Kina",
+      "Taiwan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDI6Mg=="
+  },
+  {
+    "id": "mat-drikke-143",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den klassiske drinken laget av cognac, Cointreau og sitronjuice?",
+    "options": [
+      "French 75",
+      "Sazerac",
+      "Manhattan",
+      "Sidecar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDM6Mw=="
+  },
+  {
+    "id": "mat-drikke-144",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land er den blå vindruen «Tempranillo» mest kjent fra?",
+    "options": [
+      "Spania",
+      "Italia",
+      "Tyskland",
+      "Østerrike"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDQ6MA=="
+  },
+  {
+    "id": "mat-drikke-145",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den mørke italienske urtebitteren som ofte drikkes som digestif etter et måltid (f.eks. Fernet-Branca)?",
+    "options": [
+      "Limoncello",
+      "Fernet",
+      "Grappa",
+      "Sambuca"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDU6MQ=="
+  },
+  {
+    "id": "mat-drikke-146",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva kalles øltypen som gjæres ved lav temperatur og modnes kaldt, slik som vanlig pils?",
+    "options": [
+      "Ale",
+      "Stout",
+      "Lager",
+      "Porter"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDY6Mg=="
+  },
+  {
+    "id": "mat-drikke-147",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den amerikanske ølstilen som er kjent for å være fruktig, uklar og mindre bitter enn vanlig IPA?",
+    "options": [
+      "Pilsner",
+      "Bock",
+      "Schwarzbier",
+      "NEIPA"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDc6Mw=="
+  },
+  {
+    "id": "mat-drikke-148",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket land kommer rødvinsdruen «Pinotage» opprinnelig fra?",
+    "options": [
+      "Sør-Afrika",
+      "New Zealand",
+      "Chile",
+      "Australia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDg6MA=="
+  },
+  {
+    "id": "mat-drikke-149",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hva heter den meksikanske drinken som lages av tequila, grapefruktbrus og lime?",
+    "options": [
+      "Margarita",
+      "Paloma",
+      "Tequila Sunrise",
+      "Michelada"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNDk6MQ=="
+  },
+  {
+    "id": "mat-drikke-150",
+    "category": "Mat & Drikke",
+    "subcategory": "Vin, øl & drinker",
+    "question": "Hvilket bryggeri i Trondheim ble grunnlagt i 1856 og er kjent for sitt juleøl og pilsnerøl?",
+    "options": [
+      "Ringnes",
+      "Aass",
+      "E.C. Dahls",
+      "Hansa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LWRyaWtrZS0xNTA6Mg=="
+  },
+  {
+    "id": "mat-sott-126",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den norske sjokoladen fra Nidar som kombinerer mørk sjokolade med lakris?",
+    "options": [
+      "Troika",
+      "Cuba",
+      "Hobby",
+      "Nero"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTI2OjM="
+  },
+  {
+    "id": "mat-sott-127",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket krydder rives ofte ferskt fra en hel nøtt og brukes i hvit saus og potetmos?",
+    "options": [
+      "Muskatnøtt",
+      "Allehånde",
+      "Kardemomme",
+      "Nellik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTI3OjA="
+  },
+  {
+    "id": "mat-sott-128",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter kaffedrikken der man heller espresso over kaldt tonicvann med isbiter?",
+    "options": [
+      "Iskaffe",
+      "Espresso tonic",
+      "Cold brew",
+      "Affogato"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTI4OjE="
+  },
+  {
+    "id": "mat-sott-129",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket land kommer den kjente kjeks- og sjokoladestangen «KitKat» opprinnelig fra?",
+    "options": [
+      "USA",
+      "Sveits",
+      "Storbritannia",
+      "Belgia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTI5OjI="
+  },
+  {
+    "id": "mat-sott-130",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den franske avlange kaken av vannbakkelsdeig fylt med krem og toppet med glasur?",
+    "options": [
+      "Makron",
+      "Croissant",
+      "Mille-feuille",
+      "Éclair"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTMwOjM="
+  },
+  {
+    "id": "mat-sott-131",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken urt har en frisk smak av sitron og brukes ofte som pynt på desserter og i urtete?",
+    "options": [
+      "Sitronmelisse",
+      "Rosmarin",
+      "Timian",
+      "Salvie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTMxOjA="
+  },
+  {
+    "id": "mat-sott-132",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den tynne, sprø norske småkaken som lages av havregryn, sukker, smør og egg?",
+    "options": [
+      "Pepperkake",
+      "Havreflarn",
+      "Serinakake",
+      "Kokosmakron"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTMyOjE="
+  },
+  {
+    "id": "mat-sott-133",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken kaffebønnetype har mer koffein og kraftigere, bitrere smak enn Arabica?",
+    "options": [
+      "Liberica",
+      "Excelsa",
+      "Robusta",
+      "Geisha"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTMzOjI="
+  },
+  {
+    "id": "mat-sott-134",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter det myke, hvite skumgodteriet som ofte grilles på pinne over bål?",
+    "options": [
+      "Marengs",
+      "Fudge",
+      "Nougat",
+      "Marshmallows"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTM0OjM="
+  },
+  {
+    "id": "mat-sott-135",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den kjente franske krydderblandingen med tørkede urter som timian, rosmarin og oregano?",
+    "options": [
+      "Herbes de Provence",
+      "Garam masala",
+      "Ras el hanout",
+      "Five spice"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTM1OjA="
+  },
+  {
+    "id": "mat-sott-136",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter det svarte, saltlakris-godteriet fra Malaco som er formet som små fisker?",
+    "options": [
+      "Djungelvrål",
+      "Salt Sild",
+      "Lakrisbåter",
+      "Tyrkisk Peber"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTM2OjE="
+  },
+  {
+    "id": "mat-sott-137",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva kjennetegner godteriet «Tyrkisk Peber»?",
+    "options": [
+      "Myke sjokoladekarameller",
+      "Søte vingummibjørner",
+      "Sterke drops med salmiakkpulver inni",
+      "Hvite peppermyntepastiller"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTM3OjI="
+  },
+  {
+    "id": "mat-sott-138",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den britiske tradisjonen der man drikker te og spiser scones, smørbrød og kaker på ettermiddagen?",
+    "options": [
+      "Highland tea",
+      "Brunch",
+      "Supper",
+      "Afternoon tea"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTM4OjM="
+  },
+  {
+    "id": "mat-sott-139",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken frukt tørkes for å bli til «korinter» (som ligner på veldig små rosiner)?",
+    "options": [
+      "Små, steinfrie druer",
+      "Blåbær",
+      "Solbær",
+      "Tranebær"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTM5OjA="
+  },
+  {
+    "id": "mat-sott-140",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den runde italienske konfektkulen fra Ferrero med en hel hasselnøtt i midten og gullpapir utenpå?",
+    "options": [
+      "Lindor",
+      "Ferrero Rocher",
+      "Toblerone",
+      "After Eight"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQwOjE="
+  },
+  {
+    "id": "mat-sott-141",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken smak har fyllet i de tynne, firkantede sjokoladeplatene «After Eight»?",
+    "options": [
+      "Appelsin",
+      "Karamell",
+      "Peppermynte",
+      "Kaffe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQxOjI="
+  },
+  {
+    "id": "mat-sott-142",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den populære greske iskaffen som lages ved å riste pulverkaffe, sukker og vann med isbiter til det skummer?",
+    "options": [
+      "Affogato",
+      "Cold brew",
+      "Cortado",
+      "Frappé"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQyOjM="
+  },
+  {
+    "id": "mat-sott-143",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket krydder er tørket, malt rød frukt og brukes mye i ungarsk gulasj og spansk mat?",
+    "options": [
+      "Paprikapulver",
+      "Gurkemeie",
+      "Safran",
+      "Spisskummen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQzOjA="
+  },
+  {
+    "id": "mat-sott-144",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter de små, søte norske julekakene laget av eggehviter, sukker og revet kokos?",
+    "options": [
+      "Krumkaker",
+      "Kokosmakroner",
+      "Serinakaker",
+      "Havreflarn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQ0OjE="
+  },
+  {
+    "id": "mat-sott-145",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken type sukker er brunt og fuktig fordi det fortsatt inneholder melasse?",
+    "options": [
+      "Melis",
+      "Perlesukker",
+      "Brunt sukker",
+      "Raffinade"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQ1OjI="
+  },
+  {
+    "id": "mat-sott-146",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter de små, harde norske sukkertøyene med smak av lakris og kamfer som ser ut som små knuter?",
+    "options": [
+      "Kamferdrops",
+      "Kongen av Danmark",
+      "IFA",
+      "Knott"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQ2OjM="
+  },
+  {
+    "id": "mat-sott-147",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilken te-type lages av samme plante som svart te, men oksideres minst og har en lettere, friskere smak?",
+    "options": [
+      "Grønn te",
+      "Rooibos",
+      "Kamille-te",
+      "Peppermyntete"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQ3OjA="
+  },
+  {
+    "id": "mat-sott-148",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter den myke, smulete karamellen laget av sukker, smør og melk eller fløte?",
+    "options": [
+      "Krokan",
+      "Fudge",
+      "Marsipan",
+      "Lakris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQ4OjE="
+  },
+  {
+    "id": "mat-sott-149",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hvilket krydder består av tørkede bær som smaker som en blanding av kanel, nellik og muskat?",
+    "options": [
+      "Stjerneanis",
+      "Kardemomme",
+      "Allehånde",
+      "Koriander"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTQ5OjI="
+  },
+  {
+    "id": "mat-sott-150",
+    "category": "Mat & Drikke",
+    "subcategory": "Kaffe, krydder & søtsaker",
+    "question": "Hva heter kaffemaskin-typen som bruker små aluminiumskapsler for å brygge én kopp om gangen?",
+    "options": [
+      "Presskanne",
+      "Mokkabrygger",
+      "Kaffetrakter",
+      "Kapselmaskin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXNvdHQtMTUwOjM="
+  },
+  {
+    "id": "mat-verden-151",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den klassiske franske retten der andelår kokes sakte i sitt eget fett til kjøttet blir mørt?",
+    "options": [
+      "Confit de canard",
+      "Coq au vin",
+      "Boeuf Bourguignon",
+      "Cassoulet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTE6MA=="
+  },
+  {
+    "id": "mat-verden-152",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den tradisjonelle italienske grønnsaks- og bønnesuppen som ofte inneholder pasta eller ris?",
+    "options": [
+      "Ribollita",
+      "Minestrone",
+      "Stracciatella",
+      "Zuppa Toscana"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTI6MQ=="
+  },
+  {
+    "id": "mat-verden-153",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den amerikanske grillretten av svineribbe penslet med søt og syrlig grillsaus?",
+    "options": [
+      "Brisket",
+      "T-bone steak",
+      "Spareribs",
+      "Corn dog"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTM6Mg=="
+  },
+  {
+    "id": "mat-verden-154",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer det båtformede ostebrødet «Khachapuri» (ofte toppet med egg) opprinnelig fra?",
+    "options": [
+      "Armenia",
+      "Hellas",
+      "Tyrkia",
+      "Georgia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTQ6Mw=="
+  },
+  {
+    "id": "mat-verden-155",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den japanske retten der skiver av svinekjøtt paneres i sprø brødsmuler (panko) og friteres?",
+    "options": [
+      "Tonkatsu",
+      "Teriyaki",
+      "Sukiyaki",
+      "Yakitori"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTU6MA=="
+  },
+  {
+    "id": "mat-verden-156",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den kjente spanske spekeskinken som regnes som en av verdens mest eksklusive skinker?",
+    "options": [
+      "Prosciutto di Parma",
+      "Jamón Ibérico",
+      "Bresaola",
+      "Speck"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTY6MQ=="
+  },
+  {
+    "id": "mat-verden-157",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den franske varme sandwichen med skinke, ost og bechamelsaus, som kalles «Croque Madame» når den får speilegg på toppen?",
+    "options": [
+      "Panini",
+      "Club Sandwich",
+      "Croque Monsieur",
+      "Banh mi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTc6Mg=="
+  },
+  {
+    "id": "mat-verden-158",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den kjente kinesiske wokretten der biter av kylling stekes med peanøtter, chili og vårløk?",
+    "options": [
+      "Chop Suey",
+      "Char Siu",
+      "Mapo Tofu",
+      "Kung Pao"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTg6Mw=="
+  },
+  {
+    "id": "mat-verden-159",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken europeisk region er mest kjent for de små, krydrede kjøttpølsene «Cevapi»?",
+    "options": [
+      "Balkan",
+      "Skottland",
+      "Benelux",
+      "Den iberiske halvøy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNTk6MA=="
+  },
+  {
+    "id": "mat-verden-160",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den italienske kjøttsausen som kokes lenge med tomat, løk, gulrot og selleri, og ofte serveres til tagliatelle?",
+    "options": [
+      "Carbonara",
+      "Bolognese",
+      "Amatriciana",
+      "Arrabbiata"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjA6MQ=="
+  },
+  {
+    "id": "mat-verden-161",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type bakverk er «Burek», som er populært på Balkan og i Tyrkia og fylles med kjøtt, ost eller spinat?",
+    "options": [
+      "Gjærbolle",
+      "Butterdeigskjeks",
+      "Fylt filodeig",
+      "Stekt potetkake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjE6Mg=="
+  },
+  {
+    "id": "mat-verden-162",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den amerikanske retten av oksebryst som røykes eller stekes i mange timer i Texas-stil barbecue?",
+    "options": [
+      "Filet mignon",
+      "Carpaccio",
+      "Tartar",
+      "Brisket"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjI6Mw=="
+  },
+  {
+    "id": "mat-verden-163",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den sicilianske desserten som består av sprø, friterte deigrør fylt med søt ricottakrem?",
+    "options": [
+      "Cannoli",
+      "Tiramisu",
+      "Panna cotta",
+      "Zabaione"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjM6MA=="
+  },
+  {
+    "id": "mat-verden-164",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den kjente retten «Nasi Goreng» (stekt ris med krydder og egg) opprinnelig fra?",
+    "options": [
+      "Japan",
+      "Indonesia",
+      "Sør-Korea",
+      "India"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjQ6MQ=="
+  },
+  {
+    "id": "mat-verden-165",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den klassiske middelhavsretten der vinblader fylles med ris, urter og krydder?",
+    "options": [
+      "Moussaka",
+      "Souvlaki",
+      "Dolma",
+      "Spanakopita"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjU6Mg=="
+  },
+  {
+    "id": "mat-verden-166",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken grønnsak er hovedingrediensen sammen med fetaost i den greske paien «Spanakopita»?",
+    "options": [
+      "Aubergine",
+      "Squash",
+      "Brokkoli",
+      "Spinat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjY6Mw=="
+  },
+  {
+    "id": "mat-verden-167",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den klassiske britiske retten av indrefilet av okse pakket inn i soppblanding, spekeskinke og butterdeig?",
+    "options": [
+      "Beef Wellington",
+      "Shepherd's pie",
+      "Cornish pasty",
+      "Steak and kidney pie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjc6MA=="
+  },
+  {
+    "id": "mat-verden-168",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land har røttene til den krydrede, røkte oksekjøtt-delikatessen «Pastrami», som ble berømt i New York?",
+    "options": [
+      "Irland",
+      "Romania",
+      "Tyskland",
+      "Italia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjg6MQ=="
+  },
+  {
+    "id": "mat-verden-169",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den meksikanske retten der en stor hvetetortilla brettes helt sammen rundt fyll som ris, bønner og kjøtt?",
+    "options": [
+      "Taco",
+      "Quesadilla",
+      "Burrito",
+      "Nachos"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNjk6Mg=="
+  },
+  {
+    "id": "mat-verden-170",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den franske, kremete suppen som kokes på skallet fra skalldyr som hummer eller kreps?",
+    "options": [
+      "Bouillabaisse",
+      "Consommé",
+      "Vichyssoise",
+      "Bisque"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzA6Mw=="
+  },
+  {
+    "id": "mat-verden-171",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land har nasjonalretten «Koshari», som blander ris, linser, pasta, tomatsaus og sprøstekt løk?",
+    "options": [
+      "Egypt",
+      "Marokko",
+      "Libanon",
+      "Iran"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzE6MA=="
+  },
+  {
+    "id": "mat-verden-172",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter det tyske julebrødet som bakes med tørket frukt, nøtter og et tykt lag melis på toppen?",
+    "options": [
+      "Schwarzwaldkake",
+      "Stollen",
+      "Brezel",
+      "Apfelstrudel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzI6MQ=="
+  },
+  {
+    "id": "mat-verden-173",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den kjente sørstatsretten fra USA der reker serveres over kremet maisgrøt?",
+    "options": [
+      "Gumbo",
+      "Jambalaya",
+      "Shrimp and grits",
+      "Clam chowder"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzM6Mg=="
+  },
+  {
+    "id": "mat-verden-174",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken italiensk pastatype har et navn som betyr «små tunger» og ser ut som smale, flate bånd?",
+    "options": [
+      "Pappardelle",
+      "Bucatini",
+      "Rigatoni",
+      "Linguine"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzQ6Mw=="
+  },
+  {
+    "id": "mat-verden-175",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den japanske retten av små biter kylling grillet på trespyd med søt soyasaus?",
+    "options": [
+      "Yakitori",
+      "Tempura",
+      "Sashimi",
+      "Sukiyaki"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzU6MA=="
+  },
+  {
+    "id": "mat-verden-176",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den klassiske gryteretten fra Sør-Frankrike med hvite bønner, pølse, svinekjøtt og and?",
+    "options": [
+      "Cassoulet",
+      "Ratatouille",
+      "Bouillabaisse",
+      "Pot-au-feu"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzY6MA=="
+  },
+  {
+    "id": "mat-verden-177",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den søramerikanske grilltradisjonen som er spesielt berømt i Argentina og Uruguay?",
+    "options": [
+      "Ceviche",
+      "Asado",
+      "Feijoada",
+      "Empanada"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzc6MQ=="
+  },
+  {
+    "id": "mat-verden-178",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type sjømat er hovedingrediensen i amerikansk «Clam chowder»?",
+    "options": [
+      "Reker",
+      "Krabbe",
+      "Muslinger",
+      "Hummer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzg6Mg=="
+  },
+  {
+    "id": "mat-verden-179",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den japanske gryteretten der tynne skiver storfekjøtt og grønnsaker kokes i en søt soyasaus ved bordet?",
+    "options": [
+      "Ramen",
+      "Tempura",
+      "Udon",
+      "Sukiyaki"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xNzk6Mw=="
+  },
+  {
+    "id": "mat-verden-180",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter de tykke, hvite japanske hvetenudlene som ofte serveres i varm kraft?",
+    "options": [
+      "Udon",
+      "Soba",
+      "Ramen",
+      "Vermicelli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODA6MA=="
+  },
+  {
+    "id": "mat-verden-181",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den berømte retten «Kylling Kiev» (panert kyllingfilet fylt med hvitløkssmør) opprinnelig fra?",
+    "options": [
+      "Polen",
+      "Ukraina",
+      "Frankrike",
+      "Østerrike"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODE6MQ=="
+  },
+  {
+    "id": "mat-verden-182",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den italienske salaten fra Toscana laget av brødbiter, tomater, løk og olivenolje?",
+    "options": [
+      "Caprese",
+      "Waldorf",
+      "Panzanella",
+      "Fattoush"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODI6Mg=="
+  },
+  {
+    "id": "mat-verden-183",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken ingrediens blandes med pisket krem og jordbær i den klassiske engelske desserten «Eton Mess»?",
+    "options": [
+      "Butterdeig",
+      "Kjeks",
+      "Marsipan",
+      "Marengs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODM6Mw=="
+  },
+  {
+    "id": "mat-verden-184",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den meksikanske retten av maisdeig med fyll som pakkes inn i maisblader og dampes?",
+    "options": [
+      "Tamales",
+      "Enchiladas",
+      "Tostadas",
+      "Chilaquiles"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODQ6MA=="
+  },
+  {
+    "id": "mat-verden-185",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den kjente krydrede kjøttretten «Rendang» (kokt lenge i kokosmelk) opprinnelig fra?",
+    "options": [
+      "Thailand",
+      "Indonesia",
+      "Vietnam",
+      "India"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODU6MQ=="
+  },
+  {
+    "id": "mat-verden-186",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den klassiske spanske omeletten som lages av egg, poteter og løk?",
+    "options": [
+      "Frittata",
+      "Quiche",
+      "Tortilla española",
+      "Shakshuka"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODY6Mg=="
+  },
+  {
+    "id": "mat-verden-187",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer de små, tykke pannekakene «Blinis» (ofte servert med rømme og kaviar) opprinnelig fra?",
+    "options": [
+      "Sveits",
+      "Belgia",
+      "Nederland",
+      "Russland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODc6Mw=="
+  },
+  {
+    "id": "mat-verden-188",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den amerikanske sandwichen med saltet biff, surkål, sveitserost og dressing på ristet rugbrød?",
+    "options": [
+      "Reuben sandwich",
+      "Club sandwich",
+      "Philly cheesesteak",
+      "BLT"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODg6MA=="
+  },
+  {
+    "id": "mat-verden-189",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type melk brukes til å lage den klassiske italienske osten «Pecorino Romano»?",
+    "options": [
+      "Kumelk",
+      "Sauemelk",
+      "Geitemelk",
+      "Bøffelmelk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xODk6MQ=="
+  },
+  {
+    "id": "mat-verden-190",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den krydrede nudelsuppen med kokosmelk og karri som er svært populær i Malaysia og Singapore?",
+    "options": [
+      "Pho",
+      "Pad Thai",
+      "Laksa",
+      "Bibimbap"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTA6Mg=="
+  },
+  {
+    "id": "mat-verden-191",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den klassiske franske sausen av smør, eggeplommer, sjalottløk og estragon som ofte serveres til biff?",
+    "options": [
+      "Hollandaise",
+      "Bechamel",
+      "Velouté",
+      "Bearnaise"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTE6Mw=="
+  },
+  {
+    "id": "mat-verden-192",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den hvite franske grunnsausen av smør, mel og melk som blant annet brukes i lasagne?",
+    "options": [
+      "Bechamelsaus",
+      "Mornaysaus",
+      "Demiglace",
+      "Bordelaise"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTI6MA=="
+  },
+  {
+    "id": "mat-verden-193",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer de berømte små eggekrem-paiene «Pastel de nata» opprinnelig fra?",
+    "options": [
+      "Spania",
+      "Portugal",
+      "Italia",
+      "Hellas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTM6MQ=="
+  },
+  {
+    "id": "mat-verden-194",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den koreanske retten av tynne skiver marinert storfekjøtt som grilles eller stekes, og som betyr «ildkjøtt»?",
+    "options": [
+      "Kimchi",
+      "Bibimbap",
+      "Bulgogi",
+      "Japchae"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTQ6Mg=="
+  },
+  {
+    "id": "mat-verden-195",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken grønnsak er hovedingrediensen i den kjente tyske retten «Kartoffelsalat»?",
+    "options": [
+      "Kål",
+      "Rødbete",
+      "Sellerirot",
+      "Potet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTU6Mw=="
+  },
+  {
+    "id": "mat-verden-196",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den italienske retten av tynne skiver kalv eller kylling stekt med sitronsaft, smør og kapers?",
+    "options": [
+      "Piccata",
+      "Saltimbocca",
+      "Ossobuco",
+      "Carpaccio"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTY6MA=="
+  },
+  {
+    "id": "mat-verden-197",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilket land kommer den krydrede sørstatsretten «Jambalaya» (ris med kjøtt, pølse og reker) fra?",
+    "options": [
+      "Mexico",
+      "USA",
+      "Cuba",
+      "Brasil"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTc6MQ=="
+  },
+  {
+    "id": "mat-verden-198",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den kinesiske retten av svinekjøtt som glaseres i en rød, søt og salt grillsaus?",
+    "options": [
+      "Kung Pao",
+      "Dim sum",
+      "Char siu",
+      "Wonton"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTg6Mg=="
+  },
+  {
+    "id": "mat-verden-199",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hvilken type melk brukes tradisjonelt til å lage ekte italiensk «Mozzarella di Bufala»?",
+    "options": [
+      "Kumelk",
+      "Geitemelk",
+      "Sauemelk",
+      "Bøffelmelk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0xOTk6Mw=="
+  },
+  {
+    "id": "mat-verden-200",
+    "category": "Mat & Drikke",
+    "subcategory": "Verdens kjøkken",
+    "question": "Hva heter den britiske desserten laget av banan, kremfløte og karamell på kjeksbunn?",
+    "options": [
+      "Banoffee pie",
+      "Apple crumble",
+      "Sticky toffee pudding",
+      "Trifle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bWF0LXZlcmRlbi0yMDA6MA=="
   }
 ]

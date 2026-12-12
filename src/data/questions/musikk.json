@@ -11198,5 +11198,7005 @@
     ],
     "addedAt": "2026-11-29",
     "answerToken": "bXVzLWtsYS0xMDA6Mw=="
+  },
+  {
+    "id": "mus-norsk-101",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem slo gjennom i 2011 med den bergenske hiten «Ring meg»?",
+    "options": [
+      "Gabrielle",
+      "Astrid S",
+      "Sigrid",
+      "Dagny"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwMTow"
+  },
+  {
+    "id": "mus-norsk-102",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Den du veit» i 1981?",
+    "options": [
+      "Åge Aleksandersen",
+      "Marius Müller",
+      "Jahn Teigen",
+      "Henning Kvitnes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwMjox"
+  },
+  {
+    "id": "mus-norsk-103",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hva heter vokalisten i det norske popbandet a-ha?",
+    "options": [
+      "Magne Furuholmen",
+      "Pål Waaktaar-Savoy",
+      "Morten Harket",
+      "Jan Werner Danielsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwMzoy"
+  },
+  {
+    "id": "mus-norsk-104",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Når himmelen faller ned» og «Millimeter»?",
+    "options": [
+      "Kari Bremnes",
+      "Silje Nergaard",
+      "Ingrid Bjørnov",
+      "Anne Grete Preus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwNDoz"
+  },
+  {
+    "id": "mus-norsk-105",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken artist fra Lofoten synger «Riv i hjertet» og «Tilbake»?",
+    "options": [
+      "Sondre Justad",
+      "Daniel Kvammen",
+      "Trygve Skaug",
+      "Moddi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwNTow"
+  },
+  {
+    "id": "mus-norsk-106",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk indiepopband med Ingrid Helene Håvik som vokalist ga ut «Since Last Wednesday»?",
+    "options": [
+      "Kakkmaddafakka",
+      "Highasakite",
+      "Razika",
+      "Bernhoft"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwNjox"
+  },
+  {
+    "id": "mus-norsk-107",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist ga ut albumet «Ten Love Songs» og låten «White Foxes»?",
+    "options": [
+      "Ane Brun",
+      "Jenny Hval",
+      "Susanne Sundfør",
+      "Emilie Nicolas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwNzoy"
+  },
+  {
+    "id": "mus-norsk-108",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk sangerinne sang OL-hymnen «Se ilden lyse» under vinter-OL på Lillehammer i 1994?",
+    "options": [
+      "Elisabeth Andreassen",
+      "Hanne Krogh",
+      "Bettan",
+      "Sissel Kyrkjebø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwODoz"
+  },
+  {
+    "id": "mus-norsk-109",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk låtskriver og artist ga ut «Strongest» i 2017 og skrev Calvin Harris-hiten «How Deep Is Your Love»?",
+    "options": [
+      "Ina Wroldsen",
+      "Maria Mena",
+      "Julie Bergan",
+      "Samsaya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEwOTow"
+  },
+  {
+    "id": "mus-norsk-110",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «All This Time» og «You’re the Only One»?",
+    "options": [
+      "Lene Marlin",
+      "Maria Mena",
+      "Marion Ravn",
+      "Marit Larsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExMDox"
+  },
+  {
+    "id": "mus-norsk-111",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken artist fra Tromsø slo gjennom som tenåring med «Unforgivable Sinner» i 1998?",
+    "options": [
+      "Bertine Zetlitz",
+      "Anneli Drecker",
+      "Lene Marlin",
+      "Margaret Berger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExMToy"
+  },
+  {
+    "id": "mus-norsk-112",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk humortrio besto av Jahn Teigen, Herodes Falsk og Tom Mathisen?",
+    "options": [
+      "Gitarkameratene",
+      "Vazelina Bilopphøggers",
+      "Knutsen & Ludvigsen",
+      "Prima Vera"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExMjoz"
+  },
+  {
+    "id": "mus-norsk-113",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem skrev og sang kjente norske viser som «Du ska få en dag i mårå» og «Julekveldsvisa»?",
+    "options": [
+      "Alf Prøysen",
+      "Erik Bye",
+      "Vidar Sandbeck",
+      "Jakob Sande"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExMzow"
+  },
+  {
+    "id": "mus-norsk-114",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «La meg være ung» i 1964 og «Vi lever» i 1983?",
+    "options": [
+      "Nora Brockstedt",
+      "Wenche Myhre",
+      "Kirsti Sparboe",
+      "Anita Hegerland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExNDox"
+  },
+  {
+    "id": "mus-norsk-115",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken artist fra Vinje i Telemark ga ut suksessalbumet «Kveldssong for deg og meg» i 2004?",
+    "options": [
+      "Stein Torleif Bjella",
+      "Aslag Haugen",
+      "Odd Nordstoga",
+      "Valkyrien Allstars"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExNToy"
+  },
+  {
+    "id": "mus-norsk-116",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk rockeband er kjent for denimjakker, matrosluer og låter som «All My Friends Are Dead»?",
+    "options": [
+      "Kvelertak",
+      "Gluecifer",
+      "Motorpsycho",
+      "Turboneger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExNjoz"
+  },
+  {
+    "id": "mus-norsk-117",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk rockeband fra Trondheim ga ut albumene «Demon Box» og «Timothy’s Monster» på 1990-tallet?",
+    "options": [
+      "Motorpsycho",
+      "Dumdum Boys",
+      "Seigmen",
+      "Madrugada"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExNzow"
+  },
+  {
+    "id": "mus-norsk-118",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk rapper vant P3 Gull for «Årets låt» med «Alene» i 2017?",
+    "options": [
+      "Cezinando",
+      "Arif",
+      "Unge Ferrari",
+      "Kamelen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExODox"
+  },
+  {
+    "id": "mus-norsk-119",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Jeg glemmer deg aldri» til NRK-serien «Rådebank» i 2021?",
+    "options": [
+      "Synne Vo",
+      "Victoria Nadine",
+      "Emma Steinbakken",
+      "Amanda Delara"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTExOToy"
+  },
+  {
+    "id": "mus-norsk-120",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk DJ og produsent slo gjennom internasjonalt med remiksen av «Old Thing Back» i 2015?",
+    "options": [
+      "Kygo",
+      "Alan Walker",
+      "Seeb",
+      "Matoma"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyMDoz"
+  },
+  {
+    "id": "mus-norsk-121",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Arigato» i 2016 og «Kiss Somebody» sammen med Seeb?",
+    "options": [
+      "Julie Bergan",
+      "Astrid S",
+      "Dagny",
+      "Gabrielle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyMTow"
+  },
+  {
+    "id": "mus-norsk-122",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk visegruppe besto av Øystein Sunde, Halvdan Sivertsen, Jan Eggum og Lillebjørn Nilsen?",
+    "options": [
+      "Ballade!",
+      "Gitarkameratene",
+      "De Lillos",
+      "Vamp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyMjox"
+  },
+  {
+    "id": "mus-norsk-123",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem synger «Sånne som oss» og «Guttær»?",
+    "options": [
+      "Jo Nesbø",
+      "Jonas Fjeld",
+      "Henning Kvitnes",
+      "Ole Paus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyMzoy"
+  },
+  {
+    "id": "mus-norsk-124",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk rockeband fra Tønsberg ga ut «Metropolis» i 1995?",
+    "options": [
+      "Raga Rockers",
+      "Jokke & Valentinerne",
+      "deLillos",
+      "Seigmen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyNDoz"
+  },
+  {
+    "id": "mus-norsk-125",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist ga ut «Sjeiken 2015» og «Karantene»?",
+    "options": [
+      "TIX",
+      "Freddy Kalas",
+      "Staysman",
+      "Soppgirobygget"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyNTow"
+  },
+  {
+    "id": "mus-5060-101",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Blue Velvet» i 1963?",
+    "options": [
+      "Bobby Vinton",
+      "Frank Sinatra",
+      "Dean Martin",
+      "Tony Bennett"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTAxOjA="
+  },
+  {
+    "id": "mus-5060-102",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken Motown-gruppe sang «Dancing in the Street» i 1964?",
+    "options": [
+      "The Supremes",
+      "Martha and the Vandellas",
+      "The Ronettes",
+      "The Marvelettes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTAyOjE="
+  },
+  {
+    "id": "mus-5060-103",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken soulgruppe sang «Reach Out I’ll Be There» i 1966?",
+    "options": [
+      "The Temptations",
+      "The Drifters",
+      "Four Tops",
+      "The Platters"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTAzOjI="
+  },
+  {
+    "id": "mus-5060-104",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken jentegruppe sang «Leader of the Pack» i 1964?",
+    "options": [
+      "The Shirelles",
+      "The Crystals",
+      "The Chiffons",
+      "The Shangri-Las"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTA0OjM="
+  },
+  {
+    "id": "mus-5060-105",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Runaway» i 1961?",
+    "options": [
+      "Del Shannon",
+      "Roy Orbison",
+      "Buddy Holly",
+      "Gene Vincent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTA1OjA="
+  },
+  {
+    "id": "mus-5060-106",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Diana» (1957) og «Put Your Head on My Shoulder» (1959)?",
+    "options": [
+      "Neil Sedaka",
+      "Paul Anka",
+      "Bobby Darin",
+      "Frankie Avalon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTA2OjE="
+  },
+  {
+    "id": "mus-5060-107",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken kvinnelig kvartett sang «Mr. Sandman» i 1954?",
+    "options": [
+      "The Andrews Sisters",
+      "The McGuire Sisters",
+      "The Chordettes",
+      "The Lennon Sisters"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTA3OjI="
+  },
+  {
+    "id": "mus-5060-108",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Mack the Knife» i en berømt storbandversjon i 1959?",
+    "options": [
+      "Bing Crosby",
+      "Nat King Cole",
+      "Perry Como",
+      "Bobby Darin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTA4OjM="
+  },
+  {
+    "id": "mus-5060-109",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Sixteen Tons» i 1955?",
+    "options": [
+      "Tennessee Ernie Ford",
+      "Johnny Cash",
+      "Hank Williams",
+      "Marty Robbins"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTA5OjA="
+  },
+  {
+    "id": "mus-5060-110",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band hadde en instrumentalhit med «Tequila» i 1958, der bare dette ene ordet blir ropt?",
+    "options": [
+      "The Shadows",
+      "The Champs",
+      "The Ventures",
+      "The Surfaris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTEwOjE="
+  },
+  {
+    "id": "mus-5060-111",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket amerikansk surfrock-band ga ut instrumentalen «Wipe Out» i 1963?",
+    "options": [
+      "The Beach Boys",
+      "Jan and Dean",
+      "The Surfaris",
+      "The Tornadoes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTExOjI="
+  },
+  {
+    "id": "mus-5060-112",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Do Wah Diddy Diddy» i 1964?",
+    "options": [
+      "The Hollies",
+      "The Searchers",
+      "Herman’s Hermits",
+      "Manfred Mann"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTEyOjM="
+  },
+  {
+    "id": "mus-5060-113",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band sang «She’s Not There» (1964) og «Time of the Season» (1968)?",
+    "options": [
+      "The Zombies",
+      "The Kinks",
+      "The Yardbirds",
+      "The Troggs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTEzOjA="
+  },
+  {
+    "id": "mus-5060-114",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket tegneserieband sto bak megahiten «Sugar, Sugar» i 1969?",
+    "options": [
+      "The Monkees",
+      "The Archies",
+      "The Banana Splits",
+      "The Partridge Family"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTE0OjE="
+  },
+  {
+    "id": "mus-5060-115",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken britisk soulgruppe sang «Build Me Up Buttercup» i 1968?",
+    "options": [
+      "The Four Tops",
+      "The Tremeloes",
+      "The Foundations",
+      "The Equals"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTE1OjI="
+  },
+  {
+    "id": "mus-5060-116",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang en berømt rockeversjon av «With a Little Help from My Friends» på Woodstock i 1969?",
+    "options": [
+      "Eric Burdon",
+      "Rod Stewart",
+      "Steve Winwood",
+      "Joe Cocker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTE2OjM="
+  },
+  {
+    "id": "mus-5060-117",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang countryhiten «King of the Road» i 1965?",
+    "options": [
+      "Roger Miller",
+      "Glen Campbell",
+      "Willie Nelson",
+      "Merle Haggard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTE3OjA="
+  },
+  {
+    "id": "mus-5060-118",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Wichita Lineman» i 1968?",
+    "options": [
+      "Johnny Cash",
+      "Glen Campbell",
+      "Kris Kristofferson",
+      "Waylon Jennings"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTE4OjE="
+  },
+  {
+    "id": "mus-5060-119",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «I’m Sorry» (1960) og juleklassikeren «Rockin’ Around the Christmas Tree» (1958)?",
+    "options": [
+      "Connie Francis",
+      "Patsy Cline",
+      "Brenda Lee",
+      "Peggy Lee"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTE5OjI="
+  },
+  {
+    "id": "mus-5060-120",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken fransk sangerinne sang «Non, je ne regrette rien» i 1960?",
+    "options": [
+      "Dalida",
+      "Françoise Hardy",
+      "Juliette Gréco",
+      "Édith Piaf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTIwOjM="
+  },
+  {
+    "id": "mus-5060-121",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken instrumentalband ga ut «Green Onions» i 1962 med det karakteristiske orgelet?",
+    "options": [
+      "Booker T. & the M.G.’s",
+      "The Meters",
+      "The Bar-Kays",
+      "The Ventures"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTIxOjA="
+  },
+  {
+    "id": "mus-5060-122",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band sang den mest kjente versjonen av «Louie Louie» i 1963?",
+    "options": [
+      "The Sonics",
+      "The Kingsmen",
+      "The Standells",
+      "The Seeds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTIyOjE="
+  },
+  {
+    "id": "mus-5060-123",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken gruppe fikk en stor hit med «Twist and Shout» i 1962, før The Beatles spilte den inn?",
+    "options": [
+      "The Coasters",
+      "The Shirelles",
+      "The Isley Brothers",
+      "The Miracles"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTIzOjI="
+  },
+  {
+    "id": "mus-5060-124",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken jentegruppe ga Motown sin aller første nummer 1-hit i USA med «Please Mr. Postman» i 1961?",
+    "options": [
+      "The Supremes",
+      "The Vandellas",
+      "The Crystals",
+      "The Marvelettes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTI0OjM="
+  },
+  {
+    "id": "mus-5060-125",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang danselåten «The Loco-Motion» i 1962?",
+    "options": [
+      "Little Eva",
+      "Lesley Gore",
+      "Dionne Warwick",
+      "Etta James"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTI1OjA="
+  },
+  {
+    "id": "mus-70-101",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Kung Fu Fighting» i 1974?",
+    "options": [
+      "Carl Douglas",
+      "Barry White",
+      "Isaac Hayes",
+      "Curtis Mayfield"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwMTow"
+  },
+  {
+    "id": "mus-70-102",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut funk-hiten «Play That Funky Music» i 1976?",
+    "options": [
+      "Kool & the Gang",
+      "Wild Cherry",
+      "Commodores",
+      "Earth, Wind & Fire"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwMjox"
+  },
+  {
+    "id": "mus-70-103",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket amerikansk band ga ut balladen «If You Leave Me Now» i 1976?",
+    "options": [
+      "Toto",
+      "Boston",
+      "Chicago",
+      "Foreigner"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwMzoy"
+  },
+  {
+    "id": "mus-70-104",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken gruppe sang originalen til «Lady Marmalade» i 1974?",
+    "options": [
+      "The Pointer Sisters",
+      "Sister Sledge",
+      "Bananarama",
+      "Labelle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwNDoz"
+  },
+  {
+    "id": "mus-70-105",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket rockeband ledet av søstrene Ann og Nancy Wilson ga ut «Barracuda» i 1977?",
+    "options": [
+      "Heart",
+      "Fleetwood Mac",
+      "Blondie",
+      "Jefferson Starship"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwNTow"
+  },
+  {
+    "id": "mus-70-106",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut «A Horse with No Name» i 1971?",
+    "options": [
+      "Eagles",
+      "America",
+      "Bread",
+      "Crosby, Stills & Nash"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwNjox"
+  },
+  {
+    "id": "mus-70-107",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Spirit in the Sky», som ble en stor hit i 1970?",
+    "options": [
+      "Don McLean",
+      "Cat Stevens",
+      "Norman Greenbaum",
+      "Harry Nilsson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwNzoy"
+  },
+  {
+    "id": "mus-70-108",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang soulballaden «Me and Mrs. Jones» i 1972?",
+    "options": [
+      "Al Green",
+      "Marvin Gaye",
+      "Bill Withers",
+      "Billy Paul"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwODoz"
+  },
+  {
+    "id": "mus-70-109",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken discogruppe sang «Car Wash» i 1976?",
+    "options": [
+      "Rose Royce",
+      "Chic",
+      "Village People",
+      "Boney M."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEwOTow"
+  },
+  {
+    "id": "mus-70-110",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket britisk glamrock-band hadde hits som «The Ballroom Blitz» og «Fox on the Run»?",
+    "options": [
+      "Slade",
+      "Sweet",
+      "T. Rex",
+      "Mott the Hoople"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExMDox"
+  },
+  {
+    "id": "mus-70-111",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut «Cum On Feel the Noize» og julehiten «Merry Xmas Everybody» i 1973?",
+    "options": [
+      "Status Quo",
+      "Thin Lizzy",
+      "Slade",
+      "Wizzard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExMToy"
+  },
+  {
+    "id": "mus-70-112",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem var frontfigur og vokalist i glamrock-bandet T. Rex, som sang «Get It On» og «20th Century Boy»?",
+    "options": [
+      "Brian Connolly",
+      "Noddy Holder",
+      "Gary Glitter",
+      "Marc Bolan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExMjoz"
+  },
+  {
+    "id": "mus-70-113",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken gruppe ga ut «Rapper’s Delight» i 1979, ofte regnet som den første store hiphop-hiten?",
+    "options": [
+      "The Sugarhill Gang",
+      "Grandmaster Flash",
+      "Run-D.M.C.",
+      "Kurtis Blow"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExMzow"
+  },
+  {
+    "id": "mus-70-114",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken gruppe ga ut «Video Killed the Radio Star» i 1979?",
+    "options": [
+      "Devo",
+      "The Buggles",
+      "Kraftwerk",
+      "Tubeway Army"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExNDox"
+  },
+  {
+    "id": "mus-70-115",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band med Chrissie Hynde som vokalist sang «Brass in Pocket» i 1979?",
+    "options": [
+      "Blondie",
+      "Talking Heads",
+      "The Pretenders",
+      "Patti Smith Group"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExNToy"
+  },
+  {
+    "id": "mus-70-116",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem ga ut rockealbumet «Bat Out of Hell» i 1977?",
+    "options": [
+      "Alice Cooper",
+      "Ted Nugent",
+      "Bruce Springsteen",
+      "Meat Loaf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExNjoz"
+  },
+  {
+    "id": "mus-70-117",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut «Have You Ever Seen the Rain?» i 1971?",
+    "options": [
+      "Creedence Clearwater Revival",
+      "The Band",
+      "Lynyrd Skynyrd",
+      "Steely Dan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExNzow"
+  },
+  {
+    "id": "mus-70-118",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut «Long Train Runnin’» (1973) og «Listen to the Music» (1972)?",
+    "options": [
+      "Eagles",
+      "The Doobie Brothers",
+      "Allman Brothers Band",
+      "Little River Band"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExODox"
+  },
+  {
+    "id": "mus-70-119",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ledet av gitarist Carlos Santana hadde hits med «Black Magic Woman» og «Oye Como Va» i 1970?",
+    "options": [
+      "War",
+      "Los Lobos",
+      "Santana",
+      "Earth, Wind & Fire"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTExOToy"
+  },
+  {
+    "id": "mus-70-120",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket britisk band sang «You Sexy Thing» i 1975?",
+    "options": [
+      "Kool & the Gang",
+      "The Trammps",
+      "KC and the Sunshine Band",
+      "Hot Chocolate"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyMDoz"
+  },
+  {
+    "id": "mus-70-121",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken spansk duo sang discohiten «Yes Sir, I Can Boogie» i 1977?",
+    "options": [
+      "Baccara",
+      "Pussycat",
+      "ABBA",
+      "Las Ketchup"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyMTow"
+  },
+  {
+    "id": "mus-70-122",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Love Is in the Air» i 1977?",
+    "options": [
+      "Barry Manilow",
+      "John Paul Young",
+      "Leo Sayer",
+      "Andy Gibb"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyMjox"
+  },
+  {
+    "id": "mus-70-123",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang duetten «Don’t Go Breaking My Heart» sammen med Elton John i 1976?",
+    "options": [
+      "Olivia Newton-John",
+      "Karen Carpenter",
+      "Kiki Dee",
+      "Carly Simon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyMzoy"
+  },
+  {
+    "id": "mus-70-124",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang discohiten «Ring My Bell» i 1979?",
+    "options": [
+      "Donna Summer",
+      "Gloria Gaynor",
+      "Diana Ross",
+      "Anita Ward"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyNDoz"
+  },
+  {
+    "id": "mus-70-125",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket skotsk rockeband hadde en stor hit med balladen «Love Hurts» i 1975?",
+    "options": [
+      "Nazareth",
+      "Scorpions",
+      "Foreigner",
+      "Bad Company"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyNTow"
+  },
+  {
+    "id": "mus-80-101",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Gloria» i 1982?",
+    "options": [
+      "Laura Branigan",
+      "Kim Carnes",
+      "Pat Benatar",
+      "Belinda Carlisle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwMTow"
+  },
+  {
+    "id": "mus-80-102",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «9 to 5» i 1980, til filmen med samme navn?",
+    "options": [
+      "Olivia Newton-John",
+      "Dolly Parton",
+      "Sheena Easton",
+      "Barbra Streisand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwMjox"
+  },
+  {
+    "id": "mus-80-103",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Bette Davis Eyes» i 1981?",
+    "options": [
+      "Bonnie Tyler",
+      "Stevie Nicks",
+      "Kim Carnes",
+      "Chrissie Hynde"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwMzoy"
+  },
+  {
+    "id": "mus-80-104",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band sang «Come On Eileen» i 1982?",
+    "options": [
+      "Madness",
+      "The Jam",
+      "The Specials",
+      "Dexys Midnight Runners"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwNDoz"
+  },
+  {
+    "id": "mus-80-105",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Maniac» til filmen «Flashdance» i 1983?",
+    "options": [
+      "Michael Sembello",
+      "Kenny Loggins",
+      "Harold Faltermeyer",
+      "Glenn Frey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwNTow"
+  },
+  {
+    "id": "mus-80-106",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Flashdance... What a Feeling» i 1983?",
+    "options": [
+      "Donna Summer",
+      "Irene Cara",
+      "Pointer Sisters",
+      "Chaka Khan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwNjox"
+  },
+  {
+    "id": "mus-80-107",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Ghostbusters» til filmen med samme navn i 1984?",
+    "options": [
+      "Huey Lewis",
+      "Eddie Murphy",
+      "Ray Parker Jr.",
+      "Billy Ocean"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwNzoy"
+  },
+  {
+    "id": "mus-80-108",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang a cappella-hiten «Don’t Worry, Be Happy» i 1988?",
+    "options": [
+      "Stevie Wonder",
+      "Lionel Richie",
+      "Al Jarreau",
+      "Bobby McFerrin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwODoz"
+  },
+  {
+    "id": "mus-80-109",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band hadde en megahit med «Red Red Wine» i 1983?",
+    "options": [
+      "UB40",
+      "Eddy Grant",
+      "Culture Club",
+      "Madness"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEwOTow"
+  },
+  {
+    "id": "mus-80-110",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band ga ut «Relax» i 1983 og «The Power of Love» i 1984?",
+    "options": [
+      "Bronski Beat",
+      "Frankie Goes to Hollywood",
+      "Soft Cell",
+      "Erasure"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExMDox"
+  },
+  {
+    "id": "mus-80-111",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang rockehiten «I Love Rock ’n’ Roll» i 1981?",
+    "options": [
+      "Pat Benatar",
+      "Chrissie Hynde",
+      "Joan Jett & the Blackhearts",
+      "Suzi Quatro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExMToy"
+  },
+  {
+    "id": "mus-80-112",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Jessie’s Girl» i 1981?",
+    "options": [
+      "Bryan Adams",
+      "John Mellencamp",
+      "Eddie Money",
+      "Rick Springfield"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExMjoz"
+  },
+  {
+    "id": "mus-80-113",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken amerikansk duo sang «Maneater» (1982) og «Out of Touch» (1984)?",
+    "options": [
+      "Hall & Oates",
+      "Tears for Fears",
+      "Wham!",
+      "Pet Shop Boys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExMzow"
+  },
+  {
+    "id": "mus-80-114",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken gresk komponist sto bak den kjente instrumentalen «Chariots of Fire» fra 1981?",
+    "options": [
+      "Jean-Michel Jarre",
+      "Vangelis",
+      "Giorgio Moroder",
+      "Yanni"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExNDox"
+  },
+  {
+    "id": "mus-80-115",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band sang «The Power of Love» til filmen «Tilbake til fremtiden» i 1985?",
+    "options": [
+      "REO Speedwagon",
+      "Starship",
+      "Huey Lewis and the News",
+      "Chicago"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExNToy"
+  },
+  {
+    "id": "mus-80-116",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band ga ut «We Built This City» i 1985?",
+    "options": [
+      "Journey",
+      "Foreigner",
+      "Heart",
+      "Starship"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExNjoz"
+  },
+  {
+    "id": "mus-80-117",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band ga ut «True» og «Gold» i 1983?",
+    "options": [
+      "Spandau Ballet",
+      "Duran Duran",
+      "Kajagoogoo",
+      "ABC"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExNzow"
+  },
+  {
+    "id": "mus-80-118",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk progrockband fikk en uventet pophit med «Owner of a Lonely Heart» i 1983?",
+    "options": [
+      "Genesis",
+      "Yes",
+      "Asia",
+      "Rush"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExODox"
+  },
+  {
+    "id": "mus-80-119",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band ga ut kraftballaden «I Want to Know What Love Is» i 1984?",
+    "options": [
+      "Survivor",
+      "Toto",
+      "Foreigner",
+      "Boston"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTExOToy"
+  },
+  {
+    "id": "mus-80-120",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Caribbean Queen» i 1984 og «When the Going Gets Tough» i 1985?",
+    "options": [
+      "Lionel Richie",
+      "Eddy Grant",
+      "Gregory Abbott",
+      "Billy Ocean"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyMDoz"
+  },
+  {
+    "id": "mus-80-121",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang tittelsporet til filmen «The NeverEnding Story» i 1984?",
+    "options": [
+      "Limahl",
+      "Nick Kamen",
+      "Boy George",
+      "Nik Kershaw"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyMTow"
+  },
+  {
+    "id": "mus-80-122",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken gruppe fikk en global dansehit med «Lambada» i 1989?",
+    "options": [
+      "Gipsy Kings",
+      "Kaoma",
+      "Los Lobos",
+      "Gloria Estefan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyMjox"
+  },
+  {
+    "id": "mus-80-123",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Poison» i 1989?",
+    "options": [
+      "Billy Idol",
+      "Ozzy Osbourne",
+      "Alice Cooper",
+      "Bon Jovi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyMzoy"
+  },
+  {
+    "id": "mus-80-124",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken duo sang discohiten «It’s Raining Men» i 1982?",
+    "options": [
+      "Bananarama",
+      "Salt-N-Pepa",
+      "Mel & Kim",
+      "The Weather Girls"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyNDoz"
+  },
+  {
+    "id": "mus-80-125",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Kids in America» i 1981?",
+    "options": [
+      "Kim Wilde",
+      "Nena",
+      "Sandra",
+      "Cyndi Lauper"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyNTow"
+  },
+  {
+    "id": "mus-90-101",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «Save Tonight» i 1997?",
+    "options": [
+      "Eagle-Eye Cherry",
+      "Robbie Williams",
+      "Sheryl Crow",
+      "Beck"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwMTow"
+  },
+  {
+    "id": "mus-90-102",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band ga ut «Breakfast at Tiffany’s» i 1995?",
+    "options": [
+      "Counting Crows",
+      "Deep Blue Something",
+      "Spin Doctors",
+      "Gin Blossoms"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwMjox"
+  },
+  {
+    "id": "mus-90-103",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band sang «What’s Up?» i 1993?",
+    "options": [
+      "The Cranberries",
+      "Garbage",
+      "4 Non Blondes",
+      "Hole"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwMzoy"
+  },
+  {
+    "id": "mus-90-104",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band sang «I’ll Be There for You» i 1995, kjent som kjenningsmelodien til TV-serien «Friends»?",
+    "options": [
+      "Barenaked Ladies",
+      "Weezer",
+      "Third Eye Blind",
+      "The Rembrandts"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwNDoz"
+  },
+  {
+    "id": "mus-90-105",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «One of Us» i 1995?",
+    "options": [
+      "Joan Osborne",
+      "Alanis Morissette",
+      "Natalie Imbruglia",
+      "Jewel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwNTow"
+  },
+  {
+    "id": "mus-90-106",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket svensk eurodance-band sang «Cotton Eye Joe» i 1994?",
+    "options": [
+      "Ace of Base",
+      "Rednex",
+      "Army of Lovers",
+      "E-Type"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwNjox"
+  },
+  {
+    "id": "mus-90-107",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken tysk eurodance-gruppe ga ut «Coco Jamboo» i 1996?",
+    "options": [
+      "Snap!",
+      "Culture Beat",
+      "Mr. President",
+      "La Bouche"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwNzoy"
+  },
+  {
+    "id": "mus-90-108",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «Saturday Night» i 1994?",
+    "options": [
+      "Corona",
+      "Gala",
+      "Haddaway",
+      "Whigfield"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwODoz"
+  },
+  {
+    "id": "mus-90-109",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken eurodance-duo ga ut «Be My Lover» i 1995?",
+    "options": [
+      "La Bouche",
+      "2 Unlimited",
+      "Masterboy",
+      "Real McCoy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEwOTow"
+  },
+  {
+    "id": "mus-90-110",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket britisk boyband sang «Back for Good» i 1995?",
+    "options": [
+      "Boyzone",
+      "Take That",
+      "East 17",
+      "Westlife"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExMDox"
+  },
+  {
+    "id": "mus-90-111",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken australsk popduo sang «Truly Madly Deeply» i 1997?",
+    "options": [
+      "Silverchair",
+      "INXS",
+      "Savage Garden",
+      "Crowded House"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExMToy"
+  },
+  {
+    "id": "mus-90-112",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket irsk boyband hadde Ronan Keating som vokalist og sang «No Matter What» i 1998?",
+    "options": [
+      "Westlife",
+      "Take That",
+      "Five",
+      "Boyzone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExMjoz"
+  },
+  {
+    "id": "mus-90-113",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «U Can’t Touch This» i 1990?",
+    "options": [
+      "MC Hammer",
+      "Vanilla Ice",
+      "LL Cool J",
+      "Will Smith"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExMzow"
+  },
+  {
+    "id": "mus-90-114",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken tenåringsduo brukte klærne bak fram og sang «Jump» i 1992?",
+    "options": [
+      "Salt-N-Pepa",
+      "Kris Kross",
+      "House of Pain",
+      "Tag Team"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExNDox"
+  },
+  {
+    "id": "mus-90-115",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken irsk-amerikansk hiphopgruppe ga ut «Jump Around» i 1992?",
+    "options": [
+      "Cypress Hill",
+      "Beastie Boys",
+      "House of Pain",
+      "Naughty by Nature"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExNToy"
+  },
+  {
+    "id": "mus-90-116",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken rapper ga ut G-funk-klassikeren «Regulate» sammen med Nate Dogg i 1994?",
+    "options": [
+      "Snoop Dogg",
+      "Ice Cube",
+      "2Pac",
+      "Warren G"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExNjoz"
+  },
+  {
+    "id": "mus-90-117",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang tittelsporet til filmen «Men in Black» i 1997?",
+    "options": [
+      "Will Smith",
+      "Coolio",
+      "Puff Daddy",
+      "Busta Rhymes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExNzow"
+  },
+  {
+    "id": "mus-90-118",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem ga ut «Praise You» og «The Rockafeller Skank» i 1998?",
+    "options": [
+      "The Chemical Brothers",
+      "Fatboy Slim",
+      "Moby",
+      "Basement Jaxx"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExODox"
+  },
+  {
+    "id": "mus-90-119",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken fransk elektronika-duo ga ut «Around the World» i 1997?",
+    "options": [
+      "Air",
+      "Justice",
+      "Daft Punk",
+      "Modjo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTExOToy"
+  },
+  {
+    "id": "mus-90-120",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk band ga ut «Mr. Jones» i 1993?",
+    "options": [
+      "Pearl Jam",
+      "R.E.M.",
+      "Live",
+      "Counting Crows"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyMDoz"
+  },
+  {
+    "id": "mus-90-121",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band sang «Two Princes» i 1993?",
+    "options": [
+      "Spin Doctors",
+      "Blind Melon",
+      "Soul Asylum",
+      "Matchbox Twenty"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyMTow"
+  },
+  {
+    "id": "mus-90-122",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band ga ut «Closing Time» i 1998?",
+    "options": [
+      "Third Eye Blind",
+      "Semisonic",
+      "Goo Goo Dolls",
+      "Train"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyMjox"
+  },
+  {
+    "id": "mus-90-123",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «Walking in Memphis» i 1991?",
+    "options": [
+      "Bruce Hornsby",
+      "Billy Joel",
+      "Marc Cohn",
+      "Michael Bolton"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyMzoy"
+  },
+  {
+    "id": "mus-90-124",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang R&B-hiten «Return of the Mack» i 1996?",
+    "options": [
+      "R. Kelly",
+      "Montell Jordan",
+      "Usher",
+      "Mark Morrison"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyNDoz"
+  },
+  {
+    "id": "mus-90-125",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken rapper fikk sitt store gjennombrudd med «My Name Is» i 1999?",
+    "options": [
+      "Eminem",
+      "Dr. Dre",
+      "Jay-Z",
+      "50 Cent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyNTow"
+  },
+  {
+    "id": "mus-2000-101",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket kanadisk rockeband ga ut «How You Remind Me» i 2001?",
+    "options": [
+      "Nickelback",
+      "3 Doors Down",
+      "Creed",
+      "Puddle of Mudd"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTAxOjA="
+  },
+  {
+    "id": "mus-2000-102",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Since U Been Gone» i 2004, etter å ha vunnet første sesong av «American Idol»?",
+    "options": [
+      "Pink",
+      "Kelly Clarkson",
+      "Avril Lavigne",
+      "Christina Aguilera"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTAyOjE="
+  },
+  {
+    "id": "mus-2000-103",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Sk8er Boi» og «Complicated» i 2002?",
+    "options": [
+      "Nelly Furtado",
+      "Hilary Duff",
+      "Avril Lavigne",
+      "Ashlee Simpson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTAzOjI="
+  },
+  {
+    "id": "mus-2000-104",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken gruppe ga ut «Where Is the Love?» og «I Gotta Feeling» på 2000-tallet?",
+    "options": [
+      "Outkast",
+      "LMFAO",
+      "Gorillaz",
+      "Black Eyed Peas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTA0OjM="
+  },
+  {
+    "id": "mus-2000-105",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Yeah!» sammen med Lil Jon og Ludacris i 2004?",
+    "options": [
+      "Usher",
+      "Justin Timberlake",
+      "Ne-Yo",
+      "Chris Brown"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTA1OjA="
+  },
+  {
+    "id": "mus-2000-106",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken rapper og produsent ga ut «Gold Digger» i 2005 og «Stronger» i 2007?",
+    "options": [
+      "Jay-Z",
+      "Kanye West",
+      "Lil Wayne",
+      "50 Cent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTA2OjE="
+  },
+  {
+    "id": "mus-2000-107",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken rapper ga ut «In da Club» i 2003?",
+    "options": [
+      "Nelly",
+      "Snoop Dogg",
+      "50 Cent",
+      "Ja Rule"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTA3OjI="
+  },
+  {
+    "id": "mus-2000-108",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket amerikansk indiepopband ga ut «Pumped Up Kicks» i 2010?",
+    "options": [
+      "MGMT",
+      "Passion Pit",
+      "Vampire Weekend",
+      "Foster the People"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTA4OjM="
+  },
+  {
+    "id": "mus-2000-109",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Call Me Maybe» i 2012?",
+    "options": [
+      "Carly Rae Jepsen",
+      "Katy Perry",
+      "Kesha",
+      "Ellie Goulding"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTA5OjA="
+  },
+  {
+    "id": "mus-2000-110",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket band ga ut «We Are Young» sammen med Janelle Monáe i 2011?",
+    "options": [
+      "Foster the People",
+      "fun.",
+      "The Lumineers",
+      "Bastille"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTEwOjE="
+  },
+  {
+    "id": "mus-2000-111",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket britisk band ga ut «Pompeii» i 2013?",
+    "options": [
+      "The 1975",
+      "Mumford & Sons",
+      "Bastille",
+      "Two Door Cinema Club"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTExOjI="
+  },
+  {
+    "id": "mus-2000-112",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk duo ga ut «Stressed Out» og «Heathens» i 2015–2016?",
+    "options": [
+      "Imagine Dragons",
+      "Fall Out Boy",
+      "Panic! at the Disco",
+      "Twenty One Pilots"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTEyOjM="
+  },
+  {
+    "id": "mus-2000-113",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Señorita» sammen med Camila Cabello i 2019?",
+    "options": [
+      "Shawn Mendes",
+      "Charlie Puth",
+      "Zayn",
+      "Troye Sivan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTEzOjA="
+  },
+  {
+    "id": "mus-2000-114",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken australsk artist ga ut «Dance Monkey» i 2019?",
+    "options": [
+      "Sia",
+      "Tones and I",
+      "Bebe Rexha",
+      "Ava Max"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTE0OjE="
+  },
+  {
+    "id": "mus-2000-115",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Sunflower» sammen med Swae Lee til animasjonsfilmen «Spider-Man: Into the Spider-Verse»?",
+    "options": [
+      "Travis Scott",
+      "Khalid",
+      "Post Malone",
+      "Juice WRLD"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTE1OjI="
+  },
+  {
+    "id": "mus-2000-116",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Stay» sammen med Justin Bieber i 2021?",
+    "options": [
+      "Central Cee",
+      "24kGoldn",
+      "Jack Harlow",
+      "The Kid LAROI"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTE2OjM="
+  },
+  {
+    "id": "mus-2000-117",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket britisk band ga ut «Heat Waves» i 2020?",
+    "options": [
+      "Glass Animals",
+      "Alt-J",
+      "Foals",
+      "Tame Impala"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTE3OjA="
+  },
+  {
+    "id": "mus-2000-118",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken artist ga ut «Kill Bill» i 2022?",
+    "options": [
+      "Doja Cat",
+      "SZA",
+      "Summer Walker",
+      "H.E.R."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTE4OjE="
+  },
+  {
+    "id": "mus-2000-119",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem fikk en stor hit med «Lose Control» i 2023?",
+    "options": [
+      "Jelly Roll",
+      "Benson Boone",
+      "Teddy Swims",
+      "Noah Kahan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTE5OjI="
+  },
+  {
+    "id": "mus-2000-120",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem ga ut «A Bar Song (Tipsy)» i 2024?",
+    "options": [
+      "Morgan Wallen",
+      "Luke Combs",
+      "Post Malone",
+      "Shaboozey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTIwOjM="
+  },
+  {
+    "id": "mus-2000-121",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket britisk band kjent for sine animerte tegneseriefigurer ga ut «Feel Good Inc.» i 2005?",
+    "options": [
+      "Gorillaz",
+      "Blur",
+      "Daft Punk",
+      "Franz Ferdinand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTIxOjA="
+  },
+  {
+    "id": "mus-2000-122",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk duo med CeeLo Green som vokalist ga ut «Crazy» i 2006?",
+    "options": [
+      "Outkast",
+      "Gnarls Barkley",
+      "MGMT",
+      "The Black Keys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTIyOjE="
+  },
+  {
+    "id": "mus-2000-123",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket amerikansk rockeband ga ut «Sex on Fire» og «Use Somebody» i 2008?",
+    "options": [
+      "The Strokes",
+      "Interpol",
+      "Kings of Leon",
+      "Foo Fighters"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTIzOjI="
+  },
+  {
+    "id": "mus-2000-124",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem vant britiske «The X Factor» i 2006 og sang megahiten «Bleeding Love» i 2007?",
+    "options": [
+      "Adele",
+      "Duffy",
+      "Jessie J",
+      "Leona Lewis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTI0OjM="
+  },
+  {
+    "id": "mus-2000-125",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem ga ut «Beautiful Things» i 2024?",
+    "options": [
+      "Benson Boone",
+      "Teddy Swims",
+      "Noah Kahan",
+      "Hozier"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTI1OjA="
+  },
+  {
+    "id": "mus-norsk-126",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken bergensk visesanger står bak låter som «På’an igjen» og «Heksedans»?",
+    "options": [
+      "Jan Eggum",
+      "Bjørn Eidsvåg",
+      "Halvdan Sivertsen",
+      "Lillebjørn Nilsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyNjow"
+  },
+  {
+    "id": "mus-norsk-127",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem synger «Engler i sneen» sammen med Lynni Treekrem?",
+    "options": [
+      "Åge Aleksandersen",
+      "Jonas Fjeld",
+      "Henning Kvitnes",
+      "Marius Müller"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyNzox"
+  },
+  {
+    "id": "mus-norsk-128",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket trøndersk band ga ut «Soleplassland» og «Hjertemedisin» på 1990-tallet?",
+    "options": [
+      "D.D.E.",
+      "Dumdum Boys",
+      "Tre Små Kinesere",
+      "Stage Dolls"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyODoy"
+  },
+  {
+    "id": "mus-norsk-129",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk band med Simone Eriksrud som vokalist hadde hits som «Real Name» og «Talkin’ Talk»?",
+    "options": [
+      "Bel Canto",
+      "Flunk",
+      "Röyksopp",
+      "D’Sound"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEyOToz"
+  },
+  {
+    "id": "mus-norsk-130",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Girl Like You» og «Twisted Little Star» på 2000-tallet?",
+    "options": [
+      "Bertine Zetlitz",
+      "Annie",
+      "Lene Marlin",
+      "Maria Mena"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzMDow"
+  },
+  {
+    "id": "mus-norsk-131",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «If a Song Could Get Me You» i 2008?",
+    "options": [
+      "Marion Ravn",
+      "Marit Larsen",
+      "Astrid S",
+      "Sigrid"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzMTox"
+  },
+  {
+    "id": "mus-norsk-132",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk jenteduo besto av Marit Larsen og Marion Ravn og ga ut «Don’t Say You Love Me» i 1999?",
+    "options": [
+      "Soda",
+      "Reset",
+      "M2M",
+      "Infinity"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzMjoy"
+  },
+  {
+    "id": "mus-norsk-133",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk multiinstrumentalist ga ut soulhiten «C’mon Talk» i 2011?",
+    "options": [
+      "Sondre Lerche",
+      "Thomas Dybdahl",
+      "Matoma",
+      "Bernhoft"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzMzoz"
+  },
+  {
+    "id": "mus-norsk-134",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk hiphopgruppe med Vinni som vokalist ga ut «Barcelona» og «Lonesome Traveller»?",
+    "options": [
+      "Paperboys",
+      "Klovner i Kamp",
+      "Madcon",
+      "Karpe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzNDow"
+  },
+  {
+    "id": "mus-norsk-135",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken bergensk rapper står bak låtene «Solbriller på» og «Kem skjøt Sivert»?",
+    "options": [
+      "Kamelen",
+      "Lars Vaular",
+      "Arif",
+      "Cezinando"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzNTox"
+  },
+  {
+    "id": "mus-norsk-136",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk folkrockband med Gunnhild Sundli som vokalist ga ut «Bendik og Årolilja»?",
+    "options": [
+      "Vamp",
+      "Valkyrien Allstars",
+      "Gåte",
+      "Wardruna"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzNjoy"
+  },
+  {
+    "id": "mus-norsk-137",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk musikkollektiv ledet av Einar Selvik lager nordisk folkemusikk kjent fra TV-serien «Vikings»?",
+    "options": [
+      "Kvelertak",
+      "Enslaved",
+      "Gåte",
+      "Wardruna"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzNzoz"
+  },
+  {
+    "id": "mus-norsk-138",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk symfonisk black metal-band ga ut «Progenies of the Great Apocalypse» i 2003?",
+    "options": [
+      "Dimmu Borgir",
+      "Satyricon",
+      "Mayhem",
+      "Immortal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzODow"
+  },
+  {
+    "id": "mus-norsk-139",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk metalband med Sigurd «Satyr» Wongraven og Kjetil «Frost» Haraldstad ga ut «K.I.N.G.»?",
+    "options": [
+      "Emperor",
+      "Satyricon",
+      "Darkthrone",
+      "Burzum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTEzOTox"
+  },
+  {
+    "id": "mus-norsk-140",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk popartist fra Bergen ga ut «Chewing Gum» og «Heartbeat» i 2004?",
+    "options": [
+      "Susanne Sundfør",
+      "Gabrielle",
+      "Annie",
+      "Dagny"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0MDoy"
+  },
+  {
+    "id": "mus-norsk-141",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken bergensk akustisk duo består av Erlend Øye og Eirik Glambek Bøe?",
+    "options": [
+      "Röyksopp",
+      "Nico & Vinz",
+      "Ylvis",
+      "Kings of Convenience"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0MToz"
+  },
+  {
+    "id": "mus-norsk-142",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist ga ut «Two Way Monologue» og «Sleep on Needles» på 2000-tallet?",
+    "options": [
+      "Sondre Lerche",
+      "Thomas Dybdahl",
+      "Magnet",
+      "Sivert Høyem"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0Mjow"
+  },
+  {
+    "id": "mus-norsk-143",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist fra Sandnes ga ut debutalbumet «That Great October Sound» i 2002?",
+    "options": [
+      "Sondre Lerche",
+      "Thomas Dybdahl",
+      "Janove Ottesen",
+      "Christer Knutsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0Mzox"
+  },
+  {
+    "id": "mus-norsk-144",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist sang «Do You Remember» i 2011?",
+    "options": [
+      "Susanne Sundfør",
+      "Maria Mena",
+      "Ane Brun",
+      "Kari Bremnes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0NDoy"
+  },
+  {
+    "id": "mus-norsk-145",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist heter egentlig Marie Ulven og slo gjennom internasjonalt med «I Wanna Be Your Girlfriend»?",
+    "options": [
+      "Aurora",
+      "Sigrid",
+      "Astrid S",
+      "Girl in Red"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0NToz"
+  },
+  {
+    "id": "mus-norsk-146",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk rapgruppe fra Oslo ga ut «Italia» i 2022?",
+    "options": [
+      "Undergrunn",
+      "Karpe",
+      "Ballinciaga",
+      "Klovner i Kamp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0Njow"
+  },
+  {
+    "id": "mus-norsk-147",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist ga ut megahiten «ok jeg lover» i 2022?",
+    "options": [
+      "Chris Holsten",
+      "Ramón",
+      "Cezinando",
+      "Sondre Justad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0Nzox"
+  },
+  {
+    "id": "mus-norsk-148",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Be Okay» og «Nerve» i 2021–2022?",
+    "options": [
+      "Emma Steinbakken",
+      "Synne Vo",
+      "Victoria Nadine",
+      "Julie Bergan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0ODoy"
+  },
+  {
+    "id": "mus-norsk-149",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem synger «One Night Stand» og «Moren din»?",
+    "options": [
+      "Staysman",
+      "Freddy Kalas",
+      "TIX",
+      "Vidar Villa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE0OToz"
+  },
+  {
+    "id": "mus-norsk-150",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk popduo besto av Benedicte Adrian og Ingrid Bjørnov?",
+    "options": [
+      "Dollie de Luxe",
+      "Bobbysocks",
+      "M2M",
+      "Katzenjammer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1MDow"
+  },
+  {
+    "id": "mus-5060-126",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken gruppe sang «Sherry» og «Big Girls Don’t Cry» i 1962?",
+    "options": [
+      "The Four Seasons",
+      "The Beach Boys",
+      "The Platters",
+      "The Drifters"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTI2OjA="
+  },
+  {
+    "id": "mus-5060-127",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «It’s My Party» i 1963?",
+    "options": [
+      "Connie Francis",
+      "Lesley Gore",
+      "Brenda Lee",
+      "Nancy Sinatra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTI3OjE="
+  },
+  {
+    "id": "mus-5060-128",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «A Teenager in Love» (1959) og «Runaround Sue» (1961)?",
+    "options": [
+      "Bobby Darin",
+      "Paul Anka",
+      "Dion",
+      "Del Shannon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTI4OjI="
+  },
+  {
+    "id": "mus-5060-129",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Breaking Up Is Hard to Do» (1962) og «Calendar Girl» (1961)?",
+    "options": [
+      "Bobby Vinton",
+      "Frankie Avalon",
+      "Ricky Nelson",
+      "Neil Sedaka"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTI5OjM="
+  },
+  {
+    "id": "mus-5060-130",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Chantilly Lace» i 1958, og døde i samme flyulykke som Buddy Holly og Ritchie Valens?",
+    "options": [
+      "The Big Bopper",
+      "Eddie Cochran",
+      "Gene Vincent",
+      "Carl Perkins"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTMwOjA="
+  },
+  {
+    "id": "mus-5060-131",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang balladen «Sea of Love» i 1959?",
+    "options": [
+      "Sam Cooke",
+      "Phil Phillips",
+      "Ben E. King",
+      "Otis Redding"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTMxOjE="
+  },
+  {
+    "id": "mus-5060-132",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Duke of Earl» i 1962?",
+    "options": [
+      "Jackie Wilson",
+      "Wilson Pickett",
+      "Gene Chandler",
+      "Percy Sledge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTMyOjI="
+  },
+  {
+    "id": "mus-5060-133",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang ska- og pophiten «My Boy Lollipop» i 1964?",
+    "options": [
+      "Lulu",
+      "Petula Clark",
+      "Dusty Springfield",
+      "Millie Small"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTMzOjM="
+  },
+  {
+    "id": "mus-5060-134",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken skotsk sangerinne sang tittelsporet til filmen «To Sir, with Love» i 1967?",
+    "options": [
+      "Lulu",
+      "Sandie Shaw",
+      "Cilla Black",
+      "Marianne Faithfull"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTM0OjA="
+  },
+  {
+    "id": "mus-5060-135",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang tittelsporet til James Bond-filmen «Goldfinger» i 1964?",
+    "options": [
+      "Nancy Sinatra",
+      "Shirley Bassey",
+      "Dionne Warwick",
+      "Aretha Franklin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTM1OjE="
+  },
+  {
+    "id": "mus-5060-136",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «Bang Bang (My Baby Shot Me Down)» i 1966?",
+    "options": [
+      "Nancy Sinatra",
+      "Peggy Lee",
+      "Cher",
+      "Etta James"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTM2OjI="
+  },
+  {
+    "id": "mus-5060-137",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvem sang «The End of the World» i 1962?",
+    "options": [
+      "Patsy Cline",
+      "Tammy Wynette",
+      "Loretta Lynn",
+      "Skeeter Davis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTM3OjM="
+  },
+  {
+    "id": "mus-5060-138",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken jentegruppe sang «Da Doo Ron Ron» i 1963?",
+    "options": [
+      "The Crystals",
+      "The Ronettes",
+      "The Shirelles",
+      "The Supremes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTM4OjA="
+  },
+  {
+    "id": "mus-5060-139",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken jentegruppe sang «Will You Love Me Tomorrow» i 1960?",
+    "options": [
+      "The Chiffons",
+      "The Shirelles",
+      "The Marvelettes",
+      "The Shangri-Las"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTM5OjE="
+  },
+  {
+    "id": "mus-5060-140",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band sang «Surfin’ Bird» i 1963?",
+    "options": [
+      "The Surfaris",
+      "The Ventures",
+      "The Trashmen",
+      "The Champs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQwOjI="
+  },
+  {
+    "id": "mus-5060-141",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band sang «Wild Thing» i 1966?",
+    "options": [
+      "The Animals",
+      "The Kinks",
+      "The Who",
+      "The Troggs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQxOjM="
+  },
+  {
+    "id": "mus-5060-142",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band ga ut «Bus Stop» (1966) og «Carrie Anne» (1967)?",
+    "options": [
+      "The Hollies",
+      "The Searchers",
+      "The Zombies",
+      "Herman’s Hermits"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQyOjA="
+  },
+  {
+    "id": "mus-5060-143",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band sang «I’m Henry the Eighth, I Am» i 1965?",
+    "options": [
+      "The Dave Clark Five",
+      "Herman’s Hermits",
+      "Gerry and the Pacemakers",
+      "Manfred Mann"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQzOjE="
+  },
+  {
+    "id": "mus-5060-144",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket britisk band hadde en stor hit med «Needles and Pins» i 1964?",
+    "options": [
+      "The Hollies",
+      "The Shadows",
+      "The Searchers",
+      "The Animals"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQ0OjI="
+  },
+  {
+    "id": "mus-5060-145",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket australsk band sang «Friday on My Mind» i 1966?",
+    "options": [
+      "The Seekers",
+      "Bee Gees",
+      "The Twilights",
+      "The Easybeats"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQ1OjM="
+  },
+  {
+    "id": "mus-5060-146",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band ga ut den 17 minutter lange låten «In-A-Gadda-Da-Vida» i 1968?",
+    "options": [
+      "Iron Butterfly",
+      "Steppenwolf",
+      "The Doors",
+      "Cream"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQ2OjA="
+  },
+  {
+    "id": "mus-5060-147",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band sang «Crimson and Clover» i 1968?",
+    "options": [
+      "The Turtles",
+      "Tommy James and the Shondells",
+      "The Byrds",
+      "The Monkees"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQ3OjE="
+  },
+  {
+    "id": "mus-5060-148",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilken vokalgruppe fikk en kjempehit med «Aquarius/Let the Sunshine In» i 1969?",
+    "options": [
+      "The Supremes",
+      "Four Tops",
+      "The 5th Dimension",
+      "The Temptations"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQ4OjI="
+  },
+  {
+    "id": "mus-5060-149",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket amerikansk jazzrock-band sang «Spinning Wheel» i 1969?",
+    "options": [
+      "Chicago",
+      "Santana",
+      "The Doors",
+      "Blood, Sweat & Tears"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTQ5OjM="
+  },
+  {
+    "id": "mus-5060-150",
+    "category": "Musikk",
+    "subcategory": "50- og 60-tallshits",
+    "question": "Hvilket band sang «Everyday People» og «Dance to the Music» i 1968?",
+    "options": [
+      "Sly and the Family Stone",
+      "The Isley Brothers",
+      "Booker T. & the M.G.’s",
+      "The Foundations"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTUwNjAtMTUwOjA="
+  },
+  {
+    "id": "mus-70-126",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Midnight Train to Georgia» i 1973?",
+    "options": [
+      "Gladys Knight & the Pips",
+      "Aretha Franklin",
+      "Diana Ross",
+      "Tina Turner"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyNjow"
+  },
+  {
+    "id": "mus-70-127",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut originalversjonen av «Dancing in the Moonlight» i 1972?",
+    "options": [
+      "Toploader",
+      "King Harvest",
+      "Thin Lizzy",
+      "America"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyNzox"
+  },
+  {
+    "id": "mus-70-128",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band sang «Brandy (You’re a Fine Girl)» i 1972?",
+    "options": [
+      "Bread",
+      "Chicago",
+      "Looking Glass",
+      "Stealers Wheel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyODoy"
+  },
+  {
+    "id": "mus-70-129",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket skotsk band sang «Stuck in the Middle with You» i 1972?",
+    "options": [
+      "Nazareth",
+      "Pilot",
+      "Bay City Rollers",
+      "Stealers Wheel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEyOToz"
+  },
+  {
+    "id": "mus-70-130",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket tidligere Beatles-medlem ga ut «My Sweet Lord» i 1970?",
+    "options": [
+      "George Harrison",
+      "John Lennon",
+      "Paul McCartney",
+      "Ringo Starr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzMDow"
+  },
+  {
+    "id": "mus-70-131",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ledet av Paul McCartney ga ut «Band on the Run» i 1973?",
+    "options": [
+      "Plastic Ono Band",
+      "Wings",
+      "Traveling Wilburys",
+      "Badfinger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzMTox"
+  },
+  {
+    "id": "mus-70-132",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket tidligere Beatles-medlem sang «Photograph» og «You’re Sixteen» i 1973?",
+    "options": [
+      "Paul McCartney",
+      "George Harrison",
+      "Ringo Starr",
+      "John Lennon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzMjoy"
+  },
+  {
+    "id": "mus-70-133",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Cat’s in the Cradle» i 1974?",
+    "options": [
+      "Cat Stevens",
+      "Jim Croce",
+      "John Denver",
+      "Harry Chapin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzMzoz"
+  },
+  {
+    "id": "mus-70-134",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket kanadisk band sang «American Woman» i 1970?",
+    "options": [
+      "The Guess Who",
+      "Bachman-Turner Overdrive",
+      "Rush",
+      "Steppenwolf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzNDow"
+  },
+  {
+    "id": "mus-70-135",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band sang «Joy to the World» («Jeremiah was a bullfrog») i 1971?",
+    "options": [
+      "Grand Funk Railroad",
+      "Three Dog Night",
+      "The Doobie Brothers",
+      "Chicago"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzNTox"
+  },
+  {
+    "id": "mus-70-136",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut «The Joker» (1973) og «Fly Like an Eagle» (1976)?",
+    "options": [
+      "Eagles",
+      "Lynyrd Skynyrd",
+      "Steve Miller Band",
+      "Boston"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzNjoy"
+  },
+  {
+    "id": "mus-70-137",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket skjeggete rockeband fra Texas ga ut «La Grange» i 1973?",
+    "options": [
+      "Aerosmith",
+      "Molly Hatchet",
+      "Allman Brothers Band",
+      "ZZ Top"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzNzoz"
+  },
+  {
+    "id": "mus-70-138",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «School’s Out» i 1972?",
+    "options": [
+      "Alice Cooper",
+      "David Bowie",
+      "Iggy Pop",
+      "Lou Reed"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzODow"
+  },
+  {
+    "id": "mus-70-139",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket nederlandsk rockeband hadde en stor hit med «Radar Love» i 1973?",
+    "options": [
+      "Focus",
+      "Golden Earring",
+      "Shocking Blue",
+      "Pussycat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTEzOTox"
+  },
+  {
+    "id": "mus-70-140",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken nederlandsk gruppe sang countrypop-hiten «Mississippi» i 1975?",
+    "options": [
+      "ABBA",
+      "Baccara",
+      "Pussycat",
+      "Smokie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0MDoy"
+  },
+  {
+    "id": "mus-70-141",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken gruppe sang «Tie a Yellow Ribbon Round the Ole Oak Tree» i 1973?",
+    "options": [
+      "The Osmonds",
+      "The Carpenters",
+      "Dr. Hook",
+      "Tony Orlando and Dawn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0MToz"
+  },
+  {
+    "id": "mus-70-142",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Seasons in the Sun» i 1974?",
+    "options": [
+      "Terry Jacks",
+      "Gilbert O’Sullivan",
+      "Don McLean",
+      "Albert Hammond"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0Mjow"
+  },
+  {
+    "id": "mus-70-143",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Rhinestone Cowboy» i 1975?",
+    "options": [
+      "Kenny Rogers",
+      "Glen Campbell",
+      "Willie Nelson",
+      "Johnny Cash"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0Mzox"
+  },
+  {
+    "id": "mus-70-144",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «Lucille» (1977) og «The Gambler» (1978)?",
+    "options": [
+      "Waylon Jennings",
+      "Kris Kristofferson",
+      "Kenny Rogers",
+      "John Denver"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0NDoy"
+  },
+  {
+    "id": "mus-70-145",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvem sang «You Light Up My Life» i 1977?",
+    "options": [
+      "Olivia Newton-John",
+      "Barbra Streisand",
+      "Carole King",
+      "Debby Boone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0NToz"
+  },
+  {
+    "id": "mus-70-146",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken discogruppe sang «Disco Inferno» i 1976?",
+    "options": [
+      "The Trammps",
+      "Chic",
+      "Village People",
+      "Hot Chocolate"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0Njow"
+  },
+  {
+    "id": "mus-70-147",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band sang «That’s the Way (I Like It)» i 1975?",
+    "options": [
+      "Kool & the Gang",
+      "KC and the Sunshine Band",
+      "Earth, Wind & Fire",
+      "Wild Cherry"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0Nzox"
+  },
+  {
+    "id": "mus-70-148",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket band ga ut «Ladies’ Night» i 1979?",
+    "options": [
+      "Commodores",
+      "Chic",
+      "Kool & the Gang",
+      "Sister Sledge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0ODoy"
+  },
+  {
+    "id": "mus-70-149",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilken søstergruppe sang discohiten «We Are Family» i 1979?",
+    "options": [
+      "The Pointer Sisters",
+      "Labelle",
+      "Baccara",
+      "Sister Sledge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE0OToz"
+  },
+  {
+    "id": "mus-70-150",
+    "category": "Musikk",
+    "subcategory": "70-tallshits",
+    "question": "Hvilket amerikansk band med David Byrne som vokalist ga ut «Psycho Killer» i 1977?",
+    "options": [
+      "Talking Heads",
+      "Television",
+      "Blondie",
+      "Ramones"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTcwLTE1MDow"
+  },
+  {
+    "id": "mus-80-126",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band ga ut festhiten «Celebration» i 1980?",
+    "options": [
+      "Kool & the Gang",
+      "Earth, Wind & Fire",
+      "Commodores",
+      "Chic"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyNjow"
+  },
+  {
+    "id": "mus-80-127",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band sang «Abracadabra» i 1982?",
+    "options": [
+      "Toto",
+      "Steve Miller Band",
+      "Foreigner",
+      "Journey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyNzox"
+  },
+  {
+    "id": "mus-80-128",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk rockeband sang «Centerfold» i 1981?",
+    "options": [
+      "The Cars",
+      "Blondie",
+      "The J. Geils Band",
+      "Talking Heads"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyODoy"
+  },
+  {
+    "id": "mus-80-129",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «867-5309/Jenny» i 1981?",
+    "options": [
+      "Rick Springfield",
+      "Eddie Money",
+      "Bryan Adams",
+      "Tommy Tutone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEyOToz"
+  },
+  {
+    "id": "mus-80-130",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Mickey» («Oh Mickey, you’re so fine») i 1982?",
+    "options": [
+      "Toni Basil",
+      "Cyndi Lauper",
+      "Kim Wilde",
+      "Laura Branigan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzMDow"
+  },
+  {
+    "id": "mus-80-131",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band sang «Our House» i 1982?",
+    "options": [
+      "The Specials",
+      "Madness",
+      "Dexys Midnight Runners",
+      "UB40"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzMTox"
+  },
+  {
+    "id": "mus-80-132",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk synthpop-band med Limahl som vokalist sang «Too Shy» i 1983?",
+    "options": [
+      "Spandau Ballet",
+      "Duran Duran",
+      "Kajagoogoo",
+      "Howard Jones"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzMjoy"
+  },
+  {
+    "id": "mus-80-133",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «She Blinded Me with Science» i 1982?",
+    "options": [
+      "Gary Numan",
+      "Devo",
+      "Nik Kershaw",
+      "Thomas Dolby"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzMzoz"
+  },
+  {
+    "id": "mus-80-134",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket kanadisk band sang «The Safety Dance» i 1982?",
+    "options": [
+      "Men Without Hats",
+      "Tears for Fears",
+      "A Flock of Seagulls",
+      "Simple Minds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzNDow"
+  },
+  {
+    "id": "mus-80-135",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Electric Avenue» i 1982?",
+    "options": [
+      "Billy Ocean",
+      "Eddy Grant",
+      "UB40",
+      "Lionel Richie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzNTox"
+  },
+  {
+    "id": "mus-80-136",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem ga ut «You Can Call Me Al» i 1986?",
+    "options": [
+      "Art Garfunkel",
+      "Sting",
+      "Paul Simon",
+      "Peter Gabriel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzNjoy"
+  },
+  {
+    "id": "mus-80-137",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Sledgehammer» i 1986?",
+    "options": [
+      "Phil Collins",
+      "David Bowie",
+      "Billy Idol",
+      "Peter Gabriel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzNzoz"
+  },
+  {
+    "id": "mus-80-138",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band ga ut «Invisible Touch» og «Land of Confusion» i 1986?",
+    "options": [
+      "Genesis",
+      "Yes",
+      "The Police",
+      "Dire Straits"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzODow"
+  },
+  {
+    "id": "mus-80-139",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Addicted to Love» i 1985, kjent for musikkvideoen med identiske kvinnelige musikere?",
+    "options": [
+      "Bryan Ferry",
+      "Robert Palmer",
+      "Huey Lewis",
+      "George Michael"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTEzOTox"
+  },
+  {
+    "id": "mus-80-140",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken britisk-nigeriansk artist og hennes band ga ut «Smooth Operator» i 1984?",
+    "options": [
+      "Whitney Houston",
+      "Anita Baker",
+      "Sade",
+      "Janet Jackson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0MDoy"
+  },
+  {
+    "id": "mus-80-141",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Sexual Healing» i 1982?",
+    "options": [
+      "Stevie Wonder",
+      "Lionel Richie",
+      "Luther Vandross",
+      "Marvin Gaye"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0MToz"
+  },
+  {
+    "id": "mus-80-142",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «The Lady in Red» i 1986?",
+    "options": [
+      "Chris de Burgh",
+      "Richard Marx",
+      "Michael Bolton",
+      "Bryan Adams"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0Mjow"
+  },
+  {
+    "id": "mus-80-143",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk rockeband ga ut kraftballaden «Alone» i 1987?",
+    "options": [
+      "Roxette",
+      "Heart",
+      "Fleetwood Mac",
+      "Starship"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0Mzox"
+  },
+  {
+    "id": "mus-80-144",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Heaven Is a Place on Earth» i 1987?",
+    "options": [
+      "Cyndi Lauper",
+      "Madonna",
+      "Belinda Carlisle",
+      "Bananarama"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0NDoy"
+  },
+  {
+    "id": "mus-80-145",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken amerikansk tenåringsstjerne fikk en stor hit med «I Think We’re Alone Now» i 1987?",
+    "options": [
+      "Debbie Gibson",
+      "Kylie Minogue",
+      "Martika",
+      "Tiffany"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0NToz"
+  },
+  {
+    "id": "mus-80-146",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Toy Soldiers» i 1988?",
+    "options": [
+      "Martika",
+      "Tiffany",
+      "Paula Abdul",
+      "Taylor Dayne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0Njow"
+  },
+  {
+    "id": "mus-80-147",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band sang «She Drives Me Crazy» i 1988?",
+    "options": [
+      "Simply Red",
+      "Fine Young Cannibals",
+      "Tears for Fears",
+      "Pet Shop Boys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0Nzox"
+  },
+  {
+    "id": "mus-80-148",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken belgisk gruppe fikk en kjempehit med «Pump Up the Jam» i 1989?",
+    "options": [
+      "2 Unlimited",
+      "Snap!",
+      "Technotronic",
+      "Black Box"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0ODoy"
+  },
+  {
+    "id": "mus-80-149",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken rapper ga ut «Bust a Move» i 1989?",
+    "options": [
+      "MC Hammer",
+      "Tone Lōc",
+      "LL Cool J",
+      "Young MC"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE0OToz"
+  },
+  {
+    "id": "mus-80-150",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk band sang «Kokomo» i 1988?",
+    "options": [
+      "The Beach Boys",
+      "Toto",
+      "Chicago",
+      "Eagles"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1MDow"
+  },
+  {
+    "id": "mus-90-126",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken britisk gruppe sang «I’m Too Sexy» i 1991?",
+    "options": [
+      "Right Said Fred",
+      "Wet Wet Wet",
+      "Chumbawamba",
+      "Army of Lovers"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyNjow"
+  },
+  {
+    "id": "mus-90-127",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk rockeband ga ut den akustiske balladen «More Than Words» i 1990?",
+    "options": [
+      "Mr. Big",
+      "Extreme",
+      "Bon Jovi",
+      "Aerosmith"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyNzox"
+  },
+  {
+    "id": "mus-90-128",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band sang «To Be with You» i 1991?",
+    "options": [
+      "Extreme",
+      "Warrant",
+      "Mr. Big",
+      "Scorpions"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyODoy"
+  },
+  {
+    "id": "mus-90-129",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket grungeband fra Seattle ga ut «Alive» og «Jeremy» i 1991?",
+    "options": [
+      "Nirvana",
+      "Soundgarden",
+      "Alice in Chains",
+      "Pearl Jam"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEyOToz"
+  },
+  {
+    "id": "mus-90-130",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem ga ut «Loser» i 1993?",
+    "options": [
+      "Beck",
+      "Moby",
+      "Weezer",
+      "Cake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzMDow"
+  },
+  {
+    "id": "mus-90-131",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «7 Seconds» sammen med Neneh Cherry i 1994?",
+    "options": [
+      "Salif Keita",
+      "Youssou N’Dour",
+      "Cheb Khaled",
+      "Seal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzMTox"
+  },
+  {
+    "id": "mus-90-132",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk band ga ut «Buddy Holly» i 1994?",
+    "options": [
+      "Green Day",
+      "Blink-182",
+      "Weezer",
+      "Foo Fighters"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzMjoy"
+  },
+  {
+    "id": "mus-90-133",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang R&B-hiten «This Is How We Do It» i 1995?",
+    "options": [
+      "Usher",
+      "R. Kelly",
+      "Ginuwine",
+      "Montell Jordan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzMzoz"
+  },
+  {
+    "id": "mus-90-134",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang eurodance-hiten «Freed from Desire» i 1996?",
+    "options": [
+      "Gala",
+      "Corona",
+      "Whigfield",
+      "La Bouche"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzNDow"
+  },
+  {
+    "id": "mus-90-135",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken italiensk DJ ga ut den instrumentale trancehiten «Children» i 1995?",
+    "options": [
+      "Gigi D’Agostino",
+      "Robert Miles",
+      "Darude",
+      "ATB"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzNTox"
+  },
+  {
+    "id": "mus-90-136",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken britisk elektronikagruppe ga ut «Insomnia» i 1995?",
+    "options": [
+      "Underworld",
+      "The Prodigy",
+      "Faithless",
+      "Leftfield"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzNjoy"
+  },
+  {
+    "id": "mus-90-137",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken britisk elektronikagruppe ga ut «Born Slippy», kjent fra filmen «Trainspotting»?",
+    "options": [
+      "The Chemical Brothers",
+      "Orbital",
+      "Faithless",
+      "Underworld"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzNzoz"
+  },
+  {
+    "id": "mus-90-138",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken britisk duo ga ut «Block Rockin’ Beats» og «Hey Boy Hey Girl» på 1990-tallet?",
+    "options": [
+      "The Chemical Brothers",
+      "Daft Punk",
+      "Basement Jaxx",
+      "Fatboy Slim"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzODow"
+  },
+  {
+    "id": "mus-90-139",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken amerikansk elektronika-artist ga ut albumet «Play» i 1999 med låten «Porcelain»?",
+    "options": [
+      "Aphex Twin",
+      "Moby",
+      "Fatboy Slim",
+      "Beck"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTEzOTox"
+  },
+  {
+    "id": "mus-90-140",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band sang «Kiss Me» i 1997?",
+    "options": [
+      "The Corrs",
+      "The Cranberries",
+      "Sixpence None the Richer",
+      "The Cardigans"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0MDoy"
+  },
+  {
+    "id": "mus-90-141",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «Life» («I’m afraid of the dark») i 1998?",
+    "options": [
+      "Gabrielle",
+      "Shola Ama",
+      "Macy Gray",
+      "Des’ree"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0MToz"
+  },
+  {
+    "id": "mus-90-142",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken svensk sangerinne fikk en stor hit med «Big Big World» i 1998?",
+    "options": [
+      "Emilia",
+      "Robyn",
+      "Meja",
+      "Pandora"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0Mjow"
+  },
+  {
+    "id": "mus-90-143",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken newzealandsk gruppe sang «How Bizarre» i 1995?",
+    "options": [
+      "Crowded House",
+      "OMC",
+      "Smash Mouth",
+      "Sugar Ray"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0Mzox"
+  },
+  {
+    "id": "mus-90-144",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk band sang «Semi-Charmed Life» i 1997?",
+    "options": [
+      "Matchbox Twenty",
+      "Counting Crows",
+      "Third Eye Blind",
+      "Goo Goo Dolls"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0NDoy"
+  },
+  {
+    "id": "mus-90-145",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk rockeband ga ut «1979» og «Bullet with Butterfly Wings» i 1995?",
+    "options": [
+      "Pearl Jam",
+      "Stone Temple Pilots",
+      "Jane’s Addiction",
+      "The Smashing Pumpkins"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0NToz"
+  },
+  {
+    "id": "mus-90-146",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band sang «No Rain» i 1992?",
+    "options": [
+      "Blind Melon",
+      "Spin Doctors",
+      "R.E.M.",
+      "Live"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0Njow"
+  },
+  {
+    "id": "mus-90-147",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket britisk band ga ut «There She Goes» i 1990?",
+    "options": [
+      "The Stone Roses",
+      "The La’s",
+      "Oasis",
+      "Pulp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0Nzox"
+  },
+  {
+    "id": "mus-90-148",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang countryhiten «Achy Breaky Heart» i 1992?",
+    "options": [
+      "Garth Brooks",
+      "Tim McGraw",
+      "Billy Ray Cyrus",
+      "Alan Jackson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0ODoy"
+  },
+  {
+    "id": "mus-90-149",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «Friends in Low Places» i 1990?",
+    "options": [
+      "George Strait",
+      "Alan Jackson",
+      "Kenny Chesney",
+      "Garth Brooks"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE0OToz"
+  },
+  {
+    "id": "mus-90-150",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang R&B-hiten «Pony» i 1996?",
+    "options": [
+      "Ginuwine",
+      "Usher",
+      "R. Kelly",
+      "D’Angelo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1MDow"
+  },
+  {
+    "id": "mus-2000-126",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Family Affair» i 2001?",
+    "options": [
+      "Mary J. Blige",
+      "Alicia Keys",
+      "Beyoncé",
+      "Ciara"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTI2OjA="
+  },
+  {
+    "id": "mus-2000-127",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken rapper ga ut «Hot in Herre» i 2002 og «Dilemma» sammen med Kelly Rowland?",
+    "options": [
+      "50 Cent",
+      "Nelly",
+      "Ludacris",
+      "Ja Rule"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTI3OjE="
+  },
+  {
+    "id": "mus-2000-128",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket amerikansk rockeband ga ut «It’s My Life» i 2000?",
+    "options": [
+      "Aerosmith",
+      "Nickelback",
+      "Bon Jovi",
+      "U2"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTI4OjI="
+  },
+  {
+    "id": "mus-2000-129",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Can’t Get You Out of My Head» i 2001?",
+    "options": [
+      "Sophie Ellis-Bextor",
+      "Britney Spears",
+      "Madonna",
+      "Kylie Minogue"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTI5OjM="
+  },
+  {
+    "id": "mus-2000-130",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang pianopoplåten «A Thousand Miles» i 2002?",
+    "options": [
+      "Vanessa Carlton",
+      "Michelle Branch",
+      "Norah Jones",
+      "Sara Bareilles"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTMwOjA="
+  },
+  {
+    "id": "mus-2000-131",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem ga ut «Fallin’» i 2001 og «No One» i 2007?",
+    "options": [
+      "Beyoncé",
+      "Alicia Keys",
+      "Rihanna",
+      "Leona Lewis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTMxOjE="
+  },
+  {
+    "id": "mus-2000-132",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Get the Party Started» (2001) og «So What» (2008)?",
+    "options": [
+      "Katy Perry",
+      "Kelly Clarkson",
+      "Pink",
+      "Avril Lavigne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTMyOjI="
+  },
+  {
+    "id": "mus-2000-133",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket amerikansk rockeband med Amy Lee som vokalist ga ut «Bring Me to Life» i 2003?",
+    "options": [
+      "Paramore",
+      "Within Temptation",
+      "Nightwish",
+      "Evanescence"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTMzOjM="
+  },
+  {
+    "id": "mus-2000-134",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket skotsk indierockband ga ut «Take Me Out» i 2004?",
+    "options": [
+      "Franz Ferdinand",
+      "The Killers",
+      "Arctic Monkeys",
+      "Bloc Party"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTM0OjA="
+  },
+  {
+    "id": "mus-2000-135",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket band ga ut «American Idiot» og «Boulevard of Broken Dreams» i 2004?",
+    "options": [
+      "blink-182",
+      "Green Day",
+      "Sum 41",
+      "The Offspring"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTM1OjE="
+  },
+  {
+    "id": "mus-2000-136",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket amerikansk pop-punkband ga ut «All the Small Things» og «I Miss You»?",
+    "options": [
+      "Good Charlotte",
+      "Simple Plan",
+      "blink-182",
+      "Sum 41"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTM2OjI="
+  },
+  {
+    "id": "mus-2000-137",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket band ga ut «Sugar, We’re Goin Down» i 2005?",
+    "options": [
+      "Panic! at the Disco",
+      "My Chemical Romance",
+      "Paramore",
+      "Fall Out Boy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTM3OjM="
+  },
+  {
+    "id": "mus-2000-138",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket band ga ut «Welcome to the Black Parade» i 2006?",
+    "options": [
+      "My Chemical Romance",
+      "Fall Out Boy",
+      "Green Day",
+      "Linkin Park"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTM4OjA="
+  },
+  {
+    "id": "mus-2000-139",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Tik Tok» i 2009?",
+    "options": [
+      "Katy Perry",
+      "Kesha",
+      "Lady Gaga",
+      "Miley Cyrus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTM5OjE="
+  },
+  {
+    "id": "mus-2000-140",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken duo sto bak «Party Rock Anthem» i 2011?",
+    "options": [
+      "Black Eyed Peas",
+      "The Chainsmokers",
+      "LMFAO",
+      "Major Lazer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQwOjI="
+  },
+  {
+    "id": "mus-2000-141",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken duo ga ut «Thrift Shop» i 2012?",
+    "options": [
+      "Outkast",
+      "Run the Jewels",
+      "Gnarls Barkley",
+      "Macklemore & Ryan Lewis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQxOjM="
+  },
+  {
+    "id": "mus-2000-142",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket amerikansk folkrockband ga ut «Ho Hey» i 2012?",
+    "options": [
+      "The Lumineers",
+      "Mumford & Sons",
+      "Of Monsters and Men",
+      "Vance Joy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQyOjA="
+  },
+  {
+    "id": "mus-2000-143",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket britisk folkrockband ga ut «Little Lion Man» (2009) og «I Will Wait» (2012)?",
+    "options": [
+      "The Lumineers",
+      "Mumford & Sons",
+      "Bastille",
+      "Coldplay"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQzOjE="
+  },
+  {
+    "id": "mus-2000-144",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk indiepop-duo ga ut «Safe and Sound» i 2013?",
+    "options": [
+      "MGMT",
+      "Foster the People",
+      "Capital Cities",
+      "Empire of the Sun"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQ0OjI="
+  },
+  {
+    "id": "mus-2000-145",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken jamaicansk artist sang «Cheerleader», som ble en kjempehit i Felix Jaehns remix i 2014–2015?",
+    "options": [
+      "Sean Paul",
+      "Shaggy",
+      "Wizkid",
+      "OMI"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQ1OjM="
+  },
+  {
+    "id": "mus-2000-146",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket dansk band fikk en verdenshit med «7 Years» i 2015?",
+    "options": [
+      "Lukas Graham",
+      "Alphabeat",
+      "Volbeat",
+      "Aqua"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQ2OjA="
+  },
+  {
+    "id": "mus-2000-147",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk DJ-duo ga ut «Closer» sammen med Halsey i 2016?",
+    "options": [
+      "Major Lazer",
+      "The Chainsmokers",
+      "Disclosure",
+      "Galantis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQ3OjE="
+  },
+  {
+    "id": "mus-2000-148",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Say So» (2019) og «Paint the Town Red» (2023)?",
+    "options": [
+      "SZA",
+      "Cardi B",
+      "Doja Cat",
+      "Megan Thee Stallion"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQ4OjI="
+  },
+  {
+    "id": "mus-2000-149",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Truth Hurts» og «About Damn Time»?",
+    "options": [
+      "Doja Cat",
+      "SZA",
+      "Ariana Grande",
+      "Lizzo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTQ5OjM="
+  },
+  {
+    "id": "mus-2000-150",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem slo gjennom med låten «Stick Season» i 2022–2023?",
+    "options": [
+      "Noah Kahan",
+      "Benson Boone",
+      "Teddy Swims",
+      "Zach Bryan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTUwOjA="
+  },
+  {
+    "id": "mus-norsk-151",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket trøndersk rockeband ga ut «Love Cries» på slutten av 1980-tallet?",
+    "options": [
+      "Stage Dolls",
+      "TNT",
+      "Return",
+      "Dumdum Boys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1MTow"
+  },
+  {
+    "id": "mus-norsk-152",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk hardrockband med Tony Harnell som vokalist ga ut «10,000 Lovers (In One)» i 1987?",
+    "options": [
+      "Stage Dolls",
+      "TNT",
+      "Return",
+      "Turboneger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1Mjox"
+  },
+  {
+    "id": "mus-norsk-153",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk rockeband fra Stange ga ut «Sing Me a Song» og «Bye Bye Johnny» på slutten av 1980-tallet?",
+    "options": [
+      "TNT",
+      "Stage Dolls",
+      "Return",
+      "CC Cowboys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1Mzoy"
+  },
+  {
+    "id": "mus-norsk-154",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk band med Frode Alnæs og Øivind «Elg» Elgenes ga ut «Everyone Needs a Friend»?",
+    "options": [
+      "Di Derre",
+      "Trang Fødsel",
+      "D’Sound",
+      "Dance with a Stranger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1NDoz"
+  },
+  {
+    "id": "mus-norsk-155",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Mexico» og «Kviskre» på 1990-tallet?",
+    "options": [
+      "Lynni Treekrem",
+      "Anne Grete Preus",
+      "Kari Bremnes",
+      "Unni Wilhelmsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1NTow"
+  },
+  {
+    "id": "mus-norsk-156",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem ga ut «Won’t Go Near You Again» i 1996?",
+    "options": [
+      "Bertine Zetlitz",
+      "Unni Wilhelmsen",
+      "Lene Marlin",
+      "Silje Nergaard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1Njox"
+  },
+  {
+    "id": "mus-norsk-157",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket band startet Pål Waaktaar-Savoy sammen med sin kone Lauren Savoy på 1990-tallet?",
+    "options": [
+      "Bel Canto",
+      "a-ha",
+      "Savoy",
+      "Motorpsycho"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1Nzoy"
+  },
+  {
+    "id": "mus-norsk-158",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk jenteband, kjent for å spille over 20 ulike instrumenter, ga ut «A Bar in Amsterdam»?",
+    "options": [
+      "Razika",
+      "Highasakite",
+      "Gåte",
+      "Katzenjammer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1ODoz"
+  },
+  {
+    "id": "mus-norsk-159",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken artist fra Senja ga ut albumet «Floriography» og låten «House by the Sea»?",
+    "options": [
+      "Moddi",
+      "Sondre Justad",
+      "Thomas Dybdahl",
+      "Sondre Lerche"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE1OTow"
+  },
+  {
+    "id": "mus-norsk-160",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken artist fra Ål i Hallingdal ga ut «Heidersmenn» og «Vonde visu»?",
+    "options": [
+      "Odd Nordstoga",
+      "Stein Torleif Bjella",
+      "Trygve Skaug",
+      "Daniel Kvammen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2MDox"
+  },
+  {
+    "id": "mus-norsk-161",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken artist fra Geilo ga ut «Du fortenar ein som meg» i 2015?",
+    "options": [
+      "Sondre Justad",
+      "Cezinando",
+      "Daniel Kvammen",
+      "Ramón"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2MToy"
+  },
+  {
+    "id": "mus-norsk-162",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk poet og musiker ga ut «Sanger du skal få når jeg dør»?",
+    "options": [
+      "Ole Paus",
+      "Bjørn Eidsvåg",
+      "Odd Nordstoga",
+      "Trygve Skaug"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2Mjoz"
+  },
+  {
+    "id": "mus-norsk-163",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk reggaeartist ga ut «Snakke litt» og «Engel»?",
+    "options": [
+      "Admiral P",
+      "Nico & Vinz",
+      "Madcon",
+      "Hkeem"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2Mzow"
+  },
+  {
+    "id": "mus-norsk-164",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk rapduo fra Bærum ga ut «Dra tilbake» og «Ølbriller»?",
+    "options": [
+      "Karpe",
+      "Erik og Kriss",
+      "Klovner i Kamp",
+      "Paperboys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2NDox"
+  },
+  {
+    "id": "mus-norsk-165",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk pop- og rapduo ga ut «Radio» og «Supernova»?",
+    "options": [
+      "Madcon",
+      "Broiler",
+      "Cir.Cuz",
+      "Ylvis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2NToy"
+  },
+  {
+    "id": "mus-norsk-166",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk DJ-duo fra Drammen ga ut «Afterski» og «Wild Eyes»?",
+    "options": [
+      "Seeb",
+      "Matoma",
+      "Röyksopp",
+      "Broiler"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2Njoz"
+  },
+  {
+    "id": "mus-norsk-167",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk partymusikk-duo ga ut «En godt stekt pizza» og «Se så glad nissen er»?",
+    "options": [
+      "Staysman & Lazz",
+      "Ballinciaga",
+      "Soppgirobygget",
+      "Freddy Kalas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2Nzow"
+  },
+  {
+    "id": "mus-norsk-168",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk gruppe ga ut «Domen 2019» og «Kjøpe hele Sverige»?",
+    "options": [
+      "Ballinciaga",
+      "Soppgirobygget",
+      "Roc Boyz",
+      "Undergrunn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2ODox"
+  },
+  {
+    "id": "mus-norsk-169",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk musikkgruppe fra Bærum ga ut «Månelyst» og «Bonanza»?",
+    "options": [
+      "Undergrunn",
+      "Ballinciaga",
+      "Roc Boyz",
+      "Karpe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE2OToy"
+  },
+  {
+    "id": "mus-norsk-170",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist ga ut «Nå er det oss» og «We Don’t Run from Anyone»?",
+    "options": [
+      "Emma Steinbakken",
+      "Victoria Nadine",
+      "Synne Vo",
+      "Amanda Delara"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3MDoz"
+  },
+  {
+    "id": "mus-norsk-171",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken artist fra Lesja ga ut «Ett minutt» og «Lykke te»?",
+    "options": [
+      "Synne Vo",
+      "Astrid S",
+      "Dagny",
+      "Sigrid"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3MTow"
+  },
+  {
+    "id": "mus-norsk-172",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Too Many Mornings» og «Wildest Day» på 2000-tallet?",
+    "options": [
+      "Marit Larsen",
+      "Maria Solheim",
+      "Ane Brun",
+      "Maria Mena"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3Mjox"
+  },
+  {
+    "id": "mus-norsk-173",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk jazzvokalist ga ut «Be Still My Heart» og «Tell Me Where You’re Going»?",
+    "options": [
+      "Sissel Kyrkjebø",
+      "Kari Bremnes",
+      "Silje Nergaard",
+      "Radka Toneff"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3Mzoy"
+  },
+  {
+    "id": "mus-norsk-174",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken nordnorsk visesanger og låtskriver ga ut «Svarta bjørn» og «Københavnerkneipe»?",
+    "options": [
+      "Anne Grete Preus",
+      "Lynni Treekrem",
+      "Ingrid Bjørnov",
+      "Kari Bremnes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3NDoz"
+  },
+  {
+    "id": "mus-norsk-175",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk sanger vant «Talentiaden» i 1994 og var kjent for sin enorme stemmeprakt på låter som «Time Will Let You Know»?",
+    "options": [
+      "Jan Werner Danielsen",
+      "Kurt Nilsen",
+      "Espen Lind",
+      "Jahn Teigen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3NTow"
+  },
+  {
+    "id": "mus-80-151",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Physical» i 1981?",
+    "options": [
+      "Olivia Newton-John",
+      "Madonna",
+      "Cyndi Lauper",
+      "Kim Wilde"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1MTow"
+  },
+  {
+    "id": "mus-80-152",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «White Wedding» (1982) og «Rebel Yell» (1983)?",
+    "options": [
+      "David Bowie",
+      "Billy Idol",
+      "Alice Cooper",
+      "Rod Stewart"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1Mjox"
+  },
+  {
+    "id": "mus-80-153",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Hit Me with Your Best Shot» (1980) og «Love Is a Battlefield» (1983)?",
+    "options": [
+      "Joan Jett",
+      "Stevie Nicks",
+      "Pat Benatar",
+      "Bonnie Tyler"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1Mzoy"
+  },
+  {
+    "id": "mus-80-154",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk band med Debbie Harry som vokalist ga ut «Call Me» i 1980?",
+    "options": [
+      "The Pretenders",
+      "The Bangles",
+      "Bananarama",
+      "Blondie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1NDoz"
+  },
+  {
+    "id": "mus-80-155",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilke to britiske musikkikoner sang duetten «Under Pressure» i 1981?",
+    "options": [
+      "Queen og David Bowie",
+      "Elton John og George Michael",
+      "Paul McCartney og Stevie Wonder",
+      "Sting og Phil Collins"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1NTow"
+  },
+  {
+    "id": "mus-80-156",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem ga ut «Woman» og «(Just Like) Starting Over» i 1980?",
+    "options": [
+      "Paul McCartney",
+      "John Lennon",
+      "George Harrison",
+      "Billy Joel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1Njox"
+  },
+  {
+    "id": "mus-80-157",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken Fleetwood Mac-vokalist ga ut solohiten «Edge of Seventeen» i 1981?",
+    "options": [
+      "Christine McVie",
+      "Ann Wilson",
+      "Stevie Nicks",
+      "Kate Bush"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1Nzoy"
+  },
+  {
+    "id": "mus-80-158",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket australsk band ga ut «Beds Are Burning» i 1987?",
+    "options": [
+      "INXS",
+      "Men at Work",
+      "AC/DC",
+      "Midnight Oil"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1ODoz"
+  },
+  {
+    "id": "mus-80-159",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band ledet av Neil Finn ga ut «Don’t Dream It’s Over» i 1986?",
+    "options": [
+      "Crowded House",
+      "R.E.M.",
+      "The Smiths",
+      "Simple Minds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE1OTow"
+  },
+  {
+    "id": "mus-80-160",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk band ga ut «The One I Love» og «It’s the End of the World as We Know It» i 1987?",
+    "options": [
+      "U2",
+      "R.E.M.",
+      "The Cure",
+      "Talking Heads"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2MDox"
+  },
+  {
+    "id": "mus-80-161",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band med Morrissey som vokalist ga ut «There Is a Light That Never Goes Out» i 1986?",
+    "options": [
+      "The Cure",
+      "Depeche Mode",
+      "The Smiths",
+      "New Order"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2MToy"
+  },
+  {
+    "id": "mus-80-162",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk band ga ut «Burning Down the House» i 1983?",
+    "options": [
+      "Devo",
+      "The Cars",
+      "B-52’s",
+      "Talking Heads"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2Mjoz"
+  },
+  {
+    "id": "mus-80-163",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk band ga ut balladen «Drive» i 1984?",
+    "options": [
+      "The Cars",
+      "Toto",
+      "Foreigner",
+      "Journey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2Mzow"
+  },
+  {
+    "id": "mus-80-164",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk synthpop-band ga ut «I Ran (So Far Away)» i 1982?",
+    "options": [
+      "Duran Duran",
+      "A Flock of Seagulls",
+      "Tears for Fears",
+      "Soft Cell"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2NDox"
+  },
+  {
+    "id": "mus-80-165",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band ga ut «Enola Gay» i 1980 og «If You Leave» i 1986?",
+    "options": [
+      "Pet Shop Boys",
+      "Human League",
+      "OMD",
+      "Ultravox"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2NToy"
+  },
+  {
+    "id": "mus-80-166",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk synthpop-band med Jimmy Somerville som vokalist ga ut «Smalltown Boy» i 1984?",
+    "options": [
+      "Soft Cell",
+      "Frankie Goes to Hollywood",
+      "Erasure",
+      "Bronski Beat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2Njoz"
+  },
+  {
+    "id": "mus-80-167",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken britisk synthpop-duo med Vince Clarke og Andy Bell ga ut «A Little Respect» i 1988?",
+    "options": [
+      "Erasure",
+      "Pet Shop Boys",
+      "Eurythmics",
+      "Wham!"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2Nzow"
+  },
+  {
+    "id": "mus-80-168",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band med Mick Hucknall som vokalist ga ut «Holding Back the Years» i 1985?",
+    "options": [
+      "Spandau Ballet",
+      "Simply Red",
+      "Fine Young Cannibals",
+      "Level 42"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2ODox"
+  },
+  {
+    "id": "mus-80-169",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk band med Mark King på bass ga ut «Lessons in Love» i 1986?",
+    "options": [
+      "Duran Duran",
+      "Tears for Fears",
+      "Level 42",
+      "ABC"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE2OToy"
+  },
+  {
+    "id": "mus-80-170",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Wouldn’t It Be Good» og «The Riddle» i 1984?",
+    "options": [
+      "Howard Jones",
+      "Thomas Dolby",
+      "Limahl",
+      "Nik Kershaw"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3MDoz"
+  },
+  {
+    "id": "mus-80-171",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «What Is Love?» (1983) og «Things Can Only Get Better» (1985)?",
+    "options": [
+      "Howard Jones",
+      "Nik Kershaw",
+      "Rick Astley",
+      "Paul Young"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3MTow"
+  },
+  {
+    "id": "mus-80-172",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken tysk sangerinne fikk en stor hit med «(I’ll Never Be) Maria Magdalena» i 1985?",
+    "options": [
+      "Nena",
+      "Sandra",
+      "Kim Wilde",
+      "Sabrina"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3Mjox"
+  },
+  {
+    "id": "mus-80-173",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken tysk popduo besto av Thomas Anders og Dieter Bohlen og sang «You’re My Heart, You’re My Soul» i 1984?",
+    "options": [
+      "Alphaville",
+      "Milli Vanilli",
+      "Modern Talking",
+      "Boney M."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3Mzoy"
+  },
+  {
+    "id": "mus-80-174",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken italiensk sangerinne sang sommerhiten «Boys (Summertime Love)» i 1987?",
+    "options": [
+      "Sandra",
+      "Samantha Fox",
+      "Laura Branigan",
+      "Sabrina"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3NDoz"
+  },
+  {
+    "id": "mus-80-175",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken kvinnelig hiphopgruppe ga ut «Push It» i 1987?",
+    "options": [
+      "Salt-N-Pepa",
+      "TLC",
+      "En Vogue",
+      "Bananarama"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3NTow"
+  },
+  {
+    "id": "mus-90-151",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket skotsk band ga ut «Love Is All Around» til filmen «Fire bryllup og en gravferd» i 1994?",
+    "options": [
+      "Wet Wet Wet",
+      "Texas",
+      "Del Amitri",
+      "Simple Minds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1MTow"
+  },
+  {
+    "id": "mus-90-152",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken amerikansk R&B-vokalgruppe ga ut «End of the Road» (1992) og «I’ll Make Love to You» (1994)?",
+    "options": [
+      "All-4-One",
+      "Boyz II Men",
+      "Jodeci",
+      "112"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1Mjox"
+  },
+  {
+    "id": "mus-90-153",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken vokalgruppe sang balladen «I Swear» i 1994?",
+    "options": [
+      "Boyz II Men",
+      "Backstreet Boys",
+      "All-4-One",
+      "Take That"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1Mzoy"
+  },
+  {
+    "id": "mus-90-154",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «That’s the Way Love Goes» (1993) og «Together Again» (1997)?",
+    "options": [
+      "Whitney Houston",
+      "Mariah Carey",
+      "Toni Braxton",
+      "Janet Jackson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1NDoz"
+  },
+  {
+    "id": "mus-90-155",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilke to R&B-sangere hadde en kjempehit med duetten «The Boy Is Mine» i 1998?",
+    "options": [
+      "Brandy og Monica",
+      "TLC og Aaliyah",
+      "Destiny’s Child og Ashanti",
+      "Toni Braxton og Mary J. Blige"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1NTow"
+  },
+  {
+    "id": "mus-90-156",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken tidligere Fugees-stjerne ga ut soloalbumet «The Miseducation of Lauryn Hill» og låten «Doo Wop (That Thing)» i 1998?",
+    "options": [
+      "Erykah Badu",
+      "Lauryn Hill",
+      "Missy Elliott",
+      "Mary J. Blige"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1Njox"
+  },
+  {
+    "id": "mus-90-157",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken New York-rapper ga ut «Hypnotize» og «Mo Money Mo Problems» i 1997?",
+    "options": [
+      "2Pac",
+      "Nas",
+      "The Notorious B.I.G.",
+      "Jay-Z"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1Nzoy"
+  },
+  {
+    "id": "mus-90-158",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem ga ut «I’ll Be Missing You» i 1997 til minne om The Notorious B.I.G.?",
+    "options": [
+      "Coolio",
+      "Dr. Dre",
+      "Snoop Dogg",
+      "Puff Daddy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1ODoz"
+  },
+  {
+    "id": "mus-90-159",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken vestkystrapper ga ut «Gin and Juice» i 1994?",
+    "options": [
+      "Snoop Dogg",
+      "Ice Cube",
+      "Warren G",
+      "2Pac"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE1OTow"
+  },
+  {
+    "id": "mus-90-160",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken hiphopgruppe fra New York ga ut «Sabotage» (1994) og «Intergalactic» (1998)?",
+    "options": [
+      "Cypress Hill",
+      "Beastie Boys",
+      "Run-D.M.C.",
+      "Wu-Tang Clan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2MDox"
+  },
+  {
+    "id": "mus-90-161",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk band ga ut «Killing in the Name» i 1992?",
+    "options": [
+      "Soundgarden",
+      "Korn",
+      "Rage Against the Machine",
+      "Faith No More"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2MToy"
+  },
+  {
+    "id": "mus-90-162",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band regnes som pionerer innen nu-metal og ga ut «Freak on a Leash» i 1999?",
+    "options": [
+      "Limp Bizkit",
+      "Slipknot",
+      "Deftones",
+      "Korn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2Mjoz"
+  },
+  {
+    "id": "mus-90-163",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket grungeband fra Seattle med Layne Staley som vokalist ga ut «Rooster» og «Would?»?",
+    "options": [
+      "Alice in Chains",
+      "Pearl Jam",
+      "Soundgarden",
+      "Nirvana"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2Mzow"
+  },
+  {
+    "id": "mus-90-164",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket britisk band med Brett Anderson som vokalist ga ut «Animal Nitrate» og «Beautiful Ones»?",
+    "options": [
+      "Blur",
+      "Suede",
+      "Pulp",
+      "Oasis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2NDox"
+  },
+  {
+    "id": "mus-90-165",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket walisisk band ga ut «A Design for Life» (1996) og «If You Tolerate This Your Children Will Be Next» (1998)?",
+    "options": [
+      "Stereophonics",
+      "Supergrass",
+      "Manic Street Preachers",
+      "The Verve"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2NToy"
+  },
+  {
+    "id": "mus-90-166",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket skotsk band med Sharleen Spiteri som vokalist ga ut «Say What You Want» og «Summer Son»?",
+    "options": [
+      "Garbage",
+      "The Cardigans",
+      "Portishead",
+      "Texas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2Njoz"
+  },
+  {
+    "id": "mus-90-167",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken irsk søskengruppe ga ut «Runaway» (1995) og «Breathless» (2000)?",
+    "options": [
+      "The Corrs",
+      "The Cranberries",
+      "B*Witched",
+      "Westlife"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2Nzow"
+  },
+  {
+    "id": "mus-90-168",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken kanadisk countrypopstjerne ga ut «Man! I Feel Like a Woman!» og «That Don’t Impress Me Much»?",
+    "options": [
+      "Faith Hill",
+      "Shania Twain",
+      "LeAnn Rimes",
+      "Céline Dion"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2ODox"
+  },
+  {
+    "id": "mus-90-169",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «All I Wanna Do» (1994) og «If It Makes You Happy» (1996)?",
+    "options": [
+      "Alanis Morissette",
+      "Jewel",
+      "Sheryl Crow",
+      "Natalie Imbruglia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE2OToy"
+  },
+  {
+    "id": "mus-90-170",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «Who Will Save Your Soul» og «You Were Meant for Me» på midten av 1990-tallet?",
+    "options": [
+      "Sarah McLachlan",
+      "Fiona Apple",
+      "Tori Amos",
+      "Jewel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3MDoz"
+  },
+  {
+    "id": "mus-90-171",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem ga ut «Fields of Gold» og «Shape of My Heart» i 1993?",
+    "options": [
+      "Sting",
+      "Phil Collins",
+      "Eric Clapton",
+      "Bryan Adams"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3MTow"
+  },
+  {
+    "id": "mus-90-172",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken sang ga Elton John ut i nyinnspilling i 1997 til minne om prinsesse Diana?",
+    "options": [
+      "Your Song",
+      "Candle in the Wind 1997",
+      "Sacrifice",
+      "Circle of Life"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3Mjox"
+  },
+  {
+    "id": "mus-90-173",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem debuterte som popstjerne med «If You Had My Love» i 1999?",
+    "options": [
+      "Shakira",
+      "Christina Aguilera",
+      "Jennifer Lopez",
+      "Jessica Simpson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3Mzoy"
+  },
+  {
+    "id": "mus-90-174",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken finsk DJ ga ut den instrumentale danseklassikeren «Sandstorm» i 1999?",
+    "options": [
+      "ATB",
+      "Robert Miles",
+      "Tiësto",
+      "Darude"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3NDoz"
+  },
+  {
+    "id": "mus-90-175",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken tysk DJ ga ut danseklassikeren «9 PM (Till I Come)» i 1998?",
+    "options": [
+      "ATB",
+      "Paul van Dyk",
+      "Scooter",
+      "Sash!"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3NTow"
+  },
+  {
+    "id": "mus-2000-151",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Don’t Know Why» i 2002 og vant fem Grammy-priser for debutalbumet «Come Away with Me»?",
+    "options": [
+      "Norah Jones",
+      "Alicia Keys",
+      "Amy Winehouse",
+      "Duffy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTUxOjA="
+  },
+  {
+    "id": "mus-2000-152",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem ga ut solohiten «Hollaback Girl» i 2005?",
+    "options": [
+      "Fergie",
+      "Gwen Stefani",
+      "Pink",
+      "Nelly Furtado"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTUyOjE="
+  },
+  {
+    "id": "mus-2000-153",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken kanadisk artist ga ut «I’m Like a Bird» (2000) og «Promiscuous» (2006)?",
+    "options": [
+      "Avril Lavigne",
+      "Carly Rae Jepsen",
+      "Nelly Furtado",
+      "Alanis Morissette"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTUzOjI="
+  },
+  {
+    "id": "mus-2000-154",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken sangerinne fra Black Eyed Peas ga ut solohitene «London Bridge» og «Big Girls Don’t Cry»?",
+    "options": [
+      "Gwen Stefani",
+      "Kelly Rowland",
+      "Nicole Scherzinger",
+      "Fergie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTU0OjM="
+  },
+  {
+    "id": "mus-2000-155",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk produsent og artist ga ut «The Way I Are» i 2007?",
+    "options": [
+      "Timbaland",
+      "Pharrell Williams",
+      "will.i.am",
+      "Akon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTU1OjA="
+  },
+  {
+    "id": "mus-2000-156",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk rapper ga ut «Low» (2007) og «Right Round» (2009)?",
+    "options": [
+      "Pitbull",
+      "Flo Rida",
+      "T-Pain",
+      "Akon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTU2OjE="
+  },
+  {
+    "id": "mus-2000-157",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk artist kjent som «Mr. Worldwide» ga ut «Give Me Everything» (2011) og «Timber» (2013)?",
+    "options": [
+      "Flo Rida",
+      "Enrique Iglesias",
+      "Pitbull",
+      "Daddy Yankee"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTU3OjI="
+  },
+  {
+    "id": "mus-2000-158",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Whatcha Say» (2009) og «Talk Dirty» (2013)?",
+    "options": [
+      "Chris Brown",
+      "Usher",
+      "Ne-Yo",
+      "Jason Derulo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTU4OjM="
+  },
+  {
+    "id": "mus-2000-159",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken britisk artist sang «Dynamite» i 2010?",
+    "options": [
+      "Taio Cruz",
+      "Tinie Tempah",
+      "Jay Sean",
+      "Craig David"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTU5OjA="
+  },
+  {
+    "id": "mus-2000-160",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken britisk sangerinne ga ut «Lights» (2011) og «Love Me Like You Do» (2015)?",
+    "options": [
+      "Jessie J",
+      "Ellie Goulding",
+      "Rita Ora",
+      "Charli XCX"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTYwOjE="
+  },
+  {
+    "id": "mus-2000-161",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Video Games» (2011) og «Summertime Sadness» (2012)?",
+    "options": [
+      "Lorde",
+      "Florence Welch",
+      "Lana Del Rey",
+      "Marina"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTYxOjI="
+  },
+  {
+    "id": "mus-2000-162",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket britisk band ledet av Florence Welch ga ut «Dog Days Are Over» i 2008?",
+    "options": [
+      "London Grammar",
+      "The xx",
+      "Arcade Fire",
+      "Florence + the Machine"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTYyOjM="
+  },
+  {
+    "id": "mus-2000-163",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Blurred Lines» sammen med Pharrell Williams og T.I. i 2013?",
+    "options": [
+      "Robin Thicke",
+      "Justin Timberlake",
+      "Bruno Mars",
+      "Adam Levine"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTYzOjA="
+  },
+  {
+    "id": "mus-2000-164",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «All About That Bass» i 2014?",
+    "options": [
+      "Jessie J",
+      "Meghan Trainor",
+      "Katy Perry",
+      "Carly Rae Jepsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTY0OjE="
+  },
+  {
+    "id": "mus-2000-165",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «See You Again» sammen med Wiz Khalifa i 2015, og «Attention» i 2017?",
+    "options": [
+      "Shawn Mendes",
+      "Sam Smith",
+      "Charlie Puth",
+      "Ed Sheeran"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTY1OjI="
+  },
+  {
+    "id": "mus-2000-166",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket tidligere One Direction-medlem ga ut solohiten «Pillowtalk» i 2016?",
+    "options": [
+      "Harry Styles",
+      "Niall Horan",
+      "Liam Payne",
+      "Zayn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTY2OjM="
+  },
+  {
+    "id": "mus-2000-167",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk rapper slo gjennom med «Bodak Yellow» i 2017 og «I Like It» i 2018?",
+    "options": [
+      "Cardi B",
+      "Nicki Minaj",
+      "Megan Thee Stallion",
+      "Doja Cat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTY3OjA="
+  },
+  {
+    "id": "mus-2000-168",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk rapper ga ut «Sicko Mode» i 2018 og albumet «Astroworld»?",
+    "options": [
+      "Drake",
+      "Travis Scott",
+      "Kendrick Lamar",
+      "Future"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTY4OjE="
+  },
+  {
+    "id": "mus-2000-169",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken puertoricansk artist står bak globale hits som «Tití Me Preguntó» og «Dakiti»?",
+    "options": [
+      "J Balvin",
+      "Maluma",
+      "Bad Bunny",
+      "Daddy Yankee"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTY5OjI="
+  },
+  {
+    "id": "mus-2000-170",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken spansk artist ga ut albumet «Motomami» og låten «Malamente»?",
+    "options": [
+      "Shakira",
+      "Karol G",
+      "Becky G",
+      "Rosalía"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTcwOjM="
+  },
+  {
+    "id": "mus-2000-171",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Sweet but Psycho» i 2018?",
+    "options": [
+      "Ava Max",
+      "Bebe Rexha",
+      "Dua Lipa",
+      "Zara Larsson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTcxOjA="
+  },
+  {
+    "id": "mus-2000-172",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Meant to Be» (2017) og «I’m Good (Blue)» sammen med David Guetta i 2022?",
+    "options": [
+      "Ava Max",
+      "Bebe Rexha",
+      "Rita Ora",
+      "Anne-Marie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTcyOjE="
+  },
+  {
+    "id": "mus-2000-173",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilket australsk psykedelisk popprosjekt ledet av Kevin Parker ga ut «The Less I Know the Better» i 2015?",
+    "options": [
+      "Glass Animals",
+      "MGMT",
+      "Tame Impala",
+      "Empire of the Sun"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTczOjI="
+  },
+  {
+    "id": "mus-2000-174",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Without Me» i 2018?",
+    "options": [
+      "Bebe Rexha",
+      "Camila Cabello",
+      "Selena Gomez",
+      "Halsey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTc0OjM="
+  },
+  {
+    "id": "mus-2000-175",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk popartist ga ut «That’s So True» og «I Love You, I’m Sorry» i 2024?",
+    "options": [
+      "Gracie Abrams",
+      "Sabrina Carpenter",
+      "Chappell Roan",
+      "Olivia Rodrigo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTc1OjA="
+  },
+  {
+    "id": "mus-norsk-176",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem vant «Stjernekamp» på NRK i 2021 og er kjent for både strupesang og jodling?",
+    "options": [
+      "Bjørn Tomren",
+      "Knut Marius Djupvik",
+      "Bilal Saab",
+      "Odd René Andersen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3Njow"
+  },
+  {
+    "id": "mus-norsk-177",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken folkemusiker og sanger fra Telemark ga ut «Berre meg» og «Bror»?",
+    "options": [
+      "Frida Ånnevik",
+      "Ingebjørg Bratland",
+      "Gunnhild Sundli",
+      "Synne Vo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3Nzox"
+  },
+  {
+    "id": "mus-norsk-178",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist har vunnet flere Spellemannpriser i viseklassen og ga ut «Andre folks liv»?",
+    "options": [
+      "Ingebjørg Bratland",
+      "Christel Alsos",
+      "Frida Ånnevik",
+      "Ane Brun"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3ODoy"
+  },
+  {
+    "id": "mus-norsk-179",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken sangerinne fra Fauske ga ut «Come On» og julealbumet «I den kalde vinter»?",
+    "options": [
+      "Maria Solheim",
+      "Marit Larsen",
+      "Sissel Kyrkjebø",
+      "Christel Alsos"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE3OToz"
+  },
+  {
+    "id": "mus-norsk-180",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken sangerinne fra Sogndal synger «Selmas sang» til NRK-julekalenderen «Snøfall»?",
+    "options": [
+      "Eva Weel Skram",
+      "Marion Ravn",
+      "Maria Mena",
+      "Ina Wroldsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4MDow"
+  },
+  {
+    "id": "mus-norsk-181",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem skrev og sang den kjente norske visa «Pengegaloppen»?",
+    "options": [
+      "Alf Prøysen",
+      "Vidar Sandbeck",
+      "Erik Bye",
+      "Lillebjørn Nilsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4MTox"
+  },
+  {
+    "id": "mus-norsk-182",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «Vår herres klinkekule» og «Hildringstimen»?",
+    "options": [
+      "Alf Prøysen",
+      "Vidar Sandbeck",
+      "Erik Bye",
+      "Ole Paus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4Mjoy"
+  },
+  {
+    "id": "mus-norsk-183",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk revykunstner og sanger var kjent for «Når kastanjene blomstrer i Bygdø Allé»?",
+    "options": [
+      "Rolv Wesenlund",
+      "Arve Opsahl",
+      "Leif Juster",
+      "Jens Book-Jenssen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4Mzoz"
+  },
+  {
+    "id": "mus-norsk-184",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk sangerinne sang «Tango for to» i 1957 og «Augustin» i 1959?",
+    "options": [
+      "Nora Brockstedt",
+      "Wenche Myhre",
+      "Kirsti Sparboe",
+      "Inger Jacobsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4NDow"
+  },
+  {
+    "id": "mus-norsk-185",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk barnestjerne sang på Mike Oldfields «Pictures in the Dark» i 1985?",
+    "options": [
+      "Wenche Myhre",
+      "Anita Hegerland",
+      "Sissel Kyrkjebø",
+      "Hanne Krogh"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4NTox"
+  },
+  {
+    "id": "mus-norsk-186",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk countrysanger fra Hægebostad har solgt over fire millioner plater?",
+    "options": [
+      "Rune Rudberg",
+      "Sputnik",
+      "Bjøro Håland",
+      "Aslag Haugen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4Njoy"
+  },
+  {
+    "id": "mus-norsk-187",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk artist fra Drangedal ble kjent for «Lukk opp din hjertedør» og «Skilles Johanne»?",
+    "options": [
+      "Bjøro Håland",
+      "Rune Rudberg",
+      "Tore Halvorsen",
+      "Sputnik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4Nzoz"
+  },
+  {
+    "id": "mus-norsk-188",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang dansebandklassikeren «Ut mot havet» i 1988?",
+    "options": [
+      "Rune Rudberg",
+      "Ole Ivars",
+      "Sputnik",
+      "Åge Aleksandersen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4ODow"
+  },
+  {
+    "id": "mus-norsk-189",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk danseband ga ut «Kongen av campingplassen» og «Jag trodde änglarna fanns»?",
+    "options": [
+      "Dænsebændet",
+      "Ole Ivars",
+      "Vassendgutane",
+      "Sie Gubba"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE4OTox"
+  },
+  {
+    "id": "mus-norsk-190",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk festcountryband fra Ørsta synger «Granada» og «Ungkar med dobbeltseng»?",
+    "options": [
+      "Sie Gubba",
+      "Rotlaus",
+      "Vassendgutane",
+      "Hellbillies"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5MDoy"
+  },
+  {
+    "id": "mus-norsk-191",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk countryrockband fra Ålen i Trøndelag synger «Fjellrypa»?",
+    "options": [
+      "D.D.E.",
+      "Vassendgutane",
+      "Rotlaus",
+      "Sie Gubba"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5MToz"
+  },
+  {
+    "id": "mus-norsk-192",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk bygderockband fra Ørsta synger «Bygderamp» og «Berre i natt»?",
+    "options": [
+      "Rotlaus",
+      "Vassendgutane",
+      "Sie Gubba",
+      "Plumbo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5Mjow"
+  },
+  {
+    "id": "mus-norsk-193",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvem sang «For vår jord» og er gift med musikeren Sigvart Dagsland?",
+    "options": [
+      "Sissel Kyrkjebø",
+      "Karoline Krüger",
+      "Elisabeth Andreassen",
+      "Anne Grete Preus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5Mzox"
+  },
+  {
+    "id": "mus-norsk-194",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken sanger fra Stavanger ga ut «Alt eg såg» og «De umulige»?",
+    "options": [
+      "Bjørn Eidsvåg",
+      "Morten Abel",
+      "Sigvart Dagsland",
+      "Jan Eggum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5NDoy"
+  },
+  {
+    "id": "mus-norsk-195",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken sanger fra Stavanger var vokalist i The September When og ga ut solohiten «Tulips»?",
+    "options": [
+      "Janove Ottesen",
+      "Sivert Høyem",
+      "Espen Lind",
+      "Morten Abel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5NToz"
+  },
+  {
+    "id": "mus-norsk-196",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket bergensband med Frank Hammersland som vokalist ga ut «Man Inside My Head» på 1990-tallet?",
+    "options": [
+      "Pogo Pops",
+      "Kakkmaddafakka",
+      "Barbie Bones",
+      "The Aller Værste!"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5Njow"
+  },
+  {
+    "id": "mus-norsk-197",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket bergensk jenteband ga ut «Vondt i hjertet» i 2011?",
+    "options": [
+      "Katzenjammer",
+      "Razika",
+      "Highasakite",
+      "Ephemera"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5Nzox"
+  },
+  {
+    "id": "mus-norsk-198",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk punkrockband fra Kristiansand med Edvard Valberg som vokalist ga ut «Avanti»?",
+    "options": [
+      "Kvelertak",
+      "Turboneger",
+      "Honningbarna",
+      "Oslo Ess"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5ODoy"
+  },
+  {
+    "id": "mus-norsk-199",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilken norsk hiphop-produsent og DJ ga ut «Takin’ Ova» på slutten av 1990-tallet?",
+    "options": [
+      "Lars Vaular",
+      "OnklP",
+      "Vinni",
+      "Tommy Tee"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTE5OToz"
+  },
+  {
+    "id": "mus-norsk-200",
+    "category": "Musikk",
+    "subcategory": "Norsk musikk",
+    "question": "Hvilket norsk indieband ga ut «Dancing in the Backyard» på 2000-tallet?",
+    "options": [
+      "Minor Majority",
+      "Bigbang",
+      "Madrugada",
+      "Kings of Convenience"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLW5vcnNrLTIwMDow"
+  },
+  {
+    "id": "mus-80-176",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk synthpop-band ga ut «Don’t You Want Me» i 1981?",
+    "options": [
+      "The Human League",
+      "Soft Cell",
+      "Depeche Mode",
+      "OMD"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3Njow"
+  },
+  {
+    "id": "mus-80-177",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang balladen «Wind Beneath My Wings» til filmen «Beaches» i 1988?",
+    "options": [
+      "Barbra Streisand",
+      "Bette Midler",
+      "Cher",
+      "Céline Dion"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3Nzox"
+  },
+  {
+    "id": "mus-80-178",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem ga ut «Nasty» (1986) og «Rhythm Nation» (1989)?",
+    "options": [
+      "Whitney Houston",
+      "Diana Ross",
+      "Janet Jackson",
+      "Paula Abdul"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3ODoy"
+  },
+  {
+    "id": "mus-80-179",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Ain’t Nobody» (1983) og «I Feel for You» (1984)?",
+    "options": [
+      "Tina Turner",
+      "Aretha Franklin",
+      "Donna Summer",
+      "Chaka Khan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE3OToz"
+  },
+  {
+    "id": "mus-80-180",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Uptown Girl» (1983) og «We Didn’t Start the Fire» (1989)?",
+    "options": [
+      "Billy Joel",
+      "Elton John",
+      "Bruce Springsteen",
+      "Phil Collins"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4MDow"
+  },
+  {
+    "id": "mus-80-181",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem sang «Jack & Diane» og «Hurts So Good» i 1982?",
+    "options": [
+      "Tom Petty",
+      "John Mellencamp",
+      "Bryan Adams",
+      "Bob Seger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4MTox"
+  },
+  {
+    "id": "mus-80-182",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem ga ut «Free Fallin’» i 1989?",
+    "options": [
+      "Bruce Springsteen",
+      "John Mellencamp",
+      "Tom Petty",
+      "Don Henley"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4Mjoy"
+  },
+  {
+    "id": "mus-80-183",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken supergruppe besto av Bob Dylan, George Harrison, Jeff Lynne, Roy Orbison og Tom Petty?",
+    "options": [
+      "Bad Company",
+      "Asia",
+      "The Firm",
+      "Traveling Wilburys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4Mzoz"
+  },
+  {
+    "id": "mus-80-184",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilke to artister sang duetten «Ebony and Ivory» i 1982?",
+    "options": [
+      "Paul McCartney og Stevie Wonder",
+      "Michael Jackson og Lionel Richie",
+      "Elton John og George Michael",
+      "David Bowie og Mick Jagger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4NDow"
+  },
+  {
+    "id": "mus-80-185",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken britisk veldedighetsgruppe ga ut julehiten «Do They Know It’s Christmas?» i 1984?",
+    "options": [
+      "USA for Africa",
+      "Band Aid",
+      "Live Aid",
+      "Artists United"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4NTox"
+  },
+  {
+    "id": "mus-80-186",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken amerikansk supergruppe ga ut «We Are the World» i 1985?",
+    "options": [
+      "Band Aid",
+      "Live Aid",
+      "USA for Africa",
+      "Hear ’n Aid"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4Njoy"
+  },
+  {
+    "id": "mus-80-187",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk hardrockband ga ut «Here I Go Again» og «Is This Love» i 1987?",
+    "options": [
+      "Def Leppard",
+      "Deep Purple",
+      "Scorpions",
+      "Whitesnake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4Nzoz"
+  },
+  {
+    "id": "mus-80-188",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket britisk heavy metal-band ga ut «Run to the Hills» (1982) og «The Trooper» (1983)?",
+    "options": [
+      "Iron Maiden",
+      "Judas Priest",
+      "Black Sabbath",
+      "Motörhead"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4ODow"
+  },
+  {
+    "id": "mus-80-189",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket band med Lemmy Kilmister som frontfigur ga ut «Ace of Spades» i 1980?",
+    "options": [
+      "Iron Maiden",
+      "Motörhead",
+      "Judas Priest",
+      "Metallica"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE4OTox"
+  },
+  {
+    "id": "mus-80-190",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk rockeband ga ut «We’re Not Gonna Take It» i 1984?",
+    "options": [
+      "Mötley Crüe",
+      "KISS",
+      "Twisted Sister",
+      "Quiet Riot"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5MDoy"
+  },
+  {
+    "id": "mus-80-191",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket amerikansk glam metal-band ga ut «Girls, Girls, Girls» (1987) og «Kickstart My Heart» (1989)?",
+    "options": [
+      "Guns N’ Roses",
+      "Bon Jovi",
+      "Poison",
+      "Mötley Crüe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5MToz"
+  },
+  {
+    "id": "mus-80-192",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken hiphopgruppe slo seg sammen med Aerosmith på en nyversjon av «Walk This Way» i 1986?",
+    "options": [
+      "Run-D.M.C.",
+      "Beastie Boys",
+      "Public Enemy",
+      "LL Cool J"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5Mjow"
+  },
+  {
+    "id": "mus-80-193",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken hiphopgruppe ga ut den banebrytende låten «The Message» i 1982?",
+    "options": [
+      "The Sugarhill Gang",
+      "Grandmaster Flash and the Furious Five",
+      "Run-D.M.C.",
+      "Afrika Bambaataa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5Mzox"
+  },
+  {
+    "id": "mus-80-194",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket østerriksk band ga ut allsanghiten «Live Is Life» i 1984?",
+    "options": [
+      "Falco",
+      "Alphaville",
+      "Opus",
+      "Nena"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5NDoy"
+  },
+  {
+    "id": "mus-80-195",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken fransk sangerinne fikk en stor europeisk hit med «Voyage, voyage» i 1986?",
+    "options": [
+      "Vanessa Paradis",
+      "Mylène Farmer",
+      "France Gall",
+      "Desireless"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5NToz"
+  },
+  {
+    "id": "mus-80-196",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken australsk popstjerne ga ut «I Should Be So Lucky» i 1987?",
+    "options": [
+      "Kylie Minogue",
+      "Olivia Newton-John",
+      "Natalie Imbruglia",
+      "Dannii Minogue"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5Njow"
+  },
+  {
+    "id": "mus-80-197",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilken australsk sanger og skuespiller sang duetten «Especially for You» med Kylie Minogue i 1988?",
+    "options": [
+      "Rick Astley",
+      "Jason Donovan",
+      "Nick Kamen",
+      "Limahl"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5Nzox"
+  },
+  {
+    "id": "mus-80-198",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilket Eagles-medlem sang solohiten «The Heat Is On» til filmen «Beverly Hills Cop» i 1984?",
+    "options": [
+      "Don Henley",
+      "Joe Walsh",
+      "Glenn Frey",
+      "Timothy B. Schmit"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5ODoy"
+  },
+  {
+    "id": "mus-80-199",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvem komponerte den kjente synthinstrumentalen «Axel F» til «Beverly Hills Cop» i 1984?",
+    "options": [
+      "Vangelis",
+      "Giorgio Moroder",
+      "Jan Hammer",
+      "Harold Faltermeyer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTE5OToz"
+  },
+  {
+    "id": "mus-80-200",
+    "category": "Musikk",
+    "subcategory": "80-tallshits",
+    "question": "Hvilke to artister sang «Up Where We Belong» til filmen «En offiser og en gentleman» i 1982?",
+    "options": [
+      "Joe Cocker og Jennifer Warnes",
+      "Bill Medley og Jennifer Warnes",
+      "Kenny Loggins og Stevie Nicks",
+      "Phil Collins og Marilyn Martin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTgwLTIwMDow"
+  },
+  {
+    "id": "mus-90-176",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk band med Mike Patton som vokalist ga ut «Epic» i 1990?",
+    "options": [
+      "Faith No More",
+      "Red Hot Chili Peppers",
+      "Jane’s Addiction",
+      "Primus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3Njow"
+  },
+  {
+    "id": "mus-90-177",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk rockeband ga ut «Plush» (1992) og «Interstate Love Song» (1994)?",
+    "options": [
+      "Pearl Jam",
+      "Stone Temple Pilots",
+      "Alice in Chains",
+      "Soundgarden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3Nzox"
+  },
+  {
+    "id": "mus-90-178",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket britisk grungeband med Gavin Rossdale som vokalist ga ut «Glycerine» i 1994?",
+    "options": [
+      "Silverchair",
+      "Live",
+      "Bush",
+      "Creed"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3ODoy"
+  },
+  {
+    "id": "mus-90-179",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket amerikansk rockeband ga ut «Lightning Crashes» i 1994?",
+    "options": [
+      "Counting Crows",
+      "Pearl Jam",
+      "Bush",
+      "Live"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE3OToz"
+  },
+  {
+    "id": "mus-90-180",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket australsk rockeband slo gjennom som 15-åringer med «Tomorrow» i 1994?",
+    "options": [
+      "Silverchair",
+      "Savage Garden",
+      "INXS",
+      "Powderfinger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4MDow"
+  },
+  {
+    "id": "mus-90-181",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band med Courtney Love som vokalist ga ut «Celebrity Skin» i 1998?",
+    "options": [
+      "Garbage",
+      "Hole",
+      "L7",
+      "Bikini Kill"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4MTox"
+  },
+  {
+    "id": "mus-90-182",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket band med Shirley Manson som vokalist ga ut «Stupid Girl» og «Only Happy When It Rains»?",
+    "options": [
+      "The Cardigans",
+      "No Doubt",
+      "Garbage",
+      "Hole"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4Mjoy"
+  },
+  {
+    "id": "mus-90-183",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket britisk triphop-band fra Bristol ga ut «Glory Box» i 1994?",
+    "options": [
+      "Massive Attack",
+      "Morcheeba",
+      "Sneaker Pimps",
+      "Portishead"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4Mzoz"
+  },
+  {
+    "id": "mus-90-184",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket britisk triphop-band fra Bristol ga ut «Teardrop» i 1998?",
+    "options": [
+      "Massive Attack",
+      "Portishead",
+      "Tricky",
+      "Goldfrapp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4NDow"
+  },
+  {
+    "id": "mus-90-185",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken islandsk artist ga ut «It’s Oh So Quiet» i 1995?",
+    "options": [
+      "Enya",
+      "Björk",
+      "Robyn",
+      "Emilíana Torrini"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4NTox"
+  },
+  {
+    "id": "mus-90-186",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket britisk funkband med Jay Kay i spissen ga ut «Virtual Insanity» i 1996?",
+    "options": [
+      "Simply Red",
+      "The Brand New Heavies",
+      "Jamiroquai",
+      "Incognito"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4Njoy"
+  },
+  {
+    "id": "mus-90-187",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken britisk jentegruppe ga ut «Never Ever» i 1997 og «Pure Shores» i 2000?",
+    "options": [
+      "Spice Girls",
+      "Atomic Kitten",
+      "Sugababes",
+      "All Saints"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4Nzoz"
+  },
+  {
+    "id": "mus-90-188",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken amerikansk R&B-jentegruppe sang «Free Your Mind» (1992) og «Don’t Let Go (Love)» (1996)?",
+    "options": [
+      "En Vogue",
+      "TLC",
+      "Destiny’s Child",
+      "SWV"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4ODow"
+  },
+  {
+    "id": "mus-90-189",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken amerikansk jentegruppe med Beyoncé Knowles ga ut «Say My Name» i 1999?",
+    "options": [
+      "TLC",
+      "Destiny’s Child",
+      "En Vogue",
+      "All Saints"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE4OTox"
+  },
+  {
+    "id": "mus-90-190",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken R&B-stjerne sang «Are You That Somebody?» (1998) og «Try Again» (2000)?",
+    "options": [
+      "Brandy",
+      "Monica",
+      "Aaliyah",
+      "Ashanti"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5MDoy"
+  },
+  {
+    "id": "mus-90-191",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken britisk sangerinne med øyelapp sang «Dreams» i 1993 og «Rise» i 2000?",
+    "options": [
+      "Des’ree",
+      "Dido",
+      "Shola Ama",
+      "Gabrielle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5MToz"
+  },
+  {
+    "id": "mus-90-192",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvem sang «All Around the World» i 1989–1990?",
+    "options": [
+      "Lisa Stansfield",
+      "Annie Lennox",
+      "Sade",
+      "Alison Moyet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5Mjow"
+  },
+  {
+    "id": "mus-90-193",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken tysk DJ-gruppe ga ut dansehitene «Encore une fois» og «Ecuador» i 1997?",
+    "options": [
+      "Scooter",
+      "Sash!",
+      "ATB",
+      "Snap!"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5Mzox"
+  },
+  {
+    "id": "mus-90-194",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken tysk rave- og technogruppe ga ut «Hyper Hyper» (1994) og «How Much Is the Fish?» (1998)?",
+    "options": [
+      "2 Unlimited",
+      "Sash!",
+      "Scooter",
+      "Culture Beat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5NDoy"
+  },
+  {
+    "id": "mus-90-195",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken italiensk DJ ga ut «L’amour toujours» i 1999?",
+    "options": [
+      "Robert Miles",
+      "Eiffel 65",
+      "Benny Benassi",
+      "Gigi D’Agostino"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5NToz"
+  },
+  {
+    "id": "mus-90-196",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken nederlandsk eurodance-gruppe ga ut «Better Off Alone» i 1998?",
+    "options": [
+      "Alice Deejay",
+      "Vengaboys",
+      "2 Unlimited",
+      "Corona"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5Njow"
+  },
+  {
+    "id": "mus-90-197",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken hiphopduo ga ut sommerklassikeren «Summertime» i 1991?",
+    "options": [
+      "Kris Kross",
+      "DJ Jazzy Jeff & The Fresh Prince",
+      "Salt-N-Pepa",
+      "A Tribe Called Quest"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5Nzox"
+  },
+  {
+    "id": "mus-90-198",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken amerikansk hiphopgruppe ga ut «Insane in the Brain» i 1993?",
+    "options": [
+      "House of Pain",
+      "Beastie Boys",
+      "Cypress Hill",
+      "Wu-Tang Clan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5ODoy"
+  },
+  {
+    "id": "mus-90-199",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilket legendarisk hiphop-kollektiv fra Staten Island i New York ga ut «C.R.E.A.M.» i 1993?",
+    "options": [
+      "Public Enemy",
+      "N.W.A",
+      "Mobb Deep",
+      "Wu-Tang Clan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTE5OToz"
+  },
+  {
+    "id": "mus-90-200",
+    "category": "Musikk",
+    "subcategory": "90-tallshits",
+    "question": "Hvilken New York-rapper ga ut det klassiske debutalbumet «Illmatic» i 1994?",
+    "options": [
+      "Nas",
+      "Jay-Z",
+      "The Notorious B.I.G.",
+      "50 Cent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTkwLTIwMDow"
+  },
+  {
+    "id": "mus-2000-176",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Your Body Is a Wonderland» (2002) og «Gravity» (2006)?",
+    "options": [
+      "John Mayer",
+      "Jason Mraz",
+      "Jack Johnson",
+      "James Blunt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTc2OjA="
+  },
+  {
+    "id": "mus-2000-177",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «You’re Beautiful» i 2005?",
+    "options": [
+      "Daniel Powter",
+      "James Blunt",
+      "Robbie Williams",
+      "Ed Sheeran"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTc3OjE="
+  },
+  {
+    "id": "mus-2000-178",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Bad Day» i 2005?",
+    "options": [
+      "James Blunt",
+      "John Mayer",
+      "Daniel Powter",
+      "Gavin DeGraw"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTc4OjI="
+  },
+  {
+    "id": "mus-2000-179",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Grace Kelly» og «Relax, Take It Easy» i 2007?",
+    "options": [
+      "Scissor Sisters",
+      "Robbie Williams",
+      "James Morrison",
+      "Mika"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTc5OjM="
+  },
+  {
+    "id": "mus-2000-180",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken walisisk sangerinne ga ut «Mercy» i 2008?",
+    "options": [
+      "Duffy",
+      "Adele",
+      "Amy Winehouse",
+      "Leona Lewis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTgwOjA="
+  },
+  {
+    "id": "mus-2000-181",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken britisk popartist ga ut «Smile» (2006) og «The Fear» (2008)?",
+    "options": [
+      "Kate Nash",
+      "Lily Allen",
+      "Jessie J",
+      "Charli XCX"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTgxOjE="
+  },
+  {
+    "id": "mus-2000-182",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «I’m Outta Love» (2000) og «Left Outside Alone» (2004)?",
+    "options": [
+      "Pink",
+      "Kylie Minogue",
+      "Anastacia",
+      "Kelly Clarkson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTgyOjI="
+  },
+  {
+    "id": "mus-2000-183",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk jentegruppe med Nicole Scherzinger som frontfigur ga ut «Don’t Cha» i 2005?",
+    "options": [
+      "Destiny’s Child",
+      "Sugababes",
+      "Fifth Harmony",
+      "The Pussycat Dolls"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTgzOjM="
+  },
+  {
+    "id": "mus-2000-184",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Lonely» (2005) og «Smack That» sammen med Eminem i 2006?",
+    "options": [
+      "Akon",
+      "Ne-Yo",
+      "T-Pain",
+      "Usher"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTg0OjA="
+  },
+  {
+    "id": "mus-2000-185",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «Run It!» (2005) og «With You» (2007)?",
+    "options": [
+      "Usher",
+      "Chris Brown",
+      "Ne-Yo",
+      "Jason Derulo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTg1OjE="
+  },
+  {
+    "id": "mus-2000-186",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvem sang «So Sick» (2005) og «Closer» (2008)?",
+    "options": [
+      "Akon",
+      "Chris Brown",
+      "Ne-Yo",
+      "Trey Songz"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTg2OjI="
+  },
+  {
+    "id": "mus-2000-187",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken jamaicansk dancehall-artist ga ut «Get Busy» (2003) og «Temperature» (2005)?",
+    "options": [
+      "Shaggy",
+      "OMI",
+      "Beenie Man",
+      "Sean Paul"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTg3OjM="
+  },
+  {
+    "id": "mus-2000-188",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken colombiansk reggaeton-artist ga ut «Mi Gente» i 2017?",
+    "options": [
+      "J Balvin",
+      "Maluma",
+      "Daddy Yankee",
+      "Bad Bunny"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTg4OjA="
+  },
+  {
+    "id": "mus-2000-189",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk rapper ga ut «Black and Yellow» i 2010?",
+    "options": [
+      "Kendrick Lamar",
+      "Wiz Khalifa",
+      "J. Cole",
+      "Big Sean"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTg5OjE="
+  },
+  {
+    "id": "mus-2000-190",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken rapper ga ut «Super Bass» (2011) og «Starships» (2012)?",
+    "options": [
+      "Cardi B",
+      "Doja Cat",
+      "Nicki Minaj",
+      "Megan Thee Stallion"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTkwOjI="
+  },
+  {
+    "id": "mus-2000-191",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk rapper ga ut «Savage» i 2020 og vant tre Grammy-priser i 2021?",
+    "options": [
+      "Cardi B",
+      "Nicki Minaj",
+      "Lizzo",
+      "Megan Thee Stallion"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTkxOjM="
+  },
+  {
+    "id": "mus-2000-192",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk rapper ga ut «Lollipop» og albumet «Tha Carter III» i 2008?",
+    "options": [
+      "Lil Wayne",
+      "Kanye West",
+      "50 Cent",
+      "T.I."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTkyOjA="
+  },
+  {
+    "id": "mus-2000-193",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken skotsk DJ og produsent ga ut «Feel So Close» (2011) og «Summer» (2014)?",
+    "options": [
+      "David Guetta",
+      "Calvin Harris",
+      "Avicii",
+      "Tiësto"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTkzOjE="
+  },
+  {
+    "id": "mus-2000-194",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken nederlandsk DJ slo gjennom som 17-åring med «Animals» i 2013?",
+    "options": [
+      "Tiësto",
+      "Afrojack",
+      "Martin Garrix",
+      "Hardwell"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTk0OjI="
+  },
+  {
+    "id": "mus-2000-195",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken tysk-russisk DJ og produsent ga ut «Clarity» (2012) og «The Middle» (2018)?",
+    "options": [
+      "Avicii",
+      "Kygo",
+      "Alan Walker",
+      "Zedd"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTk1OjM="
+  },
+  {
+    "id": "mus-2000-196",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken elektronikagruppe ledet av Diplo ga ut «Lean On» sammen med DJ Snake og MØ i 2015?",
+    "options": [
+      "Major Lazer",
+      "The Chainsmokers",
+      "Swedish House Mafia",
+      "Rudimental"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTk2OjA="
+  },
+  {
+    "id": "mus-2000-197",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken fransk DJ ga ut «Turn Down for What» sammen med Lil Jon i 2013?",
+    "options": [
+      "David Guetta",
+      "DJ Snake",
+      "Martin Solveig",
+      "Bob Sinclar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTk3OjE="
+  },
+  {
+    "id": "mus-2000-198",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk DJ som opptrer med en hvit hjelm ga ut «Happier» og «Alone»?",
+    "options": [
+      "Deadmau5",
+      "Skrillex",
+      "Marshmello",
+      "Diplo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTk4OjI="
+  },
+  {
+    "id": "mus-2000-199",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk countryartist ga ut «Something in the Orange» i 2022?",
+    "options": [
+      "Morgan Wallen",
+      "Luke Combs",
+      "Noah Kahan",
+      "Zach Bryan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMTk5OjM="
+  },
+  {
+    "id": "mus-2000-200",
+    "category": "Musikk",
+    "subcategory": "2000-tallet og nyere",
+    "question": "Hvilken amerikansk countrystjerne ga ut megahiten «Last Night» i 2023?",
+    "options": [
+      "Morgan Wallen",
+      "Zach Bryan",
+      "Luke Combs",
+      "Shaboozey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bXVzLTIwMDAtMjAwOjA="
   }
 ]

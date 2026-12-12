@@ -6998,5 +6998,4205 @@
     ],
     "addedAt": "2026-11-29",
     "answerToken": "bGl0LXZlci0xMDA6Mw=="
+  },
+  {
+    "id": "lit-ver-101",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken russisk forfatter skrev skuespillene «Måken», «Tre søstre» og «Kirsebærhagen»?",
+    "options": [
+      "Anton Tsjekhov",
+      "Maksim Gorkij",
+      "Nikolaj Gogol",
+      "Ivan Turgenev"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDE6MA=="
+  },
+  {
+    "id": "lit-ver-102",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den gjerrige hovedpersonen i Charles Dickens’ «Et julekvad» som får besøk av tre ånder?",
+    "options": [
+      "Oliver Twist",
+      "Ebenezer Scrooge",
+      "David Copperfield",
+      "Uriah Heep"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDI6MQ=="
+  },
+  {
+    "id": "lit-ver-103",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev bokserien «Utvandrerne» og «Innvandrerne» om svensker som reiste til Amerika?",
+    "options": [
+      "August Strindberg",
+      "Hjalmar Söderberg",
+      "Vilhelm Moberg",
+      "Selma Lagerlöf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDM6Mg=="
+  },
+  {
+    "id": "lit-ver-104",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den amerikanske klassikeren «Onkel Toms hytte» fra 1852?",
+    "options": [
+      "Louisa May Alcott",
+      "Emily Dickinson",
+      "Willa Cather",
+      "Harriet Beecher Stowe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDQ6Mw=="
+  },
+  {
+    "id": "lit-ver-105",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter kvinnen som forteller eventyr natt etter natt for å redde livet i «Tusen og én natt»?",
+    "options": [
+      "Sjeherasad",
+      "Kleopatra",
+      "Nefertiti",
+      "Zenobia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDU6MA=="
+  },
+  {
+    "id": "lit-ver-106",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken britisk forfatter skrev den humoristiske fantasyserien «Skiveverdenen» (Discworld)?",
+    "options": [
+      "Neil Gaiman",
+      "Terry Pratchett",
+      "Philip Pullman",
+      "Douglas Adams"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDY6MQ=="
+  },
+  {
+    "id": "lit-ver-107",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem har skrevet bokserien «En sang om is og ild», som TV-serien «Game of Thrones» bygger på?",
+    "options": [
+      "Brandon Sanderson",
+      "Robert Jordan",
+      "George R.R. Martin",
+      "Patrick Rothfuss"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDc6Mg=="
+  },
+  {
+    "id": "lit-ver-108",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Dødslekene»-trilogien (The Hunger Games) om Katniss Everdeen?",
+    "options": [
+      "Veronica Roth",
+      "Stephenie Meyer",
+      "Cassandra Clare",
+      "Suzanne Collins"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDg6Mw=="
+  },
+  {
+    "id": "lit-ver-109",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Det gylne kompasset», første bok i trilogien «Den mørke materien»?",
+    "options": [
+      "Philip Pullman",
+      "C.S. Lewis",
+      "Rick Riordan",
+      "Roald Dahl"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMDk6MA=="
+  },
+  {
+    "id": "lit-ver-110",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev romanen «Gjøkeredet» (One Flew Over the Cuckoo’s Nest)?",
+    "options": [
+      "Jack Kerouac",
+      "Ken Kesey",
+      "Kurt Vonnegut",
+      "Joseph Heller"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTA6MQ=="
+  },
+  {
+    "id": "lit-ver-111",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter de tre musketerene i Alexandre Dumas’ berømte roman?",
+    "options": [
+      "D’Artagnan, Rochefort og Tréville",
+      "Jean, Pierre og Jacques",
+      "Athos, Porthos og Aramis",
+      "Balthazar, Melchior og Caspar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTE6Mg=="
+  },
+  {
+    "id": "lit-ver-112",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den trofaste væpneren som rir på et esel sammen med Don Quijote?",
+    "options": [
+      "El Cid",
+      "Rocinante",
+      "Figaro",
+      "Sancho Panza"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTI6Mw=="
+  },
+  {
+    "id": "lit-ver-113",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "I hvilken italiensk by foregår William Shakespeares tragedie «Romeo og Julie»?",
+    "options": [
+      "Verona",
+      "Venezia",
+      "Firenze",
+      "Milano"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTM6MA=="
+  },
+  {
+    "id": "lit-ver-114",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "I hvilket land foregår Shakespeares berømte skuespill «Hamlet»?",
+    "options": [
+      "Skottland",
+      "Danmark",
+      "Norge",
+      "England"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTQ6MQ=="
+  },
+  {
+    "id": "lit-ver-115",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den britiske herremannen som vedder på at han kan reise jorden rundt på 80 dager?",
+    "options": [
+      "Passepartout",
+      "Kaptein Nemo",
+      "Phileas Fogg",
+      "Sherlock Holmes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTU6Mg=="
+  },
+  {
+    "id": "lit-ver-116",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter mannen som Robinson Crusoe møter på den øde øya og kaller opp etter en ukedag?",
+    "options": [
+      "Mandag",
+      "Onsdag",
+      "Søndag",
+      "Fredag"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTY6Mw=="
+  },
+  {
+    "id": "lit-ver-117",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter hovedpersonen i George Orwells dystopiske roman «1984»?",
+    "options": [
+      "Winston Smith",
+      "Bernard Marx",
+      "Guy Montag",
+      "Arthur Dent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTc6MA=="
+  },
+  {
+    "id": "lit-ver-118",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter løven som er den mektige beskytteren av landet Narnia?",
+    "options": [
+      "Simba",
+      "Aslan",
+      "Shere Khan",
+      "Bagheera"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTg6MQ=="
+  },
+  {
+    "id": "lit-ver-119",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den grønnkledde vandreren i Mummidalen som elsker frihet og spiller munnspill?",
+    "options": [
+      "Sniff",
+      "Hemulen",
+      "Snusmumrikken",
+      "Hattifnatten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMTk6Mg=="
+  },
+  {
+    "id": "lit-ver-120",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter apen til Pippi Langstrømpe?",
+    "options": [
+      "Lille Gubben",
+      "Herr Svensson",
+      "Lillebror",
+      "Herr Nilsson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjA6Mw=="
+  },
+  {
+    "id": "lit-ver-121",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter det dystre og alltid bekymrede eselet i «Ole Brumm»?",
+    "options": [
+      "Tussi",
+      "Nasse Nøff",
+      "Tigergutt",
+      "Kengu"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjE6MA=="
+  },
+  {
+    "id": "lit-ver-122",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken romersk dikter skrev det kjente helteeposet «Æneiden»?",
+    "options": [
+      "Ovid",
+      "Vergil",
+      "Horats",
+      "Cicero"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjI6MQ=="
+  },
+  {
+    "id": "lit-ver-123",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den gotiske klassikeren «Rebecca» fra 1938?",
+    "options": [
+      "Agatha Christie",
+      "Virginia Woolf",
+      "Daphne du Maurier",
+      "Mary Shelley"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjM6Mg=="
+  },
+  {
+    "id": "lit-ver-124",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den fattige studenten som begår et drap i Dostojevskijs «Forbrytelse og straff»?",
+    "options": [
+      "Karamasov",
+      "Mysjkin",
+      "Karenin",
+      "Raskolnikov"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjQ6Mw=="
+  },
+  {
+    "id": "lit-ver-125",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Ivanhoe», som regnes som en av de første store historiske romanene?",
+    "options": [
+      "Walter Scott",
+      "Robert Louis Stevenson",
+      "Charles Dickens",
+      "Daniel Defoe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjU6MA=="
+  },
+  {
+    "id": "lit-norsk-101",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter hovedpersonen i Henrik Ibsens skuespill «Et dukkehjem» som forlater mann og barn til slutt?",
+    "options": [
+      "Hedda Gabler",
+      "Nora Helmer",
+      "Fru Alving",
+      "Solveig"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwMTox"
+  },
+  {
+    "id": "lit-norsk-102",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter losen i Henrik Ibsens kjente dikt som ror til Danmark etter korn under Napoleonskrigene?",
+    "options": [
+      "Peer Gynt",
+      "Brand",
+      "Terje Vigen",
+      "Hjalmar Ekdal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwMjoy"
+  },
+  {
+    "id": "lit-norsk-103",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev komediene «Jeppe på Bjerget» og «Erasmus Montanus» på 1700-tallet?",
+    "options": [
+      "Johan Herman Wessel",
+      "Henrik Wergeland",
+      "Johan Sebastian Welhaven",
+      "Ludvig Holberg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwMzoz"
+  },
+  {
+    "id": "lit-norsk-104",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev diktsamlingen «Haugtussa», som Edvard Grieg satte musikk til?",
+    "options": [
+      "Arne Garborg",
+      "Aasmund Olavsson Vinje",
+      "Olav Duun",
+      "Ivar Aasen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwNDow"
+  },
+  {
+    "id": "lit-norsk-105",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev diktet «Nordmannen», som starter med «Millom bakkar og berg utmed havet»?",
+    "options": [
+      "Olav H. Hauge",
+      "Ivar Aasen",
+      "Per Sivle",
+      "Jakob Sande"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwNTox"
+  },
+  {
+    "id": "lit-norsk-106",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev det kjente topografiske diktverket «Nordlands trompet»?",
+    "options": [
+      "Dorothe Engelbretsdatter",
+      "Thomas Kingo",
+      "Petter Dass",
+      "Hans Nielsen Hauge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwNjoy"
+  },
+  {
+    "id": "lit-norsk-107",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Salme ved reisens slutt» om musikerne om bord på Titanic?",
+    "options": [
+      "Jan Kjærstad",
+      "Roy Jacobsen",
+      "Lars Saabye Christensen",
+      "Erik Fosnes Hansen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwNzoz"
+  },
+  {
+    "id": "lit-norsk-108",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Berlinerpoplene»-serien om brødrene på gården Neshov i Trøndelag?",
+    "options": [
+      "Anne B. Ragde",
+      "Herbjørg Wassmo",
+      "Unni Lindell",
+      "Vigdis Hjorth"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwODow"
+  },
+  {
+    "id": "lit-norsk-109",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Bikubesong», en samling fortellinger lagt til industribygda Odda?",
+    "options": [
+      "Carl Frode Tiller",
+      "Frode Grytten",
+      "Tore Renberg",
+      "Ragnar Hovland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEwOTox"
+  },
+  {
+    "id": "lit-norsk-110",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev barnebøkene om «Karsten og Petra»?",
+    "options": [
+      "Klaus Hagerup",
+      "Thorbjørn Egner",
+      "Tor Åge Bringsværd",
+      "Jostein Gaarder"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExMDoy"
+  },
+  {
+    "id": "lit-norsk-111",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev motstandsromanen «Møte ved milepelen» fra 1947?",
+    "options": [
+      "Aksel Sandemose",
+      "Johan Borgen",
+      "Jens Bjørneboe",
+      "Sigurd Hoel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExMToz"
+  },
+  {
+    "id": "lit-norsk-112",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Før jeg brenner ned» (2010), basert på pyromanbrannene i Finsland?",
+    "options": [
+      "Gaute Heivoll",
+      "Per Petterson",
+      "Helga Flatland",
+      "Karl Ove Knausgård"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExMjow"
+  },
+  {
+    "id": "lit-norsk-113",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den kritikerroste romanen «Leksikon om lys og mørke», inspirert av historien om Henry Rinnan?",
+    "options": [
+      "Edvard Hoem",
+      "Simon Stranger",
+      "Tore Renberg",
+      "Nikolaj Frobenius"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExMzox"
+  },
+  {
+    "id": "lit-norsk-114",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev juleromanen «Stargate: En julefortelling» (2021)?",
+    "options": [
+      "Maria Parr",
+      "Agnes Ravatn",
+      "Ingvild H. Rishøi",
+      "Nina Lykke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExNDoy"
+  },
+  {
+    "id": "lit-norsk-115",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev det kjente diktet «Ord over grind» («Du går fram til mi inste grind»)?",
+    "options": [
+      "Inger Hagerup",
+      "Astrid Hjertenæs Andersen",
+      "Gunvor Hofmo",
+      "Halldis Moren Vesaas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExNToz"
+  },
+  {
+    "id": "lit-norsk-116",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Kon-Tiki» (1948) om flåteferden over Stillehavet?",
+    "options": [
+      "Thor Heyerdahl",
+      "Fridtjof Nansen",
+      "Roald Amundsen",
+      "Helge Ingstad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExNjow"
+  },
+  {
+    "id": "lit-norsk-117",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Bør Børson jr.» om den ambisiøse landhandleren fra Olderdalen?",
+    "options": [
+      "Olav Duun",
+      "Johan Falkberget",
+      "Johan Bojer",
+      "Kristofer Uppdal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExNzox"
+  },
+  {
+    "id": "lit-norsk-118",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev barnediktet «Så rart» («Så rart å være edderkopp») og diktet «Aust-Vågøy»?",
+    "options": [
+      "Alf Prøysen",
+      "Anne-Cath. Vestly",
+      "Inger Hagerup",
+      "Zinken Hopp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExODoy"
+  },
+  {
+    "id": "lit-norsk-119",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Moro-vers» for barn og var en av Norges fremste gjendiktere av Shakespeare?",
+    "options": [
+      "Arnulf Øverland",
+      "Nordahl Grieg",
+      "Rolf Jacobsen",
+      "André Bjerke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTExOToz"
+  },
+  {
+    "id": "lit-norsk-120",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Kilden» (1918), boken om den nøysomme fiskeren Markus?",
+    "options": [
+      "Gabriel Scott",
+      "Knut Hamsun",
+      "Jonas Lie",
+      "Alexander Kielland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyMDow"
+  },
+  {
+    "id": "lit-norsk-121",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Havboka» (2015) om jakten på håkjerring utenfor Lofoten?",
+    "options": [
+      "Lars Mytting",
+      "Morten Strøksnes",
+      "Erika Fatland",
+      "Erling Kagge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyMTox"
+  },
+  {
+    "id": "lit-norsk-122",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev barnebøkene om «Pulverheksa»?",
+    "options": [
+      "Lisa Aisato",
+      "Maja Lunde",
+      "Ingunn Aamodt",
+      "Maria Parr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyMjoy"
+  },
+  {
+    "id": "lit-norsk-123",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev og illustrerte den prisbelønte bildeboken «Garmanns sommer»?",
+    "options": [
+      "Svein Nyhus",
+      "Øyvind Torseter",
+      "Bjørn F. Rørvik",
+      "Stian Hole"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyMzoz"
+  },
+  {
+    "id": "lit-norsk-124",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva slags dyr blir Andreas Dopplers trofaste venn i skogen i Erlend Loes roman «Doppler»?",
+    "options": [
+      "En elgkalv",
+      "En rev",
+      "En bjørn",
+      "En ulv"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyNDow"
+  },
+  {
+    "id": "lit-norsk-125",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken måned velger Bjørnstjerne Bjørnson seg i sitt kjente vårdikt?",
+    "options": [
+      "Mai",
+      "April",
+      "Mars",
+      "Juni"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyNTox"
+  },
+  {
+    "id": "lit-kunst-101",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken norsk tekstilkunstner er verdenskjent for sine politiske billedvever, blant annet «Vi lever på en stjerne»?",
+    "options": [
+      "Harriet Backer",
+      "Kitty Kielland",
+      "Hannah Ryggen",
+      "Astri Aasen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwMToy"
+  },
+  {
+    "id": "lit-kunst-102",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken fransk ingeniør sto bak byggingen av Eiffeltårnet i Paris i 1889?",
+    "options": [
+      "Georges-Eugène Haussmann",
+      "Le Corbusier",
+      "Auguste Perret",
+      "Gustave Eiffel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwMjoz"
+  },
+  {
+    "id": "lit-kunst-103",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilket verdensberømt kunstmuseum i Paris har en stor glasspyramide utenfor hovedinngangen?",
+    "options": [
+      "Louvre",
+      "Musée d’Orsay",
+      "Centre Pompidou",
+      "Musée Rodin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwMzow"
+  },
+  {
+    "id": "lit-kunst-104",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter det berømte tempelet fra antikken som står på Akropolis-høyden i Athen?",
+    "options": [
+      "Pantheon",
+      "Parthenon",
+      "Colosseum",
+      "Orakelet i Delfi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwNDox"
+  },
+  {
+    "id": "lit-kunst-105",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter den godt bevarte romerske bygningen i Roma som er berømt for sin enorme betongkuppel med et åpent hull i toppen?",
+    "options": [
+      "Forum Romanum",
+      "Circus Maximus",
+      "Pantheon",
+      "Peterskirken"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwNToy"
+  },
+  {
+    "id": "lit-kunst-106",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter det gigantiske amfiteateret i Roma der det ble arrangert gladiatorkamper i antikken?",
+    "options": [
+      "Akropolis",
+      "Pantheon",
+      "Alhambra",
+      "Colosseum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwNjoz"
+  },
+  {
+    "id": "lit-kunst-107",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "I hvilken norsk by finner vi den trekantede Ishavskatedralen fra 1965?",
+    "options": [
+      "Tromsø",
+      "Alta",
+      "Bodø",
+      "Narvik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwNzow"
+  },
+  {
+    "id": "lit-kunst-108",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken dansk by er kjent for bronsestatuen «Den lille havfrue» ved vannkanten?",
+    "options": [
+      "Aarhus",
+      "København",
+      "Odense",
+      "Aalborg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwODox"
+  },
+  {
+    "id": "lit-kunst-109",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken farge er den norske kunstneren Kjell Nupen spesielt kjent for å ha brukt i bildene sine?",
+    "options": [
+      "Rød",
+      "Gul",
+      "Blå",
+      "Grønn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEwOToy"
+  },
+  {
+    "id": "lit-kunst-110",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvem malte «Friheten fører folket» (1830), med en kvinne som bærer det franske flagget over barrikadene?",
+    "options": [
+      "Jacques-Louis David",
+      "Édouard Manet",
+      "Gustave Courbet",
+      "Eugène Delacroix"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExMDoz"
+  },
+  {
+    "id": "lit-kunst-111",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken norsk billedhugger laget blant annet statuen av Grete Waitz utenfor Bislett og flere monumenter av kong Olav V?",
+    "options": [
+      "Nils Aas",
+      "Gustav Vigeland",
+      "Per Ung",
+      "Knut Steen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExMTow"
+  },
+  {
+    "id": "lit-kunst-112",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken fransk impresjonist malte «Dans på Le Moulin de la Galette» (1876)?",
+    "options": [
+      "Claude Monet",
+      "Pierre-Auguste Renoir",
+      "Edgar Degas",
+      "Camille Pissarro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExMjox"
+  },
+  {
+    "id": "lit-kunst-113",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken fransk kunstner flyttet til Tahiti og malte mange fargerike bilder av livet der?",
+    "options": [
+      "Henri Matisse",
+      "Paul Cézanne",
+      "Paul Gauguin",
+      "Georges Seurat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExMzoy"
+  },
+  {
+    "id": "lit-kunst-114",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken fransk kunstner ble berømt for sine plakater fra kabareten Moulin Rouge i Paris på 1890-tallet?",
+    "options": [
+      "Pierre Bonnard",
+      "Alphonse Mucha",
+      "Marc Chagall",
+      "Henri de Toulouse-Lautrec"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExNDoz"
+  },
+  {
+    "id": "lit-kunst-115",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken sveitsisk-fransk arkitekt regnes som en av modernismens pionerer og kalte huset «en maskin å bo i»?",
+    "options": [
+      "Le Corbusier",
+      "Walter Gropius",
+      "Mies van der Rohe",
+      "Alvar Aalto"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExNTow"
+  },
+  {
+    "id": "lit-kunst-116",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken engelsk maler på 1800-tallet er berømt for dramatiske hav- og lysmalerier som «The Fighting Temeraire»?",
+    "options": [
+      "John Constable",
+      "William Turner",
+      "Thomas Gainsborough",
+      "Joshua Reynolds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExNjox"
+  },
+  {
+    "id": "lit-kunst-117",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken russisk-født kunstner regnes som en av pionerene innen abstrakt maleri og fargeteori?",
+    "options": [
+      "Kazimir Malevitsj",
+      "Piet Mondrian",
+      "Wassily Kandinsky",
+      "Mark Rothko"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExNzoy"
+  },
+  {
+    "id": "lit-kunst-118",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken kunstner er kjent for drømmende malerier med svevende elskende og felespillere på taket?",
+    "options": [
+      "Joan Miró",
+      "Paul Klee",
+      "René Magritte",
+      "Marc Chagall"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExODoz"
+  },
+  {
+    "id": "lit-kunst-119",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter det hvite marmormausoleet i India som regnes som et av verdens fremste byggverk?",
+    "options": [
+      "Taj Mahal",
+      "Angkor Wat",
+      "Hagia Sofia",
+      "Alhambra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTExOTow"
+  },
+  {
+    "id": "lit-kunst-120",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter katedralen i Trondheim som er Norges nasjonalhelligdom og hovedverk i gotisk arkitektur?",
+    "options": [
+      "Oslo domkirke",
+      "Nidarosdomen",
+      "Stavanger domkirke",
+      "Hamar domkirke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyMDox"
+  },
+  {
+    "id": "lit-kunst-121",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter det praktfulle slottet utenfor Paris som er kjent for Speilsalen og de enorme hagene?",
+    "options": [
+      "Fontainebleau",
+      "Chambord",
+      "Versailles",
+      "Schönbrunn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyMToy"
+  },
+  {
+    "id": "lit-kunst-122",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken amerikansk maler er berømt for sine store nærbilder av blomster og ørkenmotiver fra New Mexico?",
+    "options": [
+      "Mary Cassatt",
+      "Frida Kahlo",
+      "Tamara de Lempicka",
+      "Georgia O’Keeffe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyMjoz"
+  },
+  {
+    "id": "lit-kunst-123",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvem malte det berømte amerikanske bildet «American Gothic» av en bonde med høygaffel og en kvinne foran et hus?",
+    "options": [
+      "Grant Wood",
+      "Edward Hopper",
+      "Norman Rockwell",
+      "Andrew Wyeth"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyMzow"
+  },
+  {
+    "id": "lit-kunst-124",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter det kjente klokketårnet i Italia som begynte å helle allerede under byggingen på 1100-tallet?",
+    "options": [
+      "Markustårnet i Venezia",
+      "Det skjeve tårn i Pisa",
+      "Giotto-tårnet i Firenze",
+      "Torre del Mangia i Siena"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyNDox"
+  },
+  {
+    "id": "lit-kunst-125",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken by i Spania er hjemsted for det berømte mauriske palasset Alhambra?",
+    "options": [
+      "Sevilla",
+      "Córdoba",
+      "Granada",
+      "Toledo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyNToy"
+  },
+  {
+    "id": "lit-krim-101",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken svensk krimforfatter har lagt mange av sine bøker til skjærgårdsøya Sandhamn?",
+    "options": [
+      "Camilla Läckberg",
+      "Liza Marklund",
+      "Åsa Larsson",
+      "Viveca Sten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTAxOjM="
+  },
+  {
+    "id": "lit-krim-102",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken svensk krimforfatter skapte etterforskerne Van Veeteren og Gunnar Barbarotti?",
+    "options": [
+      "Håkan Nesser",
+      "Henning Mankell",
+      "Arne Dahl",
+      "Leif GW Persson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTAyOjA="
+  },
+  {
+    "id": "lit-krim-103",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken svensk forfatter skapte den hemmelige agenten Carl Hamilton i boken «Coq Rouge»?",
+    "options": [
+      "Stieg Larsson",
+      "Jan Guillou",
+      "Maj Sjöwall",
+      "Jens Lapidus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTAzOjE="
+  },
+  {
+    "id": "lit-krim-104",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev klassiske spenningsromaner som «Kanonene på Navarone» og «Ørneredet»?",
+    "options": [
+      "Ken Follett",
+      "Frederick Forsyth",
+      "Alistair MacLean",
+      "Desmond Bagley"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTA0OjI="
+  },
+  {
+    "id": "lit-krim-105",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter politietterforskeren fra Los Angeles i Michael Connellys krimbøker?",
+    "options": [
+      "Jack Reacher",
+      "Alex Cross",
+      "Lincoln Rhyme",
+      "Harry Bosch"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTA1OjM="
+  },
+  {
+    "id": "lit-krim-106",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev spenningsromanen «Knokkelsamleren» (The Bone Collector) om etterforskeren Lincoln Rhyme?",
+    "options": [
+      "Jeffery Deaver",
+      "James Patterson",
+      "Harlan Coben",
+      "David Baldacci"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTA2OjA="
+  },
+  {
+    "id": "lit-krim-107",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter politipsykologen og etterforskeren i James Pattersons lange krimserie?",
+    "options": [
+      "Jack Ryan",
+      "Alex Cross",
+      "Will Trent",
+      "Lucas Davenport"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTA3OjE="
+  },
+  {
+    "id": "lit-krim-108",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter politietterforskeren i Edinburgh i Ian Rankins skotske krimbøker?",
+    "options": [
+      "Roy Grace",
+      "Inspektør Morse",
+      "John Rebus",
+      "Cormoran Strike"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTA4OjI="
+  },
+  {
+    "id": "lit-krim-109",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter den britiske politietterforskeren i Oxford som elsker klassisk musikk og kryssord i Colin Dexters bøker?",
+    "options": [
+      "Inspektør Barnaby",
+      "Inspektør Lynley",
+      "Inspektør Frost",
+      "Inspektør Morse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTA5OjM="
+  },
+  {
+    "id": "lit-krim-110",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev krimbøkene om den diktskrivende politimannen Adam Dalgliesh?",
+    "options": [
+      "P.D. James",
+      "Ruth Rendell",
+      "Val McDermid",
+      "Dorothy L. Sayers"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTEwOjA="
+  },
+  {
+    "id": "lit-krim-111",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "I hvilken italiensk by etterforsker kommissær Guido Brunetti saker i Donna Leons krimbøker?",
+    "options": [
+      "Roma",
+      "Venezia",
+      "Firenze",
+      "Napoli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTExOjE="
+  },
+  {
+    "id": "lit-krim-112",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter den sicilianske politietterforskeren i Andrea Camilleris bøker som elsker god mat?",
+    "options": [
+      "Guido Brunetti",
+      "Jules Maigret",
+      "Salvo Montalbano",
+      "Wallander"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTEyOjI="
+  },
+  {
+    "id": "lit-krim-113",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev mafiaromanen «Gudfaren» (The Godfather) fra 1969?",
+    "options": [
+      "John Grisham",
+      "Don DeLillo",
+      "Elmore Leonard",
+      "Mario Puzo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTEzOjM="
+  },
+  {
+    "id": "lit-krim-114",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den sanne krimboken «Med kaldt blod» (In Cold Blood) fra 1966?",
+    "options": [
+      "Truman Capote",
+      "Norman Mailer",
+      "Harper Lee",
+      "Tom Wolfe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTE0OjA="
+  },
+  {
+    "id": "lit-krim-115",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den danske spenningsromanen «Frøken Smillas fornemmelse for snø»?",
+    "options": [
+      "Jussi Adler-Olsen",
+      "Peter Høeg",
+      "Sara Blædel",
+      "Leif Davidsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTE1OjE="
+  },
+  {
+    "id": "lit-krim-116",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Fra hvilket land kommer krimforfatterne Arnaldur Indriðason og Yrsa Sigurðardóttir?",
+    "options": [
+      "Danmark",
+      "Færøyene",
+      "Island",
+      "Finland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTE2OjI="
+  },
+  {
+    "id": "lit-krim-117",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilket musikkinstrument spiller Sherlock Holmes ofte når han tenker over vanskelige saker?",
+    "options": [
+      "Piano",
+      "Cello",
+      "Tverrfløyte",
+      "Fiolin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTE3OjM="
+  },
+  {
+    "id": "lit-krim-118",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken del av utseendet sitt er detektiven Hercule Poirot spesielt stolt av og steller svært nøye?",
+    "options": [
+      "Barten",
+      "Skjegget",
+      "Øyenbrynene",
+      "Kinnskjegget"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTE4OjA="
+  },
+  {
+    "id": "lit-krim-119",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Under hvilket pseudonym skrev Kjell Hallbing bøkene om westernhelten Morgan Kane?",
+    "options": [
+      "Stein Riverton",
+      "Louis Masterson",
+      "Bernhard Borge",
+      "Samuel Bjørk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTE5OjE="
+  },
+  {
+    "id": "lit-krim-120",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter den norske krimprisen som deles ut hvert år, oppkalt etter forfatteren bak «Jernvognen»?",
+    "options": [
+      "Brageprisen",
+      "Bokhandlerprisen",
+      "Rivertonprisen",
+      "Palle Rosenkrantz-prisen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTIwOjI="
+  },
+  {
+    "id": "lit-krim-121",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter prisen som deles ut årlig til årets beste kriminalroman i Norden?",
+    "options": [
+      "Sølvkniven",
+      "Gullpennen",
+      "Nordlys-prisen",
+      "Glassnøkkelen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTIxOjM="
+  },
+  {
+    "id": "lit-krim-122",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skriver de norske krimbøkene om lensmann Ole Vik i den fiktive bygda Fjellberghavn?",
+    "options": [
+      "Jørgen Jæger",
+      "Jørn Lier Horst",
+      "Jan-Erik Fjell",
+      "Tom Egeland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTIyOjA="
+  },
+  {
+    "id": "lit-krim-123",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den kjente spennings- og grøsserromanen «Operafantomet» fra 1910?",
+    "options": [
+      "Victor Hugo",
+      "Gaston Leroux",
+      "Jules Verne",
+      "Alexandre Dumas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTIzOjE="
+  },
+  {
+    "id": "lit-krim-124",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev grøsserromanen «Rosemary’s Baby» fra 1967?",
+    "options": [
+      "William Peter Blatty",
+      "Stephen King",
+      "Ira Levin",
+      "Dean Koontz"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTI0OjI="
+  },
+  {
+    "id": "lit-krim-125",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken amerikansk thrillerforfatter står bak bestselgere som «Ikke et ord» og «Den fremmede»?",
+    "options": [
+      "Dan Brown",
+      "Lee Child",
+      "John Grisham",
+      "Harlan Coben"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTI1OjM="
+  },
+  {
+    "id": "lit-ver-126",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter trollmannsskolen som Harry Potter går på?",
+    "options": [
+      "Galtvort",
+      "Beauxbatons",
+      "Durmstrang",
+      "Galtvang"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjY6MA=="
+  },
+  {
+    "id": "lit-ver-127",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter det lille folkeslaget med hårete føtter som Frodo og Bilbo tilhører i «Ringenes herre»?",
+    "options": [
+      "Alver",
+      "Hobbiter",
+      "Dverger",
+      "Orker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjc6MQ=="
+  },
+  {
+    "id": "lit-ver-128",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilket dyr følger Alice ned i et hull i bakken i starten av «Alice i Eventyrland»?",
+    "options": [
+      "En rød rev",
+      "En grevling",
+      "En hvit kanin",
+      "En svart katt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjg6Mg=="
+  },
+  {
+    "id": "lit-ver-129",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter helten i Homers «Odysseen» som bruker ti år på å komme seg hjem til Ithaka?",
+    "options": [
+      "Akilles",
+      "Hektor",
+      "Agamemnon",
+      "Odyssevs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMjk6Mw=="
+  },
+  {
+    "id": "lit-ver-130",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den magiske øya der Peter Pan og De bortkomne guttene bor?",
+    "options": [
+      "Drømmeland",
+      "Narnia",
+      "Fantasia",
+      "Atlantis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzA6MA=="
+  },
+  {
+    "id": "lit-ver-131",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den lille feen som er Peter Pans trofaste følgesvenn?",
+    "options": [
+      "Alvevina",
+      "Tingeling",
+      "Flora",
+      "Titania"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzE6MQ=="
+  },
+  {
+    "id": "lit-ver-132",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter hovedpersonen i «Greven av Monte Cristo» som blir uskyldig fengslet på Château d’If?",
+    "options": [
+      "Jean Valjean",
+      "Julien Sorel",
+      "Edmond Dantès",
+      "d’Artagnan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzI6Mg=="
+  },
+  {
+    "id": "lit-ver-133",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken tragedie av William Shakespeare handler om en sjalu hærfører i Venezia som blir manipulert av Jago?",
+    "options": [
+      "Kong Lear",
+      "Julius Cæsar",
+      "Titus Andronicus",
+      "Othello"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzM6Mw=="
+  },
+  {
+    "id": "lit-ver-134",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev det berømte franske skuespillet «Cyrano de Bergerac» om mannen med den store nesen?",
+    "options": [
+      "Edmond Rostand",
+      "Molière",
+      "Jean Racine",
+      "Pierre Corneille"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzQ6MA=="
+  },
+  {
+    "id": "lit-ver-135",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk forfatter skrev «Twilight»-bøkene om Bella Swan og vampyren Edward Cullen?",
+    "options": [
+      "Suzanne Collins",
+      "Stephenie Meyer",
+      "Cassandra Clare",
+      "Sarah J. Maas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzU6MQ=="
+  },
+  {
+    "id": "lit-ver-136",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk forfatter skrev de populære ungdomsbøkene om halvguden «Percy Jackson»?",
+    "options": [
+      "Brandon Mull",
+      "Christopher Paolini",
+      "Rick Riordan",
+      "James Dashner"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzY6Mg=="
+  },
+  {
+    "id": "lit-ver-137",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den danske klassikeren «Pelle Erobreren» om fattiggutten som kommer til Bornholm?",
+    "options": [
+      "Henrik Pontoppidan",
+      "Johannes V. Jensen",
+      "Herman Bang",
+      "Martin Andersen Nexø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzc6Mw=="
+  },
+  {
+    "id": "lit-ver-138",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken dansk forfatter skrev «Den afrikanske farm» under pseudonymet Isak Dinesen?",
+    "options": [
+      "Karen Blixen",
+      "Tove Ditlevsen",
+      "Dea Trier Mørch",
+      "Suzanne Brøgger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzg6MA=="
+  },
+  {
+    "id": "lit-ver-139",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den postapokalyptiske romanen «Veien» (The Road) og «Ikke noe land for gamle menn»?",
+    "options": [
+      "Don DeLillo",
+      "Cormac McCarthy",
+      "Philip Roth",
+      "Paul Auster"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xMzk6MQ=="
+  },
+  {
+    "id": "lit-ver-140",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem står bak den antikke greske fabelsamlingen med historier som «Haren og skilpadden» og «Reven og druene»?",
+    "options": [
+      "Homer",
+      "Platon",
+      "Æsop",
+      "Aristoteles"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDA6Mg=="
+  },
+  {
+    "id": "lit-ver-141",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den berømte enbeinte sjørøveren med papegøye i «Skatten på sjørøverøya»?",
+    "options": [
+      "Kaptein Krok",
+      "Kaptein Flint",
+      "Svartskjegg",
+      "Long John Silver"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDE6Mw=="
+  },
+  {
+    "id": "lit-ver-142",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den kvinnelige hovedpersonen i Jane Austens «Stolthet og fordom»?",
+    "options": [
+      "Elizabeth Bennet",
+      "Emma Woodhouse",
+      "Elinor Dashwood",
+      "Fanny Price"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDI6MA=="
+  },
+  {
+    "id": "lit-ver-143",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken tysk dramatiker skrev «Tolvskillingsoperaen» og «Mor Courage og barna hennes»?",
+    "options": [
+      "Friedrich Schiller",
+      "Bertolt Brecht",
+      "Heinrich Böll",
+      "Max Frisch"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDM6MQ=="
+  },
+  {
+    "id": "lit-ver-144",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev det berømte amerikanske skuespillet «Hvem er redd for Virginia Woolf?»",
+    "options": [
+      "Arthur Miller",
+      "Eugene O’Neill",
+      "Edward Albee",
+      "Sam Shepard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDQ6Mg=="
+  },
+  {
+    "id": "lit-ver-145",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter øya der alle innbyggerne er bittesmå i «Gullivers reiser»?",
+    "options": [
+      "Brobdingnag",
+      "Laputa",
+      "Utopia",
+      "Lilleputt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDU6Mw=="
+  },
+  {
+    "id": "lit-ver-146",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken østerriksk forfatter skrev den kjente kortromanen «Sjakknovelle»?",
+    "options": [
+      "Stefan Zweig",
+      "Robert Musil",
+      "Arthur Schnitzler",
+      "Joseph Roth"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDY6MA=="
+  },
+  {
+    "id": "lit-ver-147",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den pukkelryggede klokkeren i Victor Hugos roman «Ringeren i Notre-Dame»?",
+    "options": [
+      "Frollo",
+      "Quasimodo",
+      "Phoebus",
+      "Esmeralda"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDc6MQ=="
+  },
+  {
+    "id": "lit-ver-148",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skapte jungelhelten Tarzan i boken fra 1912?",
+    "options": [
+      "Rudyard Kipling",
+      "H. Rider Haggard",
+      "Edgar Rice Burroughs",
+      "Jack London"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDg6Mg=="
+  },
+  {
+    "id": "lit-ver-149",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hva heter den store, godmodige bjørnen som lærer Mowgli jungelens lov i «Jungelboken»?",
+    "options": [
+      "Bagheera",
+      "Akela",
+      "Kaa",
+      "Baloo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNDk6Mw=="
+  },
+  {
+    "id": "lit-ver-150",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk forfatter skrev «Lyd og vrede» og fikk Nobelprisen i litteratur i 1949?",
+    "options": [
+      "William Faulkner",
+      "Ernest Hemingway",
+      "John Steinbeck",
+      "Sinclair Lewis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTA6MA=="
+  },
+  {
+    "id": "lit-norsk-126",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter gutten som Karius og Baktus bor i munnen til?",
+    "options": [
+      "Per",
+      "Jens",
+      "Ola",
+      "Lars"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyNjox"
+  },
+  {
+    "id": "lit-norsk-127",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter de tre røverne i Thorbjørn Egners «Folk og røvere i Kardemomme by»?",
+    "options": [
+      "Ole, Dole og Doffen",
+      "Knoll, Tott og Bøll",
+      "Kasper, Jesper og Jonatan",
+      "Per, Pål og Espen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyNzoy"
+  },
+  {
+    "id": "lit-norsk-128",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter den snille politimesteren i Kardemomme by?",
+    "options": [
+      "Politimester Olsen",
+      "Politimester Hansen",
+      "Politimester Syversen",
+      "Politimester Bastian"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyODoz"
+  },
+  {
+    "id": "lit-norsk-129",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilket dyr i «Dyrene i Hakkebakkeskogen» elsker å spille gitar og synge viser i stedet for å samle mat?",
+    "options": [
+      "Klatremus",
+      "Morten Skogmus",
+      "Mikkel Rev",
+      "Bakermester Harepus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEyOTow"
+  },
+  {
+    "id": "lit-norsk-130",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter den yngste broren som alltid vinner prinsessen og halve kongeriket i norske folkeeventyr?",
+    "options": [
+      "Veslefrikk",
+      "Espen Askeladd",
+      "Tyrihans",
+      "Peik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzMDox"
+  },
+  {
+    "id": "lit-norsk-131",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk dikter fra 1800-tallet skrev diktet «Til min Gyldenlak» og kjempet for å fjerne jødeparagrafen?",
+    "options": [
+      "Johan Sebastian Welhaven",
+      "Bjørnstjerne Bjørnson",
+      "Henrik Wergeland",
+      "Andreas Munch"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzMToy"
+  },
+  {
+    "id": "lit-norsk-132",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem var Henrik Wergelands store litterære rival på 1830-tallet, som skrev diktsyklusen «Norges Dæmring»?",
+    "options": [
+      "Henrik Ibsen",
+      "Ivar Aasen",
+      "Aasmund Olavsson Vinje",
+      "Johan Sebastian Welhaven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzMjoz"
+  },
+  {
+    "id": "lit-norsk-133",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev det kjente diktet «Ved Rondane», som åpner med «No ser eg atter slike fjell og dalar»?",
+    "options": [
+      "Aasmund Olavsson Vinje",
+      "Arne Garborg",
+      "Olav H. Hauge",
+      "Ivar Aasen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzMzow"
+  },
+  {
+    "id": "lit-norsk-134",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk humorist og forfatter skrev «Norsk litteraturhistorie (fritt etter hukommelsen)» og «Døde menn går på ski»?",
+    "options": [
+      "Are Kalvø",
+      "Knut Nærum",
+      "Erlend Loe",
+      "Thomas Seltzer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzNDox"
+  },
+  {
+    "id": "lit-norsk-135",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter og satiriker skrev boken «Hyttebok frå helvete»?",
+    "options": [
+      "Knut Nærum",
+      "Frode Grytten",
+      "Are Kalvø",
+      "Ragnar Hovland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzNToy"
+  },
+  {
+    "id": "lit-norsk-136",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter moren til Peer Gynt i Henrik Ibsens skuespill?",
+    "options": [
+      "Ingrid",
+      "Solveig",
+      "Anitra",
+      "Åse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzNjoz"
+  },
+  {
+    "id": "lit-norsk-137",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter trollkongen i Henrik Ibsens «Peer Gynt» som ber Peer om å «være seg selv nok»?",
+    "options": [
+      "Dovregubben",
+      "Bøygen",
+      "Knappestøperen",
+      "Aslak Smed"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzNzow"
+  },
+  {
+    "id": "lit-norsk-138",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter ektemannen til Nora i Henrik Ibsens «Et dukkehjem»?",
+    "options": [
+      "Doktor Rank",
+      "Torvald Helmer",
+      "Nils Krogstad",
+      "Gregers Werle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzODox"
+  },
+  {
+    "id": "lit-norsk-139",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter de tre bindene i Sigrid Undsets trilogi om Kristin Lavransdatter?",
+    "options": [
+      "Barndom, Ungdom, Alderdom",
+      "Vår, Sommer, Høst",
+      "Kransen, Husfrue, Korset",
+      "Gården, Kirken, Klostret"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTEzOToy"
+  },
+  {
+    "id": "lit-norsk-140",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hva heter hovedpersonen i Knut Hamsuns «Markens grøde» som rydder gården Sellanraa?",
+    "options": [
+      "August",
+      "Johannes",
+      "Thomas Glahn",
+      "Isak"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0MDoz"
+  },
+  {
+    "id": "lit-norsk-141",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den kjente romanen «Av måneskinn gror det ingenting» og novellesamlingen «Trylleglasset»?",
+    "options": [
+      "Torborg Nedreaas",
+      "Cora Sandel",
+      "Nini Roll Anker",
+      "Amalie Skram"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0MTow"
+  },
+  {
+    "id": "lit-norsk-142",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilket kallenavn har den enkle og godhjertede hovedpersonen Mattis i Tarjei Vesaas’ roman «Fuglane»?",
+    "options": [
+      "Fuglen",
+      "Tusten",
+      "Drømmeren",
+      "Fiskeren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0Mjox"
+  },
+  {
+    "id": "lit-norsk-143",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk dikter fra Sunnfjord skrev «Da Gud heldt dom» og «Etter ein rangel»?",
+    "options": [
+      "Olav H. Hauge",
+      "Halldis Moren Vesaas",
+      "Jakob Sande",
+      "Rolf Jacobsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0Mzoy"
+  },
+  {
+    "id": "lit-norsk-144",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk arbeiderdikter skrev diktene «På stengrunn» og «Nr. 13» om livet på Oslos østkant?",
+    "options": [
+      "Arnulf Øverland",
+      "Nordahl Grieg",
+      "Herman Wildenvey",
+      "Rudolf Nilsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0NDoz"
+  },
+  {
+    "id": "lit-norsk-145",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den prisbelønte trilogien «Innsirkling» om David som har mistet hukommelsen?",
+    "options": [
+      "Carl Frode Tiller",
+      "Frode Grytten",
+      "Tore Renberg",
+      "Per Petterson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0NTow"
+  },
+  {
+    "id": "lit-norsk-146",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Bli hvis du kan. Reis hvis du må» (2010) om en norsk bygd som mister unge soldater i Afghanistan?",
+    "options": [
+      "Vigdis Hjorth",
+      "Helga Flatland",
+      "Agnes Ravatn",
+      "Nina Lykke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0Njox"
+  },
+  {
+    "id": "lit-norsk-147",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev romanen «Vi er fem» (2019) om en familie på Toten og en leireklump som blir levende?",
+    "options": [
+      "Karl Ove Knausgård",
+      "Dag Solstad",
+      "Matias Faldbakken",
+      "Johan Harstad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0Nzoy"
+  },
+  {
+    "id": "lit-norsk-148",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter skrev julefortellingen «Snøsøsteren», illustrert av Lisa Aisato?",
+    "options": [
+      "Maria Parr",
+      "Ingvild H. Rishøi",
+      "Anne-Cath. Vestly",
+      "Maja Lunde"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0ODoz"
+  },
+  {
+    "id": "lit-norsk-149",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk illustratør og forfatter ga ut den bestselgende bildeboken «Livet – illustrert»?",
+    "options": [
+      "Lisa Aisato",
+      "Linn Ullmann",
+      "Åsne Seierstad",
+      "Erika Fatland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE0OTow"
+  },
+  {
+    "id": "lit-norsk-150",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den internasjonalt kjente bygderomanen «Og bakom synger skogene» fra 1933?",
+    "options": [
+      "Olav Duun",
+      "Trygve Gulbranssen",
+      "Johan Bojer",
+      "Gabriel Scott"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1MDox"
+  },
+  {
+    "id": "lit-kunst-126",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter den berømte statuen i Rio de Janeiro som står med utstrakte armer på fjellet Corcovado?",
+    "options": [
+      "Frihetsgudinnen",
+      "David",
+      "Kristusstatuen",
+      "Tenkeren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyNjoy"
+  },
+  {
+    "id": "lit-kunst-127",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter den enorme kuppelbygningen i Istanbul som opprinnelig ble bygget som kirke i år 537 og senere ble moské?",
+    "options": [
+      "Den blå moské",
+      "Topkapi-palasset",
+      "Suleymaniye-moskeen",
+      "Hagia Sofia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyNzoz"
+  },
+  {
+    "id": "lit-kunst-128",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "I hvilken italiensk by ligger det verdensberømte operahuset La Scala?",
+    "options": [
+      "Milano",
+      "Roma",
+      "Venezia",
+      "Firenze"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyODow"
+  },
+  {
+    "id": "lit-kunst-129",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken norsk kunstner er kjent for å ha malt «Torvmyr på Jæren» (1897)?",
+    "options": [
+      "Harriet Backer",
+      "Kitty Kielland",
+      "Astri Aasen",
+      "Oda Krohg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEyOTox"
+  },
+  {
+    "id": "lit-kunst-130",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken norsk maler fra Svolvær er berømt for det store maleriet «Trollfjordslaget»?",
+    "options": [
+      "Peder Balke",
+      "Theodor Kittelsen",
+      "Gunnar Berg",
+      "Eilif Peterssen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzMDoy"
+  },
+  {
+    "id": "lit-kunst-131",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken norsk kunstner malte kjente bilder som «Seljefløiten» og «Menneskesønnen»?",
+    "options": [
+      "Erik Werenskiold",
+      "Gerhard Munthe",
+      "Hans Gude",
+      "Christian Skredsvig"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzMToz"
+  },
+  {
+    "id": "lit-kunst-132",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvem malte det kjente franske bildet «Aksplukkerskene» (1857) av tre bondekvinner på en åker?",
+    "options": [
+      "Jean-François Millet",
+      "Gustave Courbet",
+      "Camille Corot",
+      "Édouard Manet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzMjow"
+  },
+  {
+    "id": "lit-kunst-133",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken nederlandsk kunstner malte «Ekteskapsparet Arnolfini» (1434), kjent for det runde speilet i bakgrunnen?",
+    "options": [
+      "Rogier van der Weyden",
+      "Jan van Eyck",
+      "Hans Memling",
+      "Dirk Bouts"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzMzox"
+  },
+  {
+    "id": "lit-kunst-134",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken nederlandsk renessansemaler er berømt for triptyket «Lystenes hage», fullt av merkelige fantasivesener?",
+    "options": [
+      "Pieter Bruegel",
+      "Rembrandt",
+      "Hieronymus Bosch",
+      "Albrecht Dürer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzNDoy"
+  },
+  {
+    "id": "lit-kunst-135",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken flamsk maler fra 1500-tallet er kjent for sine folkelige scener som «Bondebryllup» og «Jegere i snøen»?",
+    "options": [
+      "Peter Paul Rubens",
+      "Anthony van Dyck",
+      "Johannes Vermeer",
+      "Pieter Bruegel den eldre"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzNToz"
+  },
+  {
+    "id": "lit-kunst-136",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken italiensk barokkmaler var berømt for sin dramatiske bruk av lys og mørke i bilder som «Judit halshugger Holofernes»?",
+    "options": [
+      "Caravaggio",
+      "Tizian",
+      "Tintoretto",
+      "Bernini"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzNjow"
+  },
+  {
+    "id": "lit-kunst-137",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken østerriksk ekspresjonist var elev av Gustav Klimt og kjent for sine vridde og uttrykksfulle selvportretter?",
+    "options": [
+      "Oskar Kokoschka",
+      "Egon Schiele",
+      "Ernst Ludwig Kirchner",
+      "Max Beckmann"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzNzox"
+  },
+  {
+    "id": "lit-kunst-138",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken amerikansk kunstner er kjent for store abstrakte malerier bestående av myke, lysende fargefelt?",
+    "options": [
+      "Jackson Pollock",
+      "Willem de Kooning",
+      "Mark Rothko",
+      "Roy Lichtenstein"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzODoy"
+  },
+  {
+    "id": "lit-kunst-139",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken amerikansk kunstner ble berømt på 1980-tallet for sine fargerike, dansende strekfigurer inspirert av graffiti?",
+    "options": [
+      "Andy Warhol",
+      "Jeff Koons",
+      "Jasper Johns",
+      "Keith Haring"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTEzOToz"
+  },
+  {
+    "id": "lit-kunst-140",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken New York-kunstner, som startet under taggen SAMO, ble verdensberømt for malerier med kroner og hodeskaller før han døde 27 år gammel?",
+    "options": [
+      "Jean-Michel Basquiat",
+      "Keith Haring",
+      "Julian Schnabel",
+      "Robert Rauschenberg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0MDow"
+  },
+  {
+    "id": "lit-kunst-141",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken sveitsisk skulptør er verdensberømt for sine ekstremt tynne, langstrakte menneskefigurer i bronse?",
+    "options": [
+      "Constantin Brâncuși",
+      "Alberto Giacometti",
+      "Henry Moore",
+      "Alexander Calder"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0MTox"
+  },
+  {
+    "id": "lit-kunst-142",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken engelsk billedhugger er kjent for sine store, liggende og organiske bronseskulpturer med hull i?",
+    "options": [
+      "Damien Hirst",
+      "Antony Gormley",
+      "Henry Moore",
+      "Anish Kapoor"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0Mjoy"
+  },
+  {
+    "id": "lit-kunst-143",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter den berømte hengebroen i San Francisco som er malt i en karakteristisk rød-oransje farge?",
+    "options": [
+      "Brooklyn Bridge",
+      "Tower Bridge",
+      "Bay Bridge",
+      "Golden Gate Bridge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0Mzoz"
+  },
+  {
+    "id": "lit-kunst-144",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken skyskraper i art deco-stil fra 1931 var verdens høyeste bygning i nesten 40 år?",
+    "options": [
+      "Empire State Building",
+      "Chrysler Building",
+      "One World Trade Center",
+      "Willis Tower"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0NDow"
+  },
+  {
+    "id": "lit-kunst-145",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter verdens høyeste bygning på 828 meter, som ligger i Dubai?",
+    "options": [
+      "Taipei 101",
+      "Burj Khalifa",
+      "Shanghai Tower",
+      "Petronas Towers"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0NTox"
+  },
+  {
+    "id": "lit-kunst-146",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilket kjent museum i New York ligger i en spiralformet hvit bygning tegnet av Frank Lloyd Wright?",
+    "options": [
+      "MoMA",
+      "Metropolitan Museum",
+      "Guggenheim-museet",
+      "Whitney Museum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0Njoy"
+  },
+  {
+    "id": "lit-kunst-147",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter det kjente kunstmuseet ved Trafalgar Square i London som huser blant annet van Goghs «Solsikker»?",
+    "options": [
+      "British Museum",
+      "Tate Britain",
+      "Victoria and Albert Museum",
+      "National Gallery"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0Nzoz"
+  },
+  {
+    "id": "lit-kunst-148",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hva heter det store museet for moderne kunst i London som holder til i en ombygd kraftstasjon ved Themsen?",
+    "options": [
+      "Tate Modern",
+      "Saatchi Gallery",
+      "Serpentine Gallery",
+      "Hayward Gallery"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0ODow"
+  },
+  {
+    "id": "lit-kunst-149",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken kinesisk-amerikansk arkitekt tegnet den kjente glasspyramiden utenfor Louvre i Paris?",
+    "options": [
+      "Zaha Hadid",
+      "I.M. Pei",
+      "Norman Foster",
+      "Renzo Piano"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE0OTox"
+  },
+  {
+    "id": "lit-kunst-150",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Kunst & arkitektur",
+    "question": "Hvilken stilretning i kunst og arkitektur på 1600-tallet kjennetegnes av praktfulle dekorasjoner, kurver og dramatikk?",
+    "options": [
+      "Renessanse",
+      "Nyklassisisme",
+      "Barokk",
+      "Funksjonalisme"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWt1bnN0LTE1MDoy"
+  },
+  {
+    "id": "lit-krim-126",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skriver de norske krimbøkene om journalisten Henning Juul, som starter med «Skinndød»?",
+    "options": [
+      "Jørn Lier Horst",
+      "Jan-Erik Fjell",
+      "Tom Egeland",
+      "Thomas Enger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTI2OjM="
+  },
+  {
+    "id": "lit-krim-127",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev spennings- og slektsromanen «Havets kirkegård» om en mektig norsk familie og et skipsforlis i 1940?",
+    "options": [
+      "Aslak Nore",
+      "Jon Michelet",
+      "Lars Mytting",
+      "Roy Jacobsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTI3OjA="
+  },
+  {
+    "id": "lit-krim-128",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skriver de norske krimbøkene om oslodetektiven Gunnarstranda og hans kollega Frølich?",
+    "options": [
+      "Gunnar Staalesen",
+      "Kjell Ola Dahl",
+      "Hans Olav Lahlum",
+      "Knut Nærum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTI4OjE="
+  },
+  {
+    "id": "lit-krim-129",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken norsk krimforfatter har vunnet Rivertonprisen hele tre ganger, blant annet for «Ildmannen» og «Hund uten grav»?",
+    "options": [
+      "Jo Nesbø",
+      "Unni Lindell",
+      "Torkil Damhaug",
+      "Karin Fossum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTI5OjI="
+  },
+  {
+    "id": "lit-krim-130",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter advokaten som er hovedperson i Chris Tvedts bergenskrim?",
+    "options": [
+      "Varg Veum",
+      "Anton Brekke",
+      "William Wisting",
+      "Mikael Brenne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTMwOjM="
+  },
+  {
+    "id": "lit-krim-131",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken norsk forfatter og tidligere finansmann har skrevet finansthrillere som «Profitøren» og «En kule»?",
+    "options": [
+      "Tom Kristensen",
+      "Jørgen Jæger",
+      "Samuel Bjørk",
+      "Gert Nygårdshaug"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTMxOjA="
+  },
+  {
+    "id": "lit-krim-132",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken britisk krimforfatter skapte detektiven Lord Peter Wimsey?",
+    "options": [
+      "Agatha Christie",
+      "Dorothy L. Sayers",
+      "P.D. James",
+      "Ngaio Marsh"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTMyOjE="
+  },
+  {
+    "id": "lit-krim-133",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev spionromanen «De 39 trinn» (The Thirty-Nine Steps), som Alfred Hitchcock senere filmatiserte?",
+    "options": [
+      "Graham Greene",
+      "Somerset Maugham",
+      "John Buchan",
+      "Eric Ambler"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTMzOjI="
+  },
+  {
+    "id": "lit-krim-134",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den viktorianske detektivklassikeren «Månestenen» (The Moonstone) fra 1868?",
+    "options": [
+      "Charles Dickens",
+      "Arthur Conan Doyle",
+      "Bram Stoker",
+      "Wilkie Collins"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTM0OjM="
+  },
+  {
+    "id": "lit-krim-135",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den amerikanske krimklassikeren «Postbudet ringer alltid to ganger»?",
+    "options": [
+      "James M. Cain",
+      "Raymond Chandler",
+      "Dashiell Hammett",
+      "Ross Macdonald"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTM1OjA="
+  },
+  {
+    "id": "lit-krim-136",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken amerikansk lege og forfatter skrev den kjente medisinske thrilleren «Coma»?",
+    "options": [
+      "Michael Crichton",
+      "Robin Cook",
+      "Tess Gerritsen",
+      "Kathy Reichs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTM2OjE="
+  },
+  {
+    "id": "lit-krim-137",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den svenske krimboken «Snabba cash» (Lettjente penger) om Stockholms underverden?",
+    "options": [
+      "Jan Guillou",
+      "Stieg Larsson",
+      "Jens Lapidus",
+      "Anders Roslund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTM3OjI="
+  },
+  {
+    "id": "lit-krim-138",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den svenske krimboken «Solstorm», den første boken om juristen Rebecka Martinsson i Kiruna?",
+    "options": [
+      "Camilla Läckberg",
+      "Viveca Sten",
+      "Liza Marklund",
+      "Åsa Larsson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTM4OjM="
+  },
+  {
+    "id": "lit-krim-139",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken svensk forfatter står bak pseudonymet Arne Dahl og bøkene om A-gruppen?",
+    "options": [
+      "Jan Arnald",
+      "Alexander Ahndoril",
+      "Håkan Nesser",
+      "Stefan Ahnhem"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTM5OjA="
+  },
+  {
+    "id": "lit-krim-140",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken svensk kriminolog og forfatter har skapt politimannen Evert Bäckström?",
+    "options": [
+      "Henning Mankell",
+      "Leif GW Persson",
+      "Maj Sjöwall",
+      "Johan Theorin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQwOjE="
+  },
+  {
+    "id": "lit-krim-141",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev den danske krimserien om journalisten Dicte Svendsen i Aarhus?",
+    "options": [
+      "Sara Blædel",
+      "Katrine Engberg",
+      "Elsebeth Egholm",
+      "Lotte Hammer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQxOjI="
+  },
+  {
+    "id": "lit-krim-142",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter politietterforskeren i Sara Blædels danske krimbøker?",
+    "options": [
+      "Carl Mørck",
+      "Sarah Lund",
+      "Dicte Svendsen",
+      "Louise Rick"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQyOjM="
+  },
+  {
+    "id": "lit-krim-143",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvem skrev thrilleren «Fedreland» (Fatherland), lagt til et alternativt Tyskland som vant andre verdenskrig?",
+    "options": [
+      "Robert Harris",
+      "Ken Follett",
+      "Frederick Forsyth",
+      "John le Carré"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQzOjA="
+  },
+  {
+    "id": "lit-krim-144",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter Sherlock Holmes’ store erkefiende, ofte omtalt som «kriminalitetens Napoleon»?",
+    "options": [
+      "Doktor Jekyll",
+      "Professor Moriarty",
+      "Greve Dracula",
+      "Fantomas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQ0OjE="
+  },
+  {
+    "id": "lit-krim-145",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter den kloke storebroren til Sherlock Holmes i Arthur Conan Doyles fortellinger?",
+    "options": [
+      "Lestrade",
+      "Watson",
+      "Mycroft",
+      "Gregson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQ1OjI="
+  },
+  {
+    "id": "lit-krim-146",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "I hvilken by starter togreisen i Agatha Christies berømte krimroman «Mord på Orientekspressen»?",
+    "options": [
+      "Paris",
+      "Wien",
+      "Beograd",
+      "Istanbul"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQ2OjM="
+  },
+  {
+    "id": "lit-krim-147",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter den unge FBI-agenten som intervjuer Hannibal Lecter i «Nattsvermeren»?",
+    "options": [
+      "Clarice Starling",
+      "Dana Scully",
+      "Lisbeth Salander",
+      "Kay Scarpetta"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQ3OjA="
+  },
+  {
+    "id": "lit-krim-148",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter det isolerte fjellhotellet i Stephen Kings grøsser «Ondskapens hotell»?",
+    "options": [
+      "Bates Motel",
+      "Overlook Hotel",
+      "Hotel California",
+      "Grand Budapest Hotel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQ4OjE="
+  },
+  {
+    "id": "lit-krim-149",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hva heter den fiktive småbyen i Maine der mange av Stephen Kings grøssere foregår, blant annet «It»?",
+    "options": [
+      "Arkham",
+      "Twin Peaks",
+      "Derry",
+      "Silent Hill"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTQ5OjI="
+  },
+  {
+    "id": "lit-krim-150",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Krim & spenning",
+    "question": "Hvilken britisk forfatter står bak krimseriene om Vera Stanhope og Jimmy Perez på Shetland?",
+    "options": [
+      "Val McDermid",
+      "Tana French",
+      "Denise Mina",
+      "Ann Cleeves"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LWtyaW0tMTUwOjM="
+  },
+  {
+    "id": "lit-ver-151",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken peruansk forfatter skrev «Tante Julia og forfatteren» og vant Nobelprisen i litteratur i 2010?",
+    "options": [
+      "Mario Vargas Llosa",
+      "Isabel Allende",
+      "Jorge Luis Borges",
+      "Julio Cortázar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTE6MA=="
+  },
+  {
+    "id": "lit-ver-152",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken tyrkisk forfatter skrev «Mitt navn er Karmosin» og vant Nobelprisen i litteratur i 2006?",
+    "options": [
+      "Elif Shafak",
+      "Orhan Pamuk",
+      "Yashar Kemal",
+      "Nazim Hikmet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTI6MQ=="
+  },
+  {
+    "id": "lit-ver-153",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken nigeriansk forfatter skrev romanene «En halv gul sol» og «Americanah»?",
+    "options": [
+      "Chinua Achebe",
+      "Wole Soyinka",
+      "Chimamanda Ngozi Adichie",
+      "Ben Okri"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTM6Mg=="
+  },
+  {
+    "id": "lit-ver-154",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken fransk forfatter skrev den selvbiografiske boken «Årene» og vant Nobelprisen i litteratur i 2022?",
+    "options": [
+      "Simone de Beauvoir",
+      "Marguerite Duras",
+      "Françoise Sagan",
+      "Annie Ernaux"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTQ6Mw=="
+  },
+  {
+    "id": "lit-ver-155",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken polsk nobelprisvinnende forfatter skrev romanen «Løpere»?",
+    "options": [
+      "Olga Tokarczuk",
+      "Wisława Szymborska",
+      "Czesław Miłosz",
+      "Henryk Sienkiewicz"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTU6MA=="
+  },
+  {
+    "id": "lit-ver-156",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken belarusisk forfatter fikk Nobelprisen i litteratur i 2015 for dokumentarbøker som «Bønn for Tsjernobyl»?",
+    "options": [
+      "Anna Politkovskaja",
+      "Svetlana Aleksijevitsj",
+      "Ljudmila Ulitskaja",
+      "Marina Tsvetajeva"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTY6MQ=="
+  },
+  {
+    "id": "lit-ver-157",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken sørkoreansk forfatter skrev «Vegetarianeren» og vant Nobelprisen i litteratur i 2024?",
+    "options": [
+      "Min Jin Lee",
+      "Shin Kyung-sook",
+      "Han Kang",
+      "Pachinko Lee"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTc6Mg=="
+  },
+  {
+    "id": "lit-ver-158",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken britisk forfatter skrev «Den gylne notatbok» og vant Nobelprisen i litteratur i 2007?",
+    "options": [
+      "Iris Murdoch",
+      "Muriel Spark",
+      "Angela Carter",
+      "Doris Lessing"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTg6Mw=="
+  },
+  {
+    "id": "lit-ver-159",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken kanadisk novelleforfatter vant Nobelprisen i litteratur i 2013?",
+    "options": [
+      "Alice Munro",
+      "Margaret Laurence",
+      "Carol Shields",
+      "Mavis Gallant"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNTk6MA=="
+  },
+  {
+    "id": "lit-ver-160",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk forfatter skrev «Den gode jord» om bondeliv i Kina?",
+    "options": [
+      "Willa Cather",
+      "Pearl S. Buck",
+      "Edith Wharton",
+      "Carson McCullers"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjA6MQ=="
+  },
+  {
+    "id": "lit-ver-161",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev de kjente amerikanske romanene «Siderhusreglene» og «Garps bok»?",
+    "options": [
+      "Jonathan Franzen",
+      "Philip Roth",
+      "John Irving",
+      "Richard Ford"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjE6Mg=="
+  },
+  {
+    "id": "lit-ver-162",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev «Den hemmelige historien» og «Stillitsen» (The Goldfinch)?",
+    "options": [
+      "Celeste Ng",
+      "Gillian Flynn",
+      "Meg Wolitzer",
+      "Donna Tartt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjI6Mw=="
+  },
+  {
+    "id": "lit-ver-163",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken irsk forfatter skrev suksessromanen «Normale mennesker» (Normal People)?",
+    "options": [
+      "Sally Rooney",
+      "Edna O’Brien",
+      "Anne Enright",
+      "Marian Keyes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjM6MA=="
+  },
+  {
+    "id": "lit-ver-164",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken britisk forfatter slo gjennom med romanen «Hvite tenner» (White Teeth) i år 2000?",
+    "options": [
+      "Bernardine Evaristo",
+      "Zadie Smith",
+      "Hilary Mantel",
+      "Jeanette Winterson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjQ6MQ=="
+  },
+  {
+    "id": "lit-ver-165",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken britisk forfatter skrev romanen «Om forlatelse» (Atonement)?",
+    "options": [
+      "Julian Barnes",
+      "Martin Amis",
+      "Ian McEwan",
+      "Graham Swift"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjU6Mg=="
+  },
+  {
+    "id": "lit-ver-166",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev de britiske romanene «High Fidelity» og «Gutter er gutter» (About a Boy)?",
+    "options": [
+      "David Nicholls",
+      "Tony Parsons",
+      "Jonathan Coe",
+      "Nick Hornby"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjY6Mw=="
+  },
+  {
+    "id": "lit-ver-167",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev de populære bøkene om «Bridget Jones’ dagbok»?",
+    "options": [
+      "Helen Fielding",
+      "Sophie Kinsella",
+      "Jojo Moyes",
+      "Candace Bushnell"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjc6MA=="
+  },
+  {
+    "id": "lit-ver-168",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Under hvilket forfatternavn ble den bestselgende trilogien «Fifty Shades of Grey» utgitt?",
+    "options": [
+      "J.R. Ward",
+      "E.L. James",
+      "Sylvia Day",
+      "Nora Roberts"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjg6MQ=="
+  },
+  {
+    "id": "lit-ver-169",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den tyske romanen «Parfymen» om Jean-Baptiste Grenouille og hans utrolige luktesans?",
+    "options": [
+      "Bernhard Schlink",
+      "Heinrich Böll",
+      "Patrick Süskind",
+      "Daniel Kehlmann"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNjk6Mg=="
+  },
+  {
+    "id": "lit-ver-170",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den spanske bestselgeren «Vindens skygge», lagt til Barcelona etter borgerkrigen?",
+    "options": [
+      "Arturo Pérez-Reverte",
+      "Javier Marías",
+      "Ildefonso Falcones",
+      "Carlos Ruiz Zafón"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzA6Mw=="
+  },
+  {
+    "id": "lit-ver-171",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken svensk forfatter skrev «Hundreåringen som klatret ut gjennom vinduet og forsvant»?",
+    "options": [
+      "Jonas Jonasson",
+      "Fredrik Backman",
+      "Mikael Niemi",
+      "Alex Schulman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzE6MA=="
+  },
+  {
+    "id": "lit-ver-172",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken svensk forfatter skrev bestselgeren «En mann ved navn Ove»?",
+    "options": [
+      "Jonas Jonasson",
+      "Fredrik Backman",
+      "Henrik Fexeus",
+      "Niklas Natt och Dag"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzI6MQ=="
+  },
+  {
+    "id": "lit-ver-173",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken berømt fransk komediedikter fra 1600-tallet skrev «Den gjerrige» og «Tartuffe»?",
+    "options": [
+      "Voltaire",
+      "Pierre Beaumarchais",
+      "Molière",
+      "Denis Diderot"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzM6Mg=="
+  },
+  {
+    "id": "lit-ver-174",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken fransk filosof og forfatter skrev «Kvalmen» og takket nei til Nobelprisen i litteratur i 1964?",
+    "options": [
+      "Michel Foucault",
+      "Roland Barthes",
+      "André Malraux",
+      "Jean-Paul Sartre"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzQ6Mw=="
+  },
+  {
+    "id": "lit-ver-175",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken sørafrikansk forfatter skrev «Vanære» (Disgrace) og vant Nobelprisen i litteratur i 2003?",
+    "options": [
+      "J.M. Coetzee",
+      "Nadine Gordimer",
+      "André Brink",
+      "Alan Paton"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzU6MA=="
+  },
+  {
+    "id": "lit-norsk-151",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev «Heimskringla» (Kongesagaene) om de norske vikingkongene på 1200-tallet?",
+    "options": [
+      "Saxo Grammaticus",
+      "Snorre Sturlason",
+      "Are Frode",
+      "Einar Skulason"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1MTox"
+  },
+  {
+    "id": "lit-norsk-152",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev romanen «Så mye hadde jeg» (2018) og «Gjøre godt»?",
+    "options": [
+      "Merethe Lindstrøm",
+      "Hanne Ørstavik",
+      "Trude Marstein",
+      "Beate Grimsrud"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1Mjoy"
+  },
+  {
+    "id": "lit-norsk-153",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den mye omtalte romanen «Historie om et ekteskap» fra 2015?",
+    "options": [
+      "Nikolaj Frobenius",
+      "Jan Kjærstad",
+      "Lars Ramslie",
+      "Geir Gulliksen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1Mzoz"
+  },
+  {
+    "id": "lit-norsk-154",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev storromanen «Max, Mischa & Tetoffensiven»?",
+    "options": [
+      "Johan Harstad",
+      "Carl Frode Tiller",
+      "Matias Faldbakken",
+      "Karl Ove Knausgård"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1NDow"
+  },
+  {
+    "id": "lit-norsk-155",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter regnes som en mester i den knappe novellen, blant annet med «Thomas F’s siste nedtegnelser til allmennheten»?",
+    "options": [
+      "Hans Herbjørnsrud",
+      "Kjell Askildsen",
+      "Tor Ulven",
+      "Jan Roar Leikvoll"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1NTox"
+  },
+  {
+    "id": "lit-norsk-156",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk poet var kjent som «glede- og sommerdikteren» med debutsamlingen «Nyinger» i 1907?",
+    "options": [
+      "Olaf Bull",
+      "Kristofer Uppdal",
+      "Herman Wildenvey",
+      "Nils Collett Vogt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1Njoy"
+  },
+  {
+    "id": "lit-norsk-157",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk lyriker regnes som en pioner for modernismen i Norge med diktsamlingen «Jord og jern»?",
+    "options": [
+      "Paal Brekke",
+      "Stein Mehren",
+      "Georg Johannesen",
+      "Rolf Jacobsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1Nzoz"
+  },
+  {
+    "id": "lit-norsk-158",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk lyriker skrev det kjente diktet «Det er ingen hverdag mer» etter andre verdenskrig?",
+    "options": [
+      "Gunvor Hofmo",
+      "Astrid Hjertenæs Andersen",
+      "Marie Takvam",
+      "Kolbein Falkeid"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1ODow"
+  },
+  {
+    "id": "lit-norsk-159",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den norske arbeider- og kvinneromanen «Den som henger i en tråd» (1935)?",
+    "options": [
+      "Magnhild Haalke",
+      "Nini Roll Anker",
+      "Gro Holm",
+      "Ingeborg Refling Hagen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE1OTox"
+  },
+  {
+    "id": "lit-norsk-160",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter og historiker skrev fembindsverket «Historien om Norge»?",
+    "options": [
+      "Francis Sejersted",
+      "Berge Furre",
+      "Karsten Alnæs",
+      "Tor Bomann-Larsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2MDoy"
+  },
+  {
+    "id": "lit-norsk-161",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk polfarer og forlegger har skrevet internasjonale bestselgere som «Stillhet i støyens tid» og «Å gå»?",
+    "options": [
+      "Børge Ousland",
+      "Lars Monsen",
+      "Aleksander Gamme",
+      "Erling Kagge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2MToz"
+  },
+  {
+    "id": "lit-norsk-162",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem debuterte i 1999 med den kritikerroste novellesamlingen «Trist som faen»?",
+    "options": [
+      "Ari Behn",
+      "Erlend Loe",
+      "Tore Renberg",
+      "Nicolaj Frobenius"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2Mjow"
+  },
+  {
+    "id": "lit-norsk-163",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter, humorist og visesanger skrev boken «Gleden ved å ikke ha båt»?",
+    "options": [
+      "Trond-Viggo Torgersen",
+      "Odd Børretzen",
+      "Øystein Sunde",
+      "Arthur Arntzen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2Mzox"
+  },
+  {
+    "id": "lit-norsk-164",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev de kjente 1970-tallsromanene «Uår» og «Adams dagbok»?",
+    "options": [
+      "Espen Haavardsholm",
+      "Kjartan Fløgstad",
+      "Knut Faldbakken",
+      "Einar Økland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2NDoy"
+  },
+  {
+    "id": "lit-norsk-165",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk-dansk dikter på 1700-tallet skrev komedien «Kierlighed uten Strømper» og diktet «Smeden og Bageren»?",
+    "options": [
+      "Claus Fasting",
+      "Johan Nordahl Brun",
+      "Edvard Storm",
+      "Johan Herman Wessel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2NToz"
+  },
+  {
+    "id": "lit-norsk-166",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev ungdomsboken «Pitbull-Terje går amok»?",
+    "options": [
+      "Endre Lund Eriksen",
+      "Arne Svingen",
+      "Harald Rosenløw Eeg",
+      "Bjørn Sortland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2Njow"
+  },
+  {
+    "id": "lit-norsk-167",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk barne- og ungdomsbokforfatter står bak «Balladen om en brukket nese» og serien om «Hubert»?",
+    "options": [
+      "Endre Lund Eriksen",
+      "Arne Svingen",
+      "Atle Nielsen",
+      "Morten Jørgensen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2Nzox"
+  },
+  {
+    "id": "lit-norsk-168",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter og filmregissør skrev den populære barnebokserien om «William Wenton»?",
+    "options": [
+      "Joachim Trier",
+      "Harald Zwart",
+      "Bobbie Peers",
+      "Morten Tyldum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2ODoy"
+  },
+  {
+    "id": "lit-norsk-169",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken bergensforfatter skrev «Gå. Eller kunsten å leve et vilt og poetisk liv»?",
+    "options": [
+      "Stig Sæterbakken",
+      "Thure Erik Lund",
+      "Pedro Carmona-Alvarez",
+      "Tomas Espedal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE2OToz"
+  },
+  {
+    "id": "lit-norsk-170",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter skrev oppvekstromanen «Skyskraperengler» fra drabantbyen Bøler i Oslo?",
+    "options": [
+      "Tove Nilsen",
+      "Bjørg Vik",
+      "Sissel Lie",
+      "Liv Køltzow"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3MDow"
+  },
+  {
+    "id": "lit-norsk-171",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter er kjent for novellesamlinger om kvinners liv, som «Kvinneakvariet» og «Små nøkler, store rom»?",
+    "options": [
+      "Ebba Haslund",
+      "Bjørg Vik",
+      "Kari Bøge",
+      "Tove Nilsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3MTox"
+  },
+  {
+    "id": "lit-norsk-172",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter skrev den feministiske satiren «Egalias døtre» i 1977?",
+    "options": [
+      "Cecilie Løveid",
+      "Sidsel Mørck",
+      "Gerd Brantenberg",
+      "Toril Brekke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3Mjoy"
+  },
+  {
+    "id": "lit-norsk-173",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter og pianist skrev romanen «Til musikken» og bøker om Edvard Munch?",
+    "options": [
+      "Lars Amund Vaage",
+      "Rune Christiansen",
+      "Knut Ødegård",
+      "Ketil Bjørnstad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3Mzoz"
+  },
+  {
+    "id": "lit-norsk-174",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter og tegner har skrevet den store biografiserien om kong Haakon og dronning Maud?",
+    "options": [
+      "Tor Bomann-Larsen",
+      "Karsten Alnæs",
+      "Ivo de Figueiredo",
+      "Alf R. Jacobsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3NDow"
+  },
+  {
+    "id": "lit-norsk-175",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken samisk forfatter og kunstner vant Nordisk råds litteraturpris i 1991 for «Solen, min far»?",
+    "options": [
+      "Matti Aikio",
+      "Nils-Aslak Valkeapää",
+      "Synnøve Persen",
+      "Sigbjørn Skåden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3NTox"
+  },
+  {
+    "id": "lit-ver-176",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken dansk forfatter skrev den selvbiografiske København-trilogien «Barndom», «Ungdom» og «Gift»?",
+    "options": [
+      "Karen Blixen",
+      "Tove Ditlevsen",
+      "Suzanne Brøgger",
+      "Helle Helle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzY6MQ=="
+  },
+  {
+    "id": "lit-ver-177",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken svensk forfatter skrev skuespillene «Frøken Julie» og «Et drømmespill», samt romanen «Röda rummet»?",
+    "options": [
+      "Selma Lagerlöf",
+      "Hjalmar Söderberg",
+      "August Strindberg",
+      "Pär Lagerkvist"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzc6Mg=="
+  },
+  {
+    "id": "lit-ver-178",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken svensk forfatter skrev den kjente romanen «Doktor Glas» fra 1905?",
+    "options": [
+      "Vilhelm Moberg",
+      "Eyvind Johnson",
+      "Harry Martinson",
+      "Hjalmar Söderberg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzg6Mw=="
+  },
+  {
+    "id": "lit-ver-179",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken finsk forfatter skrev krigsklassikeren «Ukjent soldat» (Tuntematon sotilas)?",
+    "options": [
+      "Väinö Linna",
+      "Mika Waltari",
+      "Arto Paasilinna",
+      "Sofi Oksanen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xNzk6MA=="
+  },
+  {
+    "id": "lit-ver-180",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken islandsk forfatter skrev «Frie menn» og vant Nobelprisen i litteratur i 1955?",
+    "options": [
+      "Jón Kalman Stefánsson",
+      "Halldór Laxness",
+      "Einar Már Guðmundsson",
+      "Sjón"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODA6MQ=="
+  },
+  {
+    "id": "lit-ver-181",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken egyptisk forfatter skrev Kairo-trilogien og ble i 1988 den første arabiskspråklige vinneren av Nobelprisen i litteratur?",
+    "options": [
+      "Khaled Hosseini",
+      "Tahar Ben Jelloun",
+      "Naguib Mahfouz",
+      "Amin Maalouf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODE6Mg=="
+  },
+  {
+    "id": "lit-ver-182",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken argentinsk forfatter er verdensberømt for sine labyrintiske noveller i samlinger som «Ficciones»?",
+    "options": [
+      "Gabriel García Márquez",
+      "Mario Vargas Llosa",
+      "Roberto Bolaño",
+      "Jorge Luis Borges"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODI6Mw=="
+  },
+  {
+    "id": "lit-ver-183",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken chilensk dikter vant Nobelprisen i litteratur i 1971 og er kjent for sine lidenskapelige kjærlighetsdikt?",
+    "options": [
+      "Pablo Neruda",
+      "Octavio Paz",
+      "Federico García Lorca",
+      "Gabriela Mistral"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODM6MA=="
+  },
+  {
+    "id": "lit-ver-184",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken irsk poet vant Nobelprisen i litteratur i 1995?",
+    "options": [
+      "W.B. Yeats",
+      "Seamus Heaney",
+      "Oscar Wilde",
+      "Samuel Beckett"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODQ6MQ=="
+  },
+  {
+    "id": "lit-ver-185",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken irsk dikter og dramatiker vant Nobelprisen i litteratur i 1923?",
+    "options": [
+      "James Joyce",
+      "George Bernard Shaw",
+      "William Butler Yeats",
+      "Jonathan Swift"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODU6Mg=="
+  },
+  {
+    "id": "lit-ver-186",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev det berømte modernistiske diktet «Ødemarken» (The Waste Land) fra 1922?",
+    "options": [
+      "Ezra Pound",
+      "W.H. Auden",
+      "Robert Frost",
+      "T.S. Eliot"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODY6Mw=="
+  },
+  {
+    "id": "lit-ver-187",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk poet ga ut den banebrytende diktsamlingen «Gresstrå» (Leaves of Grass) i 1855?",
+    "options": [
+      "Walt Whitman",
+      "Emily Dickinson",
+      "Henry Wadsworth Longfellow",
+      "Allen Ginsberg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODc6MA=="
+  },
+  {
+    "id": "lit-ver-188",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk 1800-tallspoet levde svært tilbaketrukket i Amherst og skrev nesten 1800 dikt som ble utgitt etter hennes død?",
+    "options": [
+      "Sylvia Plath",
+      "Emily Dickinson",
+      "Maya Angelou",
+      "Louisa May Alcott"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODg6MQ=="
+  },
+  {
+    "id": "lit-ver-189",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken fransk forfatter skrev det enorme samleverket «Den menneskelige komedie», med romaner som «Far Goriot»?",
+    "options": [
+      "Émile Zola",
+      "Gustave Flaubert",
+      "Honoré de Balzac",
+      "Stendhal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xODk6Mg=="
+  },
+  {
+    "id": "lit-ver-190",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken russisk dikter skrev versromanen «Eugen Onegin» og regnes som grunnleggeren av moderne russisk litteratur?",
+    "options": [
+      "Fjodor Dostojevskij",
+      "Lev Tolstoj",
+      "Anton Tsjekhov",
+      "Aleksandr Pusjkin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTA6Mw=="
+  },
+  {
+    "id": "lit-ver-191",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken russisk-ukrainsk forfatter skrev skuespillet «Revisoren» og romanen «Døde sjeler»?",
+    "options": [
+      "Nikolaj Gogol",
+      "Ivan Turgenev",
+      "Maksim Gorkij",
+      "Mikhail Bulgakov"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTE6MA=="
+  },
+  {
+    "id": "lit-ver-192",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev de kjente amerikanske romanene «Kildens utspring» (The Fountainhead) og «Atlas Shrugged»?",
+    "options": [
+      "Margaret Atwood",
+      "Ayn Rand",
+      "Harper Lee",
+      "Toni Morrison"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTI6MQ=="
+  },
+  {
+    "id": "lit-ver-193",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk forfatter og borgerrettighetsforkjemper skrev selvbiografien «Jeg vet hvorfor fuglen i bur synger»?",
+    "options": [
+      "Alice Walker",
+      "Toni Morrison",
+      "Maya Angelou",
+      "Zora Neale Hurston"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTM6Mg=="
+  },
+  {
+    "id": "lit-ver-194",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilken amerikansk forfatter skrev den Pulitzer-belønte romanen «Fargen bortenfor» (The Color Purple)?",
+    "options": [
+      "Maya Angelou",
+      "Toni Morrison",
+      "bell hooks",
+      "Alice Walker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTQ6Mw=="
+  },
+  {
+    "id": "lit-ver-195",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev eventyrromanen «Historien om Pi» (Life of Pi), om en gutt som driver på havet med en bengalsk tiger?",
+    "options": [
+      "Yann Martel",
+      "Kazuo Ishiguro",
+      "Salman Rushdie",
+      "Paulo Coelho"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTU6MA=="
+  },
+  {
+    "id": "lit-ver-196",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den kjente romanen «Gutten i den stripete pyjamasen»?",
+    "options": [
+      "Markus Zusak",
+      "John Boyne",
+      "Anthony Doerr",
+      "Ian McEwan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTY6MQ=="
+  },
+  {
+    "id": "lit-ver-197",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev den globale bestselgeren «Der krepsene synger» (Where the Crawdads Sing)?",
+    "options": [
+      "Kristin Hannah",
+      "Colleen Hoover",
+      "Delia Owens",
+      "Celeste Ng"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTc6Mg=="
+  },
+  {
+    "id": "lit-ver-198",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev romanen «Alt lyset vi ikke ser» (All the Light We Cannot See) fra andre verdenskrig?",
+    "options": [
+      "Amor Towles",
+      "Jonathan Safran Foer",
+      "Michael Ondaatje",
+      "Anthony Doerr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTg6Mw=="
+  },
+  {
+    "id": "lit-ver-199",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvem skrev slektsromanen «Pachinko» om en koreansk familie som flytter til Japan?",
+    "options": [
+      "Min Jin Lee",
+      "Han Kang",
+      "Amy Tan",
+      "Kazuo Ishiguro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0xOTk6MA=="
+  },
+  {
+    "id": "lit-ver-200",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Verdenslitteratur & klassikere",
+    "question": "Hvilket japansk verk fra rundt år 1000, skrevet av hoffdamen Murasaki Shikibu, regnes ofte som verdens første roman?",
+    "options": [
+      "Pute-boken",
+      "Fortellingen om Genji",
+      "Samuraiens vei",
+      "Snølandet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LXZlci0yMDA6MQ=="
+  },
+  {
+    "id": "lit-norsk-176",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk lyriker skrev det kjente diktet «Metope» og var en sentral skikkelse i norsk poesi tidlig på 1900-tallet?",
+    "options": [
+      "Herman Wildenvey",
+      "Arnulf Øverland",
+      "Olaf Bull",
+      "Nils Collett Vogt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3Njoy"
+  },
+  {
+    "id": "lit-norsk-177",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk lyriker og filosof skrev diktsamlingen «Gjennom stillheten en natt» og over tjue andre diktsamlinger?",
+    "options": [
+      "Rolf Jacobsen",
+      "Paal Brekke",
+      "Jan Erik Vold",
+      "Stein Mehren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3Nzoz"
+  },
+  {
+    "id": "lit-norsk-178",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk lyriker fra Haugesund skrev mange dikt som ble tonesatt av Vamp, blant annet «Tir n’a Noir»?",
+    "options": [
+      "Kolbein Falkeid",
+      "Jakob Sande",
+      "Olav H. Hauge",
+      "Hans Børli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3ODow"
+  },
+  {
+    "id": "lit-norsk-179",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk poet og jazzentusiast ga ut «Mor Godhjertas glade versjon. Ja» i 1968?",
+    "options": [
+      "Georg Johannesen",
+      "Jan Erik Vold",
+      "Einar Økland",
+      "Arild Nyquist"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE3OTox"
+  },
+  {
+    "id": "lit-norsk-180",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter fra Sauda skrev «Dalen Portland» og «Fyr og flamme»?",
+    "options": [
+      "Edvard Hoem",
+      "Dag Solstad",
+      "Kjartan Fløgstad",
+      "Frode Grytten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4MDoy"
+  },
+  {
+    "id": "lit-norsk-181",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den kjente norske romanen «Kjærlighet» (1997) om Vibeke og sønnen Jon i Nord-Norge?",
+    "options": [
+      "Vigdis Hjorth",
+      "Linn Ullmann",
+      "Trude Marstein",
+      "Hanne Ørstavik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4MToz"
+  },
+  {
+    "id": "lit-norsk-182",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter vant Nordisk råds litteraturpris i 2012 for «Dager i stillhetens historie»?",
+    "options": [
+      "Merethe Lindstrøm",
+      "Agnes Ravatn",
+      "Beate Grimsrud",
+      "Hanne Ørstavik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4Mjow"
+  },
+  {
+    "id": "lit-norsk-183",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den kritikerroste norske romanen «Skammen» fra 1996?",
+    "options": [
+      "Herbjørg Wassmo",
+      "Bergljot Hobæk Haff",
+      "Bjørg Vik",
+      "Cora Sandel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4Mzox"
+  },
+  {
+    "id": "lit-norsk-184",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den svært populære slektsserien om «Folket på Innhaug»?",
+    "options": [
+      "Margit Sandemo",
+      "Frid Ingulstad",
+      "Anne Karin Elstad",
+      "Vera Henriksen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4NDoy"
+  },
+  {
+    "id": "lit-norsk-185",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter er kjent for historiske romaner fra vikingtid og middelalder, blant annet «Sølvhammeren»?",
+    "options": [
+      "Sigrid Undset",
+      "Anne Karin Elstad",
+      "Karin Bang",
+      "Vera Henriksen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4NToz"
+  },
+  {
+    "id": "lit-norsk-186",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev de kjente barne- og ungdomsbøkene «Røvet av vikinger» og «Flukten fra vikingene»?",
+    "options": [
+      "Torill Thorstad Hauger",
+      "Tormod Haugen",
+      "Mette Newth",
+      "Babbis Friis-Baastad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4Njow"
+  },
+  {
+    "id": "lit-norsk-187",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk barnebokforfatter skrev «Nattfuglene» og vant den internasjonale H.C. Andersen-prisen i 1990?",
+    "options": [
+      "Klaus Hagerup",
+      "Tormod Haugen",
+      "Rune Belsvik",
+      "Tor Åge Bringsværd"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4Nzox"
+  },
+  {
+    "id": "lit-norsk-188",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev barnebøkene om den vesle, forsiktige mannen «Dustefjerten»?",
+    "options": [
+      "Bjørn F. Rørvik",
+      "Arne Svingen",
+      "Rune Belsvik",
+      "Jo Nesbø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4ODoy"
+  },
+  {
+    "id": "lit-norsk-189",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev bøkene og manuset til den populære julekalenderen «Jul i Blåfjell»?",
+    "options": [
+      "Anne-Cath. Vestly",
+      "Ingunn Aamodt",
+      "Maja Lunde",
+      "Gudny Ingebjørg Hagen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE4OToz"
+  },
+  {
+    "id": "lit-norsk-190",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter skrev de kjente bildebøkene «Snill» og «Sinna mann» (illustrert av Svein Nyhus)?",
+    "options": [
+      "Gro Dahle",
+      "Maria Parr",
+      "Lisa Aisato",
+      "Ingvild H. Rishøi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5MDow"
+  },
+  {
+    "id": "lit-norsk-191",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk-svensk forfatter skrev den enorme bokserien «Sagaen om Isfolket» på 47 bind?",
+    "options": [
+      "Frid Ingulstad",
+      "Margit Sandemo",
+      "Anne Karin Elstad",
+      "May Grethe Lerum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5MTox"
+  },
+  {
+    "id": "lit-norsk-192",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter har skrevet over 200 bøker, blant annet den lange romanserien «Sønnavind»?",
+    "options": [
+      "Margit Sandemo",
+      "Bente Pedersen",
+      "Frid Ingulstad",
+      "Willy Ustad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5Mjoy"
+  },
+  {
+    "id": "lit-norsk-193",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk lyriker fra Eidskog ble kalt «skogens dikter» og skrev dikt om tømmerhoggernes liv?",
+    "options": [
+      "Olav H. Hauge",
+      "Trygve Gulbranssen",
+      "Johan Falkberget",
+      "Hans Børli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5Mzoz"
+  },
+  {
+    "id": "lit-norsk-194",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter og lyriker skrev «Gravgaver» og «Stein og speil»?",
+    "options": [
+      "Tor Ulven",
+      "Kjell Askildsen",
+      "Tomas Espedal",
+      "Stig Sæterbakken"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5NDow"
+  },
+  {
+    "id": "lit-norsk-195",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev romanen «Gjennom natten» og var kunstnerisk leder for Litteraturfestivalen på Lillehammer?",
+    "options": [
+      "Johan Harstad",
+      "Stig Sæterbakken",
+      "Carl Frode Tiller",
+      "Geir Gulliksen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5NTox"
+  },
+  {
+    "id": "lit-norsk-196",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter fra Førde skrev «Tung tids tale» (2017) om å ha et barn med autisme?",
+    "options": [
+      "Agnes Ravatn",
+      "Helga Flatland",
+      "Olaug Nilssen",
+      "Maria Parr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5Njoy"
+  },
+  {
+    "id": "lit-norsk-197",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken norsk forfatter skrev den prisbelønte diktsamlingen «Kvit, norsk mann» (2022)?",
+    "options": [
+      "Zeshan Shakar",
+      "Gulraiz Sharif",
+      "Oliver Lovrenski",
+      "Brynjulf Jung Tjønn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5Nzoz"
+  },
+  {
+    "id": "lit-norsk-198",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvilken samisk-norsk forfatter vant Brageprisen i 2024 for romanen «Sameproblemet»?",
+    "options": [
+      "Kathrine Nedrejord",
+      "Sigbjørn Skåden",
+      "Rawdna Carita Eira",
+      "Niillas Holmberg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5ODow"
+  },
+  {
+    "id": "lit-norsk-199",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem skrev den historiske romanen «Når landet mørknar» om norrøne bosettere på Grønland, som vant Brageprisen i 2018?",
+    "options": [
+      "Simon Stranger",
+      "Tore Kvæven",
+      "Lars Mytting",
+      "Roy Jacobsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTE5OTox"
+  },
+  {
+    "id": "lit-norsk-200",
+    "category": "Litteratur & Kunst",
+    "subcategory": "Norsk litteratur",
+    "question": "Hvem regnes som Norges første kjente kvinnelige forfatter på 1600-tallet, med dikt- og salmesamlingen «Siælens Sang-Offer»?",
+    "options": [
+      "Camilla Collett",
+      "Leonora Christina",
+      "Dorothe Engelbretsdatter",
+      "Magdalene Thoresen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bGl0LW5vcnNrLTIwMDoy"
   }
 ]

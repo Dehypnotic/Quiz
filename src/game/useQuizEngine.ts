@@ -1,5 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { getCategoryGroups, loadAllQuestions } from '../data/questionLoader';
+import {
+  CATEGORY_COUNT,
+  getCategoryGroups,
+  loadQuestionsForCategories,
+  TOTAL_QUESTION_COUNT,
+} from '../data/questionLoader';
 import {
   loadQuestionQueue,
   markQuestionsPlayed,
@@ -136,10 +141,7 @@ export function useQuizEngine() {
     loadActiveSession()
   );
 
-  const allQuestionsRef = useRef<Question[]>(loadAllQuestions());
-  const allCategoryGroupsRef = useRef<CategoryGroup[]>(
-    getCategoryGroups(allQuestionsRef.current)
-  );
+  const allCategoryGroupsRef = useRef<CategoryGroup[]>(getCategoryGroups());
 
   const hostSessionRef = useRef<HostSession | null>(null);
   const guestSessionRef = useRef<GuestSession | null>(null);
@@ -301,12 +303,29 @@ export function useQuizEngine() {
   );
 
   const startRoundWithCategory = useCallback(
-    (
+    async (
       s: InternalHostState,
       category: string,
       subcategories?: string[] | null,
       selections?: SubcategorySelection[] | null
     ) => {
+      const categoriesToLoad =
+        selections && selections.length > 0
+          ? [...new Set(selections.map((sel) => sel.category))]
+          : [category];
+
+      let loadedQuestions: Question[];
+      try {
+        loadedQuestions = await loadQuestionsForCategories(categoriesToLoad);
+      } catch {
+        setError('Kunne ikke laste spørsmål for valgt kategori. Prøv igjen.');
+        return;
+      }
+
+      if (hostStateRef.current !== s || s.phase !== 'category_pick') {
+        return;
+      }
+
       const queue = loadQuestionQueue();
       let picked: Question[];
       let label: string;
@@ -315,7 +334,7 @@ export function useQuizEngine() {
         const keySet = new Set(
           selections.map((sel) => `${sel.category}\0${sel.subcategory}`)
         );
-        const directMatches = allQuestionsRef.current.filter((q) =>
+        const directMatches = loadedQuestions.filter((q) =>
           keySet.has(`${q.category}\0${q.subcategory}`)
         );
         picked = pickQueuedQuestions(
@@ -328,7 +347,7 @@ export function useQuizEngine() {
         const touchedCategories = new Set(selections.map((sel) => sel.category));
         if (picked.length < s.settings.questionsPerRound) {
           const pickedIds = new Set([...s.usedQuestionIds, ...picked.map((q) => q.id)]);
-          const categoryPool = allQuestionsRef.current.filter((q) =>
+          const categoryPool = loadedQuestions.filter((q) =>
             touchedCategories.has(q.category)
           );
           const needed = s.settings.questionsPerRound - picked.length;
@@ -369,7 +388,7 @@ export function useQuizEngine() {
           q.category === category &&
           (allSelected || selectedSubs.includes(q.subcategory));
 
-        const directMatches = allQuestionsRef.current.filter(matches);
+        const directMatches = loadedQuestions.filter(matches);
 
         picked = pickQueuedQuestions(
           directMatches,
@@ -381,7 +400,7 @@ export function useQuizEngine() {
         // If selected subcategories have fewer questions than questionsPerRound, top up from same main category
         if (!allSelected && picked.length < s.settings.questionsPerRound) {
           const pickedIds = new Set([...s.usedQuestionIds, ...picked.map((q) => q.id)]);
-          const categoryPool = allQuestionsRef.current.filter(
+          const categoryPool = loadedQuestions.filter(
             (q) => q.category === category
           );
           const needed = s.settings.questionsPerRound - picked.length;
@@ -449,10 +468,7 @@ export function useQuizEngine() {
         s.categoryPickerId = sorted[0].id;
       }
 
-      s.categoryChoices = getCategoryGroups(
-        allQuestionsRef.current,
-        s.usedQuestionIds
-      );
+      s.categoryChoices = getCategoryGroups(s.usedQuestionIds);
       s.phase = 'category_pick';
       syncAll(s);
     },
@@ -514,7 +530,7 @@ export function useQuizEngine() {
         case 'pick_category': {
           if (s.phase !== 'category_pick') return;
           if (msg.playerId !== s.categoryPickerId && msg.playerId !== myPlayerId) return;
-          startRoundWithCategory(s, msg.category, msg.subcategories, msg.selections);
+          void startRoundWithCategory(s, msg.category, msg.subcategories, msg.selections);
           break;
         }
 
@@ -970,8 +986,8 @@ export function useQuizEngine() {
     connectionStatus,
     error,
     state: publicState,
-    totalQuestionCount: allQuestionsRef.current.length,
-    categoryCount: allCategoryGroupsRef.current.length,
+    totalQuestionCount: TOTAL_QUESTION_COUNT,
+    categoryCount: CATEGORY_COUNT,
     startHosting,
     joinRoom,
     updateSettings,

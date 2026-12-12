@@ -5598,5 +5598,2805 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "bm9yLW5vcmRlbi0xMDA6Mg=="
+  },
+  {
+    "id": "nor-geo-101",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken øy på Sunnmøre er kjent som et av Norges største fuglefjell, særlig for lundefugl?",
+    "options": [
+      "Runde",
+      "Smøla",
+      "Frøya",
+      "Giske"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDE6MA=="
+  },
+  {
+    "id": "nor-geo-102",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken norsk by ligger helt innerst i Trondheimsfjorden?",
+    "options": [
+      "Levanger",
+      "Steinkjer",
+      "Namsos",
+      "Verdal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDI6MQ=="
+  },
+  {
+    "id": "nor-geo-103",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter verdens nordligste fastlandsfyr, som ligger på Nordkinnhalvøya i Finnmark?",
+    "options": [
+      "Lindesnes fyr",
+      "Kråkenes fyr",
+      "Slettnes fyr",
+      "Lista fyr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDM6Mg=="
+  },
+  {
+    "id": "nor-geo-104",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken norsk elv renner gjennom Gudbrandsdalen og munner ut i Mjøsa?",
+    "options": [
+      "Numedalslågen",
+      "Drammenselva",
+      "Otra",
+      "Gudbrandsdalslågen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDQ6Mw=="
+  },
+  {
+    "id": "nor-geo-105",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den største byen i Nordland fylke?",
+    "options": [
+      "Bodø",
+      "Narvik",
+      "Mo i Rana",
+      "Mosjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDU6MA=="
+  },
+  {
+    "id": "nor-geo-106",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilket kjent fossefall i Hardanger har en sti som gjør at man kan gå tørrskodd bak vannfallet?",
+    "options": [
+      "Vøringsfossen",
+      "Steinsdalsfossen",
+      "Låtefossen",
+      "Månafossen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDY6MQ=="
+  },
+  {
+    "id": "nor-geo-107",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilket kjent skisted i Hallingdal har stasjon langs Bergensbanen?",
+    "options": [
+      "Trysil",
+      "Hafjell",
+      "Geilo",
+      "Oppdal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDc6Mg=="
+  },
+  {
+    "id": "nor-geo-108",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "På hvilken øy i Nordland ligger den kjente fjellkjeden De syv søstre?",
+    "options": [
+      "Dønna",
+      "Lurøy",
+      "Træna",
+      "Alsten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDg6Mw=="
+  },
+  {
+    "id": "nor-geo-109",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter det høyeste fjellet i Oslo kommune (629 moh.)?",
+    "options": [
+      "Kjerkeberget",
+      "Tryvannshøgda",
+      "Grefsenkollen",
+      "Kolsåstoppen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMDk6MA=="
+  },
+  {
+    "id": "nor-geo-110",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken fjord i Møre og Romsdal skjærer seg inn i Sunnmørsalpene mot Øye?",
+    "options": [
+      "Hardangerfjorden",
+      "Hjørundfjorden",
+      "Lysefjorden",
+      "Porsangerfjorden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTA6MQ=="
+  },
+  {
+    "id": "nor-geo-111",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den nest største øya på Svalbard, etter Spitsbergen?",
+    "options": [
+      "Edgeøya",
+      "Barentsøya",
+      "Nordaustlandet",
+      "Prins Karls Forland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTE6Mg=="
+  },
+  {
+    "id": "nor-geo-112",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken by i Telemark er kjent for porselensfabrikken sin og ligger ved Skienselva?",
+    "options": [
+      "Skien",
+      "Notodden",
+      "Kragerø",
+      "Porsgrunn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTI6Mw=="
+  },
+  {
+    "id": "nor-geo-113",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter Norges største innlandsøy, som ligger midt i Mjøsa?",
+    "options": [
+      "Helgøya",
+      "Jeløya",
+      "Osterøy",
+      "Tromsøya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTM6MA=="
+  },
+  {
+    "id": "nor-geo-114",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilket havområde ligger mellom Sør-Norge, Jylland og Bohuslän?",
+    "options": [
+      "Kattegat",
+      "Skagerrak",
+      "Barentshavet",
+      "Norskehavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTQ6MQ=="
+  },
+  {
+    "id": "nor-geo-115",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den dramatiske dalen i Møre og Romsdal der elva Rauma renner?",
+    "options": [
+      "Østerdalen",
+      "Numedal",
+      "Romsdalen",
+      "Setesdal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTU6Mg=="
+  },
+  {
+    "id": "nor-geo-116",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken norsk nasjonalpark ligger i Nordland og rommer isbreen Svartisen?",
+    "options": [
+      "Rondane",
+      "Femundsmarka",
+      "Seiland",
+      "Saltfjellet-Svartisen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTY6Mw=="
+  },
+  {
+    "id": "nor-geo-117",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den største byen i Vestfold målt i innbyggertall?",
+    "options": [
+      "Sandefjord",
+      "Tønsberg",
+      "Larvik",
+      "Horten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTc6MA=="
+  },
+  {
+    "id": "nor-geo-118",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken stor innsjø ligger på grensen mellom Innlandet og Trøndelag, nær svenskegrensen?",
+    "options": [
+      "Snåsavatnet",
+      "Femunden",
+      "Røssvatnet",
+      "Tyrifjorden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTg6MQ=="
+  },
+  {
+    "id": "nor-geo-119",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den kjente fjellrekken på Helgelandskysten som består av sju markerte topper?",
+    "options": [
+      "Jotunheimen",
+      "Lyngsalpene",
+      "De syv søstre",
+      "Sunnmørsalpene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMTk6Mg=="
+  },
+  {
+    "id": "nor-geo-120",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken norsk by har en stor isfri malmhavn og er endestasjon for Ofotbanen?",
+    "options": [
+      "Mo i Rana",
+      "Mosjøen",
+      "Fauske",
+      "Narvik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjA6Mw=="
+  },
+  {
+    "id": "nor-geo-121",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken stor fjord i Finnmark strekker seg fra Nordkapp-området og sørover mot Lakselv?",
+    "options": [
+      "Porsangerfjorden",
+      "Varangerfjorden",
+      "Altafjorden",
+      "Laksefjorden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjE6MA=="
+  },
+  {
+    "id": "nor-geo-122",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken øy i Vestland, rett nord for Bergen, er helt omgitt av fjorder og regnes som Norges største innlandsøy-lignende fjordøy?",
+    "options": [
+      "Stord",
+      "Osterøy",
+      "Bømlo",
+      "Sotra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjI6MQ=="
+  },
+  {
+    "id": "nor-geo-123",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken by i Rogaland er kjent for Sildajazz og Haraldshaugen?",
+    "options": [
+      "Sandnes",
+      "Egersund",
+      "Haugesund",
+      "Bryne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjM6Mg=="
+  },
+  {
+    "id": "nor-geo-124",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter Norges lengste jernbanetunnel, som åpnet med Follobanen i 2022?",
+    "options": [
+      "Romeriksporten",
+      "Finsetunnelen",
+      "Oslotunnelen",
+      "Blixtunnelen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjQ6Mw=="
+  },
+  {
+    "id": "nor-geo-125",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken norsk dal strekker seg fra Elverum nordover mot Røros langs Glomma?",
+    "options": [
+      "Østerdalen",
+      "Gudbrandsdalen",
+      "Hallingdal",
+      "Valdres"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjU6MA=="
+  },
+  {
+    "id": "nor-hist-101",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva het fredsavtalen i januar 1814 der Danmark avsto Norge til Sverige?",
+    "options": [
+      "Mossekonvensjonen",
+      "Kielfreden",
+      "Roskildefreden",
+      "Kalmarunionen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTAxOjE="
+  },
+  {
+    "id": "nor-hist-102",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken norsk konge flyktet til Storbritannia sammen med regjeringen i juni 1940?",
+    "options": [
+      "Olav V",
+      "Oscar II",
+      "Haakon VII",
+      "Christian Frederik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTAyOjI="
+  },
+  {
+    "id": "nor-hist-103",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva het den kjente norske motstandsgruppen som sto bak mange sabotasjeaksjoner i Oslo-området under andre verdenskrig?",
+    "options": [
+      "Kompani Linge",
+      "Milorg",
+      "Shetlandsgjengen",
+      "Oslogjengen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTAzOjM="
+  },
+  {
+    "id": "nor-hist-104",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva ble båtruten kalt som fraktet motstandsfolk, våpen og flyktninger mellom Norge og Storbritannia under andre verdenskrig?",
+    "options": [
+      "Shetlandsbussen",
+      "Hurtigruta",
+      "Englandsbåten",
+      "Kystekspressen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTA0OjA="
+  },
+  {
+    "id": "nor-hist-105",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem var Norges utenriksminister da Norge var med på å stifte NATO i 1949?",
+    "options": [
+      "Trygve Lie",
+      "Halvard Lange",
+      "Einar Gerhardsen",
+      "Johan Nygaardsvold"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTA1OjE="
+  },
+  {
+    "id": "nor-hist-106",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken nordmann var FNs aller første generalsekretær fra 1946 til 1952?",
+    "options": [
+      "Fridtjof Nansen",
+      "Dag Hammarskjöld",
+      "Trygve Lie",
+      "Gro Harlem Brundtland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTA2OjI="
+  },
+  {
+    "id": "nor-hist-107",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket år var Norge med på å grunnlegge forsvarsalliansen NATO?",
+    "options": [
+      "1945",
+      "1955",
+      "1972",
+      "1949"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTA3OjM="
+  },
+  {
+    "id": "nor-hist-108",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva het polarskuta som både Fridtjof Nansen og Roald Amundsen brukte på sine berømte ekspedisjoner?",
+    "options": [
+      "Fram",
+      "Gjøa",
+      "Kon-Tiki",
+      "Ra II"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTA4OjA="
+  },
+  {
+    "id": "nor-hist-109",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken norsk oppdager krysset Stillehavet på balsaflåten «Kon-Tiki» i 1947?",
+    "options": [
+      "Roald Amundsen",
+      "Thor Heyerdahl",
+      "Fridtjof Nansen",
+      "Helge Ingstad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTA5OjE="
+  },
+  {
+    "id": "nor-hist-110",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem ledet utgravningene på Newfoundland som beviste at vikingene hadde bosetninger i Nord-Amerika rundt år 1000?",
+    "options": [
+      "Thor Heyerdahl",
+      "Gabriel Gustafson",
+      "Helge og Anne Stine Ingstad",
+      "Anton Wilhelm Brøgger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTEwOjI="
+  },
+  {
+    "id": "nor-hist-111",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket år stemte det norske folk nei til medlemskap i EF for første gang?",
+    "options": [
+      "1968",
+      "1981",
+      "1994",
+      "1972"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTExOjM="
+  },
+  {
+    "id": "nor-hist-112",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter den norske statlige ordningen som gir stipend og lån til studenter?",
+    "options": [
+      "Lånekassen",
+      "NAV",
+      "Husbanken",
+      "Skatteetaten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTEyOjA="
+  },
+  {
+    "id": "nor-hist-113",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken konge ga Oslo navnet Christiania etter den store bybrannen i 1624?",
+    "options": [
+      "Christian Frederik",
+      "Christian IV",
+      "Fredrik III",
+      "Karl Johan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTEzOjE="
+  },
+  {
+    "id": "nor-hist-114",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken norsk by het «Fredrikshald» frem til 1928?",
+    "options": [
+      "Moss",
+      "Sarpsborg",
+      "Halden",
+      "Larvik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTE0OjI="
+  },
+  {
+    "id": "nor-hist-115",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter Norges fremste ridderorden som deles ut av kongen for utmerkede fortjenester for fedrelandet?",
+    "options": [
+      "Krigskorset",
+      "Kongens fortjenstmedalje",
+      "Peer Gynt-prisen",
+      "St. Olavs Orden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTE1OjM="
+  },
+  {
+    "id": "nor-hist-116",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem var Norges statsminister for Høyre fra 1981 til 1986?",
+    "options": [
+      "Kåre Willoch",
+      "Jan P. Syse",
+      "Lars Korvald",
+      "Odvar Nordli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTE2OjA="
+  },
+  {
+    "id": "nor-hist-117",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva kalles retten som gir alle lov til å ferdes fritt i norsk utmark, uavhengig av hvem som eier grunnen?",
+    "options": [
+      "Odelsloven",
+      "Allemannsretten",
+      "Grunnloven",
+      "Strandloven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTE3OjE="
+  },
+  {
+    "id": "nor-hist-118",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken norsk oppfinnelse av Erik Rotheim fra 1926 gjorde det mulig å spraye væske fra en beholder under trykk?",
+    "options": [
+      "Bindersen",
+      "Lommelykten",
+      "Sprayboksen",
+      "Kulepennen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTE4OjI="
+  },
+  {
+    "id": "nor-hist-119",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter Norges første jernbanestrekning, som åpnet i 1854 mellom Christiania og Eidsvoll?",
+    "options": [
+      "Bergensbanen",
+      "Dovrebanen",
+      "Sørlandsbanen",
+      "Hovedbanen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTE5OjM="
+  },
+  {
+    "id": "nor-hist-120",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken dato i 1905 vedtok Stortinget at unionen med Sverige var oppløst?",
+    "options": [
+      "7. juni",
+      "17. mai",
+      "13. august",
+      "25. november"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTIwOjA="
+  },
+  {
+    "id": "nor-hist-121",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter det øverste folkevalgte organet i hver enkelt norsk kommune?",
+    "options": [
+      "Fylkestinget",
+      "Kommunestyret",
+      "Stortinget",
+      "Regjeringen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTIxOjE="
+  },
+  {
+    "id": "nor-hist-122",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem ble Norges første kvinnelige statsråd i 1945?",
+    "options": [
+      "Aaslaug Aasland",
+      "Rakel Seweriin",
+      "Kirsten Hansteen",
+      "Gro Harlem Brundtland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTIyOjI="
+  },
+  {
+    "id": "nor-hist-123",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter den norske etaten som har ansvar for å kreve inn skatt og føre folkeregisteret?",
+    "options": [
+      "Finansdepartementet",
+      "Norges Bank",
+      "Tolletaten",
+      "Skatteetaten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTIzOjM="
+  },
+  {
+    "id": "nor-hist-124",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "I hvilken norsk by bygget den tyske okkupasjonsmakten de store ubåtbunkerne «Dora» under andre verdenskrig?",
+    "options": [
+      "Trondheim",
+      "Bergen",
+      "Narvik",
+      "Stavanger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTI0OjA="
+  },
+  {
+    "id": "nor-hist-125",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken myntenhet ble innført i Norge i 1875 da man gikk bort fra speciedaler?",
+    "options": [
+      "Mark",
+      "Krone",
+      "Riksdaler",
+      "Skilling"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTI1OjE="
+  },
+  {
+    "id": "nor-norden-101",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter Sveriges tredje største by, som ligger i Skåne rett over sundet fra København?",
+    "options": [
+      "Uppsala",
+      "Västerås",
+      "Malmö",
+      "Lund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDE6Mg=="
+  },
+  {
+    "id": "nor-norden-102",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk by helt nord på Jylland er kjent for Grenen, der Skagerrak og Kattegat møtes?",
+    "options": [
+      "Aalborg",
+      "Esbjerg",
+      "Kolding",
+      "Skagen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDI6Mw=="
+  },
+  {
+    "id": "nor-norden-103",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken svensk popgruppe vant Eurovision Song Contest i 1974 med «Waterloo»?",
+    "options": [
+      "ABBA",
+      "Roxette",
+      "Ace of Base",
+      "Europe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDM6MA=="
+  },
+  {
+    "id": "nor-norden-104",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken by på sørvestkysten av Finland er landets eldste by og tidligere hovedstad?",
+    "options": [
+      "Tammerfors",
+      "Åbo (Turku)",
+      "Uleåborg",
+      "Vasa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDQ6MQ=="
+  },
+  {
+    "id": "nor-norden-105",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den kjente danske porselensfabrikken som står bak det klassiske serviset «Musselmalet»?",
+    "options": [
+      "Georg Jensen",
+      "Bang & Olufsen",
+      "Royal Copenhagen",
+      "Bodum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDU6Mg=="
+  },
+  {
+    "id": "nor-norden-106",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken svensk tennisspiller vant Wimbledon fem år på rad fra 1976 til 1980?",
+    "options": [
+      "Stefan Edberg",
+      "Mats Wilander",
+      "Robin Söderling",
+      "Björn Borg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDY6Mw=="
+  },
+  {
+    "id": "nor-norden-107",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilket nordisk land er verdens største vulkanøy?",
+    "options": [
+      "Island",
+      "Grønland",
+      "Færøyene",
+      "Gotland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDc6MA=="
+  },
+  {
+    "id": "nor-norden-108",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk forfatter skrev den internasjonale suksessromanen «Frøken Smillas fornemmelse for snø»?",
+    "options": [
+      "Jussi Adler-Olsen",
+      "Peter Høeg",
+      "Karen Blixen",
+      "Tove Ditlevsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDg6MQ=="
+  },
+  {
+    "id": "nor-norden-109",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter det verdensberømte svenske langrennsløpet på 90 km mellom Sälen og Mora?",
+    "options": [
+      "Birkebeinerrennet",
+      "Marcialonga",
+      "Vasaloppet",
+      "Engadin Skimarathon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMDk6Mg=="
+  },
+  {
+    "id": "nor-norden-110",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk fysiker vant Nobelprisen i fysikk i 1922 for sin modell av atomet?",
+    "options": [
+      "H.C. Ørsted",
+      "Tycho Brahe",
+      "Ole Rømer",
+      "Niels Bohr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTA6Mw=="
+  },
+  {
+    "id": "nor-norden-111",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva het den svenske popduoen bestående av Marie Fredriksson og Per Gessle, kjent for «It Must Have Been Love»?",
+    "options": [
+      "Roxette",
+      "The Cardigans",
+      "Kent",
+      "Secret Service"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTE6MA=="
+  },
+  {
+    "id": "nor-norden-112",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den spesielle, behagelige gangarten som islandshesten er særlig kjent for?",
+    "options": [
+      "Trav",
+      "Tølt",
+      "Galopp",
+      "Skritte"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTI6MQ=="
+  },
+  {
+    "id": "nor-norden-113",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk elektronikkprodusent fra Struer er verdenskjent for eksklusive TV-er og høyttalere?",
+    "options": [
+      "Ortofon",
+      "Dali",
+      "Bang & Olufsen",
+      "Dynaudio"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTM6Mg=="
+  },
+  {
+    "id": "nor-norden-114",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den svenske kongens offisielle residens og arbeidssted midt i Stockholm?",
+    "options": [
+      "Drottningholm",
+      "Gripsholm",
+      "Kalmar slott",
+      "Stockholms slott"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTQ6Mw=="
+  },
+  {
+    "id": "nor-norden-115",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilket år ble unionen mellom Danmark og Norge oppløst?",
+    "options": [
+      "1814",
+      "1809",
+      "1905",
+      "1945"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTU6MA=="
+  },
+  {
+    "id": "nor-norden-116",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter det finske nasjonaleposet, samlet og utgitt av Elias Lönnrot på 1800-tallet?",
+    "options": [
+      "Edda",
+      "Kalevala",
+      "Heimskringla",
+      "Kalevipoeg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTY6MQ=="
+  },
+  {
+    "id": "nor-norden-117",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk forfatter skrev «Den afrikanske farm» under pseudonymet Isak Dinesen?",
+    "options": [
+      "Tove Ditlevsen",
+      "Suzanne Brøgger",
+      "Karen Blixen",
+      "Helle Helle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTc6Mg=="
+  },
+  {
+    "id": "nor-norden-118",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter Sveriges nest største innsjø, etter Vänern?",
+    "options": [
+      "Mälaren",
+      "Hjälmaren",
+      "Siljan",
+      "Vättern"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTg6Mw=="
+  },
+  {
+    "id": "nor-norden-119",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken finsk formel 1-fører vant verdensmesterskapet i 2007 og fikk kallenavnet «The Iceman»?",
+    "options": [
+      "Kimi Räikkönen",
+      "Mika Häkkinen",
+      "Valtteri Bottas",
+      "Keke Rosberg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMTk6MA=="
+  },
+  {
+    "id": "nor-norden-120",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvem skrev de kjente svenske kriminalromanene om politietterforskeren Kurt Wallander?",
+    "options": [
+      "Stieg Larsson",
+      "Henning Mankell",
+      "Camilla Läckberg",
+      "Håkan Nesser"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjA6MQ=="
+  },
+  {
+    "id": "nor-norden-121",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den tradisjonelle danske lunsjretten som består av rugbrød med rikelig pålegg?",
+    "options": [
+      "Snitter",
+      "Frikadeller",
+      "Smørrebrød",
+      "Æbleskiver"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjE6Mg=="
+  },
+  {
+    "id": "nor-norden-122",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken svensk produsent av lastebiler og busser har hovedkontor i Södertälje?",
+    "options": [
+      "Volvo",
+      "Saab",
+      "Koenigsegg",
+      "Scania"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjI6Mw=="
+  },
+  {
+    "id": "nor-norden-123",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken islandsk øy i øygruppen Vestmannaeyjar ble rammet av et voldsomt vulkanutbrudd i 1973?",
+    "options": [
+      "Heimaey",
+      "Surtsey",
+      "Grímsey",
+      "Flatey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjM6MA=="
+  },
+  {
+    "id": "nor-norden-124",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den lange broen som forbinder de danske øyene Fyn og Sjælland?",
+    "options": [
+      "Øresundsbroen",
+      "Storebæltsbroen",
+      "Lillebæltsbroen",
+      "Farøbroen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjQ6MQ=="
+  },
+  {
+    "id": "nor-norden-125",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken svensk artist har vunnet Eurovision Song Contest to ganger, i 2012 og 2023?",
+    "options": [
+      "Carola",
+      "Måns Zelmerlöw",
+      "Loreen",
+      "Charlotte Perrelli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjU6Mg=="
+  },
+  {
+    "id": "nor-ord-101",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske uttrykket «å ha svin på skogen»?",
+    "options": [
+      "Å være veldig glad i naturen",
+      "Å ha mye mat på lager",
+      "Å gå seg vill i skogen",
+      "Å ha noe å skjule eller dårlig samvittighet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDE6Mw=="
+  },
+  {
+    "id": "nor-ord-102",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter den sprø, tradisjonelle norske julekaken som stekes i et mønstret jern og rulles til et kremmerhus?",
+    "options": [
+      "Krumkake",
+      "Serinakake",
+      "Sandkake",
+      "Goro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDI6MA=="
+  },
+  {
+    "id": "nor-ord-103",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det når noen sier «Det er som å skvette vann på gåsa»?",
+    "options": [
+      "Det blir veldig vått og kaldt",
+      "Det har ingen virkning eller effekt",
+      "Det gjør noen veldig sinte",
+      "Det går ekstra fort unna"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDM6MQ=="
+  },
+  {
+    "id": "nor-ord-104",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hvilken tradisjonell norsk rett lages av fermentert ørret eller røye, og spises ofte før jul?",
+    "options": [
+      "Lutefisk",
+      "Pinnekjøtt",
+      "Rakfisk",
+      "Boknafisk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDQ6Mg=="
+  },
+  {
+    "id": "nor-ord-105",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «jammen» (som i «Det var jammen godt»)?",
+    "options": [
+      "Alltid",
+      "Aldri",
+      "Kanskje",
+      "Virkelig eller sannelig"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDU6Mw=="
+  },
+  {
+    "id": "nor-ord-106",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å ta beina på nakken»?",
+    "options": [
+      "Å løpe veldig fort av gårde",
+      "Å legge seg til å sove",
+      "Å trene styrke",
+      "Å sette seg ned og hvile"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDY6MA=="
+  },
+  {
+    "id": "nor-ord-107",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva kalles den norske tradisjonen med å bake syv ulike sorter småkaker til jul?",
+    "options": [
+      "Julebaksten",
+      "De syv slag",
+      "Adventstiden",
+      "Romjulskosen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDc6MQ=="
+  },
+  {
+    "id": "nor-ord-108",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr forsterkningsordet «gørr» på norsk, som i «gørrkjedelig»?",
+    "options": [
+      "Litt",
+      "Ganske morsomt",
+      "Veldig eller ekstremt",
+      "Skitent og vått"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDg6Mg=="
+  },
+  {
+    "id": "nor-ord-109",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å få noe inn med teskje»?",
+    "options": [
+      "Å spise for lite til middag",
+      "Å lære seg å lage mat",
+      "Å være syk og ta medisin",
+      "Å få noe forklart veldig grundig og enkelt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMDk6Mw=="
+  },
+  {
+    "id": "nor-ord-110",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter dagen før første påskedag på norsk?",
+    "options": [
+      "Påskeaften",
+      "Langfredag",
+      "Skjærtorsdag",
+      "Palmesøndag"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTA6MA=="
+  },
+  {
+    "id": "nor-ord-111",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det når noen sier at en person har «gullhår i baken»?",
+    "options": [
+      "Å være veldig rik",
+      "Å ha utrolig mye flaks",
+      "Å sitte ubehagelig",
+      "Å være svært streng"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTE6MQ=="
+  },
+  {
+    "id": "nor-ord-112",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «værsjuk»?",
+    "options": [
+      "Å være allergisk mot pollen",
+      "Å ha feber om vinteren",
+      "Å bli i dårlig humør eller rastløs av dårlig vær",
+      "Å elske regn og vind"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTI6Mg=="
+  },
+  {
+    "id": "nor-ord-113",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva roper utkledde barn i Norge når de går fra dør til dør på halloween 31. oktober?",
+    "options": [
+      "Julebukk",
+      "God påske",
+      "Fastelavn",
+      "Knask eller knep"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTM6Mw=="
+  },
+  {
+    "id": "nor-ord-114",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å holde tunga rett i munnen»?",
+    "options": [
+      "Å konsentrere seg godt for å unngå feil",
+      "Å snakke veldig tydelig",
+      "Å ikke si et eneste ord",
+      "Å spise forsiktig"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTQ6MA=="
+  },
+  {
+    "id": "nor-ord-115",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «døgnvill»?",
+    "options": [
+      "Å sove altfor lite",
+      "Å miste oversikten over om det er dag eller natt",
+      "Å være oppe hele natten på fest",
+      "Å bo langt uti skogen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTU6MQ=="
+  },
+  {
+    "id": "nor-ord-116",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å selge skinnet før bjørnen er skutt»?",
+    "options": [
+      "Å jakte uten tillatelse",
+      "Å kjøpe dyre klær",
+      "Å feire eller planlegge en gevinst før den er sikret",
+      "Å lyve om hvor flink man er"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTY6Mg=="
+  },
+  {
+    "id": "nor-ord-117",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter Alf Prøysens kjente julesang om en musefamilie som pynter til jul?",
+    "options": [
+      "Romjulsdrøm",
+      "Julekveldsvisa",
+      "På låven sitter nissen",
+      "Musevisa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTc6Mw=="
+  },
+  {
+    "id": "nor-ord-118",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det når noen sier «Det er ikke noe å rope hurra for»?",
+    "options": [
+      "Det er ikke særlig imponerende",
+      "Det er helt forbudt",
+      "Det er en stor seier",
+      "Det er veldig stille"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTg6MA=="
+  },
+  {
+    "id": "nor-ord-119",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «snøfokk»?",
+    "options": [
+      "Myk snø som faller stille",
+      "Kraftig vind som virvler opp snø i luften",
+      "Tørr snø som knirker under skoene",
+      "Smeltende snø om våren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMTk6MQ=="
+  },
+  {
+    "id": "nor-ord-120",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å tråkke i salaten»?",
+    "options": [
+      "Å ødelegge maten på kjøkkenet",
+      "Å gå feil vei i fjellet",
+      "Å si eller gjøre noe veldig dumt og pinlig",
+      "Å være klønete på dansegulvet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjA6Mg=="
+  },
+  {
+    "id": "nor-ord-121",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter det tradisjonelle norske brennevinet som ofte krydres med karve og drikkes til julematen?",
+    "options": [
+      "Gløgg",
+      "Mjød",
+      "Karsk",
+      "Akevitt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjE6Mw=="
+  },
+  {
+    "id": "nor-ord-122",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «tåpelig»?",
+    "options": [
+      "Dumt eller latterlig",
+      "Veldig modig",
+      "Litt trist",
+      "Hemmelighetsfullt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjI6MA=="
+  },
+  {
+    "id": "nor-ord-123",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å ha begge beina på jorda»?",
+    "options": [
+      "Å være redd for å fly",
+      "Å være realistisk og fornuftig",
+      "Å stå helt stille",
+      "Å være veldig sta"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjM6MQ=="
+  },
+  {
+    "id": "nor-ord-124",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva kalles den tradisjonelle norske treboksen med lokk som ble brukt til å frakte mat i gamle dager?",
+    "options": [
+      "Kiste",
+      "Seidel",
+      "Tine",
+      "Kurv"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjQ6Mg=="
+  },
+  {
+    "id": "nor-ord-125",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å ikke se skogen for bare trær»?",
+    "options": [
+      "Å gå seg helt vill på tur",
+      "Å ha dårlig syn",
+      "Å bo i et område med mye skog",
+      "Å miste helhetsbildet på grunn av alle detaljene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjU6Mw=="
+  },
+  {
+    "id": "nor-geo-126",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken by i Nordland kalles ofte «Polarsirkelbyen» og er kjent for sin jernverkshistorie?",
+    "options": [
+      "Mo i Rana",
+      "Mosjøen",
+      "Fauske",
+      "Sortland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjY6MA=="
+  },
+  {
+    "id": "nor-geo-127",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter Norges største landlevende rovdyr?",
+    "options": [
+      "Ulv",
+      "Brunbjørn",
+      "Gaupe",
+      "Jerv"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjc6MQ=="
+  },
+  {
+    "id": "nor-geo-128",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilket kystområde i Rogaland er kjent for Norges lengste sandstrender og flatt jordbrukslandskap?",
+    "options": [
+      "Ryfylke",
+      "Dalane",
+      "Jæren",
+      "Haugalandet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjg6Mg=="
+  },
+  {
+    "id": "nor-geo-129",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den kjente fossen øverst i Måbødalen i Hardanger, med et fall på 182 meter?",
+    "options": [
+      "Låtefossen",
+      "Månafossen",
+      "Rjukandefossen",
+      "Vøringsfossen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMjk6Mw=="
+  },
+  {
+    "id": "nor-geo-130",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken elv renner gjennom Setesdal og munner ut ved Kristiansand?",
+    "options": [
+      "Otra",
+      "Mandalselva",
+      "Nidelva",
+      "Tovdalselva"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzA6MA=="
+  },
+  {
+    "id": "nor-geo-131",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter Norges største ugleart?",
+    "options": [
+      "Snøugle",
+      "Hubro",
+      "Lappugle",
+      "Kattugle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzE6MQ=="
+  },
+  {
+    "id": "nor-geo-132",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken by i Innlandet ligger ved Glomma og er kjent for Norsk Skogmuseum?",
+    "options": [
+      "Kongsvinger",
+      "Tynset",
+      "Elverum",
+      "Brumunddal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzI6Mg=="
+  },
+  {
+    "id": "nor-geo-133",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den kjente fjellformasjonen over Svolvær i Lofoten som har to spisse «horn»?",
+    "options": [
+      "Reinebringen",
+      "Festvågtind",
+      "Hermannsdalstinden",
+      "Svolværgeita"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzM6Mw=="
+  },
+  {
+    "id": "nor-geo-134",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken øykommune langt ute i havgapet på Helgeland er kjent for sin årlige musikkfestival?",
+    "options": [
+      "Træna",
+      "Lurøy",
+      "Dønna",
+      "Herøy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzQ6MA=="
+  },
+  {
+    "id": "nor-geo-135",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter Norges eneste giftige slangeart?",
+    "options": [
+      "Buorm",
+      "Huggorm",
+      "Slettsnok",
+      "Stålorm"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzU6MQ=="
+  },
+  {
+    "id": "nor-geo-136",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken stor innsjø ligger nordvest for Oslo, mellom Hole, Ringerike, Modum og Lier?",
+    "options": [
+      "Bogstadvannet",
+      "Maridalsvannet",
+      "Tyrifjorden",
+      "Øyeren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzY6Mg=="
+  },
+  {
+    "id": "nor-geo-137",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter den nest største isbreen på det norske fastlandet, som ligger i Nordland?",
+    "options": [
+      "Folgefonna",
+      "Hardangerjøkulen",
+      "Blåmannsisen",
+      "Svartisen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzc6Mw=="
+  },
+  {
+    "id": "nor-geo-138",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken by i Østfold er kjent for Jeløya og sine gamle fabrikker langs Mosseelva?",
+    "options": [
+      "Moss",
+      "Sarpsborg",
+      "Askim",
+      "Mysen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzg6MA=="
+  },
+  {
+    "id": "nor-geo-139",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken fjellovergang mellom Østlandet og Vestlandet følger E16 nord for Hardangervidda?",
+    "options": [
+      "Haukelifjell",
+      "Filefjell",
+      "Strynefjellet",
+      "Venabygdsfjellet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xMzk6MQ=="
+  },
+  {
+    "id": "nor-geo-140",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilket løvtre er det mest utbredte i Norge og kalles ofte Norges nasjonaltre?",
+    "options": [
+      "Eik",
+      "Furu",
+      "Bjørk",
+      "Gran"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDA6Mg=="
+  },
+  {
+    "id": "nor-geo-141",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken nasjonalpark ligger ved svenskegrensen øst for Røros og er kjent for gammel furuskog og villmark?",
+    "options": [
+      "Forollhogna",
+      "Børgefjell",
+      "Gutulia",
+      "Femundsmarka"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDE6Mw=="
+  },
+  {
+    "id": "nor-geo-142",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken norsk fjord er særlig berømt for fruktdyrking og epleblomstring om våren?",
+    "options": [
+      "Hardangerfjorden",
+      "Nordfjorden",
+      "Boknafjorden",
+      "Romsdalsfjorden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDI6MA=="
+  },
+  {
+    "id": "nor-geo-143",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter Norges største hjortedyr?",
+    "options": [
+      "Hjort",
+      "Elg",
+      "Rein",
+      "Rådyr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDM6MQ=="
+  },
+  {
+    "id": "nor-geo-144",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken by i Trøndelag er kjent som «Rockebyen» og ligger ved utløpet av elva Namsen?",
+    "options": [
+      "Steinkjer",
+      "Levanger",
+      "Namsos",
+      "Verdal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDQ6Mg=="
+  },
+  {
+    "id": "nor-geo-145",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter Norges tredje høyeste fjell (2 405 moh.), som ligger i Hurrungane i Jotunheimen?",
+    "options": [
+      "Bitihorn",
+      "Knutshøe",
+      "Fannaråki",
+      "Store Skagastølstind"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDU6Mw=="
+  },
+  {
+    "id": "nor-geo-146",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken halvøy i Finnmark er det østligste fastlandsområdet i Norge, med byene Vardø og Vadsø?",
+    "options": [
+      "Varangerhalvøya",
+      "Nordkinnhalvøya",
+      "Porsangerhalvøya",
+      "Lyngenhalvøya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDY6MA=="
+  },
+  {
+    "id": "nor-geo-147",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter utsiktspunktet ved Tromsø som man kan ta Fjellheisen opp til?",
+    "options": [
+      "Tromsdalstinden",
+      "Storsteinen",
+      "Kvaløya",
+      "Presten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDc6MQ=="
+  },
+  {
+    "id": "nor-geo-148",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken by i Vestfold er kjent for Bøkeskogen og mineralvannet Farris?",
+    "options": [
+      "Horten",
+      "Holmestrand",
+      "Larvik",
+      "Stavern"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDg6Mg=="
+  },
+  {
+    "id": "nor-geo-149",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hva heter øya i Oslofjorden utenfor Moss som er kjent for kunstgalleriet Galleri F 15?",
+    "options": [
+      "Hankø",
+      "Bastøy",
+      "Hvasser",
+      "Jeløya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNDk6Mw=="
+  },
+  {
+    "id": "nor-geo-150",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk geografi & natur",
+    "question": "Hvilken fugl er kåret til Norges nasjonalfugl?",
+    "options": [
+      "Fossekall",
+      "Lunde",
+      "Havørn",
+      "Dompap"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWdlby0xNTA6MA=="
+  },
+  {
+    "id": "nor-hist-126",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken norsk konge regjerte på 1200-tallet og fikk bygget Håkonshallen i Bergen?",
+    "options": [
+      "Sverre Sigurdsson",
+      "Håkon Håkonsson",
+      "Olav Kyrre",
+      "Magnus Berrføtt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTI2OjE="
+  },
+  {
+    "id": "nor-hist-127",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken stor norsk avis ble grunnlagt i 1945 av motstandsfolk etter andre verdenskrig?",
+    "options": [
+      "Dagbladet",
+      "Aftenposten",
+      "VG (Verdens Gang)",
+      "Dagens Næringsliv"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTI3OjI="
+  },
+  {
+    "id": "nor-hist-128",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter Norges sentralbank, som har ansvaret for å gi ut norske sedler og mynter?",
+    "options": [
+      "Finansdepartementet",
+      "DNB",
+      "Finanstilsynet",
+      "Norges Bank"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTI4OjM="
+  },
+  {
+    "id": "nor-hist-129",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem var Norges statsminister da Tyskland angrep Norge 9. april 1940?",
+    "options": [
+      "Johan Nygaardsvold",
+      "Einar Gerhardsen",
+      "Christian Michelsen",
+      "Gunnar Knudsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTI5OjA="
+  },
+  {
+    "id": "nor-hist-130",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem var Norges første statsminister etter unionsoppløsningen i 1905?",
+    "options": [
+      "Jørgen Løvland",
+      "Christian Michelsen",
+      "Gunnar Knudsen",
+      "Otto Blehr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTMwOjE="
+  },
+  {
+    "id": "nor-hist-131",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem ble Norges første kvinnelige partileder da hun tok over Venstre i 1974?",
+    "options": [
+      "Gro Harlem Brundtland",
+      "Kaci Kullmann Five",
+      "Eva Kolstad",
+      "Anne Enger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTMxOjI="
+  },
+  {
+    "id": "nor-hist-132",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket år trådte EØS-avtalen i kraft for Norge?",
+    "options": [
+      "1972",
+      "1986",
+      "2001",
+      "1994"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTMyOjM="
+  },
+  {
+    "id": "nor-hist-133",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvor mange medlemmer sitter i Den norske Nobelkomite, som velges av Stortinget?",
+    "options": [
+      "5",
+      "3",
+      "7",
+      "9"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTMzOjA="
+  },
+  {
+    "id": "nor-hist-134",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken norsk fysiker og oppfinner utviklet kunstgjødsel sammen med Sam Eyde?",
+    "options": [
+      "Thor Bjørklund",
+      "Kristian Birkeland",
+      "Erik Rotheim",
+      "Johan Vaaler"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTM0OjE="
+  },
+  {
+    "id": "nor-hist-135",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva het skipet som Roald Amundsen brukte da han seilte gjennom Nordvestpassasjen i 1903–1906?",
+    "options": [
+      "Fram",
+      "Maud",
+      "Gjøa",
+      "Kon-Tiki"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTM1OjI="
+  },
+  {
+    "id": "nor-hist-136",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter bygningen på Eidsvoll der den norske Grunnloven ble vedtatt i 1814?",
+    "options": [
+      "Akershus slott",
+      "Stortingsbygningen",
+      "Oscarshall",
+      "Eidsvollsbygningen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTM2OjM="
+  },
+  {
+    "id": "nor-hist-137",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket år ble allmenn stemmerett for menn innført i Norge?",
+    "options": [
+      "1898",
+      "1814",
+      "1884",
+      "1913"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTM3OjA="
+  },
+  {
+    "id": "nor-hist-138",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket norsk politisk parti ble stiftet i 1920 under navnet Bondepartiet?",
+    "options": [
+      "Kristelig Folkeparti",
+      "Senterpartiet",
+      "Sosialistisk Venstreparti",
+      "Fremskrittspartiet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTM4OjE="
+  },
+  {
+    "id": "nor-hist-139",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvem var konge av Norge i noen måneder i 1814 før unionen med Sverige?",
+    "options": [
+      "Karl III Johan",
+      "Oscar I",
+      "Christian Frederik",
+      "Haakon VII"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTM5OjI="
+  },
+  {
+    "id": "nor-hist-140",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva het den norske krigshelten med kallenavnet «Kjakan» som ledet Oslogjengen under andre verdenskrig?",
+    "options": [
+      "Max Manus",
+      "Leif Tronstad",
+      "Joachim Rønneberg",
+      "Gunnar Sønsteby"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQwOjM="
+  },
+  {
+    "id": "nor-hist-141",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket år startet oljeproduksjonen på Ekofisk-feltet i Nordsjøen?",
+    "options": [
+      "1971",
+      "1965",
+      "1978",
+      "1984"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQxOjA="
+  },
+  {
+    "id": "nor-hist-142",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter den norske loven som gir eldstemann førsterett til å overta slektsgården?",
+    "options": [
+      "Allemannsretten",
+      "Odelsloven",
+      "Grunnloven",
+      "Arveloven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQyOjE="
+  },
+  {
+    "id": "nor-hist-143",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken by i Vestfold har lang historie som Norges hovedbase for marinen på Karljohansvern?",
+    "options": [
+      "Larvik",
+      "Sandefjord",
+      "Horten",
+      "Holmestrand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQzOjI="
+  },
+  {
+    "id": "nor-hist-144",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter lystslottet på Bygdøy i Oslo som ble bygget for kong Oscar I?",
+    "options": [
+      "Gamlehaugen",
+      "Stiftsgården",
+      "Ledaal",
+      "Oscarshall"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQ0OjM="
+  },
+  {
+    "id": "nor-hist-145",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken norsk politiker ledet «Nei til EU»-siden i 1994 og vikarierte som statsminister i 1998?",
+    "options": [
+      "Anne Enger",
+      "Åslaug Haga",
+      "Valgerd Svarstad Haugland",
+      "Marit Arnstad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQ1OjA="
+  },
+  {
+    "id": "nor-hist-146",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva het den kjente norske motstandsmannen som skrev boken «Det vil helst gå godt»?",
+    "options": [
+      "Gunnar Sønsteby",
+      "Max Manus",
+      "Jens Christian Hauge",
+      "Odd Starheim"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQ2OjE="
+  },
+  {
+    "id": "nor-hist-147",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilken dato feires Samenes nasjonaldag hvert år?",
+    "options": [
+      "17. mai",
+      "23. juni",
+      "6. februar",
+      "29. juli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQ3OjI="
+  },
+  {
+    "id": "nor-hist-148",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hva heter Norges største sykehus?",
+    "options": [
+      "Haukeland universitetssjukehus",
+      "St. Olavs hospital",
+      "Akershus universitetssykehus",
+      "Oslo universitetssykehus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQ4OjM="
+  },
+  {
+    "id": "nor-hist-149",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket norsk flyselskap ble grunnlagt i 1993 og er kjent for sine røde flyneser?",
+    "options": [
+      "Norwegian",
+      "SAS",
+      "Widerøe",
+      "Braathens"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTQ5OjA="
+  },
+  {
+    "id": "nor-hist-150",
+    "category": "Norge & Norden",
+    "subcategory": "Norsk historie & samfunn",
+    "question": "Hvilket år ble dagens Stortingsbygning i Oslo tatt i bruk?",
+    "options": [
+      "1814",
+      "1866",
+      "1905",
+      "1924"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLWhpc3QtMTUwOjE="
+  },
+  {
+    "id": "nor-norden-126",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken by på Nord-Jylland er Danmarks fjerde største by og kjent for Jomfru Ane Gade?",
+    "options": [
+      "Esbjerg",
+      "Randers",
+      "Aalborg",
+      "Kolding"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjY6Mg=="
+  },
+  {
+    "id": "nor-norden-127",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken svensk skuespiller har spilt vampyren Eric Northman i «True Blood» og hovedrollen i «Tarzan»?",
+    "options": [
+      "Joel Kinnaman",
+      "Mikael Persbrandt",
+      "Gustaf Skarsgård",
+      "Alexander Skarsgård"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjc6Mw=="
+  },
+  {
+    "id": "nor-norden-128",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den kjente finske drikken av gin og grapefruktbrus som ble laget til OL i Helsingfors i 1952?",
+    "options": [
+      "Lonkero (Long Drink)",
+      "Koskenkorva",
+      "Salmiakki",
+      "Glögi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjg6MA=="
+  },
+  {
+    "id": "nor-norden-129",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva het den islandske vulkanen som i 2010 skapte en askesky som lammet flytrafikken i Europa?",
+    "options": [
+      "Hekla",
+      "Eyjafjallajökull",
+      "Katla",
+      "Askja"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMjk6MQ=="
+  },
+  {
+    "id": "nor-norden-130",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den svenske kongefamiliens sommerslott på øya Öland?",
+    "options": [
+      "Drottningholm",
+      "Haga slott",
+      "Solliden",
+      "Ulriksdal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzA6Mg=="
+  },
+  {
+    "id": "nor-norden-131",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilket eventyr av H.C. Andersen handler om en liten jente som prøver å selge fyrstikker på nyttårsaften?",
+    "options": [
+      "Tommelise",
+      "Snødronningen",
+      "Prinsessen på erten",
+      "Piken med svovelstikkene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzE6Mw=="
+  },
+  {
+    "id": "nor-norden-132",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilket svensk superbilmerke fra Ängelholm er kjent for modeller som Jesko og Agera?",
+    "options": [
+      "Koenigsegg",
+      "Polestar",
+      "Saab",
+      "Lynk & Co"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzI6MA=="
+  },
+  {
+    "id": "nor-norden-133",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken finsk by nord i Bottenviken er kjent som Finlands teknologihovedstad?",
+    "options": [
+      "Jyväskylä",
+      "Uleåborg (Oulu)",
+      "Kuopio",
+      "Lahtis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzM6MQ=="
+  },
+  {
+    "id": "nor-norden-134",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den svenske mattradisjonen med gjæret strømming fra boks som spises om sensommeren?",
+    "options": [
+      "Kräftskiva",
+      "Smörgåsbord",
+      "Surströmming",
+      "Julbord"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzQ6Mg=="
+  },
+  {
+    "id": "nor-norden-135",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den kjente danske filmserien om tre småkriminelle ledet av Egon Olsen?",
+    "options": [
+      "Matador",
+      "Riget",
+      "Forbrytelsen",
+      "Olsen-banden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzU6Mw=="
+  },
+  {
+    "id": "nor-norden-136",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter hovedstaden på Åland?",
+    "options": [
+      "Mariehamn",
+      "Tórshavn",
+      "Nuuk",
+      "Åbo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzY6MA=="
+  },
+  {
+    "id": "nor-norden-137",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilket svensk friluftsmerke med en rev i logoen står bak den populære ryggsekken «Kånken»?",
+    "options": [
+      "Haglöfs",
+      "Fjällräven",
+      "Acne Studios",
+      "Peak Performance"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzc6MQ=="
+  },
+  {
+    "id": "nor-norden-138",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk arkitekt tegnet det berømte Operahuset i Sydney?",
+    "options": [
+      "Arne Jacobsen",
+      "Bjarke Ingels",
+      "Jørn Utzon",
+      "Poul Henningsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzg6Mg=="
+  },
+  {
+    "id": "nor-norden-139",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken svensk popgruppe slo gjennom på 1990-tallet med hitene «All That She Wants» og «The Sign»?",
+    "options": [
+      "Roxette",
+      "Army of Lovers",
+      "Dr. Alban",
+      "Ace of Base"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xMzk6Mw=="
+  },
+  {
+    "id": "nor-norden-140",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den tradisjonelle islandske retten av fermentert haikjøtt?",
+    "options": [
+      "Hákarl",
+      "Skyr",
+      "Hangikjöt",
+      "Harðfiskur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDA6MA=="
+  },
+  {
+    "id": "nor-norden-141",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilket finsk designhus er verdenskjent for sine fargerike blomstermønstre, som «Unikko»?",
+    "options": [
+      "Iittala",
+      "Marimekko",
+      "Artek",
+      "Fiskars"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDE6MQ=="
+  },
+  {
+    "id": "nor-norden-142",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "I hvilken svensk bykommune ligger verdens første ishotell i Jukkasjärvi?",
+    "options": [
+      "Luleå",
+      "Umeå",
+      "Kiruna",
+      "Östersund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDI6Mg=="
+  },
+  {
+    "id": "nor-norden-143",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk sangerinne vant Eurovision Song Contest i 2013 med «Only Teardrops»?",
+    "options": [
+      "Medina",
+      "Agnes Obel",
+      "MØ",
+      "Emmelie de Forest"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDM6Mw=="
+  },
+  {
+    "id": "nor-norden-144",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter det svenske ordet for smågodt som man plukker selv fra bokser i butikken?",
+    "options": [
+      "Lösgodis",
+      "Lördagsgodis",
+      "Fika",
+      "Kaffebröd"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDQ6MA=="
+  },
+  {
+    "id": "nor-norden-145",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter Finlands største innsjø?",
+    "options": [
+      "Päijänne",
+      "Saimen (Saimaa)",
+      "Enare",
+      "Näsijärvi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDU6MQ=="
+  },
+  {
+    "id": "nor-norden-146",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk konge fikk bygget Rundetårn og Børsen i København på 1600-tallet?",
+    "options": [
+      "Frederik III",
+      "Christian V",
+      "Christian IV",
+      "Frederik V"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDY6Mg=="
+  },
+  {
+    "id": "nor-norden-147",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter den svenske barnebokfiguren skapt av Sven Nordqvist som bor sammen med katten Findus?",
+    "options": [
+      "Alfons Åberg",
+      "Emil i Lønneberget",
+      "Karlsson på taket",
+      "Gubben Pettersen (Pettson)"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDc6Mw=="
+  },
+  {
+    "id": "nor-norden-148",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken svensk kystby rett over grensen fra Halden er kjent for Nordby Shoppingcenter og mye norsk grensehandel?",
+    "options": [
+      "Strömstad",
+      "Charlottenberg",
+      "Töcksfors",
+      "Åre"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDg6MA=="
+  },
+  {
+    "id": "nor-norden-149",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hva heter det mest kjente svenske skistedet i Jämtland, som har arrangert VM i alpint flere ganger?",
+    "options": [
+      "Sälen",
+      "Åre",
+      "Idre",
+      "Vemdalen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNDk6MQ=="
+  },
+  {
+    "id": "nor-norden-150",
+    "category": "Norge & Norden",
+    "subcategory": "Norden",
+    "question": "Hvilken dansk-svensk meierigigant står bak smørmerket Lurpak?",
+    "options": [
+      "Tine",
+      "Valio",
+      "Arla",
+      "Thise"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW5vcmRlbi0xNTA6Mg=="
+  },
+  {
+    "id": "nor-ord-126",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «blåner» (f.eks. «blåner i det fjerne»)?",
+    "options": [
+      "Blå blomster i skogen",
+      "Mørke regnskyer",
+      "Isbreer i høyfjellet",
+      "Fjell eller åser som ser blå ut langt borte"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjY6Mw=="
+  },
+  {
+    "id": "nor-ord-127",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å gå på akkord med seg selv»?",
+    "options": [
+      "Å inngå et kompromiss som strider mot egen samvittighet",
+      "Å gjøre noe veldig raskt",
+      "Å synge flerstemt",
+      "Å jobbe ekstra hardt for penger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjc6MA=="
+  },
+  {
+    "id": "nor-ord-128",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter den årlige norske innsamlingsaksjonen som arrangeres av NRK én søndag i oktober?",
+    "options": [
+      "Dugnadsdagen",
+      "TV-aksjonen",
+      "Solidaritetsdagen",
+      "Fellesinnsamlingen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjg6MQ=="
+  },
+  {
+    "id": "nor-ord-129",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «karslig»?",
+    "options": [
+      "Litt klønete",
+      "Veldig sjenert",
+      "Tøff, mandig eller imponerende",
+      "Snill og forsiktig"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMjk6Mg=="
+  },
+  {
+    "id": "nor-ord-130",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å gjøre rent bord»?",
+    "options": [
+      "Å vaske kjøkkenet grundig",
+      "Å spise opp all maten",
+      "Å glemme alle avtaler",
+      "Å vinne overlegent eller rydde unna all motstand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzA6Mw=="
+  },
+  {
+    "id": "nor-ord-131",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hvilken tradisjonell norsk julegrøt er det vanlig å gjemme en mandel i?",
+    "options": [
+      "Risengrynsgrøt",
+      "Rømmegrøt",
+      "Havregrøt",
+      "Byggrynsgrøt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzE6MA=="
+  },
+  {
+    "id": "nor-ord-132",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «stusselig»?",
+    "options": [
+      "Veldig bråkete",
+      "Trist, ensomt eller kjedelig",
+      "Rart og morsomt",
+      "Koselig og varmt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzI6MQ=="
+  },
+  {
+    "id": "nor-ord-133",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å legge noe på is»?",
+    "options": [
+      "Å ødelegge noe for alltid",
+      "Å kjøle ned drikke",
+      "Å utsette noe eller sette det på vent",
+      "Å gjøre noe veldig fort"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzM6Mg=="
+  },
+  {
+    "id": "nor-ord-134",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter den kjente kanelbollen fra Bergen som ofte regnes som byens lokale spesialitet?",
+    "options": [
+      "Skolebolle",
+      "Solskinnsbolle",
+      "Kardemommebolle",
+      "Skillingsbolle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzQ6Mw=="
+  },
+  {
+    "id": "nor-ord-135",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «skjønn» i uttrykket «etter eget skjønn»?",
+    "options": [
+      "Egen vurdering eller dømmekraft",
+      "Et vakkert utseende",
+      "En skriftlig avtale",
+      "En gammel regel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzU6MA=="
+  },
+  {
+    "id": "nor-ord-136",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å ta noen på fersken»?",
+    "options": [
+      "Å gi noen en søt gave",
+      "Å avsløre noen akkurat idet de gjør noe galt",
+      "Å komme for sent til et møte",
+      "Å fortelle en god vits"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzY6MQ=="
+  },
+  {
+    "id": "nor-ord-137",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter den norske juleretten laget av saltet og tørket lammekjøtt, som er særlig vanlig på Vestlandet?",
+    "options": [
+      "Ribbe",
+      "Smalahove",
+      "Pinnekjøtt",
+      "Fårikål"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzc6Mg=="
+  },
+  {
+    "id": "nor-ord-138",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «gild» (f.eks. «gilde greier»)?",
+    "options": [
+      "Sint og sur",
+      "Gammel og sliten",
+      "Billig og enkel",
+      "Flott, staselig eller bra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzg6Mw=="
+  },
+  {
+    "id": "nor-ord-139",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å sette noe på spissen»?",
+    "options": [
+      "Å spissformulere eller overdrive noe for å få frem et poeng",
+      "Å balansere noe forsiktig",
+      "Å avslutte en samtale brått",
+      "Å ødelegge et verktøy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xMzk6MA=="
+  },
+  {
+    "id": "nor-ord-140",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva heter retten av fårekjøtt og hodekål som er kåret til Norges nasjonalrett?",
+    "options": [
+      "Lapskaus",
+      "Fårikål",
+      "Sodd",
+      "Kjøttkaker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDA6MQ=="
+  },
+  {
+    "id": "nor-ord-141",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «sær»?",
+    "options": [
+      "Vennlig og åpen",
+      "Rask og effektiv",
+      "Spesiell, egenrådig eller litt rar",
+      "Trøtt og sliten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDE6Mg=="
+  },
+  {
+    "id": "nor-ord-142",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å ha en fot i begge leire»?",
+    "options": [
+      "Å gå tur i gjørme",
+      "Å være ubesluttsom på tur",
+      "Å eie to hytter",
+      "Å støtte eller ha tilknytning til to motstridende parter"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDI6Mw=="
+  },
+  {
+    "id": "nor-ord-143",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva markeres med et fakkeltog gjennom Oslo sentrum kvelden 10. desember hvert år?",
+    "options": [
+      "Nobels fredsprisvinner",
+      "Luciadagen",
+      "Grunnlovsdagen",
+      "Arbeidernes dag"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDM6MA=="
+  },
+  {
+    "id": "nor-ord-144",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «flau» når man snakker om vind, som i «flau bris»?",
+    "options": [
+      "Veldig kraftig",
+      "Svak eller nesten vindstille",
+      "Iskald",
+      "Varm og fuktig"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDQ6MQ=="
+  },
+  {
+    "id": "nor-ord-145",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å være på gyngende grunn»?",
+    "options": [
+      "Å være sjøsyk på båt",
+      "Å stå på en hengebro",
+      "Å være i en usikker situasjon eller ta store sjanser",
+      "Å danse på fest"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDU6Mg=="
+  },
+  {
+    "id": "nor-ord-146",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva kalles den tradisjonelle norske osten som er brun, søtlig og lages av innkokt myse?",
+    "options": [
+      "Norvegia",
+      "Jarlsberg",
+      "Gamalost",
+      "Brunost"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDY6Mw=="
+  },
+  {
+    "id": "nor-ord-147",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr det norske ordet «trivelig»?",
+    "options": [
+      "Hyggelig og behagelig",
+      "Kjedelig og grått",
+      "Veldig travelt",
+      "Skummelt og mørkt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDc6MA=="
+  },
+  {
+    "id": "nor-ord-148",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å ta seg sammen»?",
+    "options": [
+      "Å pakke kofferten",
+      "Å skjerpe seg og samle krefter",
+      "Å møtes til fest",
+      "Å spare penger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDg6MQ=="
+  },
+  {
+    "id": "nor-ord-149",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva kalles et stort lys med tallene 1 til 24 som tennes litt hver dag i desember?",
+    "options": [
+      "Adventsstake",
+      "Julelys",
+      "Kalenderlys",
+      "Talglys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNDk6Mg=="
+  },
+  {
+    "id": "nor-ord-150",
+    "category": "Norge & Norden",
+    "subcategory": "Norske ord & tradisjoner",
+    "question": "Hva betyr uttrykket «å ikke legge fingrene imellom»?",
+    "options": [
+      "Å klappe veldig høyt",
+      "Å jobbe forsiktig med hendene",
+      "Å holde en hemmelighet",
+      "Å si sin mening rett ut uten å pakke det inn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "bm9yLW9yZC0xNTA6Mw=="
   }
 ]

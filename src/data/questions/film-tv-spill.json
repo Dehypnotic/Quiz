@@ -8398,5 +8398,6305 @@
     ],
     "addedAt": "2026-11-25",
     "answerToken": "c3BvLWJyZXR0LTEwMDox"
+  },
+  {
+    "id": "ftv-kl-101",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter den snakkende grisen som vil bli gjeterhund i familiefilmen fra 1995?",
+    "options": [
+      "Babe",
+      "Wilbur",
+      "Pumbaa",
+      "Porky"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwMTow"
+  },
+  {
+    "id": "ftv-kl-102",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Disney-film fra 1996 handler om klokkeren Quasimodo i Paris?",
+    "options": [
+      "Ringeren i Notre Dame",
+      "Tornerose",
+      "Askepott",
+      "Herkules"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwMjow"
+  },
+  {
+    "id": "ftv-kl-103",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller hovedrollen som James Bond i «Goldfinger» (1964)?",
+    "options": [
+      "Roger Moore",
+      "Pierce Brosnan",
+      "Sean Connery",
+      "Timothy Dalton"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwMzoy"
+  },
+  {
+    "id": "ftv-kl-104",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken eventyrfilm fra 1986 har David Bowie i rollen som goblinkongen Jareth?",
+    "options": [
+      "The NeverEnding Story",
+      "Labyrinth",
+      "Willow",
+      "The Dark Crystal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwNDox"
+  },
+  {
+    "id": "ftv-kl-105",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter den blå ånden i «Aladdin» (1992) som fikk stemmen til Robin Williams i originalversjonen?",
+    "options": [
+      "Jafar",
+      "Iago",
+      "Rajah",
+      "Genie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwNToz"
+  },
+  {
+    "id": "ftv-kl-106",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1993 handler om det jamaicanske boblaget som deltar i vinter-OL i Calgary?",
+    "options": [
+      "Miracle",
+      "Eddie the Eagle",
+      "Cool Runnings",
+      "Mighty Ducks"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwNjoy"
+  },
+  {
+    "id": "ftv-kl-107",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem regisserte den originale «Star Wars»-filmen fra 1977?",
+    "options": [
+      "George Lucas",
+      "Steven Spielberg",
+      "Francis Ford Coppola",
+      "Brian De Palma"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwNzow"
+  },
+  {
+    "id": "ftv-kl-108",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken ungdomsfilm fra 1995 med Alicia Silverstone er løst basert på Jane Austens «Emma»?",
+    "options": [
+      "10 Things I Hate About You",
+      "Clueless",
+      "Mean Girls",
+      "She’s All That"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwODox"
+  },
+  {
+    "id": "ftv-kl-109",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter den lille hunden som følger Dorothy i «Trollmannen fra Oz» (1939)?",
+    "options": [
+      "Bingo",
+      "Benji",
+      "Toto",
+      "Snoopy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEwOToy"
+  },
+  {
+    "id": "ftv-kl-110",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken skuespiller spiller hovedrollen som Holly Golightly i «Frokost på Tiffany’s» (1961)?",
+    "options": [
+      "Marilyn Monroe",
+      "Grace Kelly",
+      "Elizabeth Taylor",
+      "Audrey Hepburn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExMDoz"
+  },
+  {
+    "id": "ftv-kl-111",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1985 handler om fem videregåendeelever som må sitte gjensitting sammen en lørdag?",
+    "options": [
+      "The Breakfast Club",
+      "Ferris Bueller’s Day Off",
+      "Sixteen Candles",
+      "St. Elmo’s Fire"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExMTow"
+  },
+  {
+    "id": "ftv-kl-112",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter vampyrjegeren som spilles av Wesley Snipes i actionfilmen fra 1998?",
+    "options": [
+      "Van Helsing",
+      "Blade",
+      "Morbius",
+      "Alucard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExMjox"
+  },
+  {
+    "id": "ftv-kl-113",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1988 med Tom Hanks handler om en gutt som ønsker å bli stor og plutselig våkner som voksen?",
+    "options": [
+      "Splash",
+      "Turner & Hooch",
+      "Big",
+      "Joe Versus the Volcano"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExMzoy"
+  },
+  {
+    "id": "ftv-kl-114",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilket bilmerke er James Bonds berømte sølvgrå bil i «Goldfinger» (1964)?",
+    "options": [
+      "Jaguar",
+      "Lotus",
+      "Rolls-Royce",
+      "Aston Martin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExNDoz"
+  },
+  {
+    "id": "ftv-kl-115",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Stephen King-filmatisering fra 1976 handler om en mobbet tenåringsjente med telekinetiske krefter?",
+    "options": [
+      "Carrie",
+      "Christine",
+      "Cujo",
+      "Misery"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExNTow"
+  },
+  {
+    "id": "ftv-kl-116",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller privatdetektiven Sam Spade i film noir-klassikeren «Malteserfalken» (1941)?",
+    "options": [
+      "Clark Gable",
+      "Humphrey Bogart",
+      "Cary Grant",
+      "James Stewart"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExNjox"
+  },
+  {
+    "id": "ftv-kl-117",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1992 har Whoopi Goldberg i rollen som en nattklubbsangerinne som gjemmer seg i et kloster?",
+    "options": [
+      "Ghost",
+      "The Color Purple",
+      "Sister Act",
+      "Made in America"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExNzoy"
+  },
+  {
+    "id": "ftv-kl-118",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter gutten som vokser opp blant ulver i Disneys «Jungelboken» (1967)?",
+    "options": [
+      "Tarzan",
+      "Simba",
+      "Bagheera",
+      "Mowgli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExODoz"
+  },
+  {
+    "id": "ftv-kl-119",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilket startnummer står på panseret til den levende folkevognboblen Herbie i filmene?",
+    "options": [
+      "53",
+      "24",
+      "66",
+      "88"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTExOTow"
+  },
+  {
+    "id": "ftv-kl-120",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1996 handler om Michael Jordan som spiller basketball sammen med Snurre Sprett?",
+    "options": [
+      "Hoosiers",
+      "Space Jam",
+      "White Men Can’t Jump",
+      "He Got Game"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyMDox"
+  },
+  {
+    "id": "ftv-kl-121",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller hovedrollen som Ellen Ripley i «Alien»-filmene?",
+    "options": [
+      "Linda Hamilton",
+      "Jamie Lee Curtis",
+      "Sigourney Weaver",
+      "Jodie Foster"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyMToy"
+  },
+  {
+    "id": "ftv-kl-122",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken musikalfilm fra 1961 handler om de rivaliserende gjengene Sharks og Jets i New York?",
+    "options": [
+      "Singin’ in the Rain",
+      "Cabaret",
+      "My Fair Lady",
+      "West Side Story"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyMjoz"
+  },
+  {
+    "id": "ftv-kl-123",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken skuespiller spiller Jokeren i Tim Burtons «Batman» fra 1989?",
+    "options": [
+      "Jack Nicholson",
+      "Danny DeVito",
+      "Jim Carrey",
+      "Tommy Lee Jones"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyMzow"
+  },
+  {
+    "id": "ftv-kl-124",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1991 med Macaulay Culkin og Anna Chlumsky handler om barndomsvennene Thomas J. og Vada?",
+    "options": [
+      "Stand by Me",
+      "My Girl",
+      "Bridge to Terabithia",
+      "Matilda"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyNDox"
+  },
+  {
+    "id": "ftv-kl-125",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Alfred Hitchcock-film fra 1958 handler om en tidligere politimann med høydeskrekk?",
+    "options": [
+      "Rear Window",
+      "North by Northwest",
+      "Vertigo",
+      "The Birds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyNToy"
+  },
+  {
+    "id": "ftv-ny-101",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken superheltfilm fra 2017 har Gal Gadot i hovedrollen som prinsesse Diana av Themyscira?",
+    "options": [
+      "Wonder Woman",
+      "Captain Marvel",
+      "Supergirl",
+      "Catwoman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwMTow"
+  },
+  {
+    "id": "ftv-ny-102",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hva heter den røde racerbilen som er hovedpersonen i Pixar-filmen «Biler» (2006)?",
+    "options": [
+      "Bill",
+      "Lynet McQueen",
+      "Doc Hudson",
+      "Chick Hicks"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwMjox"
+  },
+  {
+    "id": "ftv-ny-103",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Oscar-vinnende film fra 2012 med Ben Affleck handler om en CIA-operasjon for å redde amerikanske diplomater i Iran?",
+    "options": [
+      "Zero Dark Thirty",
+      "Syriana",
+      "Argo",
+      "The Hurt Locker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwMzoy"
+  },
+  {
+    "id": "ftv-ny-104",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller hovedrollen som Elle Woods i komedien «Lovlig blond» (2001)?",
+    "options": [
+      "Cameron Diaz",
+      "Drew Barrymore",
+      "Kate Hudson",
+      "Reese Witherspoon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwNDoz"
+  },
+  {
+    "id": "ftv-ny-105",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken sci-fi-film fra 2016, regissert av norske Morten Tyldum, har Jennifer Lawrence og Chris Pratt i hovedrollene?",
+    "options": [
+      "Passengers",
+      "Oblivion",
+      "Elysium",
+      "Ad Astra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwNTow"
+  },
+  {
+    "id": "ftv-ny-106",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hva heter den fiktive øya der fornøyelsesparken i «Jurassic World» (2015) ligger?",
+    "options": [
+      "Isla Sorna",
+      "Isla Nublar",
+      "Skull Island",
+      "Montego"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwNjox"
+  },
+  {
+    "id": "ftv-ny-107",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken tenåringskomedie fra 2004 med Lindsay Lohan handler om den populære jentegjengen «The Plastics»?",
+    "options": [
+      "Freaky Friday",
+      "Easy A",
+      "Mean Girls",
+      "Pitch Perfect"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwNzoy"
+  },
+  {
+    "id": "ftv-ny-108",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller hovedrollen som Mia Thermopolis i «Prinsesse på prøve» (2001)?",
+    "options": [
+      "Natalie Portman",
+      "Keira Knightley",
+      "Rachel McAdams",
+      "Anne Hathaway"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwODoz"
+  },
+  {
+    "id": "ftv-ny-109",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2013 med Tom Hanks handler om et konteinerskip som blir kapret av somaliske pirater?",
+    "options": [
+      "Captain Phillips",
+      "Sully",
+      "Greyhound",
+      "Bridge of Spies"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEwOTow"
+  },
+  {
+    "id": "ftv-ny-110",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hva heter den snakkende vaskebjørnen i «Guardians of the Galaxy»-filmene?",
+    "options": [
+      "Groot",
+      "Rocket",
+      "Drax",
+      "Yondu"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExMDox"
+  },
+  {
+    "id": "ftv-ny-111",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken thriller fra 2018 med Emily Blunt og John Krasinski handler om en familie som må leve i total stillhet for å overleve?",
+    "options": [
+      "Bird Box",
+      "Us",
+      "A Quiet Place",
+      "Hereditary"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExMToy"
+  },
+  {
+    "id": "ftv-ny-112",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller hovedrollen som Bella Swan i «Twilight»-filmene?",
+    "options": [
+      "Shailene Woodley",
+      "Dakota Johnson",
+      "Lily Collins",
+      "Kristen Stewart"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExMjoz"
+  },
+  {
+    "id": "ftv-ny-113",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken animasjonsfilm fra 2010 handler om vikingen Hikken som blir venn med dragen Tannlaus?",
+    "options": [
+      "Dragetreneren",
+      "Modig",
+      "Croods",
+      "To på rømmen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExMzow"
+  },
+  {
+    "id": "ftv-ny-114",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken komedie fra 2009 handler om en vennegjeng som våkner opp i Las Vegas uten å huske noe fra utdrikningslaget?",
+    "options": [
+      "Superbad",
+      "The Hangover",
+      "Step Brothers",
+      "Bridesmaids"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExNDox"
+  },
+  {
+    "id": "ftv-ny-115",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller hovedrollen i «Bridget Jones’ dagbok» (2001)?",
+    "options": [
+      "Kate Winslet",
+      "Nicole Kidman",
+      "Renée Zellweger",
+      "Sandra Bullock"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExNToy"
+  },
+  {
+    "id": "ftv-ny-116",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken actionkomedie fra 2016 har Ryan Gosling og Russell Crowe som to uheldige privatdetektiver i 1970-tallets Los Angeles?",
+    "options": [
+      "Kiss Kiss Bang Bang",
+      "L.A. Confidential",
+      "Bullet Train",
+      "The Nice Guys"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExNjoz"
+  },
+  {
+    "id": "ftv-ny-117",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hva heter den blå fisken som sliter med korttidshukommelsen i «Oppdrag Nemo» og sin egen oppfølger fra 2016?",
+    "options": [
+      "Dory",
+      "Coral",
+      "Bubbles",
+      "Peach"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExNzow"
+  },
+  {
+    "id": "ftv-ny-118",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2011 med Brad Pitt handler om en baseballsjef som bruker statistikk for å bygge et vinnerlag?",
+    "options": [
+      "Draft Day",
+      "Moneyball",
+      "The Blind Side",
+      "Foxcatcher"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExODox"
+  },
+  {
+    "id": "ftv-ny-119",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller rollen som Lisbeth Salander i den svenske filmatiseringen av «Menn som hater kvinner» (2009)?",
+    "options": [
+      "Alicia Vikander",
+      "Rebecca Ferguson",
+      "Noomi Rapace",
+      "Tuva Novotny"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTExOToy"
+  },
+  {
+    "id": "ftv-ny-120",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken musikalfilm fra 2021 med Andrew Garfield handler om komponisten Jonathan Larson?",
+    "options": [
+      "Rent",
+      "In the Heights",
+      "Les Misérables",
+      "Tick, Tick... Boom!"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyMDoz"
+  },
+  {
+    "id": "ftv-ny-121",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken komedie fra 2003 har Jack Black i hovedrollen som en rockemusiker som later som han er lærervikar?",
+    "options": [
+      "School of Rock",
+      "Tenacious D",
+      "Pitch Perfect",
+      "High Fidelity"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyMTow"
+  },
+  {
+    "id": "ftv-ny-122",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2016 handler om tre afroamerikanske kvinnelige matematikere som jobbet for NASA på 1960-tallet?",
+    "options": [
+      "The Help",
+      "Hidden Figures",
+      "Green Book",
+      "Selma"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyMjox"
+  },
+  {
+    "id": "ftv-ny-123",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller superhelten «Aquaman» i DC-filmene fra 2018 og 2023?",
+    "options": [
+      "Henry Cavill",
+      "Ben Affleck",
+      "Jason Momoa",
+      "Ezra Miller"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyMzoy"
+  },
+  {
+    "id": "ftv-ny-124",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilket drama fra 2014 følger gutten Mason fra han er seks til atten år, og ble spilt inn over tolv år med de samme skuespillerne?",
+    "options": [
+      "Moonlight",
+      "Manchester by the Sea",
+      "Florida Project",
+      "Boyhood"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyNDoz"
+  },
+  {
+    "id": "ftv-ny-125",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken komedie fra 2001 med Ben Stiller og Owen Wilson gjør narr av moteindustrien og mannlige supermodeller?",
+    "options": [
+      "Zoolander",
+      "Tropic Thunder",
+      "Dodgeball",
+      "Anchorman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyNTow"
+  },
+  {
+    "id": "ftv-ser-101",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvem spiller hovedrollen som politietterforsker John Luther i den britiske krimserien «Luther»?",
+    "options": [
+      "Idris Elba",
+      "Chiwetel Ejiofor",
+      "Daniel Kaluuya",
+      "John Boyega"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDE6MA=="
+  },
+  {
+    "id": "ftv-ser-102",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komiserie fra 1990-tallet handler om Will Smith som flytter fra Philadelphia til rike slektninger i California?",
+    "options": [
+      "Full House",
+      "Fresh Prince i Bel-Air",
+      "Cosby-showet",
+      "Alle elsker Raymond"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDI6MQ=="
+  },
+  {
+    "id": "ftv-ser-103",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hva heter den unge kirurgen med autisme og savant-syndrom i sykehusserien «The Good Doctor»?",
+    "options": [
+      "Neil Melendez",
+      "Marcus Andrews",
+      "Shaun Murphy",
+      "Aaron Glassman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDM6Mg=="
+  },
+  {
+    "id": "ftv-ser-104",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk komiserie følger den eksentriske og velstående familien Bluth etter at faren blir arrestert for svindel?",
+    "options": [
+      "30 Rock",
+      "Veep",
+      "Curb Your Enthusiasm",
+      "Arrested Development"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDQ6Mw=="
+  },
+  {
+    "id": "ftv-ser-105",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken krimserie som startet i år 2000 har Gil Grissom som leder for kriminalteknikerne i Las Vegas?",
+    "options": [
+      "CSI: Crime Scene Investigation",
+      "NCIS",
+      "Bones",
+      "Criminal Minds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDU6MA=="
+  },
+  {
+    "id": "ftv-ser-106",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken TV-serie fra 1997–2003 har Sarah Michelle Gellar i hovedrollen som vampyrjeger?",
+    "options": [
+      "Charmed",
+      "Buffy the Vampire Slayer",
+      "Supernatural",
+      "The Vampire Diaries"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDY6MQ=="
+  },
+  {
+    "id": "ftv-ser-107",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk komiserie fra 1990-tallet handler om de to eksentriske venninnene Edina og Patsy i motebransjen?",
+    "options": [
+      "Keeping Up Appearances",
+      "Vicar of Dibley",
+      "Absolutely Fabulous",
+      "Blackadder"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDc6Mg=="
+  },
+  {
+    "id": "ftv-ser-108",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hva heter hovedpersonen i actionserien «24», spilt av Kiefer Sutherland?",
+    "options": [
+      "Tony Almeida",
+      "David Palmer",
+      "Chloe O’Brian",
+      "Jack Bauer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDg6Mw=="
+  },
+  {
+    "id": "ftv-ser-109",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Netflix-serie handler om Piper Chapman som må sone en dom i et amerikansk kvinnefengsel?",
+    "options": [
+      "Orange Is the New Black",
+      "Wentworth",
+      "Prison Break",
+      "Vis a Vis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMDk6MA=="
+  },
+  {
+    "id": "ftv-ser-110",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken animasjonsserie fra Nickelodeon handler om gutten Aang, som er den siste lufttemmeren?",
+    "options": [
+      "Dragon Ball Z",
+      "Avatar: The Last Airbender",
+      "Samurai Jack",
+      "Fullmetal Alchemist"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTA6MQ=="
+  },
+  {
+    "id": "ftv-ser-111",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken spionserie fra 2013 handler om to sovjetiske KGB-agenter som lever som et vanlig ektepar i Washington på 1980-tallet?",
+    "options": [
+      "Homeland",
+      "Spooks",
+      "The Americans",
+      "Berlin Station"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTE6Mg=="
+  },
+  {
+    "id": "ftv-ser-112",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken HBO-serie følger filmstjernen Vincent Chase og kompisgjengen hans i Hollywood?",
+    "options": [
+      "Californication",
+      "Ballers",
+      "Silicon Valley",
+      "Entourage"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTI6Mw=="
+  },
+  {
+    "id": "ftv-ser-113",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hva heter den franske Netflix-serien med Omar Sy i rollen som gentlemantyven Assane Diop?",
+    "options": [
+      "Lupin",
+      "Call My Agent!",
+      "Marseille",
+      "Engrenages"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTM6MA=="
+  },
+  {
+    "id": "ftv-ser-114",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvem spiller hovedrollen som en fiktiv versjon av seg selv i HBO-komedien «Curb Your Enthusiasm»?",
+    "options": [
+      "Jerry Seinfeld",
+      "Larry David",
+      "Steve Carell",
+      "Louis C.K."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTQ6MQ=="
+  },
+  {
+    "id": "ftv-ser-115",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken thrillerserie fra 2011 har Claire Danes i rollen som CIA-agenten Carrie Mathison?",
+    "options": [
+      "Alias",
+      "24",
+      "Homeland",
+      "The Blacklist"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTU6Mg=="
+  },
+  {
+    "id": "ftv-ser-116",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hva heter den kjente sykehuskomedien der Zach Braff spiller den dagdrømmende legen J.D.?",
+    "options": [
+      "House",
+      "Chicago Hope",
+      "M*A*S*H",
+      "Scrubs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTY6Mw=="
+  },
+  {
+    "id": "ftv-ser-117",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk serie fra 1990-tallet har David Hasselhoff som badevakten Mitch Buchannon?",
+    "options": [
+      "Baywatch",
+      "Knight Rider",
+      "MacGyver",
+      "The A-Team"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTc6MA=="
+  },
+  {
+    "id": "ftv-ser-118",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk krimserie foregår i et idyllisk engelsk grevskap med uvanlig høy mordrate og etterforsker Tom Barnaby?",
+    "options": [
+      "Inspector Morse",
+      "Midsomer Murders",
+      "Vera",
+      "Grantchester"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTg6MQ=="
+  },
+  {
+    "id": "ftv-ser-119",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvem spilte hovedrollen som detektiven Hercule Poirot i den klassiske britiske TV-serien fra 1989 til 2013?",
+    "options": [
+      "Peter Ustinov",
+      "Albert Finney",
+      "David Suchet",
+      "Kenneth Branagh"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMTk6Mg=="
+  },
+  {
+    "id": "ftv-ser-120",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken sci-fi-serie fra 2004–2009 handler om menneskeheten som flykter fra Cylon-robotene i verdensrommet?",
+    "options": [
+      "Firefly",
+      "Stargate SG-1",
+      "The Expanse",
+      "Battlestar Galactica"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjA6Mw=="
+  },
+  {
+    "id": "ftv-ser-121",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Netflix-serie fra 2017 handler om to FBI-agenter som intervjuer fengslede seriemordere på slutten av 1970-tallet?",
+    "options": [
+      "Mindhunter",
+      "True Detective",
+      "The Sinner",
+      "Hannibal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjE6MA=="
+  },
+  {
+    "id": "ftv-ser-122",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvem spiller bartenderen Sam Malone i den klassiske komiserien «Cheers»?",
+    "options": [
+      "Woody Harrelson",
+      "Ted Danson",
+      "Kelsey Grammer",
+      "John Goodman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjI6MQ=="
+  },
+  {
+    "id": "ftv-ser-123",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken sci-fi-serie på Apple TV+ fra 2021 er basert på Isaac Asimovs bøker om et galaktisk imperium som går under?",
+    "options": [
+      "Dune: Prophecy",
+      "Raised by Wolves",
+      "Foundation",
+      "For All Mankind"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjM6Mg=="
+  },
+  {
+    "id": "ftv-ser-124",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken politiserie fra 1980-tallet er kjent for pastellfargede dresser, raske biler og etterforskerne Crockett og Tubbs?",
+    "options": [
+      "Magnum, P.I.",
+      "Hill Street Blues",
+      "NYPD Blue",
+      "Miami Vice"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjQ6Mw=="
+  },
+  {
+    "id": "ftv-ser-125",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken animert komiserie fra skaperen av «The Simpsons» handler om budfirmaet Planet Express i år 3000?",
+    "options": [
+      "Futurama",
+      "Disenchantment",
+      "American Dad!",
+      "Archer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjU6MA=="
+  },
+  {
+    "id": "ftv-nor-101",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva heter Joachim Triers debutfilm fra 2006 om de to unge forfatterspirene Phillip og Erik?",
+    "options": [
+      "Reprise",
+      "Louder Than Bombs",
+      "Thelma",
+      "Blind"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDE6MA=="
+  },
+  {
+    "id": "ftv-nor-102",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken NRK-serie følger venninnene Elise, Alex og Nenne i slutten av 20-årene i Oslo?",
+    "options": [
+      "Pørni",
+      "Unge lovende",
+      "Hjem til jul",
+      "Førstegangstjenesten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDI6MQ=="
+  },
+  {
+    "id": "ftv-nor-103",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva heter den bartekledde truckføreren i Erlend Loes bøker og den norske animasjonsfilmen «… blir grusom» (2008)?",
+    "options": [
+      "Tore",
+      "Knut",
+      "Kurt",
+      "Bjarne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDM6Mg=="
+  },
+  {
+    "id": "ftv-nor-104",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken julekalender på NRK fra 2012 handler om ni år gamle Kevin som finner en hemmelig tunnel til Ridderdalen?",
+    "options": [
+      "Jul på Månetoppen",
+      "Snøfall",
+      "Kristiania magiske tivolitheater",
+      "Julekongen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDQ6Mw=="
+  },
+  {
+    "id": "ftv-nor-105",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva slags gjenstand er hovedfiguren «Knerten» laget av i filmene basert på Anne-Cath. Vestlys bøker?",
+    "options": [
+      "En furukvist",
+      "En ullsokk",
+      "En klesklype",
+      "En kork"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDU6MA=="
+  },
+  {
+    "id": "ftv-nor-106",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk humorserie fra 2014–2016 med Ine Jansen og Jan Gunnar Røise handler om en middelklassefamilie i Oslo?",
+    "options": [
+      "Side om side",
+      "Helt perfekt",
+      "Neste sommer",
+      "Kielergata"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDY6MQ=="
+  },
+  {
+    "id": "ftv-nor-107",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken realityserie på TV 2 går ut på at kjendiser bor på et gods og skal avsløre hemmelige sabotører i gruppen?",
+    "options": [
+      "Spillet",
+      "Boksen",
+      "Forræder",
+      "Farmen kjendis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDc6Mg=="
+  },
+  {
+    "id": "ftv-nor-108",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem tok over som programleder for «Nytt på nytt» på NRK etter Jon Almaas i 2016?",
+    "options": [
+      "Johan Golden",
+      "Pernille Sørensen",
+      "Martin Beyer-Olsen",
+      "Bård Tufte Johansen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDg6Mw=="
+  },
+  {
+    "id": "ftv-nor-109",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk film fra 2003 av Bent Hamer handler om svenske observatører som kartlegger kjøkkenvanene til norske menn?",
+    "options": [
+      "Salmer fra kjøkkenet",
+      "Factotum",
+      "O’ Horten",
+      "Eggs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMDk6MA=="
+  },
+  {
+    "id": "ftv-nor-110",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken øy i Nordland ble brukt som innspillingssted for den populære NRK-serien «Himmelblå»?",
+    "options": [
+      "Træna",
+      "Ylvingen",
+      "Røst",
+      "Senja"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTA6MQ=="
+  },
+  {
+    "id": "ftv-nor-111",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva handler den norske filmen «Den største forbrytelsen» (2020) om?",
+    "options": [
+      "Krigsseilerne",
+      "Tungtvannsaksjonen",
+      "Deportasjonen av norske jøder",
+      "Rinnanbanden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTE6Mg=="
+  },
+  {
+    "id": "ftv-nor-112",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva heter den snakkende sjiraffen som bodde i bokhylla i NRKs barne-TV-klassiker «Portveien 2»?",
+    "options": [
+      "Goffen",
+      "Labbetuss",
+      "Tøydokken",
+      "Raffen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTI6Mw=="
+  },
+  {
+    "id": "ftv-nor-113",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som resepsjonisten Poppe i den klassiske norske komedien «Fjols til fjells» (1957)?",
+    "options": [
+      "Leif Juster",
+      "Arve Opsahl",
+      "Rolv Wesenlund",
+      "Harald Heide-Steen jr."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTM6MA=="
+  },
+  {
+    "id": "ftv-nor-114",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk spenningsserie fra 2021 har Ine Marie Wilmann og Pål Sverre Hagen som politietterforskere?",
+    "options": [
+      "Heimebane",
+      "Furia",
+      "Twin",
+      "Kielergata"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTQ6MQ=="
+  },
+  {
+    "id": "ftv-nor-115",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva slags dyr er hovedfiguren Jimmy i den norske animasjonsfilmen «Slipp Jimmy fri» (2006)?",
+    "options": [
+      "En isbjørn",
+      "En elg",
+      "En elefant",
+      "En sjimpanse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTU6Mg=="
+  },
+  {
+    "id": "ftv-nor-116",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spilte selv rollen som «Mormor» i de klassiske norske filmene om «Mormor og de åtte ungene»?",
+    "options": [
+      "Wenche Foss",
+      "Lise Fjeldstad",
+      "Aud Schønemann",
+      "Anne-Cath. Vestly"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTY6Mw=="
+  },
+  {
+    "id": "ftv-nor-117",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk komiserie på TVNorge handler om Per Ivar og Eva som arver en hytte på Hvaler?",
+    "options": [
+      "Neste sommer",
+      "Helt perfekt",
+      "Side om side",
+      "Kielergata"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTc6MA=="
+  },
+  {
+    "id": "ftv-nor-118",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk TV-kanal startet sine sendinger som Norges første riksdekkende reklamefinansierte kanal i 1992?",
+    "options": [
+      "TVNorge",
+      "TV 2",
+      "TV3",
+      "NRK2"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTg6MQ=="
+  },
+  {
+    "id": "ftv-nor-119",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva het NRKs historiske realityserie fra 2015–2017 der deltakerne skulle leve og jobbe som på 1700-tallet?",
+    "options": [
+      "Farmen",
+      "Tidsvitne",
+      "Anno",
+      "Fortet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMTk6Mg=="
+  },
+  {
+    "id": "ftv-nor-120",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som mestertyven i den norske filmklassikeren «Gjest Baardsen» (1939)?",
+    "options": [
+      "Joachim Holst-Jensen",
+      "Henki Kolstad",
+      "Espen Skjønberg",
+      "Alfred Maurstad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjA6Mw=="
+  },
+  {
+    "id": "ftv-nor-121",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva het NRKs populære lørdagsprogram for barn og ungdom som gikk fra 1988 til 1998?",
+    "options": [
+      "Midt i smørøyet",
+      "Halvsju",
+      "Newton",
+      "Blikkbåx"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjE6MA=="
+  },
+  {
+    "id": "ftv-nor-122",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk dokumentarfilm fra 2024 handler om den unge gameren Mats Steen og livet hans i «World of Warcraft»?",
+    "options": [
+      "Kunstneren og tyven",
+      "Ibelin",
+      "Gunda",
+      "Fedrelandet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjI6MQ=="
+  },
+  {
+    "id": "ftv-nor-123",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller rollen som Ellings romkamerat Kjell Bjarne i «Elling»-filmene?",
+    "options": [
+      "Aksel Hennie",
+      "Nicolai Cleve Broch",
+      "Sven Nordin",
+      "Kristoffer Joner"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjM6Mg=="
+  },
+  {
+    "id": "ftv-nor-124",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk humorgruppe sto bak sketsjen «Verdenshistorien på 5 minutter» og besto av Calle Hellevang-Larsen, Anders Hoff og Øyvind Rafto?",
+    "options": [
+      "Kollektivet",
+      "Ylvis",
+      "KLM",
+      "Raske Menn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjQ6Mw=="
+  },
+  {
+    "id": "ftv-nor-125",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller rollen som «tyven» Sebastian i den norske familiefilmen «Kamilla og tyven» (1988)?",
+    "options": [
+      "Dennis Storhøi",
+      "Bjørn Sundquist",
+      "Sverre Anker Ousdal",
+      "Nils Ole Oftebro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjU6MA=="
+  },
+  {
+    "id": "ftv-gam-101",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter broren til Mario som går i grønn drakt og jakter på spøkelser i «…’s Mansion»-spillene?",
+    "options": [
+      "Luigi",
+      "Wario",
+      "Waluigi",
+      "Toad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDE6MA=="
+  },
+  {
+    "id": "ftv-gam-102",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket strategispill fra Blizzard foregår i verdensrommet med de tre rasene Terran, Zerg og Protoss?",
+    "options": [
+      "Warcraft",
+      "StarCraft",
+      "Command & Conquer",
+      "Age of Empires"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDI6MQ=="
+  },
+  {
+    "id": "ftv-gam-103",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter den kjente hovedpersonen og snikeagenten i «Metal Gear Solid»-spillene?",
+    "options": [
+      "Sam Fisher",
+      "Max Payne",
+      "Solid Snake",
+      "Duke Nukem"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDM6Mg=="
+  },
+  {
+    "id": "ftv-gam-104",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken spillserie fra Valve har fysikeren Gordon Freeman i hovedrollen, kjent for å bruke et brekkjern som våpen?",
+    "options": [
+      "Left 4 Dead",
+      "Doom",
+      "Quake",
+      "Half-Life"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDQ6Mw=="
+  },
+  {
+    "id": "ftv-gam-105",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra 2009 går ut på å forsvare hagen sin mot zombier ved å plante solsikker og ertekastere?",
+    "options": [
+      "Plants vs. Zombies",
+      "Bloons TD",
+      "Angry Birds",
+      "Cut the Rope"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDU6MA=="
+  },
+  {
+    "id": "ftv-gam-106",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken bilspillserie fra EA er kjent for gatekjøring og ville politijakter, med titler som «Underground» og «Most Wanted»?",
+    "options": [
+      "Burnout",
+      "Need for Speed",
+      "Dirt",
+      "Midnight Club"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDY6MQ=="
+  },
+  {
+    "id": "ftv-gam-107",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter den klassiske håndholdte spillkonsollen fra Nintendo som ble lansert i 1989 med svart-hvitt-skjerm?",
+    "options": [
+      "Nintendo DS",
+      "Game Gear",
+      "Game Boy",
+      "GameCube"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDc6Mg=="
+  },
+  {
+    "id": "ftv-gam-108",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra Rockstar Games foregår på den fiktive internatskolen Bullworth Academy?",
+    "options": [
+      "Manhunt",
+      "L.A. Noire",
+      "Max Payne",
+      "Bully"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDg6Mw=="
+  },
+  {
+    "id": "ftv-gam-109",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken kampspillserie er kjent for sine brutale «Fatalities» og figurer som Scorpion og Sub-Zero?",
+    "options": [
+      "Mortal Kombat",
+      "Tekken",
+      "Soulcalibur",
+      "Virtua Fighter"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMDk6MA=="
+  },
+  {
+    "id": "ftv-gam-110",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket plattformspill fra 2018 handler om den unge kvinnen Madeline som klatrer opp et fjell i Canada?",
+    "options": [
+      "Ori and the Blind Forest",
+      "Celeste",
+      "Shovel Knight",
+      "Cuphead"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTA6MQ=="
+  },
+  {
+    "id": "ftv-gam-111",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket detektivspill fra 2011 lar deg spille som politietterforskeren Cole Phelps i Los Angeles på 1940-tallet?",
+    "options": [
+      "Mafia II",
+      "Heavy Rain",
+      "L.A. Noire",
+      "Sleeping Dogs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTE6Mg=="
+  },
+  {
+    "id": "ftv-gam-112",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket historiespill fra 2015 handler om tenåringen Max Caulfield som oppdager at hun kan spole tiden tilbake?",
+    "options": [
+      "Firewatch",
+      "Gone Home",
+      "Detroit: Become Human",
+      "Life is Strange"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTI6Mw=="
+  },
+  {
+    "id": "ftv-gam-113",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter det populære mobilspillet der du løper på togskinner for å rømme fra en vakt og hunden hans?",
+    "options": [
+      "Subway Surfers",
+      "Temple Run",
+      "Jetpack Joyride",
+      "Fruit Ninja"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTM6MA=="
+  },
+  {
+    "id": "ftv-gam-114",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter Bethesdas store romrollespill fra 2023 der du kan utforske over tusen planeter?",
+    "options": [
+      "No Man’s Sky",
+      "Starfield",
+      "Outer Worlds",
+      "Destiny 2"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTQ6MQ=="
+  },
+  {
+    "id": "ftv-gam-115",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter hovedpersonen du styrer i de tre første «Mass Effect»-spillene?",
+    "options": [
+      "Captain Price",
+      "Marcus Fenix",
+      "Commander Shepard",
+      "Isaac Clarke"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTU6Mg=="
+  },
+  {
+    "id": "ftv-gam-116",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra 2017 er kjent for sin håndtegnede 1930-talls tegnefilmstil og tøffe sjefskamper?",
+    "options": [
+      "Rayman Legends",
+      "Spelunky",
+      "Dead Cells",
+      "Cuphead"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTY6Mw=="
+  },
+  {
+    "id": "ftv-gam-117",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken taktisk skytespillserie fra Ubisoft, med undertittelen «Siege», er oppkalt etter forfatteren Tom Clancy?",
+    "options": [
+      "Rainbow Six",
+      "Ghost Recon",
+      "Splinter Cell",
+      "The Division"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTc6MA=="
+  },
+  {
+    "id": "ftv-gam-118",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært samarbeidsspill handler om å grave etter gull og mineraler som romdverger på planeten Hoxxes IV?",
+    "options": [
+      "Terraria",
+      "Deep Rock Galactic",
+      "Astroneer",
+      "Factorio"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTg6MQ=="
+  },
+  {
+    "id": "ftv-gam-119",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket klassisk Windows-spill går ut på å åpne ruter i et rutenett uten å treffe skjulte bomber?",
+    "options": [
+      "Kabal",
+      "Hjerter",
+      "Minesveiper",
+      "Mahjong"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMTk6Mg=="
+  },
+  {
+    "id": "ftv-gam-120",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket overlevelsesspill fra 2016 foregår nesten utelukkende under vann på en fremmed havplanet?",
+    "options": [
+      "The Forest",
+      "Valheim",
+      "Raft",
+      "Subnautica"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjA6Mw=="
+  },
+  {
+    "id": "ftv-gam-121",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært dansespill fra Ubisoft lar deg herme etter dansetrinn på skjermen til kjente poplåter?",
+    "options": [
+      "Just Dance",
+      "Dance Dance Revolution",
+      "SingStar",
+      "Rock Band"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjE6MA=="
+  },
+  {
+    "id": "ftv-gam-122",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket strategispill fra 2015 lar deg planlegge veier, soner og kollektivtransport for å bygge din egen storby?",
+    "options": [
+      "Tropico",
+      "Cities: Skylines",
+      "Anno 1800",
+      "Frostpunk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjI6MQ=="
+  },
+  {
+    "id": "ftv-gam-123",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter den onde erkefienden i «Sonic the Hedgehog»-spillene?",
+    "options": [
+      "Dr. Wily",
+      "Dr. Cortex",
+      "Dr. Eggman",
+      "Dr. Nefarious"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjM6Mg=="
+  },
+  {
+    "id": "ftv-gam-124",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra 2019 med Norman Reedus i hovedrollen handler om å frakte pakker gjennom et ødelagt USA?",
+    "options": [
+      "Days Gone",
+      "Control",
+      "Alan Wake",
+      "Death Stranding"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjQ6Mw=="
+  },
+  {
+    "id": "ftv-gam-125",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter den kjente fotballmanagerserien fra Sports Interactive der du styrer taktikk og spillerkjøp fra sidelinjen?",
+    "options": [
+      "Football Manager",
+      "Pro Evolution Soccer",
+      "Top Eleven",
+      "Dream League"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjU6MA=="
+  },
+  {
+    "id": "ftv-kl-126",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter gutten som kan fly og nekter å bli voksen i Disneys tegnefilm fra 1953?",
+    "options": [
+      "Peter Pan",
+      "Pinocchio",
+      "Robin Hood",
+      "Arthur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyNjow"
+  },
+  {
+    "id": "ftv-kl-127",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1983 handler om en ung datahacker som ved et uhell kobler seg på militærets superdatamaskin og nesten starter tredje verdenskrig?",
+    "options": [
+      "Tron",
+      "WarGames",
+      "Hackers",
+      "Sneakers"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyNzox"
+  },
+  {
+    "id": "ftv-kl-128",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller hovedrollen som den tidligere bokseren Terry Malloy i «Storbyhavnen» (On the Waterfront) fra 1954?",
+    "options": [
+      "James Dean",
+      "Montgomery Clift",
+      "Marlon Brando",
+      "Paul Newman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyODoy"
+  },
+  {
+    "id": "ftv-kl-129",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1998 med Ben Stiller og Cameron Diaz handler om flere menn som er forelsket i samme kvinne?",
+    "options": [
+      "Dumb og dummere",
+      "Austin Powers",
+      "American Pie",
+      "Alle elsker Mary"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEyOToz"
+  },
+  {
+    "id": "ftv-kl-130",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken klassisk monsterfilm fra 1933 handler om en gigantisk ape som klatrer opp Empire State Building?",
+    "options": [
+      "King Kong",
+      "Godzilla",
+      "Mighty Joe Young",
+      "Frankenstein"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzMDow"
+  },
+  {
+    "id": "ftv-kl-131",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller advokaten Atticus Finch i filmklassikeren «Drep ikke en sangfugl» fra 1962?",
+    "options": [
+      "Henry Fonda",
+      "Gregory Peck",
+      "James Stewart",
+      "Gary Cooper"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzMTox"
+  },
+  {
+    "id": "ftv-kl-132",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken krimthriller fra 1995 med Kevin Spacey og Benicio del Toro handler om fem kriminelle og den mystiske Keyser Söze?",
+    "options": [
+      "Heat",
+      "Casino",
+      "De mistenkte",
+      "L.A. Confidential"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzMjoy"
+  },
+  {
+    "id": "ftv-kl-133",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Disney-film fra 1941 handler om en liten sirkuselefant med kjempestore ører som kan fly?",
+    "options": [
+      "Bambi",
+      "Pinocchio",
+      "Fantasia",
+      "Dumbo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzMzoz"
+  },
+  {
+    "id": "ftv-kl-134",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken eventyrfilm fra 1984 handler om gutten Bastian som leser en magisk bok om landet Fantasia?",
+    "options": [
+      "Den uendelige historie",
+      "Prinsessebruden",
+      "Time Bandits",
+      "Hook"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzNDow"
+  },
+  {
+    "id": "ftv-kl-135",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller hovedrollen som Bonnie Parker mot Warren Beatty i «Bonnie and Clyde» (1967)?",
+    "options": [
+      "Jane Fonda",
+      "Faye Dunaway",
+      "Diane Keaton",
+      "Mia Farrow"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzNTox"
+  },
+  {
+    "id": "ftv-kl-136",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken britisk kultfilm fra 1996 av Danny Boyle handler om en gjeng heroinavhengige venner i Edinburgh?",
+    "options": [
+      "Lock, Stock and Two Smoking Barrels",
+      "Shallow Grave",
+      "Trainspotting",
+      "Snatch"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzNjoy"
+  },
+  {
+    "id": "ftv-kl-137",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken storfilm fra 1959 med Charlton Heston er berømt for sitt dramatiske vognkappløp i romertiden?",
+    "options": [
+      "Spartacus",
+      "Cleopatra",
+      "Quo Vadis",
+      "Ben-Hur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzNzoz"
+  },
+  {
+    "id": "ftv-kl-138",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken animasjonsfilm fra 1999 handler om niåringen Hogarth som blir venn med en gigantisk robot fra verdensrommet?",
+    "options": [
+      "Gutten og jernkjempen",
+      "Titan A.E.",
+      "Atlantis",
+      "Sjørøverplaneten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzODow"
+  },
+  {
+    "id": "ftv-kl-139",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken britisk romantisk komedie fra 1994 med Hugh Grant handler om Charles og hans venner som stadig møtes i ulike seremonier?",
+    "options": [
+      "Bridget Jones’ dagbok",
+      "Fire bryllup og en gravferd",
+      "Love Actually",
+      "Sliding Doors"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTEzOTox"
+  },
+  {
+    "id": "ftv-kl-140",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller tittelrollen i Woody Allens Oscar-vinnende komedie «Annie Hall» fra 1977?",
+    "options": [
+      "Meryl Streep",
+      "Goldie Hawn",
+      "Diane Keaton",
+      "Barbra Streisand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0MDoy"
+  },
+  {
+    "id": "ftv-kl-141",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken skrekkfilm fra 1973 handler om tolv år gamle Regan som blir besatt av en demon?",
+    "options": [
+      "Omen",
+      "Rosemary’s Baby",
+      "Poltergeist",
+      "Eksorsisten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0MToz"
+  },
+  {
+    "id": "ftv-kl-142",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller hovedrollen i actionkomedien «Smokey and the Bandit» (1977)?",
+    "options": [
+      "Burt Reynolds",
+      "Clint Eastwood",
+      "Steve McQueen",
+      "Charles Bronson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0Mjow"
+  },
+  {
+    "id": "ftv-kl-143",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1992 var Quentin Tarantinos debut som regissør og handler om et mislykket juvelran?",
+    "options": [
+      "Jackie Brown",
+      "Reservoir Dogs",
+      "True Romance",
+      "From Dusk Till Dawn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0Mzox"
+  },
+  {
+    "id": "ftv-kl-144",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller den besatte Alex Forrest mot Michael Douglas i thrilleren «Farlig begjær» (1987)?",
+    "options": [
+      "Sharon Stone",
+      "Kathleen Turner",
+      "Glenn Close",
+      "Michelle Pfeiffer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0NDoy"
+  },
+  {
+    "id": "ftv-kl-145",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Disney-klassiker fra 1955 inneholder den berømte scenen der to hunder spiser spaghetti sammen?",
+    "options": [
+      "101 dalmatinere",
+      "Aristokattene",
+      "Oliver og gjengen",
+      "Lady og Landstrykeren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0NToz"
+  },
+  {
+    "id": "ftv-kl-146",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken krigsfilm fra 1978 med Robert De Niro og Christopher Walken er kjent for sine dramatiske scener med russisk rulett?",
+    "options": [
+      "Hjortejegeren",
+      "Platoon",
+      "Full Metal Jacket",
+      "Født 4. juli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0Njow"
+  },
+  {
+    "id": "ftv-kl-147",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller den klønete politietterforskeren Frank Drebin i «Mannen med den nakne pistol» (1988)?",
+    "options": [
+      "Steve Martin",
+      "Leslie Nielsen",
+      "Chevy Chase",
+      "John Candy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0Nzox"
+  },
+  {
+    "id": "ftv-kl-148",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken britisk komedie fra 1997 handler om seks arbeidsløse stålarbeidere i Sheffield som starter et mannlig strippshow?",
+    "options": [
+      "Billy Elliot",
+      "Brassed Off",
+      "I blanke messingen",
+      "Calendar Girls"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0ODoy"
+  },
+  {
+    "id": "ftv-kl-149",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1976 med Dustin Hoffman og Robert Redford handler om journalistene som avslørte Watergate-skandalen?",
+    "options": [
+      "Network",
+      "JFK",
+      "The Conversation",
+      "Alle presidentens menn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE0OToz"
+  },
+  {
+    "id": "ftv-kl-150",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken romantisk komedie fra 1989 med Meg Ryan og Billy Crystal har en berømt kaféscene der Ryan later som hun får orgasme?",
+    "options": [
+      "Da han møtte henne",
+      "Søvnløs i Seattle",
+      "Du har mail",
+      "Moonstruck"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1MDow"
+  },
+  {
+    "id": "ftv-ny-126",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken animasjonsfilm fra 2002 handler om mammuten Manny, dovendyret Sid og sabeltanntigeren Diego?",
+    "options": [
+      "Istid",
+      "Madagaskar",
+      "Over hekken",
+      "Rio"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyNjow"
+  },
+  {
+    "id": "ftv-ny-127",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller hovedrollen som Elizabeth Swann i de første «Pirates of the Caribbean»-filmene?",
+    "options": [
+      "Orlando Bloom",
+      "Keira Knightley",
+      "Penélope Cruz",
+      "Naomie Harris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyNzox"
+  },
+  {
+    "id": "ftv-ny-128",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken superheltfilm fra 2017 med Hugh Jackman handler om en aldrende Wolverine som beskytter en ung mutant?",
+    "options": [
+      "X-Men: Days of Future Past",
+      "The Wolverine",
+      "Logan",
+      "Deadpool 2"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyODoy"
+  },
+  {
+    "id": "ftv-ny-129",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller kong George VI i den Oscar-vinnende filmen «Kongens tale» (2010)?",
+    "options": [
+      "Geoffrey Rush",
+      "Jude Law",
+      "Hugh Grant",
+      "Colin Firth"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEyOToz"
+  },
+  {
+    "id": "ftv-ny-130",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken satirefilm fra 2022 av svenske Ruben Östlund vant Gullpalmen i Cannes og handler om rike turister på en luksusyacht?",
+    "options": [
+      "Triangle of Sadness",
+      "The Square",
+      "Turist",
+      "Tár"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzMDow"
+  },
+  {
+    "id": "ftv-ny-131",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller Steve Rogers, bedre kjent som Captain America, i Marvel-filmene?",
+    "options": [
+      "Chris Pratt",
+      "Chris Evans",
+      "Chris Pine",
+      "Sebastian Stan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzMTox"
+  },
+  {
+    "id": "ftv-ny-132",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2004 med Don Cheadle handler om en hotellsjef som redder over tusen mennesker under folkemordet i 1994?",
+    "options": [
+      "Blood Diamond",
+      "The Last King of Scotland",
+      "Hotel Rwanda",
+      "Shooting Dogs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzMjoy"
+  },
+  {
+    "id": "ftv-ny-133",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2012 handler om en indisk gutt som driver rundt på Stillehavet i en livbåt sammen med en bengalsk tiger?",
+    "options": [
+      "Cast Away",
+      "Slumdog Millionaire",
+      "Jungle Book",
+      "Historien om Pi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzMzoz"
+  },
+  {
+    "id": "ftv-ny-134",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller James Bonds sjef «M» i «Casino Royale» (2006) og «Skyfall» (2012)?",
+    "options": [
+      "Judi Dench",
+      "Helen Mirren",
+      "Maggie Smith",
+      "Emma Thompson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzNDow"
+  },
+  {
+    "id": "ftv-ny-135",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2005 med Heath Ledger og Jake Gyllenhaal handler om et kjærlighetsforhold mellom to cowboyer i Wyoming?",
+    "options": [
+      "There Will Be Blood",
+      "Brokeback Mountain",
+      "True Grit",
+      "3:10 to Yuma"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzNTox"
+  },
+  {
+    "id": "ftv-ny-136",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem har den engelske originalstemmen til det snakkende eselet i «Shrek»-filmene?",
+    "options": [
+      "Mike Myers",
+      "Chris Rock",
+      "Eddie Murphy",
+      "Kevin Hart"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzNjoy"
+  },
+  {
+    "id": "ftv-ny-137",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2018 med Ryan Gosling handler om astronauten Neil Armstrong og reisen til månen?",
+    "options": [
+      "Apollo 13",
+      "Ad Astra",
+      "Hidden Figures",
+      "First Man"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzNzoz"
+  },
+  {
+    "id": "ftv-ny-138",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken kritikerrost film fra 2020 med Carey Mulligan handler om en ung kvinne som hevner sin beste venninne?",
+    "options": [
+      "Promising Young Woman",
+      "Gone Girl",
+      "Bombshell",
+      "Tár"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzODow"
+  },
+  {
+    "id": "ftv-ny-139",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller tittelrollen som den bevingede feen i Disneys «Maleficent» (2014)?",
+    "options": [
+      "Charlize Theron",
+      "Angelina Jolie",
+      "Cate Blanchett",
+      "Nicole Kidman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTEzOTox"
+  },
+  {
+    "id": "ftv-ny-140",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken psykologisk thriller fra 2010 har Natalie Portman i rollen som ballettdanseren Nina i «Svanesjøen»?",
+    "options": [
+      "Suspiria",
+      "Mulholland Drive",
+      "Black Swan",
+      "The Neon Demon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0MDoy"
+  },
+  {
+    "id": "ftv-ny-141",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller den eldre utgaven av professor Charles Xavier i de originale «X-Men»-filmene?",
+    "options": [
+      "Ian McKellen",
+      "Anthony Hopkins",
+      "Michael Caine",
+      "Patrick Stewart"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0MToz"
+  },
+  {
+    "id": "ftv-ny-142",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2021 med Lady Gaga og Adam Driver handler om maktkamp og drap i et kjent italiensk motehus?",
+    "options": [
+      "House of Gucci",
+      "Phantom Thread",
+      "Spencer",
+      "Cruella"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0Mjow"
+  },
+  {
+    "id": "ftv-ny-143",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken komedie fra 2011 med Kristen Wiig og Melissa McCarthy handler om en forlover som får bryllupsforberedelsene til å spore av?",
+    "options": [
+      "The Heat",
+      "Bridesmaids",
+      "Pitch Perfect",
+      "Spy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0Mzox"
+  },
+  {
+    "id": "ftv-ny-144",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilket drama fra 2015 med Cate Blanchett og Rooney Mara handler om to kvinner som forelsker seg i 1950-tallets New York?",
+    "options": [
+      "Brooklyn",
+      "Blue Jasmine",
+      "Carol",
+      "Atonement"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0NDoy"
+  },
+  {
+    "id": "ftv-ny-145",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken britisk film fra 2002 handler om en ung jente av indisk opprinnelse som drømmer om å spille fotball?",
+    "options": [
+      "East Is East",
+      "Green Street Hooligans",
+      "Goal!",
+      "Skru’n som Beckham"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0NToz"
+  },
+  {
+    "id": "ftv-ny-146",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spilte tittelrollen som kong T’Challa i «Black Panther» (2018)?",
+    "options": [
+      "Chadwick Boseman",
+      "Michael B. Jordan",
+      "John Boyega",
+      "Idris Elba"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0Njow"
+  },
+  {
+    "id": "ftv-ny-147",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Pixar-film fra 2004 handler om en familie med superhelter som må leve skjult som vanlige folk?",
+    "options": [
+      "Megamind",
+      "De utrolige",
+      "Big Hero 6",
+      "Grusomme meg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0Nzox"
+  },
+  {
+    "id": "ftv-ny-148",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2019 med Anthony Hopkins og Jonathan Pryce skildrer møtene mellom pave Benedikt XVI og pave Frans?",
+    "options": [
+      "Conclave",
+      "Spotlight",
+      "The Two Popes",
+      "Doubt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0ODoy"
+  },
+  {
+    "id": "ftv-ny-149",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem regisserte «Dune»-filmene fra 2021 og 2024?",
+    "options": [
+      "Christopher Nolan",
+      "Ridley Scott",
+      "James Cameron",
+      "Denis Villeneuve"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE0OToz"
+  },
+  {
+    "id": "ftv-ny-150",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken thriller fra år 2000 av Christopher Nolan handler om en mann uten korttidshukommelse som bruker tatoveringer og polaroidbilder?",
+    "options": [
+      "Memento",
+      "Insomnia",
+      "The Prestige",
+      "Following"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1MDow"
+  },
+  {
+    "id": "ftv-ser-126",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk komiserie har Rowan Atkinson som den sleipe adelsmannen Edmund i ulike historiske epoker?",
+    "options": [
+      "Blackadder",
+      "Monty Python’s Flying Circus",
+      "Allo Allo",
+      "Yes Minister"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjY6MA=="
+  },
+  {
+    "id": "ftv-ser-127",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken spenningsserie fra 2005 handler om Michael Scofield som tatoverer fengselets plantegninger på kroppen for å redde broren?",
+    "options": [
+      "Oz",
+      "Prison Break",
+      "24",
+      "Sons of Anarchy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjc6MQ=="
+  },
+  {
+    "id": "ftv-ser-128",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken animert spionkomedie handler om den egoistiske hemmelige agenten Sterling og hans mor Malory?",
+    "options": [
+      "Venture Bros.",
+      "Bob’s Burgers",
+      "Archer",
+      "Big Mouth"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjg6Mg=="
+  },
+  {
+    "id": "ftv-ser-129",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvem spiller den gretne politietterforskeren Alec Hardy i den britiske krimserien «Broadchurch»?",
+    "options": [
+      "Martin Freeman",
+      "Benedict Cumberbatch",
+      "Idris Elba",
+      "David Tennant"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMjk6Mw=="
+  },
+  {
+    "id": "ftv-ser-130",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk dramaserie følger den fiktive presidenten Jed Bartlet og staben hans i Det hvite hus?",
+    "options": [
+      "Presidenten (The West Wing)",
+      "House of Cards",
+      "Veep",
+      "Scandal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzA6MA=="
+  },
+  {
+    "id": "ftv-ser-131",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Netflix-serie handler om syv adopterte søsken med superkrefter som gjenforenes etter farens død?",
+    "options": [
+      "Misfits",
+      "The Umbrella Academy",
+      "Heroes",
+      "Doom Patrol"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzE6MQ=="
+  },
+  {
+    "id": "ftv-ser-132",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hva heter den svenske politietterforskeren i Ystad fra Henning Mankells bøker og den kjente TV-serien?",
+    "options": [
+      "Martin Beck",
+      "Johan Falk",
+      "Kurt Wallander",
+      "Gunvald Larsson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzI6Mg=="
+  },
+  {
+    "id": "ftv-ser-133",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komiserie fra 1980-tallet handler om de fire eldre venninnene Blanche, Rose, Dorothy og Sophia i Miami?",
+    "options": [
+      "Cheers",
+      "Designing Women",
+      "Murphy Brown",
+      "Pantertanter (The Golden Girls)"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzM6Mw=="
+  },
+  {
+    "id": "ftv-ser-134",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken fantasyserie på Amazon Prime Video foregår tusenvis av år før hendelsene i «Ringenes herre»-filmene?",
+    "options": [
+      "Maktens ringer",
+      "Tidshjulet",
+      "Shadow and Bone",
+      "His Dark Materials"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzQ6MA=="
+  },
+  {
+    "id": "ftv-ser-135",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvem spiller den kyniske og maktsyke politikeren Frank Underwood i «House of Cards»?",
+    "options": [
+      "Bryan Cranston",
+      "Kevin Spacey",
+      "Jon Hamm",
+      "Bob Odenkirk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzU6MQ=="
+  },
+  {
+    "id": "ftv-ser-136",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komiserie skapt av Tina Fey handler om kulissene bak et direktesendt sketsjeprogram i New York?",
+    "options": [
+      "Saturday Night Live",
+      "Studio 60",
+      "30 Rock",
+      "Unbreakable Kimmy Schmidt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzY6Mg=="
+  },
+  {
+    "id": "ftv-ser-137",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken ungdomsserie fra 1990-tallet handler om en tenåringsheks og den snakkende svarte katten Salem?",
+    "options": [
+      "Charmed",
+      "Heksene",
+      "Buffy",
+      "Sabrina, the Teenage Witch"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzc6Mw=="
+  },
+  {
+    "id": "ftv-ser-138",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken kultkomedie fra 1990-tallet handler om tre katolske prester som bor sammen på den fiktive irske øya Craggy Island?",
+    "options": [
+      "Father Ted",
+      "Derry Girls",
+      "The IT Crowd",
+      "Peep Show"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzg6MA=="
+  },
+  {
+    "id": "ftv-ser-139",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken krimserie handler om rettsantropologen Temperance Brennan som løser mord ved hjelp av skjelettrester?",
+    "options": [
+      "Castle",
+      "Bones",
+      "Mentalist",
+      "NCIS"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xMzk6MQ=="
+  },
+  {
+    "id": "ftv-ser-140",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken serie som gikk i 15 sesonger handler om brødrene Sam og Dean Winchester som jakter på overnaturlige vesener?",
+    "options": [
+      "Grimm",
+      "Lucifer",
+      "Supernatural",
+      "Teen Wolf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDA6Mg=="
+  },
+  {
+    "id": "ftv-ser-141",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken dansk dramaserie fra DR handler om fire søsken som kjemper om arven etter sin avdøde mor på herregården Grønnegaard?",
+    "options": [
+      "Matador",
+      "Bedrag",
+      "Forbrytelsen",
+      "Arvingene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDE6Mw=="
+  },
+  {
+    "id": "ftv-ser-142",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hva heter det britiske bilprogrammet som hadde sin storhetstid med programlederne Jeremy Clarkson, Richard Hammond og James May?",
+    "options": [
+      "Top Gear",
+      "The Grand Tour",
+      "Fifth Gear",
+      "Wheeler Dealers"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDI6MA=="
+  },
+  {
+    "id": "ftv-ser-143",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken HBO-serie skapt av Lena Dunham handler om fire unge kvinner som prøver å finne fotfeste i Brooklyn?",
+    "options": [
+      "Broad City",
+      "Girls",
+      "Insecure",
+      "Gossip Girl"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDM6MQ=="
+  },
+  {
+    "id": "ftv-ser-144",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken HBO-serie med Bill Hader handler om en leiemorder som blir med i en amatørteatergruppe i Los Angeles?",
+    "options": [
+      "Dexter",
+      "Mr Inbetween",
+      "Barry",
+      "Fargo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDQ6Mg=="
+  },
+  {
+    "id": "ftv-ser-145",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken ungdomsserie fra 1990-tallet følger tvillingene Brandon og Brenda Walsh som flytter til et rikt strøk i California?",
+    "options": [
+      "Melrose Place",
+      "Dawson’s Creek",
+      "The O.C.",
+      "Beverly Hills 90210"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDU6Mw=="
+  },
+  {
+    "id": "ftv-ser-146",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken «Star Wars»-serie fra 2022 følger opprøreren Cassian Andor før hendelsene i filmen «Rogue One»?",
+    "options": [
+      "Andor",
+      "Obi-Wan Kenobi",
+      "Ahsoka",
+      "The Book of Boba Fett"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDY6MA=="
+  },
+  {
+    "id": "ftv-ser-147",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken actionserie fra 1980-tallet har en helt som løser farlige situasjoner med binders, gaffateip og lommekniv i stedet for våpen?",
+    "options": [
+      "The A-Team",
+      "MacGyver",
+      "Knight Rider",
+      "Airwolf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDc6MQ=="
+  },
+  {
+    "id": "ftv-ser-148",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken spansk ungdomsserie på Netflix foregår på den eksklusive privatskolen Las Encinas?",
+    "options": [
+      "Skam España",
+      "Física o Química",
+      "Elite",
+      "Vis a Vis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDg6Mg=="
+  },
+  {
+    "id": "ftv-ser-149",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk komiserie følger en vennegjeng i kjelleren til Eric Forman i Wisconsin på 1970-tallet?",
+    "options": [
+      "Freaks and Geeks",
+      "Happy Days",
+      "Wonder Years",
+      "That ’70s Show"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNDk6Mw=="
+  },
+  {
+    "id": "ftv-ser-150",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken serie handler om den blinde advokaten Matt Murdock som kjemper mot kriminalitet i Hell’s Kitchen om natten?",
+    "options": [
+      "Daredevil",
+      "Jessica Jones",
+      "Luke Cage",
+      "The Punisher"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTA6MA=="
+  },
+  {
+    "id": "ftv-nor-126",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken NRK-serie handler om en kvinnelig fotballtrener som tar over et herrelag på Sunnmøre?",
+    "options": [
+      "Heimebane",
+      "Lykkeland",
+      "Twin",
+      "Rådebank"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjY6MA=="
+  },
+  {
+    "id": "ftv-nor-127",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilket humorprogram på TV 2 hadde blant andre Morten Ramm, Henriette Steenstrup og Odd-Magnus Williamson i panelet?",
+    "options": [
+      "Senkveld",
+      "Torsdag kveld fra Nydalen",
+      "Brille",
+      "Nytt på nytt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjc6MQ=="
+  },
+  {
+    "id": "ftv-nor-128",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk film fra 2004 regissert av Erik Poppe vever sammen flere skjebner i hovedstaden på årets varmeste dag?",
+    "options": [
+      "Schpaaa",
+      "De usynlige",
+      "Hawaii, Oslo",
+      "Uno"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjg6Mg=="
+  },
+  {
+    "id": "ftv-nor-129",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som fotballtreneren Helena Mikkelsen i NRK-serien «Heimebane»?",
+    "options": [
+      "Ingrid Bolsø Berdal",
+      "Agnes Kittelsen",
+      "Pia Tjelta",
+      "Ane Dahl Torp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMjk6Mw=="
+  },
+  {
+    "id": "ftv-nor-130",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk julekalender på NRK fra 1995 handler om Amalie og datteren som flytter til et gammelt hus der det bor nisser på loftet?",
+    "options": [
+      "Amalies jul",
+      "Vertshuset den gyldne hale",
+      "Teodors julekalender",
+      "Jul på Sesam stasjon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzA6MA=="
+  },
+  {
+    "id": "ftv-nor-131",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk film fra 2017 av Joachim Trier handler om en ung kvinne som oppdager at hun har overnaturlige krefter når hun studerer i Oslo?",
+    "options": [
+      "Blind",
+      "Thelma",
+      "De uskyldige",
+      "Villmark"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzE6MQ=="
+  },
+  {
+    "id": "ftv-nor-132",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva heter NRKs populære vitenskapsprogram for barn og unge som har gått på TV siden år 2000?",
+    "options": [
+      "Schrödingers katt",
+      "Supernytt",
+      "Newton",
+      "Lillelørdag"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzI6Mg=="
+  },
+  {
+    "id": "ftv-nor-133",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilket TV-program på TVNorge og Discovery følger kjente nordmenn som krysser et verdenshav i seilbåt?",
+    "options": [
+      "71° nord",
+      "Kompani Lauritzen",
+      "Med Monsen på villspor",
+      "Over Atlanteren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzM6Mw=="
+  },
+  {
+    "id": "ftv-nor-134",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som den bergenske privatetterforskeren Varg Veum i filmene basert på Gunnar Staalesens bøker?",
+    "options": [
+      "Trond Espen Seim",
+      "Sven Nordin",
+      "Jørgen Langhelle",
+      "Kåre Conradi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzQ6MA=="
+  },
+  {
+    "id": "ftv-nor-135",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk film fra 2018 av Erik Poppe skildrer hendelsene under terrorangrepet på AUFs sommerleir i sanntid?",
+    "options": [
+      "22 July",
+      "Utøya 22. juli",
+      "Generasjon Utøya",
+      "Rekonstruksjon Utøya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzU6MQ=="
+  },
+  {
+    "id": "ftv-nor-136",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken norsk TV-kanal har sendt realityserien «Paradise Hotel» i Norge siden 2009?",
+    "options": [
+      "TV 2",
+      "TVNorge",
+      "TV3",
+      "NRK3"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzY6Mg=="
+  },
+  {
+    "id": "ftv-nor-137",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som Andreas i den norske filmen «Den brysomme mannen» (2006)?",
+    "options": [
+      "Aksel Hennie",
+      "Kristoffer Joner",
+      "Anders Baasmo Christiansen",
+      "Trond Fausa Aurvåg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzc6Mw=="
+  },
+  {
+    "id": "ftv-nor-138",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem var programleder for oppussingsprogrammet «Tid for hjem» på TV 2 gjennom mer enn 20 sesonger?",
+    "options": [
+      "Kjersti Bergesen",
+      "Halvor Bakke",
+      "Guri Solberg",
+      "Cathrine Fossum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzg6MA=="
+  },
+  {
+    "id": "ftv-nor-139",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilken øy i Oslofjorden er åstedet for det dramatiske guttehjemmet i filmen «Kongen av …» (2010)?",
+    "options": [
+      "Hovedøya",
+      "Bastøy",
+      "Bygdøy",
+      "Gressholmen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xMzk6MQ=="
+  },
+  {
+    "id": "ftv-nor-140",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som Karl Reverud i de norske komiseriene «Mot i brøstet» og «Karl & Co»?",
+    "options": [
+      "Sven Nordin",
+      "Arve Opsahl",
+      "Nils Vogt",
+      "Knut Lystad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDA6Mg=="
+  },
+  {
+    "id": "ftv-nor-141",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som Aksel Borgen, som vender tilbake til hjembygda i TV 2-serien «Frikjent»?",
+    "options": [
+      "Aksel Hennie",
+      "Pål Sverre Hagen",
+      "Tobias Santelmann",
+      "Nicolai Cleve Broch"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDE6Mw=="
+  },
+  {
+    "id": "ftv-nor-142",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller tittelrollen i familiefilmen «Doktor Proktors prompepulver» (2014)?",
+    "options": [
+      "Kristoffer Joner",
+      "Atle Antonsen",
+      "Gard B. Eidsvold",
+      "Jan Gunnar Røise"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDI6MA=="
+  },
+  {
+    "id": "ftv-nor-143",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva het NRKs populære musikk- og nostalgiprogram på 1990-tallet som ble ledet av Vidar Lønn-Arnesen?",
+    "options": [
+      "Beat for beat",
+      "Da Capo!",
+      "Tore på sporet",
+      "Rondo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDM6MQ=="
+  },
+  {
+    "id": "ftv-nor-144",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilke to ungdomsdetektiver fra Ingvar Ambjørnsens bøker har hovedrollene i filmen «Døden på Oslo S» (1990)?",
+    "options": [
+      "Karsten og Petra",
+      "Knerten og Lillebror",
+      "Pelle og Proffen",
+      "Morten og Lars"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDQ6Mg=="
+  },
+  {
+    "id": "ftv-nor-145",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvilket program på TVNorge går ut på at fire kjendiser inviterer hverandre på middag hjemme hos seg selv på rundgang?",
+    "options": [
+      "MasterChef",
+      "Camp Kulinaris",
+      "Kakekrigen",
+      "4-stjerners middag"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDU6Mw=="
+  },
+  {
+    "id": "ftv-nor-146",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva handler den norske filmen «Ninjababy» (2021) om?",
+    "options": [
+      "En ung kvinne som oppdager at hun er seks måneder på vei",
+      "En ninja som vokser opp i Bergen",
+      "Et par som adopterer en baby fra Japan",
+      "En barnehageansatt som mister et barn"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDY6MA=="
+  },
+  {
+    "id": "ftv-nor-147",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller tittelrollen i den norske musikalfilmen «Bør Børson jr.» fra 1974?",
+    "options": [
+      "Arve Opsahl",
+      "Rolv Wesenlund",
+      "Leif Juster",
+      "Audun Meling"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDc6MQ=="
+  },
+  {
+    "id": "ftv-nor-148",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller den kyniske og folkeskye samlivsterapeuten «Dag» i TV 2-serien med samme navn?",
+    "options": [
+      "Anders Baasmo Christiansen",
+      "Bård Tufte Johansen",
+      "Atle Antonsen",
+      "Harald Eia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDg6Mg=="
+  },
+  {
+    "id": "ftv-nor-149",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hva het NRKs populære ungdomsserie fra 1989–1991 som utspilte seg blant elever og lærere på en skole i Oslo?",
+    "options": [
+      "Skam",
+      "Blank",
+      "Pelle Parafins Bøljeband",
+      "Borgen skole"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNDk6Mw=="
+  },
+  {
+    "id": "ftv-nor-150",
+    "category": "Film, TV & Spill",
+    "subcategory": "Norsk film & TV",
+    "question": "Hvem spiller hovedrollen som den løslatte fangen Ulrik i Hans Petter Molands «En ganske snill mann» (2010)?",
+    "options": [
+      "Stellan Skarsgård",
+      "Bjørn Sundquist",
+      "Sven Nordin",
+      "Jørgen Langhelle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW5vci0xNTA6MA=="
+  },
+  {
+    "id": "ftv-gam-126",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket MOBA-spill fra Valve lar to lag på fem spillere kjempe om å ødelegge motstanderens «Ancient»?",
+    "options": [
+      "Dota 2",
+      "Smite",
+      "Heroes of the Storm",
+      "Arena of Valor"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjY6MA=="
+  },
+  {
+    "id": "ftv-gam-127",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken klassisk førstepersons skytespillserie fra id Software handler om å bekjempe demoner fra helvete?",
+    "options": [
+      "Wolfenstein",
+      "Doom",
+      "Quake",
+      "Unreal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjc6MQ=="
+  },
+  {
+    "id": "ftv-gam-128",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket historiedrevet zombiespill fra 2012 av Telltale Games følger Lee Everett og den unge jenta Clementine?",
+    "options": [
+      "Dying Light",
+      "Left 4 Dead",
+      "The Walking Dead",
+      "Dead Island"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjg6Mg=="
+  },
+  {
+    "id": "ftv-gam-129",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken spillserie fra Nintendo handler om små, fargede planteliknende skapninger som hjelper kaptein Olimar?",
+    "options": [
+      "LocoRoco",
+      "Splatoon",
+      "Chibi-Robo",
+      "Pikmin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMjk6Mw=="
+  },
+  {
+    "id": "ftv-gam-130",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken turbasert strategispillserie lar deg lede en gruppe soldater i kamp mot en utenomjordisk invasjon?",
+    "options": [
+      "XCOM",
+      "Total War",
+      "Fire Emblem",
+      "Company of Heroes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzA6MA=="
+  },
+  {
+    "id": "ftv-gam-131",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket arkadebilspill fra Sega handler om å plukke opp passasjerer og kjøre dem så fort og vilt som mulig før tiden går ut?",
+    "options": [
+      "Burnout",
+      "Crazy Taxi",
+      "OutRun",
+      "Driver"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzE6MQ=="
+  },
+  {
+    "id": "ftv-gam-132",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket indie-rollespill fra 2015 av Toby Fox lar deg velge å bli venn med monstrene i stedet for å bekjempe dem?",
+    "options": [
+      "Omori",
+      "EarthBound",
+      "Undertale",
+      "OneShot"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzI6Mg=="
+  },
+  {
+    "id": "ftv-gam-133",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken norsk e-sportspiller er kjent under kallenavnet «rain» og har vunnet Major-turnering i «Counter-Strike» med FaZe Clan?",
+    "options": [
+      "Ruben Villarroel",
+      "Joakim Myrbostad",
+      "Håkon Tholo",
+      "Håvard Nygaard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzM6Mw=="
+  },
+  {
+    "id": "ftv-gam-134",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken klassisk sanntids strategispillserie fra Microsoft lar deg lede sivilisasjoner gjennom ulike historiske tidsaldre?",
+    "options": [
+      "Age of Empires",
+      "Rise of Nations",
+      "Stronghold",
+      "Command & Conquer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzQ6MA=="
+  },
+  {
+    "id": "ftv-gam-135",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært mobilspill går ut på å sveipe med fingeren over skjermen for å kutte flyvende vannmeloner, epler og bananer?",
+    "options": [
+      "Candy Crush",
+      "Fruit Ninja",
+      "Doodle Jump",
+      "Cut the Rope"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzU6MQ=="
+  },
+  {
+    "id": "ftv-gam-136",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter «The Legend of Zelda»-spillet som ble lansert sammen med Nintendo Switch i 2017?",
+    "options": [
+      "Tears of the Kingdom",
+      "Twilight Princess",
+      "Breath of the Wild",
+      "Skyward Sword"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzY6Mg=="
+  },
+  {
+    "id": "ftv-gam-137",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken kjent rullebrettspillserie er oppkalt etter en amerikansk skateboardlegende?",
+    "options": [
+      "Skate",
+      "Session",
+      "OlliOlli",
+      "Tony Hawk’s Pro Skater"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzc6Mw=="
+  },
+  {
+    "id": "ftv-gam-138",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra 2007 foregår i den forfalne undervannsbyen Rapture og er kjent for fiendene «Big Daddy»?",
+    "options": [
+      "BioShock",
+      "Dishonored",
+      "System Shock",
+      "Prey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzg6MA=="
+  },
+  {
+    "id": "ftv-gam-139",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter den sølvhårede demonjegeren som er hovedpersonen i «Devil May Cry»-spillene?",
+    "options": [
+      "Sephiroth",
+      "Dante",
+      "Raiden",
+      "Alucard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xMzk6MQ=="
+  },
+  {
+    "id": "ftv-gam-140",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter gratis-spillet i Battle Royale-sjangeren som foregår i «Call of Duty»-universet?",
+    "options": [
+      "Blackout",
+      "DMZ",
+      "Warzone",
+      "Firestorm"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDA6Mg=="
+  },
+  {
+    "id": "ftv-gam-141",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva het Segas siste hjemmekonsoll, som ble lansert i 1998–1999?",
+    "options": [
+      "Sega Saturn",
+      "Sega Mega Drive",
+      "Sega Master System",
+      "Sega Dreamcast"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDE6Mw=="
+  },
+  {
+    "id": "ftv-gam-142",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket samarbeids-skrekkspill fra 2020 går ut på å etterforske hjemsøkte hus for å identifisere hvilken type spøkelse som bor der?",
+    "options": [
+      "Phasmophobia",
+      "Lethal Company",
+      "Dead by Daylight",
+      "Outlast"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDI6MA=="
+  },
+  {
+    "id": "ftv-gam-143",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken fotballspillserie fra Konami var lenge den største rivalen til «FIFA», før den skiftet navn til «eFootball»?",
+    "options": [
+      "Football Manager",
+      "Pro Evolution Soccer",
+      "Sensible Soccer",
+      "Actua Soccer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDM6MQ=="
+  },
+  {
+    "id": "ftv-gam-144",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket kritikerrost rollespill fra 2019 lar deg spille en detektiv med hukommelsestap i den fiktive byen Revachol?",
+    "options": [
+      "Planescape: Torment",
+      "Divinity: Original Sin",
+      "Disco Elysium",
+      "Pillars of Eternity"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDQ6Mg=="
+  },
+  {
+    "id": "ftv-gam-145",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket klassisk puslespill fra PopCap Games går ut på å bytte plass på edelstener for å få tre eller flere like på rad?",
+    "options": [
+      "Tetris",
+      "Peggle",
+      "Zuma",
+      "Bejeweled"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDU6Mw=="
+  },
+  {
+    "id": "ftv-gam-146",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket stemningsfullt plattformspill fra 2010 er laget i svart-hvitt og handler om en gutt som leter etter søsteren sin?",
+    "options": [
+      "Limbo",
+      "Inside",
+      "Little Nightmares",
+      "Braid"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDY6MA=="
+  },
+  {
+    "id": "ftv-gam-147",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært Battle Royale-spill fra Respawn Entertainment ble lansert som en overraskelse i 2019 og foregår i «Titanfall»-universet?",
+    "options": [
+      "PUBG",
+      "Apex Legends",
+      "Hyper Scape",
+      "Spellbreak"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDc6MQ=="
+  },
+  {
+    "id": "ftv-gam-148",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket klassisk arkadespill fra 1978 går ut på å skyte ned rekker av piksel-romvesener som beveger seg stadig raskere nedover skjermen?",
+    "options": [
+      "Galaga",
+      "Asteroids",
+      "Space Invaders",
+      "Centipede"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDg6Mg=="
+  },
+  {
+    "id": "ftv-gam-149",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken spillserie fra Nintendo har rompiloten Fox McCloud i hovedrollen?",
+    "options": [
+      "F-Zero",
+      "Metroid",
+      "Kid Icarus",
+      "Star Fox"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNDk6Mw=="
+  },
+  {
+    "id": "ftv-gam-150",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket «Super Mario»-spill fra 2017 lar deg kaste den levende luen Cappy på fiender og gjenstander for å overta dem?",
+    "options": [
+      "Super Mario Odyssey",
+      "Super Mario Galaxy",
+      "Super Mario Sunshine",
+      "Super Mario 3D World"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTA6MA=="
+  },
+  {
+    "id": "ftv-kl-151",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1986 handler om en gutt som skulker skolen en hel dag i Chicago sammen med vennene sine?",
+    "options": [
+      "Ferris Bueller’s Day Off",
+      "Weird Science",
+      "Sixteen Candles",
+      "Risky Business"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1MTow"
+  },
+  {
+    "id": "ftv-kl-152",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1998 med Gwyneth Paltrow og Joseph Fiennes vant Oscar for beste film?",
+    "options": [
+      "Elizabeth",
+      "Shakespeare in Love",
+      "The English Patient",
+      "Sense and Sensibility"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1Mjox"
+  },
+  {
+    "id": "ftv-kl-153",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter den skumle vampyren i den tyske stumfilmklassikeren «Nosferatu» (1922)?",
+    "options": [
+      "Grev Dracula",
+      "Grev Zaroff",
+      "Grev Orlok",
+      "Grev Carmilla"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1Mzoy"
+  },
+  {
+    "id": "ftv-kl-154",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1988 har Kevin Kline, John Cleese og Jamie Lee Curtis i hovedrollene som juveltyver i London?",
+    "options": [
+      "Fierce Creatures",
+      "Dirty Rotten Scoundrels",
+      "Clockwise",
+      "En fisk ved navn Wanda"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1NDoz"
+  },
+  {
+    "id": "ftv-kl-155",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1993 med Tom Hanks og Denzel Washington handler om en advokat som får sparken fordi han har AIDS?",
+    "options": [
+      "Philadelphia",
+      "The Pelican Brief",
+      "A Few Good Men",
+      "The Firm"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1NTow"
+  },
+  {
+    "id": "ftv-kl-156",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem regisserte spaghettiwestern-klassikeren «Den gode, den onde og den grusomme» (1966)?",
+    "options": [
+      "John Ford",
+      "Sergio Leone",
+      "Sam Peckinpah",
+      "Howard Hawks"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1Njox"
+  },
+  {
+    "id": "ftv-kl-157",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Disney-tegnefilm fra 1997 handler om den greske helten som er sønn av Zevs?",
+    "options": [
+      "Tarzan",
+      "Pocahontas",
+      "Herkules",
+      "Atlantis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1Nzoy"
+  },
+  {
+    "id": "ftv-kl-158",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken skrekkfilm fra 1976 med Gregory Peck handler om en liten gutt som viser seg å være Antikrist?",
+    "options": [
+      "Rosemary’s Baby",
+      "Suspiria",
+      "Halloween",
+      "The Omen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1ODoz"
+  },
+  {
+    "id": "ftv-kl-159",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken sci-fi-film fra 1982 handler om en dataprogrammerer som blir sugd inn i et digitalt spillunivers?",
+    "options": [
+      "Tron",
+      "The Last Starfighter",
+      "Lawnmower Man",
+      "eXistenZ"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE1OTow"
+  },
+  {
+    "id": "ftv-kl-160",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller den målbevisste etterforskeren Samuel Gerard som jakter på Richard Kimble i «Jaget» (1993)?",
+    "options": [
+      "Gene Hackman",
+      "Tommy Lee Jones",
+      "Morgan Freeman",
+      "Ed Harris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2MDox"
+  },
+  {
+    "id": "ftv-kl-161",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken westernfilm fra 1969 med Paul Newman og Robert Redford handler om to berømte bank- og togranere?",
+    "options": [
+      "The Wild Bunch",
+      "True Grit",
+      "Butch Cassidy and the Sundance Kid",
+      "Unforgiven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2MToy"
+  },
+  {
+    "id": "ftv-kl-162",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken filmklassiker fra 1950 handler om den falmede stumfilmstjernen Norma Desmond, spilt av Gloria Swanson?",
+    "options": [
+      "All About Eve",
+      "Double Indemnity",
+      "Rebecca",
+      "Sunset Boulevard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2Mjoz"
+  },
+  {
+    "id": "ftv-kl-163",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1996 med Tom Cruise har det kjente sitatet «Show me the money!»?",
+    "options": [
+      "Jerry Maguire",
+      "A Few Good Men",
+      "The Firm",
+      "Cocktail"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2Mzow"
+  },
+  {
+    "id": "ftv-kl-164",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken krigskomedie fra 1970 av Robert Altman handler om et feltsykehus under Koreakrigen?",
+    "options": [
+      "Catch-22",
+      "M*A*S*H",
+      "Kelly’s Heroes",
+      "Patton"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2NDox"
+  },
+  {
+    "id": "ftv-kl-165",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Oscar-vinnende film fra 1984 av Miloš Forman handler om komponisten Wolfgang Amadeus Mozart og hans rival Salieri?",
+    "options": [
+      "Immortal Beloved",
+      "Shine",
+      "Amadeus",
+      "Barry Lyndon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2NToy"
+  },
+  {
+    "id": "ftv-kl-166",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken fransk nybølgeklassiker fra 1960 av Jean-Luc Godard har Jean-Paul Belmondo og Jean Seberg i hovedrollene?",
+    "options": [
+      "På vei mot livet",
+      "Jules og Jim",
+      "Le Mépris",
+      "Til siste åndedrag"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2Njoz"
+  },
+  {
+    "id": "ftv-kl-167",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1991 av Oliver Stone handler om statsadvokaten Jim Garrison som etterforsker attentatet på USAs president i 1963?",
+    "options": [
+      "JFK",
+      "Nixon",
+      "All the President’s Men",
+      "Mississippi Burning"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2Nzow"
+  },
+  {
+    "id": "ftv-kl-168",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken kultmusikal fra 1975 med Tim Curry handler om et nyforlovet par som søker ly i et merkelig slott i regnværet?",
+    "options": [
+      "Little Shop of Horrors",
+      "The Rocky Horror Picture Show",
+      "Hair",
+      "Tommy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2ODox"
+  },
+  {
+    "id": "ftv-kl-169",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken krigsfilm fra 1963 med Steve McQueen handler om allierte krigsfanger som graver en tunnel for å rømme fra en tysk fangeleir?",
+    "options": [
+      "Broen over Kwai",
+      "Kanonene på Navarone",
+      "Den store flukten",
+      "Ørneredet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE2OToy"
+  },
+  {
+    "id": "ftv-kl-170",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1987 med Michael Douglas som finanshaien Gordon Gekko har replikken «Greed is good»?",
+    "options": [
+      "American Psycho",
+      "Glengarry Glen Ross",
+      "Boiler Room",
+      "Wall Street"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3MDoz"
+  },
+  {
+    "id": "ftv-kl-171",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1988 blander ekte skuespillere og tegneseriefigurer med privatdetektiven Eddie Valiant i hovedrollen?",
+    "options": [
+      "Hvem lurte Roger Rabbit?",
+      "Cool World",
+      "Space Jam",
+      "Pete’s Dragon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3MTow"
+  },
+  {
+    "id": "ftv-kl-172",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken thriller fra 1993 med Clint Eastwood og John Malkovich handler om en Secret Service-agent som skal beskytte presidenten?",
+    "options": [
+      "Air Force One",
+      "I skuddlinjen",
+      "Absolute Power",
+      "The Jackal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3Mjox"
+  },
+  {
+    "id": "ftv-kl-173",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken italiensk filmklassiker fra 1988 handler om gutten Toto som vokser opp med kjærlighet til kinoen på Sicilia?",
+    "options": [
+      "Livet er herlig",
+      "Il Postino",
+      "Cinema Paradiso",
+      "Malèna"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3Mzoy"
+  },
+  {
+    "id": "ftv-kl-174",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken ungdomsfilm fra 1999 med Sarah Michelle Gellar og Ryan Phillippe er en moderne versjon av «Farlige forbindelser»?",
+    "options": [
+      "10 Things I Hate About You",
+      "She’s All That",
+      "American Beauty",
+      "Et farlig spill"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3NDoz"
+  },
+  {
+    "id": "ftv-kl-175",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken actionfilm fra 1997 med Nicolas Cage og John Travolta handler om en FBI-agent og en terrorist som bytter ansikt?",
+    "options": [
+      "Face/Off",
+      "Con Air",
+      "The Rock",
+      "Broken Arrow"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3NTow"
+  },
+  {
+    "id": "ftv-ny-151",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken satirefilm fra 2019 av Taika Waititi handler om en tysk gutt som har Adolf Hitler som fantasivenn?",
+    "options": [
+      "Jojo Rabbit",
+      "Hunt for the Wilderpeople",
+      "Inglourious Basterds",
+      "The Boy in the Striped Pyjamas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1MTow"
+  },
+  {
+    "id": "ftv-ny-152",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken thriller fra 2014 med Ben Affleck og Rosamund Pike handler om en kvinne som plutselig forsvinner på bryllupsdagen?",
+    "options": [
+      "The Girl on the Train",
+      "Gone Girl",
+      "Prisoners",
+      "Nightcrawler"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1Mjox"
+  },
+  {
+    "id": "ftv-ny-153",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken animasjonsfilm fra 2016 handler om hunden Max og hva kjæledyr egentlig driver med når eierne er på jobb?",
+    "options": [
+      "Sing",
+      "Zootropolis",
+      "Kjæledyrenes hemmelige liv",
+      "Storkene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1Mzoy"
+  },
+  {
+    "id": "ftv-ny-154",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken mørk satire fra 2022 med Ralph Fiennes og Anya Taylor-Joy utspiller seg på en eksklusiv restaurant på en øde øy?",
+    "options": [
+      "Triangle of Sadness",
+      "Glass Onion",
+      "Pig",
+      "The Menu"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1NDoz"
+  },
+  {
+    "id": "ftv-ny-155",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken musikalfilm fra 2002 med Renée Zellweger og Catherine Zeta-Jones vant Oscar for beste film?",
+    "options": [
+      "Chicago",
+      "Moulin Rouge!",
+      "Dreamgirls",
+      "Les Misérables"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1NTow"
+  },
+  {
+    "id": "ftv-ny-156",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken krigsfilm fra 2017 av Christopher Nolan skildrer evakueringen av allierte soldater fra en fransk strand i 1940?",
+    "options": [
+      "1917",
+      "Dunkirk",
+      "Fury",
+      "Hacksaw Ridge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1Njox"
+  },
+  {
+    "id": "ftv-ny-157",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller hovedrollen som bokseren Adonis Creed i «Creed»-filmene?",
+    "options": [
+      "Jonathan Majors",
+      "John Boyega",
+      "Michael B. Jordan",
+      "Anthony Mackie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1Nzoy"
+  },
+  {
+    "id": "ftv-ny-158",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken sci-fi-film fra 2007 med Will Smith handler om en forsker som tror han er det eneste mennesket igjen i New York?",
+    "options": [
+      "World War Z",
+      "28 Days Later",
+      "Book of Eli",
+      "I Am Legend"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1ODoz"
+  },
+  {
+    "id": "ftv-ny-159",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken britisk film fra år 2000 handler om en elleve år gammel gutt fra en gruveby som drømmer om å bli ballettdanser?",
+    "options": [
+      "Billy Elliot",
+      "Pride",
+      "Kes",
+      "I blanke messingen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE1OTow"
+  },
+  {
+    "id": "ftv-ny-160",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2013 med Matthew McConaughey handler om en elektriker i Texas som smugler AIDS-medisin over grensen?",
+    "options": [
+      "Mud",
+      "Dallas Buyers Club",
+      "Milk",
+      "Spotlight"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2MDox"
+  },
+  {
+    "id": "ftv-ny-161",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken stop-motion-film fra 2009 av Wes Anderson handler om en lur rev som stjeler fra tre slemme bønder?",
+    "options": [
+      "Isle of Dogs",
+      "Coraline",
+      "Den fantastiske Mikkel Rev",
+      "Kubo og det magiske instrumentet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2MToy"
+  },
+  {
+    "id": "ftv-ny-162",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken biografisk film fra 2021 med Will Smith handler om faren og treneren til tennisstjernene Venus og Serena Williams?",
+    "options": [
+      "Battle of the Sexes",
+      "Challengers",
+      "Borg vs McEnroe",
+      "King Richard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2Mjoz"
+  },
+  {
+    "id": "ftv-ny-163",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken dystopisk thriller fra 2006 med Clive Owen foregår i en fremtid der kvinner ikke lenger kan få barn?",
+    "options": [
+      "Children of Men",
+      "V for Vendetta",
+      "Equilibrium",
+      "Snowpiercer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2Mzow"
+  },
+  {
+    "id": "ftv-ny-164",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem vant Oscar for beste mannlige hovedrolle som musikeren Ray Charles i filmen «Ray» (2004)?",
+    "options": [
+      "Denzel Washington",
+      "Jamie Foxx",
+      "Forest Whitaker",
+      "Will Smith"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2NDox"
+  },
+  {
+    "id": "ftv-ny-165",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken skrekkfilm fra 2017 er basert på Stephen Kings roman om en ond klovn som heter Pennywise?",
+    "options": [
+      "Terrifier",
+      "Annabelle",
+      "It",
+      "Sinister"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2NToy"
+  },
+  {
+    "id": "ftv-ny-166",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilket historisk drama fra 2018 med Olivia Colman, Emma Stone og Rachel Weisz handler om intriger ved hoffet til dronning Anne?",
+    "options": [
+      "The Crown",
+      "Mary Queen of Scots",
+      "Emma",
+      "The Favourite"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2Njoz"
+  },
+  {
+    "id": "ftv-ny-167",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Tim Burton-film fra 2005 har Johnny Depp i rollen som sjokoladefabrikkeieren Willy Wonka?",
+    "options": [
+      "Charlie og sjokoladefabrikken",
+      "Sweeney Todd",
+      "Alice i Eventyrland",
+      "Corpse Bride"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2Nzow"
+  },
+  {
+    "id": "ftv-ny-168",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilket drama fra 2016 med Casey Affleck handler om en mann som blir verge for nevøen sin etter at broren dør?",
+    "options": [
+      "Moonlight",
+      "Manchester by the Sea",
+      "A Ghost Story",
+      "Three Billboards"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2ODox"
+  },
+  {
+    "id": "ftv-ny-169",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken actionfilm fra 2003 av Quentin Tarantino har Uma Thurman i hovedrollen som «The Bride»?",
+    "options": [
+      "Death Proof",
+      "Sin City",
+      "Kill Bill: Vol. 1",
+      "Django Unchained"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE2OToy"
+  },
+  {
+    "id": "ftv-ny-170",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2023 handler om den tyske kommandanten Rudolf Höss og familien hans som bor rett ved siden av Auschwitz?",
+    "options": [
+      "All Quiet on the Western Front",
+      "Jojo Rabbit",
+      "Sauls sønn",
+      "The Zone of Interest"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3MDoz"
+  },
+  {
+    "id": "ftv-ny-171",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken thriller fra 2011 med Ryan Gosling handler om en stille stuntfører som jobber som fluktsjåfør om natten?",
+    "options": [
+      "Drive",
+      "Baby Driver",
+      "Nightcrawler",
+      "Only God Forgives"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3MTow"
+  },
+  {
+    "id": "ftv-ny-172",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Oscar-vinnende dokumentar fra 2018 følger klatreren Alex Honnold når han klatrer opp El Capitan uten tau?",
+    "options": [
+      "The Dawn Wall",
+      "Free Solo",
+      "Meru",
+      "14 Peaks"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3Mjox"
+  },
+  {
+    "id": "ftv-ny-173",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken musikalfilm fra 2001 av Baz Luhrmann har Nicole Kidman og Ewan McGregor i hovedrollene på en berømt kabaret i Paris?",
+    "options": [
+      "The Great Gatsby",
+      "Nine",
+      "Moulin Rouge!",
+      "Burlesque"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3Mzoy"
+  },
+  {
+    "id": "ftv-ny-174",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2022 ga Brendan Fraser Oscar for rollen som en isolert engelsklærer som prøver å få kontakt med datteren sin?",
+    "options": [
+      "The Father",
+      "Sound of Metal",
+      "Living",
+      "The Whale"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3NDoz"
+  },
+  {
+    "id": "ftv-ny-175",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken biografisk film fra 2014 handler om astrofysikeren Stephen Hawking, spilt av Eddie Redmayne?",
+    "options": [
+      "The Theory of Everything",
+      "A Beautiful Mind",
+      "Hawking",
+      "First Man"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3NTow"
+  },
+  {
+    "id": "ftv-ser-151",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk komiserie har Steve Coogan i rollen som den pinlige og selvopptatte radio- og TV-programlederen Alan?",
+    "options": [
+      "I’m Alan Partridge",
+      "Extras",
+      "The Thick of It",
+      "Peep Show"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTE6MA=="
+  },
+  {
+    "id": "ftv-ser-152",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk dramaserie fra 2006–2011 handler om et amerikansk fotballag på high school i den fiktive byen Dillon i Texas?",
+    "options": [
+      "One Tree Hill",
+      "Friday Night Lights",
+      "All American",
+      "The O.C."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTI6MQ=="
+  },
+  {
+    "id": "ftv-ser-153",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Netflix-komedie skapt av Tina Fey handler om en kvinne som blir reddet etter 15 år i en underjordisk dommedagsbunker?",
+    "options": [
+      "The Good Place",
+      "Grace and Frankie",
+      "Unbreakable Kimmy Schmidt",
+      "Broad City"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTM6Mg=="
+  },
+  {
+    "id": "ftv-ser-154",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk krimserie har Sarah Lancashire i rollen som den tøffe politibetjenten Catherine Cawood i Yorkshire?",
+    "options": [
+      "Broadchurch",
+      "Vera",
+      "Scott & Bailey",
+      "Happy Valley"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTQ6Mw=="
+  },
+  {
+    "id": "ftv-ser-155",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken kult-sci-fi-serie fra 2002–2003 av Joss Whedon følger mannskapet på romskipet Serenity?",
+    "options": [
+      "Firefly",
+      "Farscape",
+      "Babylon 5",
+      "Andromeda"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTU6MA=="
+  },
+  {
+    "id": "ftv-ser-156",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken animasjonsserie for voksne på Netflix handler om tenåringer som blir plaget av «Hormone Monsters» i puberteten?",
+    "options": [
+      "Disenchantment",
+      "Big Mouth",
+      "F Is for Family",
+      "Human Resources"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTY6MQ=="
+  },
+  {
+    "id": "ftv-ser-157",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken mockumentary-komedie følger en gjeng vampyrer som deler hus på Staten Island i New York?",
+    "options": [
+      "True Blood",
+      "Vampire Diaries",
+      "What We Do in the Shadows",
+      "Midnight Mass"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTc6Mg=="
+  },
+  {
+    "id": "ftv-ser-158",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk politiserie fra 2002–2008 følger den korrupte politienheten «Strike Team» ledet av Vic Mackey?",
+    "options": [
+      "NYPD Blue",
+      "Bosch",
+      "Southland",
+      "The Shield"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTg6Mw=="
+  },
+  {
+    "id": "ftv-ser-159",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk fantasyserie fra 2008–2012 handler om den unge trollmannen ved kong Arthurs hoff i Camelot?",
+    "options": [
+      "Merlin",
+      "Robin Hood",
+      "Once Upon a Time",
+      "Camelot"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNTk6MA=="
+  },
+  {
+    "id": "ftv-ser-160",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken HBO-westernserie fra 2004–2006 foregår i en lovløs gullgraverleir i Sør-Dakota på 1870-tallet?",
+    "options": [
+      "Hell on Wheels",
+      "Deadwood",
+      "Godless",
+      "1883"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjA6MQ=="
+  },
+  {
+    "id": "ftv-ser-161",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Netflix-komedie med Jane Fonda og Lily Tomlin handler om to eldre kvinner som må flytte sammen etter at ektemennene går fra dem?",
+    "options": [
+      "The Kominsky Method",
+      "Hacks",
+      "Grace and Frankie",
+      "Golden Girls"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjE6Mg=="
+  },
+  {
+    "id": "ftv-ser-162",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Marvel-serie fra 2021 på Disney+ handler om bueskytteren Clint Barton og hans unge lærling Kate Bishop?",
+    "options": [
+      "Loki",
+      "Moon Knight",
+      "WandaVision",
+      "Hawkeye"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjI6Mw=="
+  },
+  {
+    "id": "ftv-ser-163",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk thrillerserie fra 2013–2015 har Mads Mikkelsen i rollen som den kannibalistiske psykiateren?",
+    "options": [
+      "Hannibal",
+      "Bates Motel",
+      "Prodigal Son",
+      "The Following"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjM6MA=="
+  },
+  {
+    "id": "ftv-ser-164",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken animasjonsserie fra Disney handler om tvillingene Dipper og Mabel som tilbringer sommeren i en mystisk småby i Oregon?",
+    "options": [
+      "Adventure Time",
+      "Gravity Falls",
+      "Steven Universe",
+      "Phineas og Ferb"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjQ6MQ=="
+  },
+  {
+    "id": "ftv-ser-165",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk komiserie fra 1993–2004 handler om radiopsykiateren med samme navn som flytter tilbake til Seattle?",
+    "options": [
+      "Seinfeld",
+      "Everybody Loves Raymond",
+      "Frasier",
+      "Spin City"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjU6Mg=="
+  },
+  {
+    "id": "ftv-ser-166",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken eventyrserie fra 2023 på Netflix er en live-action-utgave av den berømte mangaen om sjørøveren Monkey D. Luffy?",
+    "options": [
+      "Cowboy Bebop",
+      "Avatar",
+      "Shadow and Bone",
+      "One Piece"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjY6Mw=="
+  },
+  {
+    "id": "ftv-ser-167",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken HBO-serie fra 2008–2014 foregår i Louisiana i en verden der vampyrer lever åpent blant mennesker?",
+    "options": [
+      "True Blood",
+      "The Originals",
+      "Penny Dreadful",
+      "Being Human"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjc6MA=="
+  },
+  {
+    "id": "ftv-ser-168",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken krimserie fra 2013–2023 har James Spader i rollen som den ettersøkte forbryteren Raymond Reddington som samarbeider med FBI?",
+    "options": [
+      "Person of Interest",
+      "The Blacklist",
+      "White Collar",
+      "Blindspot"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjg6MQ=="
+  },
+  {
+    "id": "ftv-ser-169",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk komiserie handler om de to IT-nerdenes hverdag i kjelleren hos firmaet Reynholm Industries?",
+    "options": [
+      "Silicon Valley",
+      "Spaced",
+      "The IT Crowd",
+      "Black Books"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNjk6Mg=="
+  },
+  {
+    "id": "ftv-ser-170",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken HBO-serie fra 2016 har Jude Law i hovedrollen som den unge og uortodokse pave Pius XIII?",
+    "options": [
+      "Borgia",
+      "The Tudors",
+      "Medici",
+      "The Young Pope"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzA6Mw=="
+  },
+  {
+    "id": "ftv-ser-171",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken serie på Apple TV+ skildrer et alternativt romkappløp der Sovjetunionen landet først på månen?",
+    "options": [
+      "For All Mankind",
+      "Away",
+      "The Expanse",
+      "Mars"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzE6MA=="
+  },
+  {
+    "id": "ftv-ser-172",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk dramaserie fra 2008–2014 handler om motorsykkelklubben SAMCRO i den fiktive byen Charming?",
+    "options": [
+      "Mayans M.C.",
+      "Sons of Anarchy",
+      "Justified",
+      "Boardwalk Empire"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzI6MQ=="
+  },
+  {
+    "id": "ftv-ser-173",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komiserie fra 1998–2006 handler om den homofile advokaten Will Truman og interiørdesigneren Grace Adler i New York?",
+    "options": [
+      "Dharma & Greg",
+      "Suddenly Susan",
+      "Will & Grace",
+      "3rd Rock from the Sun"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzM6Mg=="
+  },
+  {
+    "id": "ftv-ser-174",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken TV-serie tar opp igjen historien om rivalene Daniel LaRusso og Johnny Lawrence over 30 år etter «Karate Kid»?",
+    "options": [
+      "Warrior",
+      "Into the Badlands",
+      "Iron Fist",
+      "Cobra Kai"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzQ6Mw=="
+  },
+  {
+    "id": "ftv-ser-175",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk thrillerserie fra 2018 med Richard Madden handler om en krigsveteran som blir livvakt for innenriksministeren?",
+    "options": [
+      "Bodyguard",
+      "The Night Manager",
+      "Vigil",
+      "Luther"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzU6MA=="
+  },
+  {
+    "id": "ftv-gam-151",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært overlevelsesspill fra 2021 av svenske Iron Gate Studio foregår i en norrøn vikingverden?",
+    "options": [
+      "Valheim",
+      "Vikings: Wolves of Midgard",
+      "Northgard",
+      "Jotun"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTE6MA=="
+  },
+  {
+    "id": "ftv-gam-152",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra finske Remedy Entertainment handler om en forfatter som leter etter sin forsvunne kone i byen Bright Falls?",
+    "options": [
+      "Max Payne",
+      "Alan Wake",
+      "Quantum Break",
+      "Control"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTI6MQ=="
+  },
+  {
+    "id": "ftv-gam-153",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket interaktivt dramaspill fra 2018 foregår i en nær fremtid der androider begynner å utvikle egne følelser?",
+    "options": [
+      "Heavy Rain",
+      "Beyond: Two Souls",
+      "Detroit: Become Human",
+      "Deus Ex"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTM6Mg=="
+  },
+  {
+    "id": "ftv-gam-154",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært byggespill fra 2016 lar deg automatisere enorme fabrikker og samlebånd på en fremmed planet?",
+    "options": [
+      "Satisfactory",
+      "RimWorld",
+      "Dyson Sphere Program",
+      "Factorio"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTQ6Mw=="
+  },
+  {
+    "id": "ftv-gam-155",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken bilspillserie fra Ubisoft lar deg kjøre biler, båter og fly i en åpen versjon av USA?",
+    "options": [
+      "The Crew",
+      "Test Drive Unlimited",
+      "Forza Motorsport",
+      "Project CARS"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTU6MA=="
+  },
+  {
+    "id": "ftv-gam-156",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken snikespillserie fra Ubisoft har den hemmelige agenten Sam Fisher i hovedrollen?",
+    "options": [
+      "Syphon Filter",
+      "Splinter Cell",
+      "Ghost Recon",
+      "Watch Dogs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTY6MQ=="
+  },
+  {
+    "id": "ftv-gam-157",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket realistisk middelalderrollespill fra 2018 foregår i Böhmen på begynnelsen av 1400-tallet?",
+    "options": [
+      "Mount & Blade II",
+      "Chivalry 2",
+      "Kingdom Come: Deliverance",
+      "Mordhau"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTc6Mg=="
+  },
+  {
+    "id": "ftv-gam-158",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra 2017 handler om den piktiske krigeren Senua som reiser til Helheim for å redde sjelen til sin døde kjæreste?",
+    "options": [
+      "A Plague Tale",
+      "Ryse: Son of Rome",
+      "GreedFall",
+      "Hellblade: Senua’s Sacrifice"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTg6Mw=="
+  },
+  {
+    "id": "ftv-gam-159",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken kampspillserie fra Bandai Namco har kjente figurer som Jin Kazama, Heihachi og King?",
+    "options": [
+      "Tekken",
+      "Dead or Alive",
+      "Guilty Gear",
+      "King of Fighters"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNTk6MA=="
+  },
+  {
+    "id": "ftv-gam-160",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket samarbeidsspill fra 2023 går ut på å samle skrapmetall på forlatte måner før monstrene tar deg?",
+    "options": [
+      "Content Warning",
+      "Lethal Company",
+      "Deep Rock Galactic",
+      "GTFO"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjA6MQ=="
+  },
+  {
+    "id": "ftv-gam-161",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket romspill fra 2016 av Hello Games lar deg utforske en enorm galakse med over 18 kvintillioner planeter?",
+    "options": [
+      "Elite Dangerous",
+      "Star Citizen",
+      "No Man’s Sky",
+      "Kerbal Space Program"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjE6Mg=="
+  },
+  {
+    "id": "ftv-gam-162",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken romskrekk-spillserie følger ingeniøren Isaac Clarke om bord på romskipet USG Ishimura?",
+    "options": [
+      "System Shock",
+      "Prey",
+      "Alien: Isolation",
+      "Dead Space"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjI6Mw=="
+  },
+  {
+    "id": "ftv-gam-163",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket action-eventyrspill fra 2019 lar deg spille som den unge jedien Cal Kestis?",
+    "options": [
+      "Star Wars Jedi: Fallen Order",
+      "Star Wars Outlaws",
+      "Battlefront II",
+      "The Force Unleashed"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjM6MA=="
+  },
+  {
+    "id": "ftv-gam-164",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket klassisk pek-og-klikk-eventyrspill fra 1990 handler om Guybrush Threepwood som drømmer om å bli sjørøver?",
+    "options": [
+      "Grim Fandango",
+      "The Secret of Monkey Island",
+      "Day of the Tentacle",
+      "Full Throttle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjQ6MQ=="
+  },
+  {
+    "id": "ftv-gam-165",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken storstrategiserie fra svenske Paradox Interactive lar deg styre et middelalderdynasti gjennom generasjoner?",
+    "options": [
+      "Europa Universalis",
+      "Hearts of Iron",
+      "Crusader Kings",
+      "Victoria"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjU6Mg=="
+  },
+  {
+    "id": "ftv-gam-166",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket overlevelsesspill fra 2013 av Klei Entertainment har en håndtegnet, gotisk stil der du må passe på både sult og forstand?",
+    "options": [
+      "Oxygen Not Included",
+      "Project Zomboid",
+      "The Long Dark",
+      "Don’t Starve"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjY6Mw=="
+  },
+  {
+    "id": "ftv-gam-167",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken snike- og actionspillserie fra Arkane Studios lar deg velge mellom å spille som Corvo Attano eller Emily Kaldwin?",
+    "options": [
+      "Dishonored",
+      "Thief",
+      "Deathloop",
+      "Vampyr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjc6MA=="
+  },
+  {
+    "id": "ftv-gam-168",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket overlevelsesspill fra 2024 ble verdenskjent som «Pokémon med skytevåpen»?",
+    "options": [
+      "Temtem",
+      "Palworld",
+      "Cassette Beasts",
+      "Coromon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjg6MQ=="
+  },
+  {
+    "id": "ftv-gam-169",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken arkadebilspillserie fra Criterion Games er kjent for voldsomme krasj og «Takedowns»?",
+    "options": [
+      "FlatOut",
+      "Wreckfest",
+      "Burnout",
+      "Split/Second"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNjk6Mg=="
+  },
+  {
+    "id": "ftv-gam-170",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket spill fra Capcom fra 2018 lar deg jakte på gigantiske drager og dinosauraktige beist alene eller i grupper på fire?",
+    "options": [
+      "Dauntless",
+      "Wild Hearts",
+      "Dragon’s Dogma",
+      "Monster Hunter: World"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzA6Mw=="
+  },
+  {
+    "id": "ftv-gam-171",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært 2D-sandkassespill fra 2011 lar deg grave, bygge baser og kjempe mot mektige sjefer i en pikselverden?",
+    "options": [
+      "Terraria",
+      "Starbound",
+      "Core Keeper",
+      "Necesse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzE6MA=="
+  },
+  {
+    "id": "ftv-gam-172",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket ordløst eventyrspill fra 2012 lar deg gli gjennom en endeløs ørken mot et lysende fjell i det fjerne?",
+    "options": [
+      "Abzû",
+      "Journey",
+      "Flower",
+      "Gris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzI6MQ=="
+  },
+  {
+    "id": "ftv-gam-173",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken actionserie fra Ubisoft foregår i byer som Chicago og San Francisco, der du hacker byens systemer med mobilen?",
+    "options": [
+      "Cyberpunk 2077",
+      "Saints Row",
+      "Watch Dogs",
+      "Sleeping Dogs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzM6Mg=="
+  },
+  {
+    "id": "ftv-gam-174",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter oppfølgeren fra 2020 til plattformspillet «Ori and the Blind Forest»?",
+    "options": [
+      "Ori and the Lost Light",
+      "Ori and the Dark Woods",
+      "Ori and the Spirit Tree",
+      "Ori and the Will of the Wisps"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzQ6Mw=="
+  },
+  {
+    "id": "ftv-gam-175",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket klassisk arkadespill fra 1981 går ut på å hjelpe en liten frosk trygt over en trafikkert vei og en elv?",
+    "options": [
+      "Frogger",
+      "Q*bert",
+      "Dig Dug",
+      "Centipede"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzU6MA=="
+  },
+  {
+    "id": "ftv-kl-176",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken sci-fi-film fra 1995 med Bruce Willis og Brad Pitt handler om en tidsreisende som prøver å stoppe et dødelig virus?",
+    "options": [
+      "12 Monkeys",
+      "Waterworld",
+      "Johnny Mnemonic",
+      "Strange Days"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3Njow"
+  },
+  {
+    "id": "ftv-kl-177",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken juleklassiker fra 1946 med James Stewart handler om George Bailey som får se hvordan verden ville vært uten ham?",
+    "options": [
+      "Mirakelet på Manhattan",
+      "Livet er vidunderlig",
+      "White Christmas",
+      "En julefortelling"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3Nzox"
+  },
+  {
+    "id": "ftv-kl-178",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken sci-fi-film fra 1990 med Arnold Schwarzenegger handler om en bygningsarbeider som får implantert falske minner om en reise til Mars?",
+    "options": [
+      "The Running Man",
+      "RoboCop",
+      "Total Recall",
+      "Predator"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3ODoy"
+  },
+  {
+    "id": "ftv-kl-179",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1967 med Dustin Hoffman handler om den nyutdannede Benjamin Braddock som blir forført av Mrs. Robinson?",
+    "options": [
+      "Midnight Cowboy",
+      "Easy Rider",
+      "Bonnie and Clyde",
+      "Manndomsprøven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE3OToz"
+  },
+  {
+    "id": "ftv-kl-180",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Disney-tegnefilm fra 1973 har en rev i hovedrollen som den kjente fredløse helten fra Sherwood-skogen?",
+    "options": [
+      "Robin Hood",
+      "Mesterdetektiven Basil Mus",
+      "Aristokattene",
+      "Bernard og Bianca"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4MDow"
+  },
+  {
+    "id": "ftv-kl-181",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hva heter den hemmelige etterretningsorganisasjonen som Ethan Hunt jobber for i «Mission: Impossible» (1996)?",
+    "options": [
+      "CIA",
+      "IMF",
+      "MI6",
+      "NSA"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4MTox"
+  },
+  {
+    "id": "ftv-kl-182",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken australsk actionfilm fra 1979 med Mel Gibson foregår i et lovløst fremtidssamfunn preget av bensinmangel og motorsykkelgjenger?",
+    "options": [
+      "Escape from New York",
+      "Death Race 2000",
+      "Mad Max",
+      "Rollerball"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4Mjoy"
+  },
+  {
+    "id": "ftv-kl-183",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller den mistenkte forfatteren Catherine Tramell mot Michael Douglas i thrilleren «Basic Instinct» (1992)?",
+    "options": [
+      "Kim Basinger",
+      "Michelle Pfeiffer",
+      "Demi Moore",
+      "Sharon Stone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4Mzoz"
+  },
+  {
+    "id": "ftv-kl-184",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1980 med Chevy Chase og Bill Murray foregår på en snobbete golfklubb?",
+    "options": [
+      "Caddyshack",
+      "Stripes",
+      "Animal House",
+      "Fletch"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4NDow"
+  },
+  {
+    "id": "ftv-kl-185",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken sci-fi-klassiker fra 1968 med Charlton Heston handler om en astronaut som krasjlander på en planet styrt av intelligente aper?",
+    "options": [
+      "Soylent Green",
+      "Apeplaneten",
+      "Omega Man",
+      "Logans flukt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4NTox"
+  },
+  {
+    "id": "ftv-kl-186",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1994 med Jim Carrey og Jeff Daniels handler om to uintelligente venner som kjører til Aspen med en koffert?",
+    "options": [
+      "Me, Myself & Irene",
+      "Kingpin",
+      "Dum og dummere",
+      "Liar Liar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4Njoy"
+  },
+  {
+    "id": "ftv-kl-187",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken italiensk film fra 1997 av Roberto Benigni handler om en far som bruker humor og fantasi for å skjerme sønnen i en konsentrasjonsleir?",
+    "options": [
+      "Il Postino",
+      "Cinema Paradiso",
+      "Mediterraneo",
+      "Livet er herlig"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4Nzoz"
+  },
+  {
+    "id": "ftv-kl-188",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Oscar-vinnende Vietnamkrig-film fra 1986 av Oliver Stone har Charlie Sheen og Willem Dafoe i hovedrollene?",
+    "options": [
+      "Platoon",
+      "Full Metal Jacket",
+      "Hamburger Hill",
+      "Good Morning, Vietnam"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4ODow"
+  },
+  {
+    "id": "ftv-kl-189",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvem spiller den dødsdømte, men godhjertede kjempen John Coffey i «Den grønne mil» (1999)?",
+    "options": [
+      "Ving Rhames",
+      "Michael Clarke Duncan",
+      "Samuel L. Jackson",
+      "Forest Whitaker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE4OTox"
+  },
+  {
+    "id": "ftv-kl-190",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1953 har Audrey Hepburn som en prinsesse som rømmer fra pliktene sine for én dag i Roma sammen med Gregory Peck?",
+    "options": [
+      "Sabrina",
+      "Charade",
+      "Prinsesse på vift",
+      "My Fair Lady"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5MDoy"
+  },
+  {
+    "id": "ftv-kl-191",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken skrekkfilm fra 1978, regissert av John Carpenter, introduserte den maskerte morderen Michael Myers?",
+    "options": [
+      "Fredag den 13.",
+      "A Nightmare on Elm Street",
+      "Motorsagmassakren",
+      "Halloween"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5MToz"
+  },
+  {
+    "id": "ftv-kl-192",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilket rettssalsdrama fra 1992 med Tom Cruise og Jack Nicholson inneholder den kjente replikken «You can’t handle the truth!»?",
+    "options": [
+      "Et spørsmål om ære",
+      "The Firm",
+      "The Pelican Brief",
+      "Rainmaker"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5Mjow"
+  },
+  {
+    "id": "ftv-kl-193",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken Disney-film fra 1940 kombinerer klassisk orkestermusikk med animasjon, blant annet med Mikke Mus som trollmannens lærling?",
+    "options": [
+      "Pinocchio",
+      "Fantasia",
+      "Bambi",
+      "Snehvit og de syv dvergene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5Mzox"
+  },
+  {
+    "id": "ftv-kl-194",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken actionfilm fra 1982 med Sylvester Stallone introduserte den tidligere Vietnam-veteranen John Rambo?",
+    "options": [
+      "Cobra",
+      "Commando",
+      "First Blood",
+      "Tango & Cash"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5NDoy"
+  },
+  {
+    "id": "ftv-kl-195",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken komedie fra 1984 handler om en politiskole der opptakskravene blir fjernet, med Steve Guttenberg i rollen som Mahoney?",
+    "options": [
+      "Top Secret!",
+      "Hot Shots!",
+      "Spaceballs",
+      "Politiskolen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5NToz"
+  },
+  {
+    "id": "ftv-kl-196",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken film fra 1995 var Pierce Brosnans aller første opptreden som James Bond?",
+    "options": [
+      "GoldenEye",
+      "Tomorrow Never Dies",
+      "The World Is Not Enough",
+      "Die Another Day"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5Njow"
+  },
+  {
+    "id": "ftv-kl-197",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken kontroversiell film fra 1971 av Stanley Kubrick handler om den voldelige ungdommen Alex DeLarge i et fremtidig Storbritannia?",
+    "options": [
+      "Full Metal Jacket",
+      "A Clockwork Orange",
+      "Barry Lyndon",
+      "Eyes Wide Shut"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5Nzox"
+  },
+  {
+    "id": "ftv-kl-198",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken romantisk komedie fra 1995 med Sandra Bullock handler om en billettselger på t-banen som later som hun er forlovet med en mann i koma?",
+    "options": [
+      "Søvnløs i Seattle",
+      "Runaway Bride",
+      "Mens du sov",
+      "The Net"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5ODoy"
+  },
+  {
+    "id": "ftv-kl-199",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken gangsterfilm fra 1987 med Kevin Costner, Sean Connery og Robert De Niro handler om jakten på Al Capone i Chicago?",
+    "options": [
+      "Miller’s Crossing",
+      "Donnie Brasco",
+      "Carlito’s Way",
+      "De ubestikkelige"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTE5OToz"
+  },
+  {
+    "id": "ftv-kl-200",
+    "category": "Film, TV & Spill",
+    "subcategory": "Filmklassikere (før 2000)",
+    "question": "Hvilken ungdomsfilm fra 1999 med Heath Ledger og Julia Stiles er en moderne versjon av Shakespeares «Troll kan temmes»?",
+    "options": [
+      "10 ting jeg hater ved deg",
+      "She’s All That",
+      "Drive Me Crazy",
+      "Never Been Kissed"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWtsLTIwMDow"
+  },
+  {
+    "id": "ftv-ny-176",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilket romantisk drama fra 2004 med Ryan Gosling og Rachel McAdams handler om kjærlighetshistorien mellom Noah og Allie?",
+    "options": [
+      "Dagboken (The Notebook)",
+      "Kjære John",
+      "P.S. I Love You",
+      "A Walk to Remember"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3Njow"
+  },
+  {
+    "id": "ftv-ny-177",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Marvel-film fra 2016 med Benedict Cumberbatch handler om en nevrokirurg som lærer magi etter en bilulykke?",
+    "options": [
+      "Ant-Man",
+      "Doctor Strange",
+      "Shang-Chi",
+      "Eternals"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3Nzox"
+  },
+  {
+    "id": "ftv-ny-178",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2015 ga Brie Larson Oscar for rollen som en mor som lever i fangenskap sammen med sin fem år gamle sønn?",
+    "options": [
+      "Brooklyn",
+      "Wild",
+      "Room",
+      "Short Term 12"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3ODoy"
+  },
+  {
+    "id": "ftv-ny-179",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Disney-animasjonsfilm fra 2012 handler om arkadespillskurken Ralph som drømmer om å bli en helt?",
+    "options": [
+      "Modig",
+      "To på rømmen",
+      "Frost",
+      "Rive-Rolf"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE3OToz"
+  },
+  {
+    "id": "ftv-ny-180",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken sci-fi-thriller fra 2022 av Jordan Peele handler om to søsken på en hesteranch i California som oppdager noe uhyggelig på himmelen?",
+    "options": [
+      "Nope",
+      "Us",
+      "Signs",
+      "Annihilation"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4MDow"
+  },
+  {
+    "id": "ftv-ny-181",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem vant Oscar for beste mannlige hovedrolle som den korrupte politimannen Alonzo Harris i «Training Day» (2001)?",
+    "options": [
+      "Ethan Hawke",
+      "Denzel Washington",
+      "Samuel L. Jackson",
+      "Laurence Fishburne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4MTox"
+  },
+  {
+    "id": "ftv-ny-182",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken britisk film fra 2014 handler om aktivister i London som samler inn penger til streikende gruvearbeidere i Wales i 1984?",
+    "options": [
+      "Suffragette",
+      "Made in Dagenham",
+      "Pride",
+      "Fish Tank"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4Mjoy"
+  },
+  {
+    "id": "ftv-ny-183",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken actionfilm fra 2017 med Ansel Elgort handler om en ung fluktsjåfør som alltid hører på musikk for å overdøve øresus?",
+    "options": [
+      "Drive",
+      "The Transporter",
+      "Need for Speed",
+      "Baby Driver"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4Mzoz"
+  },
+  {
+    "id": "ftv-ny-184",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken komediedramafilm fra 2007 handler om en seksten år gammel jente som blir gravid og finner et ektepar som skal adoptere barnet?",
+    "options": [
+      "Juno",
+      "Little Miss Sunshine",
+      "Lady Bird",
+      "Ghost World"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4NDow"
+  },
+  {
+    "id": "ftv-ny-185",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken animasjonsfilm fra 2010 fra DreamWorks handler om en superskurk med stort blått hode som beseirer sin erkefiende og mister meningen med livet?",
+    "options": [
+      "Grusomme meg",
+      "Megamind",
+      "Monsters vs. Aliens",
+      "Turbo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4NTox"
+  },
+  {
+    "id": "ftv-ny-186",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2020 ga Anthony Hopkins hans andre Oscar for rollen som en eldre mann som rammes av demens?",
+    "options": [
+      "The Two Popes",
+      "Amour",
+      "The Father",
+      "Still Alice"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4Njoy"
+  },
+  {
+    "id": "ftv-ny-187",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Martin Scorsese-film fra 2006 med Leonardo DiCaprio, Matt Damon og Jack Nicholson handler om muldvarper i politiet og mafiaen i Boston?",
+    "options": [
+      "Gangs of New York",
+      "Shutter Island",
+      "The Irishman",
+      "The Departed"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4Nzoz"
+  },
+  {
+    "id": "ftv-ny-188",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken komedie fra 2004 med Will Ferrell handler om den selvgode nyhetsoppleseren Ron Burgundy i San Diego på 1970-tallet?",
+    "options": [
+      "Anchorman",
+      "Step Brothers",
+      "Talladega Nights",
+      "Old School"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4ODow"
+  },
+  {
+    "id": "ftv-ny-189",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Oscar-vinnende film fra 2018 av Alfonso Cuarón skildrer livet til hushjelpen Cleo i Mexico by på begynnelsen av 1970-tallet?",
+    "options": [
+      "Y tu mamá también",
+      "Roma",
+      "Amores Perros",
+      "Bardo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE4OTox"
+  },
+  {
+    "id": "ftv-ny-190",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken intens thriller fra 2019 med Adam Sandler handler om en spillesugen juveler i New York som satser alt på en sjelden opal?",
+    "options": [
+      "Good Time",
+      "Molly’s Game",
+      "Uncut Gems",
+      "Rounders"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5MDoy"
+  },
+  {
+    "id": "ftv-ny-191",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvem spiller eventyreren Lara Croft i «Tomb Raider»-filmen fra 2001?",
+    "options": [
+      "Alicia Vikander",
+      "Milla Jovovich",
+      "Kate Beckinsale",
+      "Angelina Jolie"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5MToz"
+  },
+  {
+    "id": "ftv-ny-192",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2008 med og av Clint Eastwood handler om en gretten Koreakrig-veteran som blir venn med sin unge nabo?",
+    "options": [
+      "Gran Torino",
+      "Million Dollar Baby",
+      "Mystic River",
+      "American Sniper"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5Mjow"
+  },
+  {
+    "id": "ftv-ny-193",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken musikalfilm fra 2012 med Hugh Jackman, Anne Hathaway og Russell Crowe er basert på Victor Hugos berømte roman?",
+    "options": [
+      "The Phantom of the Opera",
+      "Les Misérables",
+      "Sweeney Todd",
+      "Into the Woods"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5Mzox"
+  },
+  {
+    "id": "ftv-ny-194",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken romantisk dramafilm fra 2017 med Timothée Chalamet og Armie Hammer utspiller seg i Nord-Italia sommeren 1983?",
+    "options": [
+      "Moonlight",
+      "Portrait of a Lady on Fire",
+      "Call Me by Your Name",
+      "Past Lives"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5NDoy"
+  },
+  {
+    "id": "ftv-ny-195",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2023 med Paul Giamatti handler om en streng historielærer som må passe på en elev på internatskolen i juleferien?",
+    "options": [
+      "Sideways",
+      "Dead Poets Society",
+      "Wonder Boys",
+      "The Holdovers"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5NToz"
+  },
+  {
+    "id": "ftv-ny-196",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken Oscar-vinnende film fra 2001 med Russell Crowe handler om den geniale matematikeren John Nash?",
+    "options": [
+      "Et vakkert sinn",
+      "Good Will Hunting",
+      "Proof",
+      "Moneyball"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5Njow"
+  },
+  {
+    "id": "ftv-ny-197",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken thriller fra 2014 med Jake Gyllenhaal handler om en mann som filmer ulykker og forbrytelser i Los Angeles om natten?",
+    "options": [
+      "Prisoners",
+      "Nightcrawler",
+      "Zodiac",
+      "Enemy"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5Nzox"
+  },
+  {
+    "id": "ftv-ny-198",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken animasjonsfilm fra 2016 handler om dyr som deltar i en stor sangkonkurranse arrangert av koalaen Buster Moon?",
+    "options": [
+      "Zootropolis",
+      "Happy Feet",
+      "Syng",
+      "Madagaskar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5ODoy"
+  },
+  {
+    "id": "ftv-ny-199",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2011 ga Meryl Streep hennes tredje Oscar for portrettet av statsminister Margaret Thatcher?",
+    "options": [
+      "The Queen",
+      "Florence Foster Jenkins",
+      "August: Osage County",
+      "Jernkvinnen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTE5OToz"
+  },
+  {
+    "id": "ftv-ny-200",
+    "category": "Film, TV & Spill",
+    "subcategory": "Nyere film (2000+)",
+    "question": "Hvilken film fra 2018 med Viggo Mortensen og Mahershala Ali vant Oscar for beste film og handler om en pianist og sjåføren hans på turné i Sørstatene?",
+    "options": [
+      "Green Book",
+      "Hidden Figures",
+      "Moonlight",
+      "12 Years a Slave"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LW55LTIwMDow"
+  },
+  {
+    "id": "ftv-ser-176",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk komiserie fra 2003–2015 hadde Charlie Sheen i hovedrollen som den velstående ungkaren Charlie Harper i Malibu?",
+    "options": [
+      "Two and a Half Men",
+      "The King of Queens",
+      "Everybody Loves Raymond",
+      "Rules of Engagement"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzY6MA=="
+  },
+  {
+    "id": "ftv-ser-177",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk krimserie har Brenda Blethyn i hovedrollen som den skarpe, men uflidde politietterforskeren i Northumberland?",
+    "options": [
+      "Endeavour",
+      "Vera",
+      "Shetland",
+      "Unforgotten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzc6MQ=="
+  },
+  {
+    "id": "ftv-ser-178",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken prisvinnende serie handler om en husmor på 1950-tallet i New York som oppdager at hun har et stort talent for standupkomedie?",
+    "options": [
+      "Hacks",
+      "Mad Men",
+      "The Marvelous Mrs. Maisel",
+      "GLOW"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzg6Mg=="
+  },
+  {
+    "id": "ftv-ser-179",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komediedramaserie fra 1997–2002 med Calista Flockhart følger en ung advokat i Boston med livlig fantasi?",
+    "options": [
+      "Boston Legal",
+      "The Practice",
+      "Felicity",
+      "Ally McBeal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xNzk6Mw=="
+  },
+  {
+    "id": "ftv-ser-180",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken dokumentarserie på Netflix fra 2020 gjorde den eksentriske dyreparkeieren Joe Exotic verdenskjent?",
+    "options": [
+      "Tiger King",
+      "Making a Murderer",
+      "Wild Wild Country",
+      "The Last Dance"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODA6MA=="
+  },
+  {
+    "id": "ftv-ser-181",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken klassisk amerikansk serie fra 1972–1983 handler om et mobilt feltsykehus under Koreakrigen?",
+    "options": [
+      "China Beach",
+      "M*A*S*H",
+      "Hogan’s Heroes",
+      "St. Elsewhere"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODE6MQ=="
+  },
+  {
+    "id": "ftv-ser-182",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk komiserie fra 1990-tallet handler om den snobbete Hyacinth Bucket som insisterer på at navnet uttales «Bouquet»?",
+    "options": [
+      "Vicar of Dibley",
+      "One Foot in the Grave",
+      "Høy på pæra",
+      "Are You Being Served?"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODI6Mg=="
+  },
+  {
+    "id": "ftv-ser-183",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken historisk dramaserie følger krigeren Uhtred av Bebbanburg under vikingtidens kamper om England?",
+    "options": [
+      "Vikings: Valhalla",
+      "Knightfall",
+      "Barbarians",
+      "The Last Kingdom"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODM6Mw=="
+  },
+  {
+    "id": "ftv-ser-184",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken animasjonsserie fra 1990-tallet handler om to genmodifiserte laboratoriemus som prøver å ta over verden hver eneste kveld?",
+    "options": [
+      "Pinky og Brain",
+      "Animaniacs",
+      "Dexter’s Laboratory",
+      "Tom & Jerry"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODQ6MA=="
+  },
+  {
+    "id": "ftv-ser-185",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken politisk satirekomedie på HBO har Julia Louis-Dreyfus i rollen som visepresident Selina Meyer?",
+    "options": [
+      "House of Cards",
+      "Veep",
+      "Scandal",
+      "Alpha House"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODU6MQ=="
+  },
+  {
+    "id": "ftv-ser-186",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken serie handler om sykepleieren Claire Randall som plutselig reiser tilbake i tid til Skottland på 1700-tallet?",
+    "options": [
+      "Poldark",
+      "The Tudors",
+      "Outlander",
+      "Victoria"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODY6Mg=="
+  },
+  {
+    "id": "ftv-ser-187",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk krimserie handler om en FBI-enhet i Quantico som lager psykologiske profiler av seriemordere?",
+    "options": [
+      "CSI",
+      "NCIS",
+      "Without a Trace",
+      "Criminal Minds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODc6Mw=="
+  },
+  {
+    "id": "ftv-ser-188",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komiserie fra 2011–2017 handler om de to unge kvinnene Max og Caroline som jobber på en diner i Brooklyn for å starte cupcake-butikk?",
+    "options": [
+      "2 Broke Girls",
+      "Broad City",
+      "Younger",
+      "Don’t Trust the B---- in Apartment 23"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODg6MA=="
+  },
+  {
+    "id": "ftv-ser-189",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken klassisk sci-fi-serie fra 1966 introduserte kaptein James T. Kirk og Mr. Spock om bord på romskipet Enterprise?",
+    "options": [
+      "Lost in Space",
+      "Star Trek",
+      "Babylon 5",
+      "Space: 1999"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xODk6MQ=="
+  },
+  {
+    "id": "ftv-ser-190",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Marvel-serie fra 2021 på Disney+ handler om Wanda Maximoff og Vision som lever i en merkelig sitcom-virkelighet?",
+    "options": [
+      "Loki",
+      "Moon Knight",
+      "WandaVision",
+      "Ms. Marvel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTA6Mg=="
+  },
+  {
+    "id": "ftv-ser-191",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken advokatserie fra 2009–2016 har Julianna Margulies i hovedrollen som Alicia Florrick?",
+    "options": [
+      "Damages",
+      "How to Get Away with Murder",
+      "Law & Order",
+      "The Good Wife"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTE6Mw=="
+  },
+  {
+    "id": "ftv-ser-192",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken dansk krimserie fra DR har etterforskeren Sarah Lund i sin berømte færøyske strikkegenser i hovedrollen?",
+    "options": [
+      "Forbrytelsen",
+      "Borgen",
+      "Bedrag",
+      "Broen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTI6MA=="
+  },
+  {
+    "id": "ftv-ser-193",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken sci-fi-serie fra 2006–2010 handlet om vanlige mennesker som oppdaget at de hadde superkrefter, med slagordet «Save the cheerleader, save the world»?",
+    "options": [
+      "Misfits",
+      "Heroes",
+      "Sense8",
+      "Alphas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTM6MQ=="
+  },
+  {
+    "id": "ftv-ser-194",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken britisk komiserie følger de to romkameratene Mark Corrigan og Jeremy Usborne i London, fortalt gjennom deres egne tanker?",
+    "options": [
+      "Spaced",
+      "The Inbetweeners",
+      "Peep Show",
+      "Fresh Meat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTQ6Mg=="
+  },
+  {
+    "id": "ftv-ser-195",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken Netflix-serie fra 2022 har Evan Peters i hovedrollen som den beryktede amerikanske seriemorderen Jeffrey Dahmer?",
+    "options": [
+      "You",
+      "Mindhunter",
+      "The Staircase",
+      "Dahmer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTU6Mw=="
+  },
+  {
+    "id": "ftv-ser-196",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken ungdomsserie fra 2003–2007 handler om tenåringen Ryan Atwood som flytter inn hos den velstående Cohen-familien i Newport Beach?",
+    "options": [
+      "The O.C.",
+      "One Tree Hill",
+      "Gossip Girl",
+      "Laguna Beach"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTY6MA=="
+  },
+  {
+    "id": "ftv-ser-197",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken fantasyserie fra 2011–2018 handler om eventyrfigurer som lever uvitende om sin sanne identitet i den lille byen Storybrooke?",
+    "options": [
+      "Grimm",
+      "Once Upon a Time",
+      "Shadowhunters",
+      "Charmed"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTc6MQ=="
+  },
+  {
+    "id": "ftv-ser-198",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komiserie fra 1996–2002 har Michael J. Fox som viseordføreren i New York City?",
+    "options": [
+      "Just Shoot Me!",
+      "NewsRadio",
+      "Spin City",
+      "Mad About You"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTg6Mg=="
+  },
+  {
+    "id": "ftv-ser-199",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken komediedramaserie fra 2014–2019 handler om en ung kvinne i Miami som blir gravid etter en kunstig inseminasjon ved et uhell?",
+    "options": [
+      "Ugly Betty",
+      "Crazy Ex-Girlfriend",
+      "Devious Maids",
+      "Jane the Virgin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0xOTk6Mw=="
+  },
+  {
+    "id": "ftv-ser-200",
+    "category": "Film, TV & Spill",
+    "subcategory": "Serier",
+    "question": "Hvilken amerikansk serie fra 2004–2012 følger husmødrene Susan, Lynette, Bree og Gabrielle i forstaden Wisteria Lane?",
+    "options": [
+      "Frustrerte fruer",
+      "Big Little Lies",
+      "Army Wives",
+      "Mistresses"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LXNlci0yMDA6MA=="
+  },
+  {
+    "id": "ftv-gam-176",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket samarbeids-skytespill fra Valve går ut på at fire overlevende kjemper seg gjennom horder av zombier?",
+    "options": [
+      "Left 4 Dead",
+      "Back 4 Blood",
+      "World War Z",
+      "Killing Floor"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzY6MA=="
+  },
+  {
+    "id": "ftv-gam-177",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken klassisk spillserie fra Konami handler om vampyrjegere fra Belmont-familien?",
+    "options": [
+      "Ghosts ’n Goblins",
+      "Castlevania",
+      "Bloodborne",
+      "Legacy of Kain"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzc6MQ=="
+  },
+  {
+    "id": "ftv-gam-178",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket krevende rollespill fra 2011 av FromSoftware gjorde «You Died»-skjermen berømt over hele spillverdenen?",
+    "options": [
+      "Nioh",
+      "Lords of the Fallen",
+      "Dark Souls",
+      "Mortal Shell"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzg6Mg=="
+  },
+  {
+    "id": "ftv-gam-179",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter den håndholdte spill-PC-en fra Valve som ble lansert i 2022?",
+    "options": [
+      "ROG Ally",
+      "Playdate",
+      "PS Vita",
+      "Steam Deck"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xNzk6Mw=="
+  },
+  {
+    "id": "ftv-gam-180",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket klassisk gåtespill fra 1993 ble et av tidenes første store CD-ROM-spill, der du utforsker en mystisk øy i førsteperson?",
+    "options": [
+      "Myst",
+      "The 7th Guest",
+      "Riven",
+      "Syberia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODA6MA=="
+  },
+  {
+    "id": "ftv-gam-181",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært mobilspill fra 2011 går ut på å løpe gjennom gamle templer mens du blir jaget av demonaper?",
+    "options": [
+      "Minion Rush",
+      "Temple Run",
+      "Sonic Dash",
+      "Canabalt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODE6MQ=="
+  },
+  {
+    "id": "ftv-gam-182",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken skyte- og rollespillserie fra Gearbox Software er kjent for sin tegneserieaktige grafikkstil på planeten Pandora?",
+    "options": [
+      "Rage",
+      "Bulletstorm",
+      "Borderlands",
+      "Destiny"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODI6Mg=="
+  },
+  {
+    "id": "ftv-gam-183",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket sci-fi-rollespill fra 2019 av Obsidian Entertainment foregår i en koloni i verdensrommet styrt av megakorporasjoner?",
+    "options": [
+      "Mass Effect: Andromeda",
+      "Starfield",
+      "Elex",
+      "The Outer Worlds"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODM6Mw=="
+  },
+  {
+    "id": "ftv-gam-184",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken spillkonsoll fra Sony ble lansert i år 2000 og er verdens mest solgte spillkonsoll gjennom tidene?",
+    "options": [
+      "PlayStation 2",
+      "PlayStation 3",
+      "PlayStation 4",
+      "PlayStation Portable"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODQ6MA=="
+  },
+  {
+    "id": "ftv-gam-185",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket skrekkspill fra 2014 lar deg gjemme deg for et ustoppelig romvesen om bord på romstasjonen Sevastopol?",
+    "options": [
+      "SOMA",
+      "Alien: Isolation",
+      "Prey",
+      "Observer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODU6MQ=="
+  },
+  {
+    "id": "ftv-gam-186",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært sandkassespill fra 2006 lar spillere leke fritt med fysikk og bygge egne spillmoduser i Valves Source-motor?",
+    "options": [
+      "Roblox",
+      "Dreams",
+      "Garry’s Mod",
+      "LittleBigPlanet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODY6Mg=="
+  },
+  {
+    "id": "ftv-gam-187",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken strategispillserie fra Sega kombinerer turbasert imperiebygging med enorme sanntidsslag mellom tusenvis av soldater?",
+    "options": [
+      "Age of Wonders",
+      "Stronghold",
+      "Command & Conquer",
+      "Total War"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODc6Mw=="
+  },
+  {
+    "id": "ftv-gam-188",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket stemningsfullt eventyrspill fra 2016 handler om brannvakten Henry som jobber i et utkikkstårn i villmarka i Wyoming?",
+    "options": [
+      "Firewatch",
+      "What Remains of Edith Finch",
+      "Oxenfree",
+      "Kentucky Route Zero"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODg6MA=="
+  },
+  {
+    "id": "ftv-gam-189",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket skytespill fra 1997 til Nintendo 64 er basert på en James Bond-film og revolusjonerte flerspiller på konsoll?",
+    "options": [
+      "Perfect Dark",
+      "GoldenEye 007",
+      "TimeSplitters",
+      "Turok"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xODk6MQ=="
+  },
+  {
+    "id": "ftv-gam-190",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hva heter den siste dimensjonen i «Minecraft», der spilleren møter Ender-dragen?",
+    "options": [
+      "The Nether",
+      "The Aether",
+      "The End",
+      "The Void"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTA6Mg=="
+  },
+  {
+    "id": "ftv-gam-191",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært partyspill-konsept lar spillerne bruke sin egen mobiltelefon som kontroller for å tegne, lyve og svare på spørsmål på TV-skjermen?",
+    "options": [
+      "Buzz!",
+      "SingStar",
+      "Kahoot!",
+      "The Jackbox Party Pack"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTE6Mw=="
+  },
+  {
+    "id": "ftv-gam-192",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken taktisk skytespillserie fra Ubisoft har titler som «Wildlands» og «Breakpoint»?",
+    "options": [
+      "Ghost Recon",
+      "Rainbow Six",
+      "Splinter Cell",
+      "The Division"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTI6MA=="
+  },
+  {
+    "id": "ftv-gam-193",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket grøsserspill fra 2015 handler om åtte ungdommer på en hytte i fjellet der spillerens valg avgjør hvem som overlever natten?",
+    "options": [
+      "The Quarry",
+      "Until Dawn",
+      "Man of Medan",
+      "Alan Wake"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTM6MQ=="
+  },
+  {
+    "id": "ftv-gam-194",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket klassisk arkadespill fra 1982 har en oransje figur med snabel som hopper rundt på en pyramide av kuber for å skifte farge på dem?",
+    "options": [
+      "Dig Dug",
+      "Joust",
+      "Q*bert",
+      "BurgerTime"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTQ6Mg=="
+  },
+  {
+    "id": "ftv-gam-195",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket rollespill fra 2023 er en mørk og utfordrende tolkning av eventyret om Pinocchio i byen Krat?",
+    "options": [
+      "Steelrising",
+      "Thymesia",
+      "Blasphemous",
+      "Lies of P"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTU6Mw=="
+  },
+  {
+    "id": "ftv-gam-196",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket actionspill fra 2018 fra Ubisoft foregår i Hope County i Montana, der du kjemper mot dommedagskulten til Joseph Seed?",
+    "options": [
+      "Far Cry 5",
+      "Just Cause 4",
+      "Homefront",
+      "Days Gone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTY6MA=="
+  },
+  {
+    "id": "ftv-gam-197",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket populært mobilspill fra Supercell er et sanntids strategispill der du bruker kort for å ødelegge motstanderens tårn?",
+    "options": [
+      "Brawl Stars",
+      "Clash Royale",
+      "Boom Beach",
+      "Hay Day"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTc6MQ=="
+  },
+  {
+    "id": "ftv-gam-198",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilken klassisk plattformfigur fra Ubisoft har verken armer eller bein, bare svevende hender, føtter og hode?",
+    "options": [
+      "Crash Bandicoot",
+      "Earthworm Jim",
+      "Rayman",
+      "Klonoa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTg6Mg=="
+  },
+  {
+    "id": "ftv-gam-199",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket zombiespill fra 2011 foregår på den tropiske ferieøya Banoi?",
+    "options": [
+      "Dying Light",
+      "Dead Rising",
+      "State of Decay",
+      "Dead Island"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0xOTk6Mw=="
+  },
+  {
+    "id": "ftv-gam-200",
+    "category": "Film, TV & Spill",
+    "subcategory": "Gaming",
+    "question": "Hvilket overlevelsesspill fra 2017 lar deg temme, trene og ri på dinosaurer på en mystisk øy?",
+    "options": [
+      "ARK: Survival Evolved",
+      "Rust",
+      "Conan Exiles",
+      "Green Hell"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "ZnR2LWdhbS0yMDA6MA=="
   }
 ]

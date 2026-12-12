@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const QUESTIONS_DIR = path.resolve(__dirname, '../src/data/questions');
+const INDEX_PATH = path.resolve(__dirname, '../src/data/categoryIndex.json');
 const sealMode = process.argv.includes('--seal');
 const todayIso = new Date().toISOString().slice(0, 10);
 
@@ -39,6 +40,7 @@ if (files.length === 0) {
 
 const seenIds = new Set();
 const categoryStats = new Map();
+const indexMap = new Map();
 let totalQuestions = 0;
 let totalSealed = 0;
 let errors = 0;
@@ -137,6 +139,16 @@ for (const file of files) {
       if (!categoryStats.has(cat)) categoryStats.set(cat, new Map());
       const subMap = categoryStats.get(cat);
       subMap.set(sub, (subMap.get(sub) ?? 0) + 1);
+
+      if (!indexMap.has(cat)) {
+        indexMap.set(cat, { files: new Set(), subs: new Map() });
+      }
+      const catEntry = indexMap.get(cat);
+      catEntry.files.add(file);
+      if (!catEntry.subs.has(sub)) catEntry.subs.set(sub, []);
+      if (typeof item.id === 'string' && item.id.trim()) {
+        catEntry.subs.get(sub).push(item.id.trim());
+      }
     }
 
     totalQuestions++;
@@ -152,6 +164,20 @@ if (errors > 0) {
   console.error(`\nValidering feilet med ${errors} feil.`);
   process.exit(1);
 }
+
+const categoryIndex = {
+  totalQuestions,
+  categories: [...indexMap.entries()]
+    .sort((a, b) => a[0].localeCompare(b[0], 'nb'))
+    .map(([category, entry]) => ({
+      category,
+      files: [...entry.files].sort(),
+      subcategories: [...entry.subs.entries()]
+        .sort((a, b) => a[0].localeCompare(b[0], 'nb'))
+        .map(([name, ids]) => ({ name, ids })),
+    })),
+};
+fs.writeFileSync(INDEX_PATH, JSON.stringify(categoryIndex) + '\n', 'utf8');
 
 if (sealMode && totalSealed > 0) {
   console.log(`Forseglet ${totalSealed} spørsmål uten å vise fasit.`);

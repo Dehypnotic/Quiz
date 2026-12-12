@@ -6998,5 +6998,4905 @@
     ],
     "addedAt": "2026-11-29",
     "answerToken": "Z2VvLWhsLTEwMDow"
+  },
+  {
+    "id": "geo-land-101",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Finland?",
+    "options": [
+      "Åbo",
+      "Tammerfors",
+      "Helsingfors",
+      "Uleåborg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTAxOjI="
+  },
+  {
+    "id": "geo-land-102",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Bahamas?",
+    "options": [
+      "Nassau",
+      "Kingston",
+      "Bridgetown",
+      "Port of Spain"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTAyOjA="
+  },
+  {
+    "id": "geo-land-103",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Angola?",
+    "options": [
+      "Maputo",
+      "Luanda",
+      "Kinshasa",
+      "Windhoek"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTAzOjE="
+  },
+  {
+    "id": "geo-land-104",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Laos?",
+    "options": [
+      "Phnom Penh",
+      "Yangon",
+      "Hanoi",
+      "Vientiane"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTA0OjM="
+  },
+  {
+    "id": "geo-land-105",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Madagaskar?",
+    "options": [
+      "Antananarivo",
+      "Nairobi",
+      "Maputo",
+      "Port Louis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTA1OjA="
+  },
+  {
+    "id": "geo-land-106",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Libanon?",
+    "options": [
+      "Damaskus",
+      "Beirut",
+      "Amman",
+      "Bagdad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTA2OjE="
+  },
+  {
+    "id": "geo-land-107",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Guatemala?",
+    "options": [
+      "San Salvador",
+      "Tegucigalpa",
+      "Guatemala by",
+      "Managua"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTA3OjI="
+  },
+  {
+    "id": "geo-land-108",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Namibia?",
+    "options": [
+      "Gaborone",
+      "Harare",
+      "Lusaka",
+      "Windhoek"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTA4OjM="
+  },
+  {
+    "id": "geo-land-109",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Montenegro?",
+    "options": [
+      "Podgorica",
+      "Tirana",
+      "Pristina",
+      "Skopje"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTA5OjA="
+  },
+  {
+    "id": "geo-land-110",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Moldova?",
+    "options": [
+      "București",
+      "Chișinău",
+      "Sofia",
+      "Minsk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTEwOjE="
+  },
+  {
+    "id": "geo-land-111",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Belarus (Hviterussland)?",
+    "options": [
+      "Vilnius",
+      "Kyiv",
+      "Minsk",
+      "Riga"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTExOjI="
+  },
+  {
+    "id": "geo-land-112",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Barbados?",
+    "options": [
+      "Nassau",
+      "Castries",
+      "St. George’s",
+      "Bridgetown"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTEyOjM="
+  },
+  {
+    "id": "geo-land-113",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Paraguay?",
+    "options": [
+      "Asunción",
+      "Montevideo",
+      "La Paz",
+      "Sucre"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTEzOjA="
+  },
+  {
+    "id": "geo-land-114",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Zimbabwe?",
+    "options": [
+      "Lusaka",
+      "Harare",
+      "Gaborone",
+      "Maputo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTE0OjE="
+  },
+  {
+    "id": "geo-land-115",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land er verdens nest minste selvstendige stat målt i areal (etter Vatikanstaten)?",
+    "options": [
+      "San Marino",
+      "Liechtenstein",
+      "Monaco",
+      "Andorra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTE1OjI="
+  },
+  {
+    "id": "geo-land-116",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Sør-Amerika er oppkalt etter oppdageren Christofer Columbus?",
+    "options": [
+      "Bolivia",
+      "Ecuador",
+      "Venezuela",
+      "Colombia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTE2OjM="
+  },
+  {
+    "id": "geo-land-117",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket europeisk land er kjent som «Ildens og isens land»?",
+    "options": [
+      "Island",
+      "Norge",
+      "Irland",
+      "Skottland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTE3OjA="
+  },
+  {
+    "id": "geo-land-118",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten New York i USA?",
+    "options": [
+      "New York City",
+      "Albany",
+      "Buffalo",
+      "Rochester"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTE4OjE="
+  },
+  {
+    "id": "geo-land-119",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten California i USA?",
+    "options": [
+      "Los Angeles",
+      "San Francisco",
+      "Sacramento",
+      "San Diego"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTE5OjI="
+  },
+  {
+    "id": "geo-land-120",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land på Den iberiske halvøy grenser kun til Spania?",
+    "options": [
+      "Andorra",
+      "Monaco",
+      "Gibraltar",
+      "Portugal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTIwOjM="
+  },
+  {
+    "id": "geo-land-121",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land ligger helt omsluttet av Sør-Afrika?",
+    "options": [
+      "Lesotho",
+      "Eswatini",
+      "Botswana",
+      "Namibia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTIxOjA="
+  },
+  {
+    "id": "geo-land-122",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land har verdens nordligste hovedstad?",
+    "options": [
+      "Norge",
+      "Island",
+      "Finland",
+      "Russland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTIyOjE="
+  },
+  {
+    "id": "geo-land-123",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket av disse landene i Sør-Amerika har ingen kystlinje?",
+    "options": [
+      "Uruguay",
+      "Ecuador",
+      "Paraguay",
+      "Surinam"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTIzOjI="
+  },
+  {
+    "id": "geo-land-124",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Bahrain?",
+    "options": [
+      "Doha",
+      "Muskat",
+      "Kuwait by",
+      "Manama"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTI0OjM="
+  },
+  {
+    "id": "geo-land-125",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket afrikansk land var tidligere kjent som Gullkysten?",
+    "options": [
+      "Ghana",
+      "Nigeria",
+      "Senegal",
+      "Elfenbenskysten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTI1OjA="
+  },
+  {
+    "id": "geo-bygg-101",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger den berømte operaen «Wiener Staatsoper»?",
+    "options": [
+      "Salzburg",
+      "Wien",
+      "Zürich",
+      "München"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTAxOjE="
+  },
+  {
+    "id": "geo-bygg-102",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte broen i Venezia som forbinder Dogepalasset med et gammelt fengsel?",
+    "options": [
+      "Ponte Vecchio",
+      "Ponte dell’Accademia",
+      "Sukkenes bro",
+      "Ponte della Libertà"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTAyOjI="
+  },
+  {
+    "id": "geo-bygg-103",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den gamle inkabyen Cusco?",
+    "options": [
+      "Bolivia",
+      "Ecuador",
+      "Chile",
+      "Peru"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTAzOjM="
+  },
+  {
+    "id": "geo-bygg-104",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by står den kjente statuen «Den lille havfrue»?",
+    "options": [
+      "København",
+      "Oslo",
+      "Stockholm",
+      "Helsingfors"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTA0OjA="
+  },
+  {
+    "id": "geo-bygg-105",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken amerikansk by ligger skyskraperen «Willis Tower» (tidligere Sears Tower)?",
+    "options": [
+      "New York",
+      "Chicago",
+      "Los Angeles",
+      "Houston"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTA1OjE="
+  },
+  {
+    "id": "geo-bygg-106",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente fornøyelsesparken midt i København som åpnet i 1843?",
+    "options": [
+      "Bakken",
+      "Liseberg",
+      "Tivoli",
+      "Gröna Lund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTA2OjI="
+  },
+  {
+    "id": "geo-bygg-107",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger den berømte konsertsalen «Carnegie Hall»?",
+    "options": [
+      "London",
+      "Boston",
+      "Chicago",
+      "New York"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTA3OjM="
+  },
+  {
+    "id": "geo-bygg-108",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte festningen i London der de britiske kronjuvelene oppbevares?",
+    "options": [
+      "Tower of London",
+      "Windsor Castle",
+      "Hampton Court",
+      "Kensington Palace"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTA4OjA="
+  },
+  {
+    "id": "geo-bygg-109",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken fransk by arrangeres den kjente filmfestivalen i «Palais des Festivals»?",
+    "options": [
+      "Nice",
+      "Cannes",
+      "Marseille",
+      "Lyon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTA5OjE="
+  },
+  {
+    "id": "geo-bygg-110",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det berømte kunstmuseet i New York som er bygget som en hvit spiral, tegnet av Frank Lloyd Wright?",
+    "options": [
+      "MoMA",
+      "Metropolitan Museum",
+      "Guggenheim-museet",
+      "Whitney Museum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTEwOjI="
+  },
+  {
+    "id": "geo-bygg-111",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger ruinene av oldtidsbyen Pompeii?",
+    "options": [
+      "Hellas",
+      "Tyrkia",
+      "Egypt",
+      "Italia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTExOjM="
+  },
+  {
+    "id": "geo-bygg-112",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte gaten i London der den britiske statsministeren bor i nummer 10?",
+    "options": [
+      "Downing Street",
+      "Baker Street",
+      "Fleet Street",
+      "Oxford Street"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTEyOjA="
+  },
+  {
+    "id": "geo-bygg-113",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken tysk by ligger riksdagsbygningen med den kjente glasskuppelen?",
+    "options": [
+      "Frankfurt",
+      "Berlin",
+      "München",
+      "Hamburg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTEzOjE="
+  },
+  {
+    "id": "geo-bygg-114",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det kjente monumentet i Washington D.C. som er formet som en høy, hvit obelisk?",
+    "options": [
+      "Lincoln Memorial",
+      "Jefferson Memorial",
+      "Washington-monumentet",
+      "Capitol"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTE0OjI="
+  },
+  {
+    "id": "geo-bygg-115",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land åpnet verdens aller første Legoland-park i 1968?",
+    "options": [
+      "Sverige",
+      "Tyskland",
+      "Storbritannia",
+      "Danmark"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTE1OjM="
+  },
+  {
+    "id": "geo-bygg-116",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte øya i bukta utenfor San Francisco som tidligere var et beryktet fengsel?",
+    "options": [
+      "Alcatraz",
+      "Ellis Island",
+      "Catalina Island",
+      "Staten Island"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTE2OjA="
+  },
+  {
+    "id": "geo-bygg-117",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger Eremitasjen (Hermitage-museet), et av verdens største kunstmuseer?",
+    "options": [
+      "Moskva",
+      "St. Petersburg",
+      "Kazan",
+      "Warszawa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTE3OjE="
+  },
+  {
+    "id": "geo-bygg-118",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente bronseskulpturen i nærheten av Wall Street i New York som forestiller en okse?",
+    "options": [
+      "Wall Street Bear",
+      "Golden Calf",
+      "Charging Bull",
+      "Iron Horse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTE4OjI="
+  },
+  {
+    "id": "geo-bygg-119",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger gamlebyen Dubrovnik, kjent for sine massive bymurer ved Adriaterhavet?",
+    "options": [
+      "Montenegro",
+      "Hellas",
+      "Italia",
+      "Kroatia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTE5OjM="
+  },
+  {
+    "id": "geo-bygg-120",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte kabareten i Paris som har en rød vindmølle på taket?",
+    "options": [
+      "Moulin Rouge",
+      "Lido",
+      "Crazy Horse",
+      "Folies Bergère"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTIwOjA="
+  },
+  {
+    "id": "geo-bygg-121",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by står «Atomium», det berømte byggverket som forestiller et forstørret jernkrystall?",
+    "options": [
+      "Amsterdam",
+      "Brussel",
+      "Luxembourg",
+      "Zürich"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTIxOjE="
+  },
+  {
+    "id": "geo-bygg-122",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den berømte fjellformasjonen «Preikestolen»?",
+    "options": [
+      "Sverige",
+      "Island",
+      "Norge",
+      "Skottland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTIyOjI="
+  },
+  {
+    "id": "geo-bygg-123",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den røde hengebroen i Lisboa som ofte sammenlignes med Golden Gate Bridge?",
+    "options": [
+      "Vasco da Gama-broen",
+      "Dom Luís I-broen",
+      "Ponte da Arrábida",
+      "25. april-broen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTIzOjM="
+  },
+  {
+    "id": "geo-bygg-124",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger Klippedomen og Al-Aqsa-moskeen?",
+    "options": [
+      "Jerusalem",
+      "Mekka",
+      "Medina",
+      "Damaskus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTI0OjA="
+  },
+  {
+    "id": "geo-bygg-125",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger Pompidou-senteret, som er kjent for at rør og rulletrapper er plassert på utsiden av bygget?",
+    "options": [
+      "London",
+      "Paris",
+      "Berlin",
+      "Madrid"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTI1OjE="
+  },
+  {
+    "id": "geo-nat-101",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket hav er verdens tredje største verdenshav?",
+    "options": [
+      "Atlanterhavet",
+      "Polhavet",
+      "Det indiske hav",
+      "Sørishavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDE6Mg=="
+  },
+  {
+    "id": "geo-nat-102",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter elven som renner gjennom Lisboa og ut i Atlanterhavet?",
+    "options": [
+      "Douro",
+      "Ebro",
+      "Guadalquivir",
+      "Tajo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDI6Mw=="
+  },
+  {
+    "id": "geo-nat-103",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken øy er verdens nest største øy etter Grønland?",
+    "options": [
+      "Ny-Guinea",
+      "Borneo",
+      "Madagaskar",
+      "Sumatra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDM6MA=="
+  },
+  {
+    "id": "geo-nat-104",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter fjellkjeden i Nord-Afrika som strekker seg gjennom Marokko, Algerie og Tunisia?",
+    "options": [
+      "Drakensberg",
+      "Atlasfjellene",
+      "Taurusfjellene",
+      "Kaukasus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDQ6MQ=="
+  },
+  {
+    "id": "geo-nat-105",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Warszawa i Polen?",
+    "options": [
+      "Oder",
+      "Elbe",
+      "Wisła",
+      "Dnepr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDU6Mg=="
+  },
+  {
+    "id": "geo-nat-106",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter havområdet som ligger mellom Storbritannia og Irland?",
+    "options": [
+      "Nordsjøen",
+      "Keltiske hav",
+      "Den engelske kanal",
+      "Irskesjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDY6Mw=="
+  },
+  {
+    "id": "geo-nat-107",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken spansk øygruppe ligger i Atlanterhavet utenfor kysten av Marokko?",
+    "options": [
+      "Kanariøyene",
+      "Azorene",
+      "Madeira",
+      "Balearene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDc6MA=="
+  },
+  {
+    "id": "geo-nat-108",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter sundet som skiller øyene Sumatra og Java i Indonesia?",
+    "options": [
+      "Malakkastredet",
+      "Sundastredet",
+      "Torresstredet",
+      "Hormuzstredet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDg6MQ=="
+  },
+  {
+    "id": "geo-nat-109",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den kystnære ørkenen i Namibia som er kjent for sine høye, røde sanddyner?",
+    "options": [
+      "Kalahari",
+      "Sahara",
+      "Namibørkenen",
+      "Atacama"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMDk6Mg=="
+  },
+  {
+    "id": "geo-nat-110",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken vulkan på Island hadde et stort utbrudd i 2010 som stanset mye av flytrafikken i Europa?",
+    "options": [
+      "Hekla",
+      "Katla",
+      "Askja",
+      "Eyjafjallajökull"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTA6Mw=="
+  },
+  {
+    "id": "geo-nat-111",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter det strategisk viktige stredet mellom Iran og Oman?",
+    "options": [
+      "Hormuzstredet",
+      "Gibraltarstredet",
+      "Bosporos",
+      "Bab el-Mandeb"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTE6MA=="
+  },
+  {
+    "id": "geo-nat-112",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken italiensk øy ligger rett sør for Korsika i Middelhavet?",
+    "options": [
+      "Sicilia",
+      "Sardinia",
+      "Elba",
+      "Capri"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTI6MQ=="
+  },
+  {
+    "id": "geo-nat-113",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken innsjø i Afrika er verdens nest dypeste innsjø etter Bajkalsjøen?",
+    "options": [
+      "Victoriasjøen",
+      "Malawisjøen",
+      "Tanganyikasjøen",
+      "Tsjadsjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTM6Mg=="
+  },
+  {
+    "id": "geo-nat-114",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store elven i India som regnes som hellig i hinduismen?",
+    "options": [
+      "Indus",
+      "Brahmaputra",
+      "Yamuna",
+      "Ganges"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTQ6Mw=="
+  },
+  {
+    "id": "geo-nat-115",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva kalles halvøya i Sørvest-Europa der Spania og Portugal ligger?",
+    "options": [
+      "Den iberiske halvøy",
+      "Balkanhalvøya",
+      "Den apenninske halvøy",
+      "Jylland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTU6MA=="
+  },
+  {
+    "id": "geo-nat-116",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter det kjente, pyramideformede fjellet på grensen mellom Sveits og Italia?",
+    "options": [
+      "Mont Blanc",
+      "Matterhorn",
+      "Eiger",
+      "Monte Rosa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTY6MQ=="
+  },
+  {
+    "id": "geo-nat-117",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom USAs hovedstad Washington D.C.?",
+    "options": [
+      "Hudson",
+      "Delaware",
+      "Potomac",
+      "Ohio"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTc6Mg=="
+  },
+  {
+    "id": "geo-nat-118",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den største av de japanske øyene, der blant annet Tokyo ligger?",
+    "options": [
+      "Hokkaido",
+      "Kyushu",
+      "Shikoku",
+      "Honshu"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTg6Mw=="
+  },
+  {
+    "id": "geo-nat-119",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket hav ligger mellom Hellas og Tyrkia?",
+    "options": [
+      "Egeerhavet",
+      "Adriaterhavet",
+      "Svartehavet",
+      "Det joniske hav"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMTk6MA=="
+  },
+  {
+    "id": "geo-nat-120",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter øygruppen i Nord-Atlanterhavet som ligger mellom Island og Skottland, og er et selvstyrt område under Danmark?",
+    "options": [
+      "Shetland",
+      "Færøyene",
+      "Orknøyene",
+      "Svalbard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjA6MQ=="
+  },
+  {
+    "id": "geo-nat-121",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom St. Petersburg og ut i Finskebukta?",
+    "options": [
+      "Volga",
+      "Dnepr",
+      "Neva",
+      "Ob"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjE6Mg=="
+  },
+  {
+    "id": "geo-nat-122",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den kjente nasjonalparken i Sør-Afrika som er et av verdens største viltreservater?",
+    "options": [
+      "Serengeti",
+      "Etosha",
+      "Chobe",
+      "Kruger nasjonalpark"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjI6Mw=="
+  },
+  {
+    "id": "geo-nat-123",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket sund i Istanbul skiller den europeiske og den asiatiske delen av Tyrkia?",
+    "options": [
+      "Bosporos",
+      "Dardanellene",
+      "Gibraltarstredet",
+      "Kertsjstredet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjM6MA=="
+  },
+  {
+    "id": "geo-nat-124",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken stor elv i Sør-Amerika danner store deler av grensen mellom Brasil og Paraguay?",
+    "options": [
+      "Orinoco",
+      "Paraná",
+      "São Francisco",
+      "Magdalena"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjQ6MQ=="
+  },
+  {
+    "id": "geo-nat-125",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den enorme bukta i Nord-Canada som er nesten helt omsluttet av land?",
+    "options": [
+      "Baffinbukta",
+      "St. Lawrence-bukta",
+      "Hudsonbukta",
+      "Ungavabukta"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjU6Mg=="
+  },
+  {
+    "id": "geo-flagg-101",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Sverige?",
+    "options": [
+      "Svensk euro",
+      "Svensk mark",
+      "Svensk daler",
+      "Svensk krone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwMToz"
+  },
+  {
+    "id": "geo-flagg-102",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land har et flagg med en hvit stjerne på blå bakgrunn i øverste venstre hjørne, og én hvit og én rød horisontal stripe?",
+    "options": [
+      "Chile",
+      "Cuba",
+      "Panama",
+      "Costa Rica"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwMjow"
+  },
+  {
+    "id": "geo-flagg-103",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter det offisielle arbeidsspråket i Etiopia?",
+    "options": [
+      "Swahili",
+      "Amharisk",
+      "Arabisk",
+      "Fransk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwMzox"
+  },
+  {
+    "id": "geo-flagg-104",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Jordan?",
+    "options": [
+      "Jordansk dirham",
+      "Jordansk riyal",
+      "Jordansk dinar",
+      "Jordansk pund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwNDoy"
+  },
+  {
+    "id": "geo-flagg-105",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket europeisk land har et flagg med tre horisontale striper i blått, svart og hvitt?",
+    "options": [
+      "Latvia",
+      "Litauen",
+      "Finland",
+      "Estland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwNToz"
+  },
+  {
+    "id": "geo-flagg-106",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk snakkes av flest mennesker i Belgia (rundt 60 prosent av befolkningen)?",
+    "options": [
+      "Nederlandsk",
+      "Fransk",
+      "Tysk",
+      "Engelsk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwNjow"
+  },
+  {
+    "id": "geo-flagg-107",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Irak?",
+    "options": [
+      "Irakisk rial",
+      "Irakisk dinar",
+      "Irakisk pund",
+      "Irakisk dirham"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwNzox"
+  },
+  {
+    "id": "geo-flagg-108",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land i Afrika har et flagg med et grønt Y-formet bånd og seks ulike farger?",
+    "options": [
+      "Kenya",
+      "Nigeria",
+      "Sør-Afrika",
+      "Mosambik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwODoy"
+  },
+  {
+    "id": "geo-flagg-109",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Iran?",
+    "options": [
+      "Iransk dinar",
+      "Iransk lira",
+      "Iransk manat",
+      "Iransk rial"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEwOToz"
+  },
+  {
+    "id": "geo-flagg-110",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk er det eneste offisielle språket i lilleputtstaten Andorra?",
+    "options": [
+      "Katalansk",
+      "Spansk",
+      "Fransk",
+      "Portugisisk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExMDow"
+  },
+  {
+    "id": "geo-flagg-111",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Tunisia?",
+    "options": [
+      "Tunisisk dirham",
+      "Tunisisk dinar",
+      "Tunisisk franc",
+      "Tunisisk pund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExMTox"
+  },
+  {
+    "id": "geo-flagg-112",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket europeisk land har et flagg med tre vertikale striper i blått, gult og rødt (nesten identisk med Tsjads flagg)?",
+    "options": [
+      "Moldova",
+      "Andorra",
+      "Romania",
+      "Armenia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExMjoy"
+  },
+  {
+    "id": "geo-flagg-113",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk er offisielt på Kapp Verde og i Guinea-Bissau?",
+    "options": [
+      "Fransk",
+      "Spansk",
+      "Engelsk",
+      "Portugisisk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExMzoz"
+  },
+  {
+    "id": "geo-flagg-114",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Georgia?",
+    "options": [
+      "Lari",
+      "Manat",
+      "Dram",
+      "Som"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExNDow"
+  },
+  {
+    "id": "geo-flagg-115",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket nordisk land har et rødt flagg med et blått kors med hvit kant?",
+    "options": [
+      "Island",
+      "Norge",
+      "Færøyene",
+      "Danmark"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExNTox"
+  },
+  {
+    "id": "geo-flagg-116",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Kambodsja?",
+    "options": [
+      "Kip",
+      "Kyat",
+      "Riel",
+      "Baht"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExNjoy"
+  },
+  {
+    "id": "geo-flagg-117",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land har et flagg med en gul sol med åtte stråler på rød bakgrunn?",
+    "options": [
+      "Montenegro",
+      "Albania",
+      "Kirgisistan",
+      "Nord-Makedonia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExNzoz"
+  },
+  {
+    "id": "geo-flagg-118",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk er offisielt i Canada i tillegg til engelsk?",
+    "options": [
+      "Fransk",
+      "Spansk",
+      "Tysk",
+      "Mandarin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExODow"
+  },
+  {
+    "id": "geo-flagg-119",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Etiopia?",
+    "options": [
+      "Shilling",
+      "Birr",
+      "Kwacha",
+      "Rand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTExOTox"
+  },
+  {
+    "id": "geo-flagg-120",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land har et flagg med en svart dobbeltørn på rød bakgrunn?",
+    "options": [
+      "Serbia",
+      "Montenegro",
+      "Albania",
+      "Østerrike"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyMDoy"
+  },
+  {
+    "id": "geo-flagg-121",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter den nasjonale valutaen i Panama (ved siden av amerikansk dollar)?",
+    "options": [
+      "Colón",
+      "Quetzal",
+      "Lempira",
+      "Balboa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyMToz"
+  },
+  {
+    "id": "geo-flagg-122",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk er offisielt på Filippinene ved siden av engelsk?",
+    "options": [
+      "Filippinsk (tagalog)",
+      "Malayisk",
+      "Indonesisk",
+      "Spansk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyMjow"
+  },
+  {
+    "id": "geo-flagg-123",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Myanmar?",
+    "options": [
+      "Baht",
+      "Kyat",
+      "Kip",
+      "Dong"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyMzox"
+  },
+  {
+    "id": "geo-flagg-124",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land har et flagg med en grønn femtakket stjerne midt på en rød bakgrunn?",
+    "options": [
+      "Tunisia",
+      "Algerie",
+      "Marokko",
+      "Tyrkia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyNDoy"
+  },
+  {
+    "id": "geo-flagg-125",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen på Jamaica?",
+    "options": [
+      "Amerikansk dollar",
+      "Jamaicansk pund",
+      "Karibisk peso",
+      "Jamaicansk dollar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyNToz"
+  },
+  {
+    "id": "geo-land-126",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Liechtenstein?",
+    "options": [
+      "Vaduz",
+      "Schaan",
+      "Bern",
+      "Zürich"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTI2OjA="
+  },
+  {
+    "id": "geo-land-127",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Bhutan?",
+    "options": [
+      "Kathmandu",
+      "Thimphu",
+      "Paro",
+      "Dhaka"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTI3OjE="
+  },
+  {
+    "id": "geo-land-128",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Maldivene?",
+    "options": [
+      "Colombo",
+      "Victoria",
+      "Malé",
+      "Port Louis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTI4OjI="
+  },
+  {
+    "id": "geo-land-129",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Nord-Korea?",
+    "options": [
+      "Seoul",
+      "Busan",
+      "Ulaanbaatar",
+      "Pyongyang"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTI5OjM="
+  },
+  {
+    "id": "geo-land-130",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Syria?",
+    "options": [
+      "Damaskus",
+      "Beirut",
+      "Amman",
+      "Bagdad"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTMwOjA="
+  },
+  {
+    "id": "geo-land-131",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Botswana?",
+    "options": [
+      "Windhoek",
+      "Gaborone",
+      "Lusaka",
+      "Harare"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTMxOjE="
+  },
+  {
+    "id": "geo-land-132",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Zambia?",
+    "options": [
+      "Harare",
+      "Maputo",
+      "Lusaka",
+      "Lilongwe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTMyOjI="
+  },
+  {
+    "id": "geo-land-133",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Mosambik?",
+    "options": [
+      "Luanda",
+      "Beira",
+      "Nairobi",
+      "Maputo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTMzOjM="
+  },
+  {
+    "id": "geo-land-134",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Uganda?",
+    "options": [
+      "Kampala",
+      "Kigali",
+      "Dodoma",
+      "Addis Abeba"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTM0OjA="
+  },
+  {
+    "id": "geo-land-135",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Rwanda?",
+    "options": [
+      "Kampala",
+      "Kigali",
+      "Bujumbura",
+      "Kinshasa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTM1OjE="
+  },
+  {
+    "id": "geo-land-136",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Libya?",
+    "options": [
+      "Tunis",
+      "Alger",
+      "Tripoli",
+      "Khartoum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTM2OjI="
+  },
+  {
+    "id": "geo-land-137",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Sudan?",
+    "options": [
+      "Juba",
+      "Asmara",
+      "Kairo",
+      "Khartoum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTM3OjM="
+  },
+  {
+    "id": "geo-land-138",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Honduras?",
+    "options": [
+      "Tegucigalpa",
+      "Managua",
+      "San Salvador",
+      "Belmopan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTM4OjA="
+  },
+  {
+    "id": "geo-land-139",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Nicaragua?",
+    "options": [
+      "San José",
+      "Managua",
+      "Guatemala by",
+      "Tegucigalpa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTM5OjE="
+  },
+  {
+    "id": "geo-land-140",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Haiti?",
+    "options": [
+      "Santo Domingo",
+      "Kingston",
+      "Port-au-Prince",
+      "Havanna"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQwOjI="
+  },
+  {
+    "id": "geo-land-141",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Papua Ny-Guinea?",
+    "options": [
+      "Suva",
+      "Apia",
+      "Honiara",
+      "Port Moresby"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQxOjM="
+  },
+  {
+    "id": "geo-land-142",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten Texas i USA?",
+    "options": [
+      "Austin",
+      "Houston",
+      "Dallas",
+      "San Antonio"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQyOjA="
+  },
+  {
+    "id": "geo-land-143",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten Florida i USA?",
+    "options": [
+      "Miami",
+      "Tallahassee",
+      "Orlando",
+      "Tampa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQzOjE="
+  },
+  {
+    "id": "geo-land-144",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken delstat i USA er størst målt i areal?",
+    "options": [
+      "Texas",
+      "California",
+      "Alaska",
+      "Montana"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQ0OjI="
+  },
+  {
+    "id": "geo-land-145",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken delstat i USA er minst målt i areal?",
+    "options": [
+      "Delaware",
+      "Connecticut",
+      "Hawaii",
+      "Rhode Island"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQ1OjM="
+  },
+  {
+    "id": "geo-land-146",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Sør-Amerika er oppkalt etter frigjøringshelten Simón Bolívar?",
+    "options": [
+      "Bolivia",
+      "Venezuela",
+      "Colombia",
+      "Ecuador"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQ2OjA="
+  },
+  {
+    "id": "geo-land-147",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Europa er kjent som «Smaragdøya» på grunn av sitt grønne landskap?",
+    "options": [
+      "Skottland",
+      "Irland",
+      "Island",
+      "Wales"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQ3OjE="
+  },
+  {
+    "id": "geo-land-148",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land er kjent som «Regnbuenasjonen»?",
+    "options": [
+      "Brasil",
+      "India",
+      "Sør-Afrika",
+      "Australia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQ4OjI="
+  },
+  {
+    "id": "geo-land-149",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land har flest øyer i verden (over 260 000 øyer)?",
+    "options": [
+      "Indonesia",
+      "Finland",
+      "Canada",
+      "Sverige"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTQ5OjM="
+  },
+  {
+    "id": "geo-land-150",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land er verdens største innlandsstat (land uten kystlinje) målt i areal?",
+    "options": [
+      "Kasakhstan",
+      "Mongolia",
+      "Tsjad",
+      "Bolivia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTUwOjA="
+  },
+  {
+    "id": "geo-bygg-126",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger den kjente plassen «Piazza San Marco» (Markusplassen)?",
+    "options": [
+      "Firenze",
+      "Venezia",
+      "Roma",
+      "Milano"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTI2OjE="
+  },
+  {
+    "id": "geo-bygg-127",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger det berømte kunstmuseet «Orsay-museet» (Musée d’Orsay), som er bygget i en gammel togstasjon?",
+    "options": [
+      "London",
+      "Brussel",
+      "Paris",
+      "Lyon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTI3OjI="
+  },
+  {
+    "id": "geo-bygg-128",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den bilfrie fjellandsbyen Zermatt, ved foten av Matterhorn?",
+    "options": [
+      "Østerrike",
+      "Italia",
+      "Frankrike",
+      "Sveits"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTI4OjM="
+  },
+  {
+    "id": "geo-bygg-129",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente konsert- og idrettsarenaen på Manhattan i New York som ligger rett over Pennsylvania Station?",
+    "options": [
+      "Madison Square Garden",
+      "Barclays Center",
+      "Radio City Music Hall",
+      "Carnegie Hall"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTI5OjA="
+  },
+  {
+    "id": "geo-bygg-130",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte italienske øya utenfor Napoli som er kjent for «Den blå grotte»?",
+    "options": [
+      "Ischia",
+      "Capri",
+      "Elba",
+      "Sardinia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTMwOjE="
+  },
+  {
+    "id": "geo-bygg-131",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken svensk by ligger fornøyelsesparken «Liseberg»?",
+    "options": [
+      "Malmö",
+      "Stockholm",
+      "Gøteborg",
+      "Uppsala"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTMxOjI="
+  },
+  {
+    "id": "geo-bygg-132",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det berømte kongelige slottet rett vest for London som fortsatt brukes av den britiske kongefamilien?",
+    "options": [
+      "Balmoral Castle",
+      "Hampton Court",
+      "Sandringham House",
+      "Windsor Castle"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTMyOjM="
+  },
+  {
+    "id": "geo-bygg-133",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den berømte saltørkenen «Salar de Uyuni», verdens største saltslette?",
+    "options": [
+      "Bolivia",
+      "Chile",
+      "Peru",
+      "Argentina"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTMzOjA="
+  },
+  {
+    "id": "geo-bygg-134",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte klippen i Rio de Janeiro som man kan ta taubane opp til?",
+    "options": [
+      "Table Mountain",
+      "Sukkertoppen",
+      "Kapp Horn",
+      "El Peñón"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTM0OjE="
+  },
+  {
+    "id": "geo-bygg-135",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger «Table Mountain» (Taffelberget)?",
+    "options": [
+      "Johannesburg",
+      "Durban",
+      "Cape Town",
+      "Windhoek"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTM1OjI="
+  },
+  {
+    "id": "geo-bygg-136",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger det berømte og travle fotgjengerfeltet «Shibuya Crossing»?",
+    "options": [
+      "Seoul",
+      "Osaka",
+      "Hongkong",
+      "Tokyo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTM2OjM="
+  },
+  {
+    "id": "geo-bygg-137",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hvor ligger den berømte ferieøya «Bora Bora», kjent for bungalower på påler i turkist vann?",
+    "options": [
+      "Fransk Polynesia",
+      "Fiji",
+      "Maldivene",
+      "Seychellene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTM3OjA="
+  },
+  {
+    "id": "geo-bygg-138",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente skyskraperen på Manhattan som har en karakteristisk trekantet form (som et strykejern)?",
+    "options": [
+      "Chrysler Building",
+      "Flatiron Building",
+      "Woolworth Building",
+      "One World Trade Center"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTM4OjE="
+  },
+  {
+    "id": "geo-bygg-139",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger den kjente bulevarden «Unter den Linden»?",
+    "options": [
+      "Wien",
+      "München",
+      "Berlin",
+      "Hamburg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTM5OjI="
+  },
+  {
+    "id": "geo-bygg-140",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det kjente museet i London som huser Rosettasteinen og skulpturer fra Parthenon?",
+    "options": [
+      "National Gallery",
+      "Tate Modern",
+      "Victoria and Albert Museum",
+      "British Museum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQwOjM="
+  },
+  {
+    "id": "geo-bygg-141",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den berømte antikke ruinbyen «Efesos»?",
+    "options": [
+      "Tyrkia",
+      "Hellas",
+      "Jordan",
+      "Egypt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQxOjA="
+  },
+  {
+    "id": "geo-bygg-142",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hvilken gresk øy i Kykladene (utenom Santorini) er verdenskjent for sine hvite vindmøller og sitt travle uteliv?",
+    "options": [
+      "Korfu",
+      "Mykonos",
+      "Rhodos",
+      "Kreta"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQyOjE="
+  },
+  {
+    "id": "geo-bygg-143",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken norsk by ligger Nidarosdomen?",
+    "options": [
+      "Oslo",
+      "Bergen",
+      "Trondheim",
+      "Stavanger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQzOjI="
+  },
+  {
+    "id": "geo-bygg-144",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det berømte monumentet i Paris der kjente franskmenn som Marie Curie og Victor Hugo er gravlagt?",
+    "options": [
+      "Invalidekirken",
+      "Sacré-Cœur",
+      "Madeleine-kirken",
+      "Panthéon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQ0OjM="
+  },
+  {
+    "id": "geo-bygg-145",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger Holmenkollbakken?",
+    "options": [
+      "Oslo",
+      "Lillehammer",
+      "Trondheim",
+      "Tromsø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQ1OjA="
+  },
+  {
+    "id": "geo-bygg-146",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente strandpromenaden i Nice i Frankrike?",
+    "options": [
+      "La Croisette",
+      "Promenade des Anglais",
+      "Champs-Élysées",
+      "La Rambla"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQ2OjE="
+  },
+  {
+    "id": "geo-bygg-147",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den berømte togstasjonen «Grand Central Terminal»?",
+    "options": [
+      "Storbritannia",
+      "Canada",
+      "USA",
+      "Frankrike"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQ3OjI="
+  },
+  {
+    "id": "geo-bygg-148",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger det kjente museet «Tate Modern», som holder til i et gammelt kraftverk?",
+    "options": [
+      "New York",
+      "Manchester",
+      "Berlin",
+      "London"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQ4OjM="
+  },
+  {
+    "id": "geo-bygg-149",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente nasjonalparken i California som er berømt for granittklippen El Capitan og gigantiske sequoia-trær?",
+    "options": [
+      "Yosemite",
+      "Yellowstone",
+      "Grand Canyon",
+      "Zion"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTQ5OjA="
+  },
+  {
+    "id": "geo-bygg-150",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken spansk hovedstad ligger den berømte plassen «Plaza Mayor»?",
+    "options": [
+      "Barcelona",
+      "Madrid",
+      "Sevilla",
+      "Valencia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTUwOjE="
+  },
+  {
+    "id": "geo-nat-126",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Firenze i Italia?",
+    "options": [
+      "Tiber",
+      "Po",
+      "Arno",
+      "Adige"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjY6Mg=="
+  },
+  {
+    "id": "geo-nat-127",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den største øya i Danmark (når man ser bort fra Grønland)?",
+    "options": [
+      "Fyn",
+      "Bornholm",
+      "Lolland",
+      "Sjælland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjc6Mw=="
+  },
+  {
+    "id": "geo-nat-128",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket fjell er Sveriges høyeste?",
+    "options": [
+      "Kebnekaise",
+      "Sarektjåkkå",
+      "Helags",
+      "Åreskutan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjg6MA=="
+  },
+  {
+    "id": "geo-nat-129",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken innsjø i Russland nær Finland er Europas største målt i overflateareal?",
+    "options": [
+      "Onega",
+      "Ladoga",
+      "Vänern",
+      "Peipus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMjk6MQ=="
+  },
+  {
+    "id": "geo-nat-130",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den største innsjøen i Sverige?",
+    "options": [
+      "Vättern",
+      "Mälaren",
+      "Vänern",
+      "Siljan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzA6Mg=="
+  },
+  {
+    "id": "geo-nat-131",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket hav ligger mellom Koreahalvøya og Kina?",
+    "options": [
+      "Japanhavet",
+      "Østkinahavet",
+      "Sørkinahavet",
+      "Gulehavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzE6Mw=="
+  },
+  {
+    "id": "geo-nat-132",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den portugisiske øygruppen i Atlanterhavet som er berømt for sin søte vin og milde klima?",
+    "options": [
+      "Madeira",
+      "Kanariøyene",
+      "Azorene",
+      "Kapp Verde"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzI6MA=="
+  },
+  {
+    "id": "geo-nat-133",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Lyon i Frankrike før den munner ut i Middelhavet?",
+    "options": [
+      "Seinen",
+      "Rhône",
+      "Loire",
+      "Garonne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzM6MQ=="
+  },
+  {
+    "id": "geo-nat-134",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den største øya på det norske fastlandet (utenom Svalbard)?",
+    "options": [
+      "Senja",
+      "Langøya",
+      "Hinnøya",
+      "Hitra"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzQ6Mg=="
+  },
+  {
+    "id": "geo-nat-135",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Norges største innsjø målt i areal?",
+    "options": [
+      "Røssvatnet",
+      "Femunden",
+      "Tyrifjorden",
+      "Mjøsa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzU6Mw=="
+  },
+  {
+    "id": "geo-nat-136",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken berømt vulkan i Indonesia hadde et enormt utbrudd i 1883 som skapte en av historiens kraftigste lyder?",
+    "options": [
+      "Krakatau",
+      "Merapi",
+      "Bromo",
+      "Tambora"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzY6MA=="
+  },
+  {
+    "id": "geo-nat-137",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store halvøya i Mexico som skiller Mexicogolfen fra Det karibiske hav?",
+    "options": [
+      "Baja California",
+      "Yucatán-halvøya",
+      "Florida",
+      "Labrador"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzc6MQ=="
+  },
+  {
+    "id": "geo-nat-138",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken øy i Sørøst-Asia deles mellom de tre landene Indonesia, Malaysia og Brunei?",
+    "options": [
+      "Sumatra",
+      "Java",
+      "Borneo",
+      "Sulawesi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzg6Mg=="
+  },
+  {
+    "id": "geo-nat-139",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken øy er den største av De britiske øyer?",
+    "options": [
+      "Irland",
+      "Isle of Man",
+      "Skye",
+      "Storbritannia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xMzk6Mw=="
+  },
+  {
+    "id": "geo-nat-140",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter havområdet som ligger mellom Australia og New Zealand?",
+    "options": [
+      "Tasmanhavet",
+      "Korallhavet",
+      "Timorhavet",
+      "Arafurahavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDA6MA=="
+  },
+  {
+    "id": "geo-nat-141",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv i Afrika danner Victoriafallene på grensen mellom Zambia og Zimbabwe?",
+    "options": [
+      "Kongoelven",
+      "Zambezi",
+      "Niger",
+      "Limpopo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDE6MQ=="
+  },
+  {
+    "id": "geo-nat-142",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv er Afrikas nest lengste elv (etter Nilen) og verdens nest mest vannrike?",
+    "options": [
+      "Zambezi",
+      "Niger",
+      "Kongoelven",
+      "Oranje"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDI6Mg=="
+  },
+  {
+    "id": "geo-nat-143",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket fjell i Skottland er Storbritannias høyeste?",
+    "options": [
+      "Snowdon",
+      "Scafell Pike",
+      "Cairngorm",
+      "Ben Nevis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDM6Mw=="
+  },
+  {
+    "id": "geo-nat-144",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter fjellkjeden som strekker seg nedover gjennom hele den italienske halvøya?",
+    "options": [
+      "Apenninene",
+      "Alpene",
+      "Dolomittene",
+      "Pyreneene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDQ6MA=="
+  },
+  {
+    "id": "geo-nat-145",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken stor elv renner gjennom Nord-Italia og ut i Adriaterhavet?",
+    "options": [
+      "Tiber",
+      "Po",
+      "Arno",
+      "Adige"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDU6MQ=="
+  },
+  {
+    "id": "geo-nat-146",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den vulkanske halvøya helt øst i Russland som strekker seg ut i Stillehavet?",
+    "options": [
+      "Kolahalvøya",
+      "Krimhalvøya",
+      "Kamtsjatkahalvøya",
+      "Tajmyrhalvøya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDY6Mg=="
+  },
+  {
+    "id": "geo-nat-147",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store innsjøen som ligger mellom Sveits og Frankrike, der byen Genève ligger?",
+    "options": [
+      "Zürichsjøen",
+      "Vierwaldstättersjøen",
+      "Neuchâtelsjøen",
+      "Genèvesjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDc6Mw=="
+  },
+  {
+    "id": "geo-nat-148",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Norges og Fastlands-Europas største isbre?",
+    "options": [
+      "Jostedalsbreen",
+      "Folgefonna",
+      "Hardangerjøkulen",
+      "Svartisen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDg6MA=="
+  },
+  {
+    "id": "geo-nat-149",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket hav ligger mellom Ukraina, Russland, Georgia, Tyrkia, Bulgaria og Romania?",
+    "options": [
+      "Kaspihavet",
+      "Svartehavet",
+      "Azovhavet",
+      "Egeerhavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNDk6MQ=="
+  },
+  {
+    "id": "geo-nat-150",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store øya sør for det australske fastlandet som er en egen australsk delstat?",
+    "options": [
+      "Ny-Guinea",
+      "Kenguruøya",
+      "Tasmania",
+      "Nordøya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTA6Mg=="
+  },
+  {
+    "id": "geo-flagg-126",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Nord-Korea?",
+    "options": [
+      "Yen",
+      "Yuan",
+      "Baht",
+      "Won"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyNjoz"
+  },
+  {
+    "id": "geo-flagg-127",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land har et flagg med tre horisontale striper i hvitt, blått og rødt (fra topp til bunn)?",
+    "options": [
+      "Russland",
+      "Nederland",
+      "Frankrike",
+      "Polen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyNzow"
+  },
+  {
+    "id": "geo-flagg-128",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk har flest morsmålstalere i India (offisielt språk sammen med engelsk)?",
+    "options": [
+      "Urdu",
+      "Hindi",
+      "Bengali",
+      "Tamil"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyODox"
+  },
+  {
+    "id": "geo-flagg-129",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Uruguay?",
+    "options": [
+      "Bolívar",
+      "Sol",
+      "Peso",
+      "Guaraní"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEyOToy"
+  },
+  {
+    "id": "geo-flagg-130",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilken del av Storbritannia har et flagg med et rødt kors på hvit bunn (St. Georgskorset)?",
+    "options": [
+      "Skottland",
+      "Wales",
+      "Nord-Irland",
+      "England"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzMDoz"
+  },
+  {
+    "id": "geo-flagg-131",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk er offisielt i Vatikanstaten ved siden av italiensk?",
+    "options": [
+      "Latin",
+      "Gresk",
+      "Fransk",
+      "Spansk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzMTow"
+  },
+  {
+    "id": "geo-flagg-132",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen på Cuba?",
+    "options": [
+      "Dollar",
+      "Peso",
+      "Bolívar",
+      "Colón"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzMjox"
+  },
+  {
+    "id": "geo-flagg-133",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket europeisk land har et flagg med to horisontale striper: hvitt øverst og rødt nederst?",
+    "options": [
+      "Tsjekkia",
+      "Østerrike",
+      "Polen",
+      "Monaco"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzMzoy"
+  },
+  {
+    "id": "geo-flagg-134",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk er nasjonalspråket og offisielt språk i Pakistan (sammen med engelsk)?",
+    "options": [
+      "Hindi",
+      "Pashto",
+      "Punjabi",
+      "Urdu"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzNDoz"
+  },
+  {
+    "id": "geo-flagg-135",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Libanon?",
+    "options": [
+      "Pund",
+      "Dirham",
+      "Dinar",
+      "Riyal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzNTow"
+  },
+  {
+    "id": "geo-flagg-136",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land har et flagg med tre like brede horisontale striper i rødt, hvitt og rødt?",
+    "options": [
+      "Polen",
+      "Østerrike",
+      "Latvia",
+      "Danmark"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzNjox"
+  },
+  {
+    "id": "geo-flagg-137",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk snakkes av flest mennesker på Taiwan?",
+    "options": [
+      "Kantonesisk",
+      "Japansk",
+      "Mandarin",
+      "Koreansk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzNzoy"
+  },
+  {
+    "id": "geo-flagg-138",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Singapore?",
+    "options": [
+      "Ringgit",
+      "Baht",
+      "Rupiah",
+      "Singaporsk dollar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzODoz"
+  },
+  {
+    "id": "geo-flagg-139",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land i Asia har et flagg med tre horisontale striper i safranoransje, hvitt og grønt, og et blått hjul i midten?",
+    "options": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTEzOTow"
+  },
+  {
+    "id": "geo-flagg-140",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket urfolksspråk er offisielt på New Zealand i tillegg til engelsk?",
+    "options": [
+      "Samoansk",
+      "Maori",
+      "Tahitisk",
+      "Fijiansk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0MDox"
+  },
+  {
+    "id": "geo-flagg-141",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Venezuela?",
+    "options": [
+      "Peso",
+      "Sol",
+      "Bolívar",
+      "Sucre"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0MToy"
+  },
+  {
+    "id": "geo-flagg-142",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land har et flagg med en rød sirkel på mørkegrønn bakgrunn?",
+    "options": [
+      "Pakistan",
+      "Japan",
+      "Maldivene",
+      "Bangladesh"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0Mjoz"
+  },
+  {
+    "id": "geo-flagg-143",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk er offisielt i Sør-Korea?",
+    "options": [
+      "Koreansk",
+      "Mandarin",
+      "Japansk",
+      "Kantonesisk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0Mzow"
+  },
+  {
+    "id": "geo-flagg-144",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Den dominikanske republikk?",
+    "options": [
+      "Dollar",
+      "Peso",
+      "Quetzal",
+      "Gourde"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0NDox"
+  },
+  {
+    "id": "geo-flagg-145",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket nordisk land har et blått flagg med et rødt kors med hvit kant?",
+    "options": [
+      "Norge",
+      "Færøyene",
+      "Island",
+      "Sverige"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0NToy"
+  },
+  {
+    "id": "geo-flagg-146",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk snakkes i Hellas og på den sørlige delen av Kypros?",
+    "options": [
+      "Tyrkisk",
+      "Italiensk",
+      "Albansk",
+      "Gresk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0Njoz"
+  },
+  {
+    "id": "geo-flagg-147",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Algerie?",
+    "options": [
+      "Dinar",
+      "Dirham",
+      "Pund",
+      "Franc"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0Nzow"
+  },
+  {
+    "id": "geo-flagg-148",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket land i Afrika har et flagg med tre vertikale striper i grønt, hvitt og grønt?",
+    "options": [
+      "Algerie",
+      "Nigeria",
+      "Ghana",
+      "Kenya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0ODox"
+  },
+  {
+    "id": "geo-flagg-149",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hvilket språk har flest morsmålstalere i Europa (når man regner med den europeiske delen av Russland)?",
+    "options": [
+      "Tysk",
+      "Fransk",
+      "Russisk",
+      "Engelsk"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE0OToy"
+  },
+  {
+    "id": "geo-flagg-150",
+    "category": "Geografi & Verden",
+    "subcategory": "Flagg, språk & valuta",
+    "question": "Hva heter valutaen i Bolivia?",
+    "options": [
+      "Peso",
+      "Sol",
+      "Guaraní",
+      "Boliviano"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWZsYWdnLTE1MDoz"
+  },
+  {
+    "id": "geo-land-151",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Jemen?",
+    "options": [
+      "Sanaa",
+      "Aden",
+      "Muskat",
+      "Riyadh"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTUxOjA="
+  },
+  {
+    "id": "geo-land-152",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i El Salvador?",
+    "options": [
+      "San José",
+      "San Salvador",
+      "Tegucigalpa",
+      "Managua"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTUyOjE="
+  },
+  {
+    "id": "geo-land-153",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Belize?",
+    "options": [
+      "Belize City",
+      "Guatemala by",
+      "Belmopan",
+      "San Salvador"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTUzOjI="
+  },
+  {
+    "id": "geo-land-154",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Guyana?",
+    "options": [
+      "Paramaribo",
+      "Cayenne",
+      "Caracas",
+      "Georgetown"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTU0OjM="
+  },
+  {
+    "id": "geo-land-155",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Surinam?",
+    "options": [
+      "Paramaribo",
+      "Georgetown",
+      "Cayenne",
+      "Asunción"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTU1OjA="
+  },
+  {
+    "id": "geo-land-156",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Brunei?",
+    "options": [
+      "Kuala Lumpur",
+      "Bandar Seri Begawan",
+      "Jakarta",
+      "Dili"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTU2OjE="
+  },
+  {
+    "id": "geo-land-157",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Kirgisistan?",
+    "options": [
+      "Dusjanbe",
+      "Asjkhabad",
+      "Bisjkek",
+      "Tasjkent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTU3OjI="
+  },
+  {
+    "id": "geo-land-158",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Tadsjikistan?",
+    "options": [
+      "Bisjkek",
+      "Asjkhabad",
+      "Astana",
+      "Dusjanbe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTU4OjM="
+  },
+  {
+    "id": "geo-land-159",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Turkmenistan?",
+    "options": [
+      "Asjkhabad",
+      "Bisjkek",
+      "Dusjanbe",
+      "Baku"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTU5OjA="
+  },
+  {
+    "id": "geo-land-160",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Mali?",
+    "options": [
+      "Dakar",
+      "Bamako",
+      "Ouagadougou",
+      "Niamey"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTYwOjE="
+  },
+  {
+    "id": "geo-land-161",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Kamerun?",
+    "options": [
+      "Douala",
+      "Libreville",
+      "Yaoundé",
+      "Bangui"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTYxOjI="
+  },
+  {
+    "id": "geo-land-162",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Mauritius?",
+    "options": [
+      "Victoria",
+      "Antananarivo",
+      "Moroni",
+      "Port Louis"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTYyOjM="
+  },
+  {
+    "id": "geo-land-163",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Seychellene?",
+    "options": [
+      "Victoria",
+      "Port Louis",
+      "Malé",
+      "Moroni"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTYzOjA="
+  },
+  {
+    "id": "geo-land-164",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Kapp Verde?",
+    "options": [
+      "Bissau",
+      "Praia",
+      "Banjul",
+      "Conakry"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTY0OjE="
+  },
+  {
+    "id": "geo-land-165",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Samoa?",
+    "options": [
+      "Nuku’alofa",
+      "Suva",
+      "Apia",
+      "Port Moresby"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTY1OjI="
+  },
+  {
+    "id": "geo-land-166",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Trinidad og Tobago?",
+    "options": [
+      "Bridgetown",
+      "Kingston",
+      "Nassau",
+      "Port of Spain"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTY2OjM="
+  },
+  {
+    "id": "geo-land-167",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten Illinois i USA?",
+    "options": [
+      "Springfield",
+      "Chicago",
+      "Peoria",
+      "Rockford"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTY3OjA="
+  },
+  {
+    "id": "geo-land-168",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i den canadiske provinsen Ontario (og landets største by)?",
+    "options": [
+      "Ottawa",
+      "Toronto",
+      "Montreal",
+      "Vancouver"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTY4OjE="
+  },
+  {
+    "id": "geo-land-169",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Afrika ble grunnlagt på 1800-tallet av frigitte slaver fra USA?",
+    "options": [
+      "Sierra Leone",
+      "Ghana",
+      "Liberia",
+      "Senegal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTY5OjI="
+  },
+  {
+    "id": "geo-land-170",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land har en eksklave ved Østersjøen som heter Kaliningrad?",
+    "options": [
+      "Polen",
+      "Litauen",
+      "Tyskland",
+      "Russland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTcwOjM="
+  },
+  {
+    "id": "geo-land-171",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er Australias nest største by målt i folketall?",
+    "options": [
+      "Melbourne",
+      "Brisbane",
+      "Perth",
+      "Adelaide"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTcxOjA="
+  },
+  {
+    "id": "geo-land-172",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket nordisk land består av halvøya Jylland og over 400 øyer?",
+    "options": [
+      "Sverige",
+      "Danmark",
+      "Norge",
+      "Finland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTcyOjE="
+  },
+  {
+    "id": "geo-land-173",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by i Skottland er større enn hovedstaden Edinburgh og ligger ved elven Clyde?",
+    "options": [
+      "Aberdeen",
+      "Dundee",
+      "Glasgow",
+      "Inverness"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTczOjI="
+  },
+  {
+    "id": "geo-land-174",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by i Brasil er landets største by målt i innbyggertall?",
+    "options": [
+      "Rio de Janeiro",
+      "Brasília",
+      "Salvador",
+      "São Paulo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTc0OjM="
+  },
+  {
+    "id": "geo-land-175",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Sør-Amerika er det minste selvstendige landet på det søramerikanske kontinentet målt i areal?",
+    "options": [
+      "Surinam",
+      "Uruguay",
+      "Guyana",
+      "Ecuador"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTc1OjA="
+  },
+  {
+    "id": "geo-bygg-151",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger det berømte operahuset «Bolsjojteateret»?",
+    "options": [
+      "St. Petersburg",
+      "Moskva",
+      "Wien",
+      "Praha"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTUxOjE="
+  },
+  {
+    "id": "geo-bygg-152",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den fargerike kolonibyen Cartagena ved Det karibiske hav?",
+    "options": [
+      "Peru",
+      "Mexico",
+      "Colombia",
+      "Cuba"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTUyOjI="
+  },
+  {
+    "id": "geo-bygg-153",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte broen i Budapest som var den første permanente broen mellom Buda og Pest?",
+    "options": [
+      "Frihetsbroen",
+      "Elisabethbroen",
+      "Margitbroen",
+      "Kjedebroen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTUzOjM="
+  },
+  {
+    "id": "geo-bygg-154",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken norsk by ligger den kjente trehusbebyggelsen «Bryggen», som står på UNESCOs verdensarvliste?",
+    "options": [
+      "Bergen",
+      "Trondheim",
+      "Stavanger",
+      "Ålesund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTU0OjA="
+  },
+  {
+    "id": "geo-bygg-155",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken spansk by ligger det berømte fotballstadionet «Camp Nou»?",
+    "options": [
+      "Madrid",
+      "Barcelona",
+      "Valencia",
+      "Sevilla"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTU1OjE="
+  },
+  {
+    "id": "geo-bygg-156",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det berømte fotballstadionet i London som er hjemmebanen til det engelske landslaget?",
+    "options": [
+      "Old Trafford",
+      "Anfield",
+      "Wembley Stadium",
+      "Stamford Bridge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTU2OjI="
+  },
+  {
+    "id": "geo-bygg-157",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger tempelområdet «Bagan», berømt for sine over 2 000 gamle pagoder og templer?",
+    "options": [
+      "Thailand",
+      "Kambodsja",
+      "Vietnam",
+      "Myanmar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTU3OjM="
+  },
+  {
+    "id": "geo-bygg-158",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter skyskraperen på Manhattan som erstattet tvillingtårnene og er USAs høyeste bygning?",
+    "options": [
+      "One World Trade Center",
+      "Chrysler Building",
+      "30 Hudson Yards",
+      "Flatiron Building"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTU4OjA="
+  },
+  {
+    "id": "geo-bygg-159",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken bystat står den kjente «Merlion»-statuen, som er halvt løve og halvt fisk?",
+    "options": [
+      "Hongkong",
+      "Singapore",
+      "Macao",
+      "Brunei"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTU5OjE="
+  },
+  {
+    "id": "geo-bygg-160",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte gaten i New Orleans som er kjent for sitt yrende jazz- og natteliv?",
+    "options": [
+      "Beale Street",
+      "Abbey Road",
+      "Bourbon Street",
+      "Lombard Street"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTYwOjI="
+  },
+  {
+    "id": "geo-bygg-161",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente, bratte og svingete gaten i San Francisco?",
+    "options": [
+      "Market Street",
+      "Haight Street",
+      "Castro Street",
+      "Lombard Street"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTYxOjM="
+  },
+  {
+    "id": "geo-bygg-162",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger det berømte luksusvarehuset «Harrods»?",
+    "options": [
+      "London",
+      "Paris",
+      "New York",
+      "Milano"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTYyOjA="
+  },
+  {
+    "id": "geo-bygg-163",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken sveitsisk by ligger den berømte fontenen «Jet d’Eau», en 140 meter høy vannstråle?",
+    "options": [
+      "Zürich",
+      "Genève",
+      "Lausanne",
+      "Bern"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTYzOjE="
+  },
+  {
+    "id": "geo-bygg-164",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det berømte kapellet i Vatikanet med takmalerier av Michelangelo?",
+    "options": [
+      "Laterankirken",
+      "Santa Maria Maggiore",
+      "Det sixtinske kapell",
+      "San Giovanni"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTY0OjI="
+  },
+  {
+    "id": "geo-bygg-165",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger klippefestningen «Sigiriya» (Løveklippen)?",
+    "options": [
+      "India",
+      "Nepal",
+      "Thailand",
+      "Sri Lanka"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTY1OjM="
+  },
+  {
+    "id": "geo-bygg-166",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente øya i New York der millioner av innvandrere ankom USA mellom 1892 og 1954?",
+    "options": [
+      "Ellis Island",
+      "Governors Island",
+      "Roosevelt Island",
+      "Staten Island"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTY2OjA="
+  },
+  {
+    "id": "geo-bygg-167",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken tysk by ligger den berømte handlegaten «Kurfürstendamm»?",
+    "options": [
+      "München",
+      "Berlin",
+      "Hamburg",
+      "Frankfurt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTY3OjE="
+  },
+  {
+    "id": "geo-bygg-168",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det berømte observatoriet i London som nullmeridianen går gjennom?",
+    "options": [
+      "Kew Gardens",
+      "Hampstead-observatoriet",
+      "Greenwich-observatoriet",
+      "Oxford-observatoriet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTY4OjI="
+  },
+  {
+    "id": "geo-bygg-169",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den enorme hvite marmormoskeen «Sheikh Zayed Grand Mosque»?",
+    "options": [
+      "Saudi-Arabia",
+      "Qatar",
+      "Oman",
+      "De forente arabiske emirater"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTY5OjM="
+  },
+  {
+    "id": "geo-bygg-170",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den kjente dyre- og fornøyelsesparken i Kristiansand?",
+    "options": [
+      "Dyreparken",
+      "Tusenfryd",
+      "Kongeparken",
+      "Hunderfossen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTcwOjA="
+  },
+  {
+    "id": "geo-bygg-171",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken amerikansk by ligger de kjente strandområdene «Venice Beach» og «Santa Monica Pier»?",
+    "options": [
+      "San Diego",
+      "Los Angeles",
+      "San Francisco",
+      "Miami"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTcxOjE="
+  },
+  {
+    "id": "geo-bygg-172",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det kjente parisiske varehuset som er berømt for sin enorme glasskuppel?",
+    "options": [
+      "Le Bon Marché",
+      "Printemps",
+      "Galeries Lafayette",
+      "Samaritaine"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTcyOjI="
+  },
+  {
+    "id": "geo-bygg-173",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger klippeøya «Skellig Michael», kjent fra Star Wars-filmene?",
+    "options": [
+      "Skottland",
+      "Island",
+      "Wales",
+      "Irland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTczOjM="
+  },
+  {
+    "id": "geo-bygg-174",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter gangbroen over Themsen som går mellom St. Paul’s Cathedral og Tate Modern?",
+    "options": [
+      "Millennium Bridge",
+      "Westminster Bridge",
+      "Waterloo Bridge",
+      "Vauxhall Bridge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTc0OjA="
+  },
+  {
+    "id": "geo-bygg-175",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken norsk by ligger Vigelandsparken?",
+    "options": [
+      "Bergen",
+      "Oslo",
+      "Trondheim",
+      "Stavanger"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTc1OjE="
+  },
+  {
+    "id": "geo-nat-151",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket hav ligger mellom Australia og Indonesia (nord for byen Darwin)?",
+    "options": [
+      "Tasmanhavet",
+      "Korallhavet",
+      "Timorhavet",
+      "Gulehavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTE6Mg=="
+  },
+  {
+    "id": "geo-nat-152",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken øy er den største av Balearene i Spania?",
+    "options": [
+      "Ibiza",
+      "Menorca",
+      "Formentera",
+      "Mallorca"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTI6Mw=="
+  },
+  {
+    "id": "geo-nat-153",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Norges lengste og dypeste fjord?",
+    "options": [
+      "Sognefjorden",
+      "Hardangerfjorden",
+      "Trondheimsfjorden",
+      "Geirangerfjorden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTM6MA=="
+  },
+  {
+    "id": "geo-nat-154",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket fjell er Norges nest høyeste (rett etter Galdhøpiggen)?",
+    "options": [
+      "Snøhetta",
+      "Glittertind",
+      "Store Skagastølstind",
+      "Rondslottet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTQ6MQ=="
+  },
+  {
+    "id": "geo-nat-155",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store sandørkenen på Den arabiske halvøy som ofte kalles «Det tomme kvarter»?",
+    "options": [
+      "Negev",
+      "Sinai",
+      "Rub al-Khali",
+      "An-Nafud"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTU6Mg=="
+  },
+  {
+    "id": "geo-nat-156",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Sevilla i Sør-Spania?",
+    "options": [
+      "Ebro",
+      "Tajo",
+      "Douro",
+      "Guadalquivir"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTY6Mw=="
+  },
+  {
+    "id": "geo-nat-157",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store halvøya i Øst-Canada som ligger mellom Hudsonbukta og Atlanterhavet?",
+    "options": [
+      "Labradorhalvøya",
+      "Nova Scotia",
+      "Gaspéhalvøya",
+      "Newfoundland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTc6MA=="
+  },
+  {
+    "id": "geo-nat-158",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter sundet som skiller Nordøya og Sørøya på New Zealand?",
+    "options": [
+      "Bass-stredet",
+      "Cookstredet",
+      "Torresstredet",
+      "Magellanstredet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTg6MQ=="
+  },
+  {
+    "id": "geo-nat-159",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter sundet som skiller øya Tasmania fra det australske fastlandet?",
+    "options": [
+      "Cookstredet",
+      "Torresstredet",
+      "Bass-stredet",
+      "Sundastredet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNTk6Mg=="
+  },
+  {
+    "id": "geo-nat-160",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv i Asia renner gjennom Pakistan og munner ut i Arabiahavet?",
+    "options": [
+      "Ganges",
+      "Brahmaputra",
+      "Mekong",
+      "Indus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjA6Mw=="
+  },
+  {
+    "id": "geo-nat-161",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken stor elv i Sør-Amerika renner gjennom Venezuela og ut i Atlanterhavet?",
+    "options": [
+      "Orinoco",
+      "Amazonas",
+      "Paraná",
+      "Magdalena"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjE6MA=="
+  },
+  {
+    "id": "geo-nat-162",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken av De store sjøene (Great Lakes) i Nord-Amerika er den eneste som ligger helt innenfor USAs grenser?",
+    "options": [
+      "Øvresjøen",
+      "Michigansjøen",
+      "Huronsjøen",
+      "Eriesjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjI6MQ=="
+  },
+  {
+    "id": "geo-nat-163",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken fjellkjede ligger mellom Svartehavet og Kaspihavet?",
+    "options": [
+      "Alpene",
+      "Karpatene",
+      "Kaukasus",
+      "Taurusfjellene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjM6Mg=="
+  },
+  {
+    "id": "geo-nat-164",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter fjellkjeden i Øst-Europa som strekker seg i en bue gjennom blant annet Romania, Slovakia og Polen?",
+    "options": [
+      "Apenninene",
+      "Balkanfjellene",
+      "Alpene",
+      "Karpatene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjQ6Mw=="
+  },
+  {
+    "id": "geo-nat-165",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken øy i Karibia er et amerikansk territorium med San Juan som hovedstad?",
+    "options": [
+      "Puerto Rico",
+      "Jamaica",
+      "Barbados",
+      "Bahamas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjU6MA=="
+  },
+  {
+    "id": "geo-nat-166",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den franske øya i Middelhavet som ligger rett nord for Sardinia?",
+    "options": [
+      "Sicilia",
+      "Korsika",
+      "Elba",
+      "Mallorca"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjY6MQ=="
+  },
+  {
+    "id": "geo-nat-167",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken vulkan i delstaten Washington i USA hadde et voldsomt utbrudd i 1980?",
+    "options": [
+      "Mount Rainier",
+      "Mount Hood",
+      "Mount St. Helens",
+      "Mount Shasta"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjc6Mg=="
+  },
+  {
+    "id": "geo-nat-168",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den kjente geysiren på Island som har gitt navn til alle verdens geysirer?",
+    "options": [
+      "Strokkur",
+      "Askja",
+      "Hekla",
+      "Geysir"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjg6Mw=="
+  },
+  {
+    "id": "geo-nat-169",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Tysklands hovedstad Berlin?",
+    "options": [
+      "Spree",
+      "Elbe",
+      "Oder",
+      "Rhinen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNjk6MA=="
+  },
+  {
+    "id": "geo-nat-170",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken av de to hovedøyene på New Zealand er størst målt i areal?",
+    "options": [
+      "Nordøya",
+      "Sørøya",
+      "Stewart Island",
+      "Chatham Island"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzA6MQ=="
+  },
+  {
+    "id": "geo-nat-171",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket havområde ligger mellom India og Den arabiske halvøy?",
+    "options": [
+      "Bengalbukta",
+      "Rødehavet",
+      "Arabiahavet",
+      "Persiabukta"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzE6Mg=="
+  },
+  {
+    "id": "geo-nat-172",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store halvøya sør i Hellas der antikkens Sparta lå?",
+    "options": [
+      "Attika",
+      "Chalkidiki",
+      "Thessalia",
+      "Peloponnes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzI6Mw=="
+  },
+  {
+    "id": "geo-nat-173",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Dublin i Irland?",
+    "options": [
+      "Liffey",
+      "Shannon",
+      "Lee",
+      "Boyne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzM6MA=="
+  },
+  {
+    "id": "geo-nat-174",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Tysklands høyeste fjell (2 962 meter)?",
+    "options": [
+      "Watzmann",
+      "Zugspitze",
+      "Feldberg",
+      "Brocken"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzQ6MQ=="
+  },
+  {
+    "id": "geo-nat-175",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken kjent norsk fjord står på UNESCOs verdensarvliste sammen med Nærøyfjorden?",
+    "options": [
+      "Hardangerfjorden",
+      "Lysefjorden",
+      "Geirangerfjorden",
+      "Aurlandsfjorden"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzU6Mg=="
+  },
+  {
+    "id": "geo-land-176",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Myanmar?",
+    "options": [
+      "Yangon",
+      "Mandalay",
+      "Naypyidaw",
+      "Bagan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTc2OjI="
+  },
+  {
+    "id": "geo-land-177",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden på Taiwan?",
+    "options": [
+      "Kaohsiung",
+      "Taichung",
+      "Tainan",
+      "Taipei"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTc3OjM="
+  },
+  {
+    "id": "geo-land-178",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Kuwait?",
+    "options": [
+      "Kuwait by",
+      "Manama",
+      "Doha",
+      "Muskat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTc4OjA="
+  },
+  {
+    "id": "geo-land-179",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Den demokratiske republikken Kongo?",
+    "options": [
+      "Brazzaville",
+      "Kinshasa",
+      "Lubumbashi",
+      "Kisangani"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTc5OjE="
+  },
+  {
+    "id": "geo-land-180",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Malawi?",
+    "options": [
+      "Blantyre",
+      "Lusaka",
+      "Lilongwe",
+      "Harare"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTgwOjI="
+  },
+  {
+    "id": "geo-land-181",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Burkina Faso?",
+    "options": [
+      "Bamako",
+      "Niamey",
+      "Abidjan",
+      "Ouagadougou"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTgxOjM="
+  },
+  {
+    "id": "geo-land-182",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Niger?",
+    "options": [
+      "Niamey",
+      "N’Djamena",
+      "Bamako",
+      "Lomé"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTgyOjA="
+  },
+  {
+    "id": "geo-land-183",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Tsjad?",
+    "options": [
+      "Niamey",
+      "N’Djamena",
+      "Bangui",
+      "Khartoum"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTgzOjE="
+  },
+  {
+    "id": "geo-land-184",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Gabon?",
+    "options": [
+      "Malabo",
+      "Yaoundé",
+      "Libreville",
+      "Brazzaville"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTg0OjI="
+  },
+  {
+    "id": "geo-land-185",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Eritrea?",
+    "options": [
+      "Addis Abeba",
+      "Djibouti",
+      "Mogadishu",
+      "Asmara"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTg1OjM="
+  },
+  {
+    "id": "geo-land-186",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Somalia?",
+    "options": [
+      "Mogadishu",
+      "Hargeisa",
+      "Asmara",
+      "Nairobi"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTg2OjA="
+  },
+  {
+    "id": "geo-land-187",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Tonga?",
+    "options": [
+      "Apia",
+      "Nuku’alofa",
+      "Suva",
+      "Port Vila"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTg3OjE="
+  },
+  {
+    "id": "geo-land-188",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hva heter hovedstaden i Andorra?",
+    "options": [
+      "Vaduz",
+      "San Marino",
+      "Andorra la Vella",
+      "Monaco"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTg4OjI="
+  },
+  {
+    "id": "geo-land-189",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten Washington i USA?",
+    "options": [
+      "Seattle",
+      "Tacoma",
+      "Spokane",
+      "Olympia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTg5OjM="
+  },
+  {
+    "id": "geo-land-190",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten Pennsylvania i USA?",
+    "options": [
+      "Harrisburg",
+      "Philadelphia",
+      "Pittsburgh",
+      "Allentown"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTkwOjA="
+  },
+  {
+    "id": "geo-land-191",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten Western Australia i Australia?",
+    "options": [
+      "Adelaide",
+      "Perth",
+      "Darwin",
+      "Hobart"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTkxOjE="
+  },
+  {
+    "id": "geo-land-192",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er hovedstaden i delstaten Queensland i Australia?",
+    "options": [
+      "Gold Coast",
+      "Cairns",
+      "Brisbane",
+      "Townsville"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTkyOjI="
+  },
+  {
+    "id": "geo-land-193",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Afrika har flest innbyggere?",
+    "options": [
+      "Etiopia",
+      "Egypt",
+      "Sør-Afrika",
+      "Nigeria"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTkzOjM="
+  },
+  {
+    "id": "geo-land-194",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Sør-Amerika har flest innbyggere?",
+    "options": [
+      "Brasil",
+      "Argentina",
+      "Colombia",
+      "Peru"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTk0OjA="
+  },
+  {
+    "id": "geo-land-195",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by er Sveits’ største by målt i folketall (selv om Bern er hovedstaden)?",
+    "options": [
+      "Genève",
+      "Zürich",
+      "Basel",
+      "Lausanne"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTk1OjE="
+  },
+  {
+    "id": "geo-land-196",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by i Tyrkia var landets hovedstad før Ankara (under navnet Konstantinopel)?",
+    "options": [
+      "Izmir",
+      "Antalya",
+      "Istanbul",
+      "Bursa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTk2OjI="
+  },
+  {
+    "id": "geo-land-197",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by i Sør-Afrika er landets største by (selv om den ikke er en av de tre hovedstedene)?",
+    "options": [
+      "Cape Town",
+      "Durban",
+      "Pretoria",
+      "Johannesburg"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTk3OjM="
+  },
+  {
+    "id": "geo-land-198",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilken by i Canada er landets nest største by etter Toronto?",
+    "options": [
+      "Montreal",
+      "Vancouver",
+      "Ottawa",
+      "Calgary"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTk4OjA="
+  },
+  {
+    "id": "geo-land-199",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land i Europa er delt inn i 26 kantoner?",
+    "options": [
+      "Østerrike",
+      "Sveits",
+      "Tyskland",
+      "Belgia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMTk5OjE="
+  },
+  {
+    "id": "geo-land-200",
+    "category": "Geografi & Verden",
+    "subcategory": "Land & hovedsteder",
+    "question": "Hvilket land på Den arabiske halvøy har landegrense til bare ett annet land, nemlig Saudi-Arabia?",
+    "options": [
+      "Kuwait",
+      "Oman",
+      "Qatar",
+      "De forente arabiske emirater"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWxhbmQtMjAwOjI="
+  },
+  {
+    "id": "geo-bygg-176",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken søramerikansk hovedstad ligger det berømte operahuset «Teatro Colón»?",
+    "options": [
+      "Santiago",
+      "Montevideo",
+      "Lima",
+      "Buenos Aires"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTc2OjM="
+  },
+  {
+    "id": "geo-bygg-177",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken italiensk by ligger det skjeve tårnet «Torre degli Asinelli» og verdens eldste universitet?",
+    "options": [
+      "Bologna",
+      "Firenze",
+      "Padova",
+      "Torino"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTc3OjA="
+  },
+  {
+    "id": "geo-bygg-178",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den store Disney-temaparken øst for Paris som åpnet i 1992?",
+    "options": [
+      "Parc Astérix",
+      "Disneyland Paris",
+      "Futuroscope",
+      "Puy du Fou"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTc4OjE="
+  },
+  {
+    "id": "geo-bygg-179",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger «Museo Frida Kahlo» (Det blå huset)?",
+    "options": [
+      "Madrid",
+      "Buenos Aires",
+      "Mexico by",
+      "Bogotá"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTc5OjI="
+  },
+  {
+    "id": "geo-bygg-180",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter hovedgaten i Oslo som går fra Oslo S opp til Slottet?",
+    "options": [
+      "Bogstadveien",
+      "Akersgata",
+      "Storgata",
+      "Karl Johans gate"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTgwOjM="
+  },
+  {
+    "id": "geo-bygg-181",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den berømte gamle Silkevei-byen Samarkand?",
+    "options": [
+      "Usbekistan",
+      "Kasakhstan",
+      "Iran",
+      "Turkmenistan"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTgxOjA="
+  },
+  {
+    "id": "geo-bygg-182",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter broen som forbinder Sverige og Danmark mellom Malmö og København?",
+    "options": [
+      "Storebæltsbroen",
+      "Øresundsbroen",
+      "Svinesundsbroen",
+      "Lillebæltsbroen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTgyOjE="
+  },
+  {
+    "id": "geo-bygg-183",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger det berømte luksushotellet «Raffles Hotel», der drinken Singapore Sling ble oppfunnet?",
+    "options": [
+      "Bangkok",
+      "Hongkong",
+      "Singapore",
+      "Kuala Lumpur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTgzOjI="
+  },
+  {
+    "id": "geo-bygg-184",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den enorme antikke arenaen i Roma der det ble arrangert vognløp med hest og vogn?",
+    "options": [
+      "Forum Romanum",
+      "Terme di Caracalla",
+      "Castel Sant’Angelo",
+      "Circus Maximus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTg0OjM="
+  },
+  {
+    "id": "geo-bygg-185",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken norsk by ligger «Fløibanen», en kjent kabelbane opp til et utsiktspunkt over byen?",
+    "options": [
+      "Bergen",
+      "Trondheim",
+      "Tromsø",
+      "Ålesund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTg1OjA="
+  },
+  {
+    "id": "geo-bygg-186",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte gaten i London som er verdenskjent for sine skreddere og skreddersydde herredresser?",
+    "options": [
+      "Carnaby Street",
+      "Savile Row",
+      "Bond Street",
+      "Jermyn Street"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTg2OjE="
+  },
+  {
+    "id": "geo-bygg-187",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket afrikansk land ligger byen Lalibela, berømt for sine kirker hugget rett ut av fjellet?",
+    "options": [
+      "Egypt",
+      "Sudan",
+      "Etiopia",
+      "Kenya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTg3OjI="
+  },
+  {
+    "id": "geo-bygg-188",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken amerikansk by ligger hovedtyngden av det kjente museumskomplekset «Smithsonian Institution»?",
+    "options": [
+      "New York",
+      "Boston",
+      "Philadelphia",
+      "Washington D.C."
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTg4OjM="
+  },
+  {
+    "id": "geo-bygg-189",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den enorme plassen foran Peterskirken i Vatikanstaten?",
+    "options": [
+      "Petersplassen",
+      "Piazza Navona",
+      "Piazza Venezia",
+      "Campo de’ Fiori"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTg5OjA="
+  },
+  {
+    "id": "geo-bygg-190",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken spansk by ligger kunstmuseet «Museo Reina Sofía», der Picassos maleri «Guernica» henger?",
+    "options": [
+      "Barcelona",
+      "Madrid",
+      "Bilbao",
+      "Valencia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTkwOjE="
+  },
+  {
+    "id": "geo-bygg-191",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte kalksteinsklippen og halvøya sør i Spania som er et britisk oversjøisk territorium?",
+    "options": [
+      "Ceuta",
+      "Tarifa",
+      "Gibraltar",
+      "Menorca"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTkxOjI="
+  },
+  {
+    "id": "geo-bygg-192",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken japansk by står det 634 meter høye tårnet «Tokyo Skytree»?",
+    "options": [
+      "Osaka",
+      "Kyoto",
+      "Yokohama",
+      "Tokyo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTkyOjM="
+  },
+  {
+    "id": "geo-bygg-193",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva kalles det berømte nettverket av gamle handelsruter som forbandt Kina med Middelhavet?",
+    "options": [
+      "Silkeveien",
+      "Krydderveien",
+      "Ravveien",
+      "Teveien"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTkzOjA="
+  },
+  {
+    "id": "geo-bygg-194",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger den kjente ferieøya «Phuket»?",
+    "options": [
+      "Vietnam",
+      "Thailand",
+      "Indonesia",
+      "Filippinene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTk0OjE="
+  },
+  {
+    "id": "geo-bygg-195",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken amerikansk by ligger den pyramideformede skyskraperen «Transamerica Pyramid»?",
+    "options": [
+      "Los Angeles",
+      "Seattle",
+      "San Francisco",
+      "Chicago"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTk1OjI="
+  },
+  {
+    "id": "geo-bygg-196",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter det kjente tempelet i Kyoto i Japan som er dekket av bladgull?",
+    "options": [
+      "Senso-ji",
+      "Todai-ji",
+      "Fushimi Inari",
+      "Kinkaku-ji (Den gylne paviljong)"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTk2OjM="
+  },
+  {
+    "id": "geo-bygg-197",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilken by ligger den kjente katedralen «St. Paul’s Cathedral», tegnet av Christopher Wren?",
+    "options": [
+      "London",
+      "Edinburgh",
+      "Dublin",
+      "York"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTk3OjA="
+  },
+  {
+    "id": "geo-bygg-198",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den store hengebroen som forbinder Manhattan i New York med New Jersey over Hudson-elven?",
+    "options": [
+      "Manhattan Bridge",
+      "George Washington Bridge",
+      "Verrazzano-Narrows Bridge",
+      "Queensboro Bridge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTk4OjE="
+  },
+  {
+    "id": "geo-bygg-199",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "I hvilket land ligger «Banff National Park» i Rocky Mountains?",
+    "options": [
+      "USA",
+      "New Zealand",
+      "Canada",
+      "Chile"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMTk5OjI="
+  },
+  {
+    "id": "geo-bygg-200",
+    "category": "Geografi & Verden",
+    "subcategory": "Kjente byggverk & reisemål",
+    "question": "Hva heter den berømte romerske akvedukten i Sør-Frankrike som krysser elven Gardon?",
+    "options": [
+      "Pont Neuf",
+      "Pont d’Avignon",
+      "Viaduc de Millau",
+      "Pont du Gard"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLWJ5Z2ctMjAwOjM="
+  },
+  {
+    "id": "geo-nat-176",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Bangkok i Thailand?",
+    "options": [
+      "Chao Phraya",
+      "Mekong",
+      "Irrawaddy",
+      "Salween"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzY6MA=="
+  },
+  {
+    "id": "geo-nat-177",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den største og viktigste elven i Myanmar?",
+    "options": [
+      "Mekong",
+      "Irrawaddy",
+      "Salween",
+      "Chao Phraya"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzc6MQ=="
+  },
+  {
+    "id": "geo-nat-178",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilket hav ligger mellom Japan og det asiatiske fastlandet (Korea og Russland)?",
+    "options": [
+      "Gulehavet",
+      "Østkinahavet",
+      "Japanhavet",
+      "Okhotskhavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzg6Mg=="
+  },
+  {
+    "id": "geo-nat-179",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter havområdet som ligger øst for Filippinene i Stillehavet?",
+    "options": [
+      "Sørkinahavet",
+      "Korallhavet",
+      "Suluhavet",
+      "Filippinerhavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xNzk6Mw=="
+  },
+  {
+    "id": "geo-nat-180",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Fastlands-Norges og Fastlands-Europas nordligste punkt (ikke Nordkapp, som ligger på en øy)?",
+    "options": [
+      "Kinnarodden",
+      "Knivskjellodden",
+      "Lindesnes",
+      "Vardø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODA6MA=="
+  },
+  {
+    "id": "geo-nat-181",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Norges lengste elv?",
+    "options": [
+      "Drammenselva",
+      "Glomma",
+      "Gudbrandsdalslågen",
+      "Tanaelva"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODE6MQ=="
+  },
+  {
+    "id": "geo-nat-182",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv i Finnmark er en av verdens mest kjente lakseelver og munner ut i Tanafjorden?",
+    "options": [
+      "Altaelva",
+      "Målselva",
+      "Tanaelva",
+      "Namsen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODI6Mg=="
+  },
+  {
+    "id": "geo-nat-183",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Sveriges største øy?",
+    "options": [
+      "Öland",
+      "Orust",
+      "Hisingen",
+      "Gotland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODM6Mw=="
+  },
+  {
+    "id": "geo-nat-184",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken av De store sjøene (Great Lakes) i Nord-Amerika er minst målt i overflateareal?",
+    "options": [
+      "Ontariosjøen",
+      "Eriesjøen",
+      "Huronsjøen",
+      "Michigansjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODQ6MA=="
+  },
+  {
+    "id": "geo-nat-185",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Australias største ørken?",
+    "options": [
+      "Simpsonørkenen",
+      "Victoriaørkenen",
+      "Gibsonørkenen",
+      "Tanamiørkenen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODU6MQ=="
+  },
+  {
+    "id": "geo-nat-186",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store fjellkjeden som strekker seg langs østkysten av Australia?",
+    "options": [
+      "Flinders Ranges",
+      "Blue Mountains",
+      "Great Dividing Range",
+      "Snowy Mountains"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODY6Mg=="
+  },
+  {
+    "id": "geo-nat-187",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Tyrkias høyeste fjell (5 137 meter), der Noahs ark ifølge tradisjonen skal ha strandet?",
+    "options": [
+      "Erciyes",
+      "Kaçkar",
+      "Nemrut",
+      "Ararat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODc6Mw=="
+  },
+  {
+    "id": "geo-nat-188",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den brede elvemunningen mellom Argentina og Uruguay der både Buenos Aires og Montevideo ligger?",
+    "options": [
+      "Río de la Plata",
+      "Orinoco",
+      "Paraná",
+      "São Francisco"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODg6MA=="
+  },
+  {
+    "id": "geo-nat-189",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Mellom-Amerikas største innsjø?",
+    "options": [
+      "Gatúnsjøen",
+      "Nicaraguasjøen",
+      "Maracaibosjøen",
+      "Atitlánsjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xODk6MQ=="
+  },
+  {
+    "id": "geo-nat-190",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den største øya i delstaten Hawaii?",
+    "options": [
+      "Oahu",
+      "Maui",
+      "Hawaii (Big Island)",
+      "Kauai"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTA6Mg=="
+  },
+  {
+    "id": "geo-nat-191",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken stor elv renner gjennom Ukrainas hovedstad Kyiv?",
+    "options": [
+      "Volga",
+      "Don",
+      "Wisła",
+      "Dnepr"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTE6Mw=="
+  },
+  {
+    "id": "geo-nat-192",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv renner gjennom Syria og Irak før den møter Tigris og munner ut i Persiabukta?",
+    "options": [
+      "Eufrat",
+      "Jordan",
+      "Nilen",
+      "Indus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTI6MA=="
+  },
+  {
+    "id": "geo-nat-193",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter havområdet i Middelhavet som ligger mellom det italienske fastlandet, Sicilia, Sardinia og Korsika?",
+    "options": [
+      "Adriaterhavet",
+      "Tyrrenhavet",
+      "Det joniske hav",
+      "Egeerhavet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTM6MQ=="
+  },
+  {
+    "id": "geo-nat-194",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter de kjente hvite krittklippene på sørøstkysten av England mot Den engelske kanal?",
+    "options": [
+      "Land’s End",
+      "Beachy Head",
+      "De hvite klippene ved Dover",
+      "Jurassic Coast"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTQ6Mg=="
+  },
+  {
+    "id": "geo-nat-195",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken aktiv vulkan ligger på en liten italiensk øy nord for Sicilia og er kjent for sine hyppige små utbrudd?",
+    "options": [
+      "Etna",
+      "Vesuv",
+      "Vulcano",
+      "Stromboli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTU6Mw=="
+  },
+  {
+    "id": "geo-nat-196",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den lange, smale halvøya i Mexico som strekker seg sørover fra California i USA?",
+    "options": [
+      "Baja California",
+      "Yucatán",
+      "Florida",
+      "Labrador"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTY6MA=="
+  },
+  {
+    "id": "geo-nat-197",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter den store innsjøen som ligger på grensen mellom Tyskland, Østerrike og Sveits?",
+    "options": [
+      "Genèvesjøen",
+      "Bodensjøen",
+      "Comosjøen",
+      "Zürichsjøen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTc6MQ=="
+  },
+  {
+    "id": "geo-nat-198",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken elv i Kina har fått kallenavnet «Kinas sorg» på grunn av sine historisk ødeleggende flommer?",
+    "options": [
+      "Yangtze",
+      "Mekong",
+      "Huang He (Den gule elv)",
+      "Perleelven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTg6Mg=="
+  },
+  {
+    "id": "geo-nat-199",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hva heter Fastlands-Norges sørligste punkt?",
+    "options": [
+      "Lista",
+      "Verdens Ende",
+      "Bygdøy",
+      "Lindesnes"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0xOTk6Mw=="
+  },
+  {
+    "id": "geo-nat-200",
+    "category": "Geografi & Verden",
+    "subcategory": "Natur & hav",
+    "question": "Hvilken av Kanariøyene er den nest største og kjent for sine lange sandstrender og ørkenlignende landskap?",
+    "options": [
+      "Fuerteventura",
+      "Gran Canaria",
+      "Lanzarote",
+      "La Palma"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "Z2VvLW5hdC0yMDA6MA=="
   }
 ]

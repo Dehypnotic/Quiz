@@ -4198,5 +4198,2105 @@
     ],
     "addedAt": "2026-11-29",
     "answerToken": "c2FtLXBvbC0xMDA6MQ=="
+  },
+  {
+    "id": "sam-pol-101",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken norsk konge valgte valgspråket «Alt for Norge» da han ble konge i 1905?",
+    "options": [
+      "Haakon VII",
+      "Olav V",
+      "Harald V",
+      "Oscar II"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDE6MA=="
+  },
+  {
+    "id": "sam-pol-102",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter USAs presidentbolig og arbeidsplass i Washington D.C.?",
+    "options": [
+      "Pentagon",
+      "Det hvite hus",
+      "Camp David",
+      "Mount Vernon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDI6MQ=="
+  },
+  {
+    "id": "sam-pol-103",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket år ble FNs menneskerettighetserklæring vedtatt?",
+    "options": [
+      "1945",
+      "1951",
+      "1948",
+      "1960"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDM6Mg=="
+  },
+  {
+    "id": "sam-pol-104",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket land ble ledet av statsminister Golda Meir på slutten av 1960-tallet og begynnelsen av 1970-tallet?",
+    "options": [
+      "Egypt",
+      "Jordan",
+      "Libanon",
+      "Israel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDQ6Mw=="
+  },
+  {
+    "id": "sam-pol-105",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken stor øy i Nord-Atlanteren er et selvstyrt område under Danmark?",
+    "options": [
+      "Grønland",
+      "Island",
+      "Svalbard",
+      "Gotland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDU6MA=="
+  },
+  {
+    "id": "sam-pol-106",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Norges statsminister da folket stemte «Nei» til EF i 1972?",
+    "options": [
+      "Per Borten",
+      "Trygve Bratteli",
+      "Lars Korvald",
+      "Odvar Nordli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDY6MQ=="
+  },
+  {
+    "id": "sam-pol-107",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket norsk politisk parti har en solsikke som symbol?",
+    "options": [
+      "Sosialistisk Venstreparti",
+      "Rødt",
+      "Miljøpartiet De Grønne",
+      "Kristelig Folkeparti"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDc6Mg=="
+  },
+  {
+    "id": "sam-pol-108",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det når et forslag har støtte fra mer enn halvparten av representantene i en avstemning?",
+    "options": [
+      "Mindretall",
+      "Veto",
+      "Protokoll",
+      "Flertall"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDg6Mw=="
+  },
+  {
+    "id": "sam-pol-109",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken amerikansk president ble skutt og drept i Dallas i Texas i november 1963?",
+    "options": [
+      "John F. Kennedy",
+      "Lyndon B. Johnson",
+      "Richard Nixon",
+      "Dwight D. Eisenhower"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMDk6MA=="
+  },
+  {
+    "id": "sam-pol-110",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket søramerikansk land styrte Augusto Pinochet som militærdiktator fra 1973 til 1990?",
+    "options": [
+      "Argentina",
+      "Chile",
+      "Peru",
+      "Uruguay"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTA6MQ=="
+  },
+  {
+    "id": "sam-pol-111",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Norges øverste domstol?",
+    "options": [
+      "Tingretten",
+      "Lagmannsretten",
+      "Høyesterett",
+      "Riksretten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTE6Mg=="
+  },
+  {
+    "id": "sam-pol-112",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket land har verdens eldste fortsatt gjeldende skrevne grunnlov, vedtatt i 1787?",
+    "options": [
+      "Frankrike",
+      "Storbritannia",
+      "Sveits",
+      "USA"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTI6Mw=="
+  },
+  {
+    "id": "sam-pol-113",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket år stemte det norske folk «Nei» til EU-medlemskap for andre gang?",
+    "options": [
+      "1994",
+      "1972",
+      "1989",
+      "2001"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTM6MA=="
+  },
+  {
+    "id": "sam-pol-114",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Sveriges statsminister som ble skutt og drept på åpen gate i Stockholm i 1986?",
+    "options": [
+      "Tage Erlander",
+      "Olof Palme",
+      "Ingvar Carlsson",
+      "Carl Bildt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTQ6MQ=="
+  },
+  {
+    "id": "sam-pol-115",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken russisk opposisjonspolitiker døde i en straffekoloni i Arktis i februar 2024?",
+    "options": [
+      "Boris Nemtsov",
+      "Mikhail Khodorkovskij",
+      "Aleksej Navalnyj",
+      "Garri Kasparov"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTU6Mg=="
+  },
+  {
+    "id": "sam-pol-116",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles en styreform der én leder eller ett parti har all makt uten frie valg og ytringsfrihet?",
+    "options": [
+      "Demokrati",
+      "Føderasjon",
+      "Parlamentarisme",
+      "Diktatur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTY6Mw=="
+  },
+  {
+    "id": "sam-pol-117",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken amerikansk president var kjent fra Hollywood-filmer før han ble president fra 1981 til 1989?",
+    "options": [
+      "Ronald Reagan",
+      "Jimmy Carter",
+      "Gerald Ford",
+      "Richard Nixon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTc6MA=="
+  },
+  {
+    "id": "sam-pol-118",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det når flere politiske partier går sammen om å danne regjering?",
+    "options": [
+      "Mindretallsregjering",
+      "Koalisjonsregjering",
+      "Overgangsregjering",
+      "Samlingsregjering"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTg6MQ=="
+  },
+  {
+    "id": "sam-pol-119",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket norsk departement har ansvaret for politi, domstoler og samfunnssikkerhet?",
+    "options": [
+      "Utenriksdepartementet",
+      "Finansdepartementet",
+      "Justis- og beredskapsdepartementet",
+      "Forsvarsdepartementet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMTk6Mg=="
+  },
+  {
+    "id": "sam-pol-120",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Danmarks første kvinnelige statsminister (2011–2015)?",
+    "options": [
+      "Mette Frederiksen",
+      "Pia Kjærsgaard",
+      "Margrethe Vestager",
+      "Helle Thorning-Schmidt"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjA6Mw=="
+  },
+  {
+    "id": "sam-pol-121",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket land var det første i verden som fikk en kvinnelig statsminister (Sirimavo Bandaranaike i 1960)?",
+    "options": [
+      "Sri Lanka",
+      "India",
+      "Pakistan",
+      "Bangladesh"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjE6MA=="
+  },
+  {
+    "id": "sam-pol-122",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den norske kongefamiliens faste sommerresidens på Bygdøy i Oslo?",
+    "options": [
+      "Skaugum",
+      "Bygdø kongsgård",
+      "Oscarshall",
+      "Gamlehaugen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjI6MQ=="
+  },
+  {
+    "id": "sam-pol-123",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var president i Argentina fra 1946 til 1955, kjent for å ha vært gift med Eva «Evita» Perón?",
+    "options": [
+      "Carlos Menem",
+      "Raúl Alfonsín",
+      "Juan Perón",
+      "Ernesto Guevara"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjM6Mg=="
+  },
+  {
+    "id": "sam-pol-124",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter avtalen fra 1992 som la grunnlaget for dagens EU og innføringen av euroen?",
+    "options": [
+      "Roma-traktaten",
+      "Schengen-avtalen",
+      "Lisboa-traktaten",
+      "Maastricht-traktaten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjQ6Mw=="
+  },
+  {
+    "id": "sam-pol-125",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken norsk statsminister fra Høyre ledet regjeringen store deler av 1980-tallet under «Høyre-bølgen»?",
+    "options": [
+      "Kåre Willoch",
+      "Jan P. Syse",
+      "Lars Korvald",
+      "Svenn Stray"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjU6MA=="
+  },
+  {
+    "id": "sam-mer-101",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk dagligvarekjede er organisert som samvirkelag der kundene kan bli medeiere og få kjøpeutbytte?",
+    "options": [
+      "Coop",
+      "NorgesGruppen",
+      "Reitan Retail",
+      "Bunnpris"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDE6MA=="
+  },
+  {
+    "id": "sam-mer-102",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket fransk motehus har to sammenflettede «C»-er som logo og står bak parfymen «No. 5»?",
+    "options": [
+      "Dior",
+      "Chanel",
+      "Louis Vuitton",
+      "Yves Saint Laurent"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDI6MQ=="
+  },
+  {
+    "id": "sam-mer-103",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket kjent amerikansk brusmerke ble opprinnelig lansert i 1893 under navnet «Brad’s Drink»?",
+    "options": [
+      "Coca-Cola",
+      "Sprite",
+      "Pepsi",
+      "Dr Pepper"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDM6Mg=="
+  },
+  {
+    "id": "sam-mer-104",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles renten som Norges Bank fastsetter, og som styrer rentenivået i vanlige banker?",
+    "options": [
+      "Boligrenten",
+      "Innskuddsrenten",
+      "Effektiv rente",
+      "Styringsrenten"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDQ6Mw=="
+  },
+  {
+    "id": "sam-mer-105",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken offisiell valuta brukes i Finland?",
+    "options": [
+      "Euro",
+      "Finske mark",
+      "Svenske kroner",
+      "Norske kroner"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDU6MA=="
+  },
+  {
+    "id": "sam-mer-106",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket nederlandsk bryggeri er kjent for sin grønne flaske med en rød stjerne på etiketten?",
+    "options": [
+      "Carlsberg",
+      "Heineken",
+      "Tuborg",
+      "Stella Artois"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDY6MQ=="
+  },
+  {
+    "id": "sam-mer-107",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva heter den amerikanske teknologibørsen i New York der selskaper som Apple og Microsoft er notert?",
+    "options": [
+      "Dow Jones",
+      "S&P 500",
+      "Nasdaq",
+      "FTSE 100"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDc6Mg=="
+  },
+  {
+    "id": "sam-mer-108",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket sveitsisk sjokolademerke er berømt for sin trekantede form inspirert av alpetoppen Matterhorn?",
+    "options": [
+      "Lindt",
+      "Milka",
+      "Ferrero Rocher",
+      "Toblerone"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDg6Mw=="
+  },
+  {
+    "id": "sam-mer-109",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk møbelprodusent fra Sykkylven står bak den verdensberømte lenestolen «Stressless»?",
+    "options": [
+      "Ekornes",
+      "Hjellegjerde",
+      "Bohus",
+      "Skeidar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMDk6MA=="
+  },
+  {
+    "id": "sam-mer-110",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken strømmetjeneste startet som en utleietjeneste for DVD-er i posten i 1997?",
+    "options": [
+      "HBO Max",
+      "Netflix",
+      "Disney+",
+      "Viaplay"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTA6MQ=="
+  },
+  {
+    "id": "sam-mer-111",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles selve nedbetalingen av hovedstolen på et lån, altså beløpet du betaler utenom renter og gebyrer?",
+    "options": [
+      "Utbytte",
+      "Inkasso",
+      "Avdrag",
+      "Pant"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTE6Mg=="
+  },
+  {
+    "id": "sam-mer-112",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket italiensk luksusmotehus bruker et medusahode fra gresk mytologi som logo?",
+    "options": [
+      "Gucci",
+      "Prada",
+      "Armani",
+      "Versace"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTI6Mw=="
+  },
+  {
+    "id": "sam-mer-113",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket amerikansk jeansmerke ble grunnlagt i San Francisco på 1850-tallet og er berømt for modellen «501»?",
+    "options": [
+      "Levi’s",
+      "Wrangler",
+      "Lee",
+      "Diesel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTM6MA=="
+  },
+  {
+    "id": "sam-mer-114",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det når et aksjeselskap deler ut en del av overskuddet til sine eiere?",
+    "options": [
+      "Provisjon",
+      "Utbytte",
+      "Forskudd",
+      "Omsetning"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTQ6MQ=="
+  },
+  {
+    "id": "sam-mer-115",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken av disse valørene finnes ikke som norsk pengeseddel i dag?",
+    "options": [
+      "50 kroner",
+      "100 kroner",
+      "10 kroner",
+      "200 kroner"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTU6Mg=="
+  },
+  {
+    "id": "sam-mer-116",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket amerikansk teknologiselskap ble grunnlagt av Bill Gates og Paul Allen i 1975?",
+    "options": [
+      "IBM",
+      "Oracle",
+      "Intel",
+      "Microsoft"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTY6Mw=="
+  },
+  {
+    "id": "sam-mer-117",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken valuta brukes i Canada?",
+    "options": [
+      "Kanadiske dollar",
+      "Amerikanske dollar",
+      "Britiske pund",
+      "Euro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTc6MA=="
+  },
+  {
+    "id": "sam-mer-118",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket dansk bryggeri er kjent for slagordet «Probably the best beer in the world»?",
+    "options": [
+      "Tuborg",
+      "Carlsberg",
+      "Royal Unibrew",
+      "Faxe"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTg6MQ=="
+  },
+  {
+    "id": "sam-mer-119",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk kaffemerke ble grunnlagt i Bergen i 1864 og er kjent for «Frokostkaffe»?",
+    "options": [
+      "Evergood",
+      "Ali Kaffe",
+      "Friele",
+      "Löfbergs"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMTk6Mg=="
+  },
+  {
+    "id": "sam-mer-120",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles forskjellen mellom verdien av et lands eksport og import?",
+    "options": [
+      "Statsbudsjett",
+      "Nasjonalinntekt",
+      "Kredittgrense",
+      "Handelsbalanse"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjA6Mw=="
+  },
+  {
+    "id": "sam-mer-121",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket amerikansk skomerke står bak de klassiske tøyskoene «Chuck Taylor All Star»?",
+    "options": [
+      "Converse",
+      "Vans",
+      "Reebok",
+      "New Balance"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjE6MA=="
+  },
+  {
+    "id": "sam-mer-122",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk nettbutikk for elektronikk og datautstyr ble startet i Sandefjord i 1996 og har en gul og blå logo?",
+    "options": [
+      "NetOnNet",
+      "Komplett",
+      "Power",
+      "Elkjøp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjI6MQ=="
+  },
+  {
+    "id": "sam-mer-123",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva står forkortelsen «ATM» for på engelskspråklige minibanker?",
+    "options": [
+      "Automatic Transfer Money",
+      "All Time Money",
+      "Automated Teller Machine",
+      "Instant Teller Machine"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjM6Mg=="
+  },
+  {
+    "id": "sam-mer-124",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket sveitsisk klokkemerke har en femtakket krone som logo?",
+    "options": [
+      "Omega",
+      "Tag Heuer",
+      "Patek Philippe",
+      "Rolex"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjQ6Mw=="
+  },
+  {
+    "id": "sam-mer-125",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket amerikansk kredittkortselskap hadde det kjente slagordet «Don’t leave home without it»?",
+    "options": [
+      "American Express",
+      "Visa",
+      "Mastercard",
+      "Diners Club"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjU6MA=="
+  },
+  {
+    "id": "sam-pol-126",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket år ble De forente nasjoner (FN) grunnlagt etter andre verdenskrig?",
+    "options": [
+      "1945",
+      "1919",
+      "1949",
+      "1955"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjY6MA=="
+  },
+  {
+    "id": "sam-pol-127",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Norges konge som har sittet på tronen siden 1991?",
+    "options": [
+      "Olav V",
+      "Harald V",
+      "Haakon VII",
+      "Haakon Magnus"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjc6MQ=="
+  },
+  {
+    "id": "sam-pol-128",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken norsk statsminister fra Senterpartiet ledet en borgerlig samlingsregjering fra 1965 til 1971?",
+    "options": [
+      "Lars Korvald",
+      "John Lyng",
+      "Per Borten",
+      "Trygve Bratteli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjg6Mg=="
+  },
+  {
+    "id": "sam-pol-129",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den berømte talen Abraham Lincoln holdt i 1863 med ordene «av folket, ved folket, for folket»?",
+    "options": [
+      "Washington-talen",
+      "Emansipasjonstalen",
+      "Philadelphia-talen",
+      "Gettysburg-talen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMjk6Mw=="
+  },
+  {
+    "id": "sam-pol-130",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket norsk politisk parti ble dannet i 2007 ved at Rød Valgallianse og AKP slo seg sammen?",
+    "options": [
+      "Rødt",
+      "Sosialistisk Venstreparti",
+      "Miljøpartiet De Grønne",
+      "Venstre"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzA6MA=="
+  },
+  {
+    "id": "sam-pol-131",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det når en regjering truer med å gå av dersom Stortinget ikke vedtar et bestemt forslag?",
+    "options": [
+      "Mistillitsforslag",
+      "Kabinettsspørsmål",
+      "Interpellasjon",
+      "Veto"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzE6MQ=="
+  },
+  {
+    "id": "sam-pol-132",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken amerikansk president trakk seg fra embetet i 1974 som følge av Watergate-skandalen?",
+    "options": [
+      "Gerald Ford",
+      "Jimmy Carter",
+      "Richard Nixon",
+      "Lyndon B. Johnson"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzI6Mg=="
+  },
+  {
+    "id": "sam-pol-133",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den lovgivende forsamlingen i USA som består av Senatet og Representantenes hus?",
+    "options": [
+      "Parlamentet",
+      "Nasjonalforsamlingen",
+      "Riksdagen",
+      "Kongressen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzM6Mw=="
+  },
+  {
+    "id": "sam-pol-134",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvor mange senatorer sitter totalt i det amerikanske Senatet (to fra hver delstat)?",
+    "options": [
+      "100",
+      "50",
+      "200",
+      "435"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzQ6MA=="
+  },
+  {
+    "id": "sam-pol-135",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var New Zealands statsminister fra 2017 til 2023, og ble verdens yngste kvinnelige regjeringssjef da hun tiltrådte?",
+    "options": [
+      "Helen Clark",
+      "Jacinda Ardern",
+      "Julia Gillard",
+      "Theresa May"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzU6MQ=="
+  },
+  {
+    "id": "sam-pol-136",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Da Britisk India ble selvstendig i 1947, ble området delt i India og hvilket annet land?",
+    "options": [
+      "Bangladesh",
+      "Sri Lanka",
+      "Pakistan",
+      "Nepal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzY6Mg=="
+  },
+  {
+    "id": "sam-pol-137",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter overhuset i det britiske parlamentet på engelsk?",
+    "options": [
+      "House of Commons",
+      "House of Representatives",
+      "Whitehall",
+      "House of Lords"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzc6Mw=="
+  },
+  {
+    "id": "sam-pol-138",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken europeisk hovedstad var delt i en østlig og en vestlig del av en mur fra 1961 til 1989?",
+    "options": [
+      "Berlin",
+      "Wien",
+      "Praha",
+      "Warszawa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzg6MA=="
+  },
+  {
+    "id": "sam-pol-139",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken europeisk mikrostat ledes av en fyrste og er kjent for bydelen Monte Carlo?",
+    "options": [
+      "Andorra",
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xMzk6MQ=="
+  },
+  {
+    "id": "sam-pol-140",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Russlands første president etter at Sovjetunionen ble oppløst i 1991?",
+    "options": [
+      "Mikhail Gorbatsjov",
+      "Vladimir Putin",
+      "Boris Jeltsin",
+      "Dmitrij Medvedev"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDA6Mg=="
+  },
+  {
+    "id": "sam-pol-141",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter USAs presidents offisielle arbeidsrom i Det hvite hus?",
+    "options": [
+      "Det blå rommet",
+      "Situasjonsrommet",
+      "Østfløyen",
+      "Det ovale kontor"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDE6Mw=="
+  },
+  {
+    "id": "sam-pol-142",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Norges øverste lov, som ble vedtatt på Eidsvoll i 1814?",
+    "options": [
+      "Grunnloven",
+      "Straffeloven",
+      "Forvaltningsloven",
+      "Valgloven"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDI6MA=="
+  },
+  {
+    "id": "sam-pol-143",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det politiske prinsippet om at regjeringen må ha Stortingets tillit for å styre, innført i Norge i 1884?",
+    "options": [
+      "Maktfordeling",
+      "Parlamentarisme",
+      "Føderalisme",
+      "Sentralisme"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDM6MQ=="
+  },
+  {
+    "id": "sam-pol-144",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket nordisk land ble medlem av NATO i april 2023, året før Sverige?",
+    "options": [
+      "Island",
+      "Danmark",
+      "Finland",
+      "Norge"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDQ6Mg=="
+  },
+  {
+    "id": "sam-pol-145",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter FNs barnefond, som jobber for barns rettigheter og helse over hele verden?",
+    "options": [
+      "UNESCO",
+      "UNHCR",
+      "WTO",
+      "UNICEF"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDU6Mw=="
+  },
+  {
+    "id": "sam-pol-146",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken FN-organisasjon har ansvaret for utdanning, vitenskap og kultur, og står bak verdensarvlisten?",
+    "options": [
+      "UNESCO",
+      "UNICEF",
+      "IMF",
+      "WHO"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDY6MA=="
+  },
+  {
+    "id": "sam-pol-147",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs aller første president (1789–1797)?",
+    "options": [
+      "Thomas Jefferson",
+      "George Washington",
+      "John Adams",
+      "Benjamin Franklin"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDc6MQ=="
+  },
+  {
+    "id": "sam-pol-148",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket britisk politisk parti blir ofte kalt «Tories»?",
+    "options": [
+      "Labour",
+      "Liberaldemokratene",
+      "Det konservative partiet",
+      "SNP"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDg6Mg=="
+  },
+  {
+    "id": "sam-pol-149",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken politiker fra Kristelig Folkeparti var Norges statsminister fra 1997 til 2000 og fra 2001 til 2005?",
+    "options": [
+      "Lars Korvald",
+      "Dagfinn Høybråten",
+      "Knut Arild Hareide",
+      "Kjell Magne Bondevik"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNDk6Mw=="
+  },
+  {
+    "id": "sam-pol-150",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "I hvilken amerikansk by ligger både Det hvite hus, Kongressen og USAs høyesterett?",
+    "options": [
+      "Washington D.C.",
+      "New York",
+      "Boston",
+      "Philadelphia"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTA6MA=="
+  },
+  {
+    "id": "sam-mer-126",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk merke fra Lillehammer er verdensberømt for skismøring, skistaver og langrennsbekledning?",
+    "options": [
+      "Swix",
+      "Madshus",
+      "Åsnes",
+      "Rottefella"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjY6MA=="
+  },
+  {
+    "id": "sam-mer-127",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken internasjonal nettbetalingstjeneste ble startet på slutten av 1990-tallet med blant andre Elon Musk blant grunnleggerne?",
+    "options": [
+      "Stripe",
+      "PayPal",
+      "Klarna",
+      "Vipps"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjc6MQ=="
+  },
+  {
+    "id": "sam-mer-128",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket kjent betalings- og kredittkortselskap startet opprinnelig under navnet BankAmericard i 1958?",
+    "options": [
+      "Mastercard",
+      "American Express",
+      "Visa",
+      "Diners Club"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjg6Mg=="
+  },
+  {
+    "id": "sam-mer-129",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk matmerke er kjent for den gule, runde boksen med leverpostei med et barneansikt på lokket?",
+    "options": [
+      "Gilde",
+      "Mills",
+      "Nora",
+      "Stabburet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMjk6Mw=="
+  },
+  {
+    "id": "sam-mer-130",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket norsk varemerke står bak «Ekte Majones» på gul tube og kaviar på blå tube?",
+    "options": [
+      "Mills",
+      "Stabburet",
+      "Idun",
+      "Kavli"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzA6MA=="
+  },
+  {
+    "id": "sam-mer-131",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket bergensk næringsmiddelselskap ble grunnlagt i 1893 og er kjent for smøreost på tube og «Primula»?",
+    "options": [
+      "Tine",
+      "Kavli",
+      "Synnøve Finden",
+      "Q-Meieriene"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzE6MQ=="
+  },
+  {
+    "id": "sam-mer-132",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken amerikansk hurtigmatkjede er kjent for frityrstekt kylling og slagordet «Finger Lickin’ Good»?",
+    "options": [
+      "McDonald’s",
+      "Burger King",
+      "KFC",
+      "Subway"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzI6Mg=="
+  },
+  {
+    "id": "sam-mer-133",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken internasjonal sandwich-kjede bruker slagordet «Eat Fresh»?",
+    "options": [
+      "Wendy’s",
+      "Taco Bell",
+      "Domino’s",
+      "Subway"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzM6Mw=="
+  },
+  {
+    "id": "sam-mer-134",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles et lån uten sikkerhet i bolig eller bil, som derfor vanligvis har høyere rente?",
+    "options": [
+      "Forbrukslån",
+      "Boliglån",
+      "Studielån",
+      "Billån"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzQ6MA=="
+  },
+  {
+    "id": "sam-mer-135",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles prisen du betaler for å låne penger, eller avkastningen du får på en sparekonto?",
+    "options": [
+      "Avdrag",
+      "Rente",
+      "Gebyr",
+      "Utbytte"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzU6MQ=="
+  },
+  {
+    "id": "sam-mer-136",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken offisiell valuta brukes i Danmark?",
+    "options": [
+      "Euro",
+      "Svenske kroner",
+      "Danske kroner",
+      "Pund"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzY6Mg=="
+  },
+  {
+    "id": "sam-mer-137",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken offisiell valuta brukes i Russland?",
+    "options": [
+      "Zloty",
+      "Forint",
+      "Koruna",
+      "Rubel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzc6Mw=="
+  },
+  {
+    "id": "sam-mer-138",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken offisiell valuta brukes i Kina?",
+    "options": [
+      "Yuan (Renminbi)",
+      "Yen",
+      "Won",
+      "Baht"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzg6MA=="
+  },
+  {
+    "id": "sam-mer-139",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket sørkoreansk teknologiselskap produserer «Galaxy»-telefonene og er en av verdens største elektronikkprodusenter?",
+    "options": [
+      "LG",
+      "Samsung",
+      "Sony",
+      "Huawei"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xMzk6MQ=="
+  },
+  {
+    "id": "sam-mer-140",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket japansk teknologiselskap står bak spillkonsollen PlayStation?",
+    "options": [
+      "Nintendo",
+      "Panasonic",
+      "Sony",
+      "Canon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDA6Mg=="
+  },
+  {
+    "id": "sam-mer-141",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket japansk spillselskap står bak konsollene Switch, Wii og Game Boy?",
+    "options": [
+      "Sony",
+      "Sega",
+      "Capcom",
+      "Nintendo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDE6Mw=="
+  },
+  {
+    "id": "sam-mer-142",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk tekstilprodusent ble grunnlagt i 1879 på Vestlandet og er berømt for sine tradisjonelle ullgensere og OL-gensere?",
+    "options": [
+      "Dale of Norway",
+      "Devold",
+      "Oleana",
+      "Ulvang"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDI6MA=="
+  },
+  {
+    "id": "sam-mer-143",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk sjokolade fra Freia består av fargerike, linseformede sjokoladepastiller med sprøtt sukkerovertrekk?",
+    "options": [
+      "Smarties",
+      "Non Stop",
+      "Smil",
+      "Daim"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDM6MQ=="
+  },
+  {
+    "id": "sam-mer-144",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det når konkurrerende bedrifter ulovlig samarbeider om priser eller å dele opp markedet mellom seg?",
+    "options": [
+      "Monopol",
+      "Konsern",
+      "Kartell",
+      "Fusjon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDQ6Mg=="
+  },
+  {
+    "id": "sam-mer-145",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det når to bedrifter slår seg sammen til ett felles selskap?",
+    "options": [
+      "Konkurs",
+      "Emisjon",
+      "Likvidasjon",
+      "Fusjon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDU6Mw=="
+  },
+  {
+    "id": "sam-mer-146",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket kjent amerikansk klesmerke har en polospiller til hest som logo?",
+    "options": [
+      "Ralph Lauren",
+      "Tommy Hilfiger",
+      "Lacoste",
+      "Gant"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDY6MA=="
+  },
+  {
+    "id": "sam-mer-147",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket fransk klesmerke er kjent for sine pikéskjorter med en grønn krokodille som logo?",
+    "options": [
+      "Ralph Lauren",
+      "Lacoste",
+      "Fred Perry",
+      "Hugo Boss"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDc6MQ=="
+  },
+  {
+    "id": "sam-mer-148",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilken norsk bokhandelkjede har røtter tilbake til 1851 og er kjent for sin røde logo?",
+    "options": [
+      "ARK",
+      "Tanum",
+      "Norli",
+      "Akademika"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDg6Mg=="
+  },
+  {
+    "id": "sam-mer-149",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hvilket amerikansk selskap lager dataprosessorer og ble verdensberømt for slagordet «Intel Inside»?",
+    "options": [
+      "AMD",
+      "Nvidia",
+      "Qualcomm",
+      "Intel"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNDk6Mw=="
+  },
+  {
+    "id": "sam-mer-150",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Merkevarer, slagord & økonomi",
+    "question": "Hva kalles det skriftlige kravet eller regningen du mottar når du kjøper en vare eller tjeneste på kreditt?",
+    "options": [
+      "Faktura",
+      "Kvittering",
+      "Kontoutskrift",
+      "Lønnslipp"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLW1lci0xNTA6MA=="
+  },
+  {
+    "id": "sam-pol-151",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Norges første statsminister etter unionsoppløsningen i 1905?",
+    "options": [
+      "Christian Michelsen",
+      "Gunnar Knudsen",
+      "Otto Blehr",
+      "Francis Hagerup"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTE6MA=="
+  },
+  {
+    "id": "sam-pol-152",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem ble i 1945 Norges aller første kvinnelige statsråd?",
+    "options": [
+      "Aaslaug Aasland",
+      "Kirsten Hansteen",
+      "Rakel Seweriin",
+      "Gro Harlem Brundtland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTI6MQ=="
+  },
+  {
+    "id": "sam-pol-153",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den internasjonale organisasjonen for oljeeksporterende land, stiftet i 1960?",
+    "options": [
+      "OECD",
+      "WTO",
+      "OPEC",
+      "IMF"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTM6Mg=="
+  },
+  {
+    "id": "sam-pol-154",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Vest-Tysklands første forbundskansler etter andre verdenskrig (1949–1963)?",
+    "options": [
+      "Willy Brandt",
+      "Helmut Kohl",
+      "Ludwig Erhard",
+      "Konrad Adenauer"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTQ6Mw=="
+  },
+  {
+    "id": "sam-pol-155",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken vesttysk forbundskansler fikk Nobels fredspris i 1971 for sin forsoningspolitikk overfor Øst-Europa?",
+    "options": [
+      "Willy Brandt",
+      "Konrad Adenauer",
+      "Helmut Schmidt",
+      "Helmut Kohl"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTU6MA=="
+  },
+  {
+    "id": "sam-pol-156",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva står forkortelsen «IMF» for på norsk i internasjonal politikk og økonomi?",
+    "options": [
+      "Verdensbanken",
+      "Det internasjonale pengefondet",
+      "Verdens handelsorganisasjon",
+      "Den internasjonale arbeidsorganisasjonen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTY6MQ=="
+  },
+  {
+    "id": "sam-pol-157",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles retten til å stanse eller blokkere et vedtak alene, slik de faste medlemmene har i FNs sikkerhetsråd?",
+    "options": [
+      "Amnesti",
+      "Boikott",
+      "Veto",
+      "Embargo"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTc6Mg=="
+  },
+  {
+    "id": "sam-pol-158",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den norske kongefamiliens offisielle residens ved enden av Karl Johans gate i Oslo?",
+    "options": [
+      "Akershus festning",
+      "Oscarshall",
+      "Gamlehaugen",
+      "Det kongelige slott"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTg6Mw=="
+  },
+  {
+    "id": "sam-pol-159",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Frankrikes president fra 1959 til 1969, og har fått Paris’ største flyplass oppkalt etter seg?",
+    "options": [
+      "Charles de Gaulle",
+      "François Mitterrand",
+      "Jacques Chirac",
+      "Georges Pompidou"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNTk6MA=="
+  },
+  {
+    "id": "sam-pol-160",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det politiske utvalget i en norsk kommune som velges av kommunestyret og fungerer som kommunens «regjering»?",
+    "options": [
+      "Fylkestinget",
+      "Formannskapet",
+      "Kontrollutvalget",
+      "Statsforvalteren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjA6MQ=="
+  },
+  {
+    "id": "sam-pol-161",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Storbritannias statsminister fra 1997 til 2007 for partiet Labour?",
+    "options": [
+      "John Major",
+      "Gordon Brown",
+      "Tony Blair",
+      "David Cameron"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjE6Mg=="
+  },
+  {
+    "id": "sam-pol-162",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken tidligere amerikansk president fikk Nobels fredspris i 2002 for sitt arbeid for fred og menneskerettigheter?",
+    "options": [
+      "Bill Clinton",
+      "Gerald Ford",
+      "George W. Bush",
+      "Jimmy Carter"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjI6Mw=="
+  },
+  {
+    "id": "sam-pol-163",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs president fra 1993 til 2001?",
+    "options": [
+      "Bill Clinton",
+      "George H.W. Bush",
+      "Al Gore",
+      "George W. Bush"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjM6MA=="
+  },
+  {
+    "id": "sam-pol-164",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken asiatisk bystat ble ledet av statsminister Lee Kuan Yew i over 30 år fra 1959?",
+    "options": [
+      "Malaysia",
+      "Singapore",
+      "Taiwan",
+      "Brunei"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjQ6MQ=="
+  },
+  {
+    "id": "sam-pol-165",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter det øverste folkevalgte organet i en norsk fylkeskommune?",
+    "options": [
+      "Kommunestyret",
+      "Statsforvalteren",
+      "Fylkestinget",
+      "Formannskapet"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjU6Mg=="
+  },
+  {
+    "id": "sam-pol-166",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter fredsavtalen mellom Israel og PLO fra 1993 som ble forhandlet frem i hemmelighet i Norge?",
+    "options": [
+      "Camp David-avtalen",
+      "Dayton-avtalen",
+      "Paris-avtalen",
+      "Oslo-avtalen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjY6Mw=="
+  },
+  {
+    "id": "sam-pol-167",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken norsk utenriksminister spilte en nøkkelrolle i arbeidet med Oslo-avtalen i 1993?",
+    "options": [
+      "Johan Jørgen Holst",
+      "Thorvald Stoltenberg",
+      "Knut Frydenlund",
+      "Bjørn Tore Godal"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjc6MA=="
+  },
+  {
+    "id": "sam-pol-168",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket lands parlament heter «Folketinget»?",
+    "options": [
+      "Sverige",
+      "Danmark",
+      "Island",
+      "Finland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjg6MQ=="
+  },
+  {
+    "id": "sam-pol-169",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter nasjonalforsamlingen i Sverige?",
+    "options": [
+      "Folketinget",
+      "Alltinget",
+      "Riksdagen",
+      "Stortinget"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNjk6Mg=="
+  },
+  {
+    "id": "sam-pol-170",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter Islands parlament, som har røtter tilbake til år 930 og er et av verdens eldste?",
+    "options": [
+      "Riksdagen",
+      "Folketinget",
+      "Lagtinget",
+      "Alltinget"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzA6Mw=="
+  },
+  {
+    "id": "sam-pol-171",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var leder for Sosialistisk Venstreparti (SV) fra 1997 til 2012 og Norges første kvinnelige finansminister?",
+    "options": [
+      "Kristin Halvorsen",
+      "Erik Solheim",
+      "Audun Lysbakken",
+      "Kirsti Bergstø"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzE6MA=="
+  },
+  {
+    "id": "sam-pol-172",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken tidligere norsk statsminister var generalsekretær i Europarådet fra 2009 til 2019?",
+    "options": [
+      "Jens Stoltenberg",
+      "Thorbjørn Jagland",
+      "Kjell Magne Bondevik",
+      "Gro Harlem Brundtland"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzI6MQ=="
+  },
+  {
+    "id": "sam-pol-173",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles de internasjonale avtalene for humanitær rett i krig som beskytter sårede, krigsfanger og sivile?",
+    "options": [
+      "Haag-konvensjonene",
+      "Wien-konvensjonen",
+      "Genèvekonvensjonene",
+      "Paris-avtalen"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzM6Mg=="
+  },
+  {
+    "id": "sam-pol-174",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Cubas revolusjonsleder og statsleder i nesten 50 år fra 1959 til 2008?",
+    "options": [
+      "Che Guevara",
+      "Raúl Castro",
+      "Fulgencio Batista",
+      "Fidel Castro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzQ6Mw=="
+  },
+  {
+    "id": "sam-pol-175",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det når land eller organisasjoner som FN og EU innfører økonomiske og diplomatiske straffetiltak mot et annet land?",
+    "options": [
+      "Sanksjoner",
+      "Subsidier",
+      "Tollmurer",
+      "Kvoter"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzU6MA=="
+  },
+  {
+    "id": "sam-pol-176",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket år ble euroen innført som fysiske sedler og mynter i tolv EU-land?",
+    "options": [
+      "2002",
+      "1999",
+      "2004",
+      "2007"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzY6MA=="
+  },
+  {
+    "id": "sam-pol-177",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles det når en velger legger en helt tom stemmeseddel uten partinavn i valgurnen?",
+    "options": [
+      "Forhåndsstemme",
+      "Blank stemme",
+      "Personstemme",
+      "Slengstemme"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzc6MQ=="
+  },
+  {
+    "id": "sam-pol-178",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Norges konge fra 1957 til 1991, og ble ofte kalt «Folkekongen»?",
+    "options": [
+      "Haakon VII",
+      "Harald V",
+      "Olav V",
+      "Oscar II"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzg6Mg=="
+  },
+  {
+    "id": "sam-pol-179",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken amerikansk president tok over etter Franklin D. Roosevelt i 1945 og ga ordren om atombombene over Japan?",
+    "options": [
+      "Dwight D. Eisenhower",
+      "Herbert Hoover",
+      "Woodrow Wilson",
+      "Harry S. Truman"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xNzk6Mw=="
+  },
+  {
+    "id": "sam-pol-180",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs president fra 1953 til 1961, etter å ha vært øverstkommanderende for de allierte i Europa under andre verdenskrig?",
+    "options": [
+      "Dwight D. Eisenhower",
+      "Harry S. Truman",
+      "George Marshall",
+      "Douglas MacArthur"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODA6MA=="
+  },
+  {
+    "id": "sam-pol-181",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva står forkortelsen «WTO» for på norsk i internasjonal handelspolitikk?",
+    "options": [
+      "Verdensbanken",
+      "Verdens handelsorganisasjon",
+      "Det internasjonale pengefondet",
+      "Verdens tollorganisasjon"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODE6MQ=="
+  },
+  {
+    "id": "sam-pol-182",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "I hvilket afrikansk land ligger hovedstaden Addis Abeba, der Den afrikanske union (AU) har sitt hovedkvarter?",
+    "options": [
+      "Kenya",
+      "Nigeria",
+      "Etiopia",
+      "Sør-Afrika"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODI6Mg=="
+  },
+  {
+    "id": "sam-pol-183",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter den franske presidentens offisielle embetsbolig i Paris?",
+    "options": [
+      "Versailles",
+      "Louvre",
+      "Matignon",
+      "Élyséepalasset"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODM6Mw=="
+  },
+  {
+    "id": "sam-pol-184",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilket europeisk land ble styrt av diktatoren Francisco Franco fra 1939 til 1975?",
+    "options": [
+      "Spania",
+      "Portugal",
+      "Italia",
+      "Hellas"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODQ6MA=="
+  },
+  {
+    "id": "sam-pol-185",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles ordningen i Norge der velgere kan avgi sin stemme i ukene før selve valgdagen?",
+    "options": [
+      "Uravstemning",
+      "Forhåndsstemming",
+      "Prøvevalg",
+      "Særavstemning"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODU6MQ=="
+  },
+  {
+    "id": "sam-pol-186",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var USAs utenriksminister fra 2009 til 2013 og Demokratenes presidentkandidat i 2016?",
+    "options": [
+      "Kamala Harris",
+      "Nancy Pelosi",
+      "Hillary Clinton",
+      "Elizabeth Warren"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODY6Mg=="
+  },
+  {
+    "id": "sam-pol-187",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Tysklands forbundskansler da Berlinmuren falt i 1989 og Tyskland ble gjenforent i 1990?",
+    "options": [
+      "Willy Brandt",
+      "Helmut Schmidt",
+      "Gerhard Schröder",
+      "Helmut Kohl"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODc6Mw=="
+  },
+  {
+    "id": "sam-pol-188",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken britisk statsminister gikk av i 2016 rett etter at britene hadde stemt for Brexit?",
+    "options": [
+      "David Cameron",
+      "Boris Johnson",
+      "Theresa May",
+      "Rishi Sunak"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODg6MA=="
+  },
+  {
+    "id": "sam-pol-189",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter hovedkvarteret til det amerikanske forsvarsdepartementet, kjent for sin femkantede form?",
+    "options": [
+      "Capitol",
+      "Pentagon",
+      "Langley",
+      "West Point"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xODk6MQ=="
+  },
+  {
+    "id": "sam-pol-190",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken politiker fra Høyre var statsminister i en borgerlig koalisjonsregjering fra 1989 til 1990?",
+    "options": [
+      "Kåre Willoch",
+      "John Lyng",
+      "Jan P. Syse",
+      "Lars Korvald"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTA6Mg=="
+  },
+  {
+    "id": "sam-pol-191",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles en stat der all overordnet politisk makt er samlet i ett sentralt statsapparat uten delstater med eget selvstyre?",
+    "options": [
+      "Føderasjon",
+      "Konføderasjon",
+      "Bystat",
+      "Enhetsstat"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTE6Mw=="
+  },
+  {
+    "id": "sam-pol-192",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken nordmann fikk Nobels fredspris i 1922 for sitt arbeid som Folkeforbundets høykommissær for flyktninger?",
+    "options": [
+      "Fridtjof Nansen",
+      "Christian Lous Lange",
+      "Trygve Lie",
+      "Carl Joachim Hambro"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTI6MA=="
+  },
+  {
+    "id": "sam-pol-193",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "I hvilken fransk by holder Europaparlamentet sine månedlige plenumsmøter (i tillegg til møtene i Brussel)?",
+    "options": [
+      "Lyon",
+      "Strasbourg",
+      "Marseille",
+      "Nice"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTM6MQ=="
+  },
+  {
+    "id": "sam-pol-194",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvilken dato markeres FN-dagen hvert år til minne om at FN-pakten trådte i kraft?",
+    "options": [
+      "10. desember",
+      "8. mai",
+      "24. oktober",
+      "1. januar"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTQ6Mg=="
+  },
+  {
+    "id": "sam-pol-195",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Frankrikes første sosialistiske president under Den femte republikk (1981–1995)?",
+    "options": [
+      "Charles de Gaulle",
+      "Jacques Chirac",
+      "Nicolas Sarkozy",
+      "François Mitterrand"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTU6Mw=="
+  },
+  {
+    "id": "sam-pol-196",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva heter USAs føderale etterforskningsbyrå, som etterforsker føderale forbrytelser innenlands?",
+    "options": [
+      "FBI",
+      "CIA",
+      "NSA",
+      "DEA"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTY6MA=="
+  },
+  {
+    "id": "sam-pol-197",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles særdomstolen i Norge som kan dømme statsråder, stortingsrepresentanter og høyesterettsdommere for embetsbrudd?",
+    "options": [
+      "Høyesterett",
+      "Riksrett",
+      "Lagmannsrett",
+      "Tingrett"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTc6MQ=="
+  },
+  {
+    "id": "sam-pol-198",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem var Sør-Afrikas siste hvite president, som delte Nobels fredspris med Nelson Mandela i 1993?",
+    "options": [
+      "Desmond Tutu",
+      "Thabo Mbeki",
+      "Frederik Willem de Klerk",
+      "Pieter Willem Botha"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTg6Mg=="
+  },
+  {
+    "id": "sam-pol-199",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hvem ledet den polske fagbevegelsen «Solidaritet», fikk Nobels fredspris i 1983 og ble Polens president i 1990?",
+    "options": [
+      "Wojciech Jaruzelski",
+      "Donald Tusk",
+      "Aleksander Kwaśniewski",
+      "Lech Wałęsa"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0xOTk6Mw=="
+  },
+  {
+    "id": "sam-pol-200",
+    "category": "Samfunn, Merkevarer & Transport",
+    "subcategory": "Politikk & verdensledere",
+    "question": "Hva kalles en regjering som ikke har over halvparten av stortingsrepresentantene bak seg alene, og derfor må søke støtte fra sak til sak?",
+    "options": [
+      "Flertallsregjering",
+      "Samlingsregjering",
+      "Mindretallsregjering",
+      "Forretningsministerium"
+    ],
+    "addedAt": "2026-12-12",
+    "answerToken": "c2FtLXBvbC0yMDA6Mg=="
   }
 ]
