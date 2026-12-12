@@ -1,7 +1,12 @@
 import mqtt, { type MqttClient } from 'mqtt';
 import type { ClientMessage, HostMessage } from '../types/quiz';
 
-const BROKER_URL = 'wss://test.mosquitto.org:8081/mqtt';
+const BROKER_URLS = [
+  'wss://broker.emqx.io:8084/mqtt',
+  'wss://broker.hivemq.com:8884/mqtt',
+  'wss://test.mosquitto.org:8081/mqtt',
+] as const;
+const CONNECT_TIMEOUT_MS = 6000;
 const TOPIC_PREFIX = 'selskapsquiz/v1/';
 const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 
@@ -168,86 +173,122 @@ export function createHostSession(callbacks: {
   const knownPlayerIds = new Set<string>(
     (callbacks.initialKnownPlayerIds ?? []).filter((id) => id !== callbacks.hostPlayerId)
   );
+  let activeClient: MqttClient | null = null;
+  let brokerIndex = 0;
   let readyFired = false;
   let destroyed = false;
 
   const releaseWakeLock = setupWakeLock();
 
-  const client: MqttClient = mqtt.connect(BROKER_URL, {
-    clientId: makeClientId(`sq-host-${roomCode}`),
-    clean: true,
-    keepalive: 25,
-    reconnectPeriod: 2000,
-    connectTimeout: 10000,
-    will: {
-      topic: statusTopic,
-      payload: JSON.stringify({ open: false }),
-      qos: 1,
-      retain: true,
-    },
-  });
-
   const onVisible = () => {
-    if (!destroyed && document.visibilityState === 'visible' && !client.connected) {
-      client.reconnect();
+    if (!destroyed && document.visibilityState === 'visible' && activeClient && !activeClient.connected) {
+      activeClient.reconnect();
     }
   };
   document.addEventListener('visibilitychange', onVisible);
 
-  client.on('connect', () => {
+  const connectToBroker = (index: number) => {
     if (destroyed) return;
-    client.subscribe(toHostTopic, { qos: 1 }, (err) => {
-      if (err) {
-        callbacks.onError('Kunne ikke abonnere på rom-kanal.');
-        return;
-      }
-      if (!readyFired) {
-        readyFired = true;
-        client.publish(
-          statusTopic,
-          JSON.stringify({ open: true, phase: 'lobby' }),
-          { qos: 1, retain: true }
+    const brokerUrl = BROKER_URLS[index];
+    let settled = false;
+
+    const client: MqttClient = mqtt.connect(brokerUrl, {
+      clientId: makeClientId(`sq-host-${roomCode}`),
+      clean: true,
+      keepalive: 25,
+      reconnectPeriod: 2000,
+      connectTimeout: CONNECT_TIMEOUT_MS,
+      will: {
+        topic: statusTopic,
+        payload: JSON.stringify({ open: false }),
+        qos: 1,
+        retain: true,
+      },
+    });
+    activeClient = client;
+
+    const tryNextBroker = (errMessage: string) => {
+      if (destroyed || settled || readyFired) return;
+      settled = true;
+      client.end(true);
+      if (index + 1 < BROKER_URLS.length) {
+        brokerIndex = index + 1;
+        connectToBroker(brokerIndex);
+      } else {
+        callbacks.onError(
+          errMessage || 'Kunne ikke koble til noen meldingsserver. Sjekk internettforbindelsen og prøv igjen.'
         );
-        callbacks.onReady(roomCode);
+      }
+    };
+
+    const connectGuard = window.setTimeout(() => {
+      tryNextBroker('Tidsavbrudd mot meldingsserveren.');
+    }, CONNECT_TIMEOUT_MS + 500);
+
+    client.on('connect', () => {
+      if (destroyed || settled) return;
+      window.clearTimeout(connectGuard);
+      client.subscribe(toHostTopic, { qos: 1 }, (err) => {
+        if (destroyed) return;
+        if (err) {
+          tryNextBroker('Kunne ikke abonnere på rom-kanal.');
+          return;
+        }
+        settled = true;
+        if (!readyFired) {
+          readyFired = true;
+          client.publish(
+            statusTopic,
+            JSON.stringify({ open: true, phase: 'lobby' }),
+            { qos: 1, retain: true }
+          );
+          callbacks.onReady(roomCode);
+        }
+      });
+    });
+
+    client.on('message', (topic, payload) => {
+      if (destroyed || client !== activeClient || topic !== toHostTopic) return;
+      try {
+        const msg = JSON.parse(payload.toString()) as ClientMessage;
+        if (msg && typeof msg === 'object' && 'playerId' in msg) {
+          if (msg.playerId !== callbacks.hostPlayerId) {
+            knownPlayerIds.add(msg.playerId);
+          }
+          callbacks.onMessage(msg, msg.playerId);
+        }
+      } catch {
+        // Ignore malformed payloads
       }
     });
-  });
 
-  client.on('message', (topic, payload) => {
-    if (destroyed || topic !== toHostTopic) return;
-    try {
-      const msg = JSON.parse(payload.toString()) as ClientMessage;
-      if (msg && typeof msg === 'object' && 'playerId' in msg) {
-        if (msg.playerId !== callbacks.hostPlayerId) {
-          knownPlayerIds.add(msg.playerId);
-        }
-        callbacks.onMessage(msg, msg.playerId);
+    client.on('error', (err) => {
+      if (destroyed) return;
+      if (!readyFired) {
+        window.clearTimeout(connectGuard);
+        tryNextBroker(err.message || 'Tilkoblingsfeil hos verten');
+      } else if (client === activeClient) {
+        callbacks.onError(err.message || 'Tilkoblingsfeil hos verten');
       }
-    } catch {
-      // Ignore malformed payloads
-    }
-  });
+    });
+  };
 
-  client.on('error', (err) => {
-    if (!destroyed) {
-      callbacks.onError(err.message || 'Tilkoblingsfeil hos verten');
-    }
-  });
+  connectToBroker(0);
 
   return {
     roomCode,
     sendToPlayer(playerId, msg) {
-      if (destroyed || playerId === callbacks.hostPlayerId) return;
-      client.publish(
+      if (destroyed || !activeClient || playerId === callbacks.hostPlayerId) return;
+      activeClient.publish(
         `${TOPIC_PREFIX}${roomCode}/to-guest/${playerId}`,
         JSON.stringify(msg),
         { qos: 1 }
       );
     },
     broadcast(buildMsg) {
-      if (destroyed) return;
+      if (destroyed || !activeClient) return;
       for (const playerId of knownPlayerIds) {
-        client.publish(
+        activeClient.publish(
           `${TOPIC_PREFIX}${roomCode}/to-guest/${playerId}`,
           JSON.stringify(buildMsg(playerId)),
           { qos: 1 }
@@ -255,8 +296,8 @@ export function createHostSession(callbacks: {
       }
     },
     publishStatus(open, phase) {
-      if (destroyed || !client.connected) return;
-      client.publish(
+      if (destroyed || !activeClient || !activeClient.connected) return;
+      activeClient.publish(
         statusTopic,
         JSON.stringify({ open, phase }),
         { qos: 1, retain: true }
@@ -266,6 +307,9 @@ export function createHostSession(callbacks: {
       destroyed = true;
       document.removeEventListener('visibilitychange', onVisible);
       releaseWakeLock();
+      const client = activeClient;
+      activeClient = null;
+      if (!client) return;
       if (client.connected) {
         client.publish(
           statusTopic,
@@ -301,18 +345,12 @@ export function createGuestSession(params: {
   let joined = false;
   let isConnected = false;
   let destroyed = false;
+  let anyBrokerConnected = false;
+  let activeClient: MqttClient | null = null;
 
   const releaseWakeLock = setupWakeLock();
 
-  const client: MqttClient = mqtt.connect(BROKER_URL, {
-    clientId: makeClientId(`sq-guest-${cleanCode}`),
-    clean: true,
-    keepalive: 25,
-    reconnectPeriod: 2000,
-    connectTimeout: 10000,
-  });
-
-  const sendJoin = () => {
+  const sendJoinOn = (client: MqttClient) => {
     if (destroyed || !client.connected) return;
     const joinMsg: ClientMessage = {
       type: 'join',
@@ -322,9 +360,30 @@ export function createGuestSession(params: {
     client.publish(toHostTopic, JSON.stringify(joinMsg), { qos: 1 });
   };
 
+  const candidates: MqttClient[] = BROKER_URLS.map((brokerUrl) =>
+    mqtt.connect(brokerUrl, {
+      clientId: makeClientId(`sq-guest-${cleanCode}`),
+      clean: true,
+      keepalive: 25,
+      reconnectPeriod: 2000,
+      connectTimeout: CONNECT_TIMEOUT_MS,
+    })
+  );
+
+  const closeOtherClients = (keep: MqttClient) => {
+    for (const c of candidates) {
+      if (c !== keep) {
+        c.end(true);
+      }
+    }
+  };
+
   const joinRetryInterval = window.setInterval(() => {
-    if (!joined && !destroyed && client.connected) {
-      sendJoin();
+    if (joined || destroyed) return;
+    for (const c of candidates) {
+      if (c.connected) {
+        sendJoinOn(c);
+      }
     }
   }, 3000);
 
@@ -332,64 +391,83 @@ export function createGuestSession(params: {
     if (!joined && !destroyed) {
       destroyed = true;
       window.clearInterval(joinRetryInterval);
-      client.end(true);
+      for (const c of candidates) {
+        c.end(true);
+      }
       params.onError(
-        `Fant ikke rom "${cleanCode}", eller verten svarte ikke. Sjekk koden og prøv igjen.`
+        anyBrokerConnected
+          ? `Fant ikke rom "${cleanCode}", eller verten svarte ikke. Sjekk koden og prøv igjen.`
+          : 'Kunne ikke koble til noen meldingsserver. Sjekk internettforbindelsen og prøv igjen.'
       );
       params.onDisconnected();
     }
   }, 12000);
 
-  client.on('connect', () => {
-    if (destroyed) return;
-    client.subscribe(myTopic, { qos: 1 }, (err) => {
-      if (err) {
-        window.clearTimeout(joinTimeout);
-        params.onError('Kunne ikke lytte til rommet.');
-        params.onDisconnected();
-        return;
-      }
-      sendJoin();
+  for (const client of candidates) {
+    client.on('connect', () => {
+      if (destroyed || (joined && client !== activeClient)) return;
+      anyBrokerConnected = true;
+      client.subscribe(myTopic, { qos: 1 }, (err) => {
+        if (err || destroyed) return;
+        sendJoinOn(client);
+      });
     });
-  });
 
-  client.on('message', (topic, payload) => {
-    if (destroyed || topic !== myTopic) return;
-    try {
-      const msg = JSON.parse(payload.toString()) as HostMessage;
-      if (!joined || !isConnected) {
-        joined = true;
-        isConnected = true;
-        window.clearTimeout(joinTimeout);
-        window.clearInterval(joinRetryInterval);
-        params.onConnected();
+    client.on('message', (topic, payload) => {
+      if (destroyed || topic !== myTopic) return;
+      if (joined && client !== activeClient) return;
+      try {
+        const msg = JSON.parse(payload.toString()) as HostMessage;
+        if (!joined || !isConnected) {
+          joined = true;
+          isConnected = true;
+          activeClient = client;
+          window.clearTimeout(joinTimeout);
+          window.clearInterval(joinRetryInterval);
+          closeOtherClients(client);
+          params.onConnected();
+        }
+        params.onMessage(msg);
+      } catch {
+        // Ignore malformed payloads
       }
-      params.onMessage(msg);
-    } catch {
-      // Ignore malformed payloads
-    }
-  });
+    });
 
-  client.on('offline', () => {
-    if (!destroyed && joined) {
-      isConnected = false;
-      params.onDisconnected();
-    }
-  });
+    client.on('offline', () => {
+      if (!destroyed && joined && client === activeClient) {
+        isConnected = false;
+        params.onDisconnected();
+      }
+    });
 
-  client.on('close', () => {
-    if (!destroyed && joined && isConnected) {
-      isConnected = false;
-      params.onDisconnected();
-    }
-  });
+    client.on('close', () => {
+      if (!destroyed && joined && isConnected && client === activeClient) {
+        isConnected = false;
+        params.onDisconnected();
+      }
+    });
+
+    client.on('error', () => {
+      // Other candidate brokers remain active; joinTimeout handles total failure.
+    });
+  }
 
   const triggerReconnect = () => {
     if (destroyed) return;
-    if (client.connected) {
-      sendJoin();
+    if (activeClient) {
+      if (activeClient.connected) {
+        sendJoinOn(activeClient);
+      } else {
+        activeClient.reconnect();
+      }
     } else {
-      client.reconnect();
+      for (const c of candidates) {
+        if (c.connected) {
+          sendJoinOn(c);
+        } else {
+          c.reconnect();
+        }
+      }
     }
   };
 
@@ -402,22 +480,10 @@ export function createGuestSession(params: {
   document.addEventListener('visibilitychange', onVisible);
   window.addEventListener('online', triggerReconnect);
 
-  client.on('error', (err) => {
-    if (destroyed) return;
-    if (!joined && /not authorized/i.test(err.message || '')) {
-      destroyed = true;
-      window.clearTimeout(joinTimeout);
-      window.clearInterval(joinRetryInterval);
-      client.end(true);
-      params.onError('Tilkoblingen ble avvist av meldingsserveren. Prøv igjen.');
-      params.onDisconnected();
-    }
-  });
-
   return {
     send(msg) {
-      if (!destroyed && client.connected) {
-        client.publish(toHostTopic, JSON.stringify(msg), { qos: 1 });
+      if (!destroyed && activeClient && activeClient.connected) {
+        activeClient.publish(toHostTopic, JSON.stringify(msg), { qos: 1 });
       }
     },
     reconnect() {
@@ -430,7 +496,9 @@ export function createGuestSession(params: {
       document.removeEventListener('visibilitychange', onVisible);
       window.removeEventListener('online', triggerReconnect);
       releaseWakeLock();
-      client.end(true);
+      for (const c of candidates) {
+        c.end(true);
+      }
     },
   };
 }
@@ -443,41 +511,58 @@ export function watchRoomsStatus(
   if (uniqueCodes.length === 0) return () => {};
 
   let destroyed = false;
-  const client: MqttClient = mqtt.connect(BROKER_URL, {
-    clientId: makeClientId('sq-watch'),
-    clean: true,
-    keepalive: 25,
-    reconnectPeriod: 3000,
-    connectTimeout: 10000,
-  });
+  const statusByBroker = new Map<string, Map<string, boolean>>();
 
-  client.on('connect', () => {
-    if (destroyed) return;
-    for (const code of uniqueCodes) {
-      client.subscribe(`${TOPIC_PREFIX}${code}/status`, { qos: 1 });
-    }
-  });
+  const clients: MqttClient[] = BROKER_URLS.map((brokerUrl) => {
+    const brokerStatus = new Map<string, boolean>();
+    statusByBroker.set(brokerUrl, brokerStatus);
 
-  client.on('message', (topic, payload) => {
-    if (destroyed) return;
-    const match = topic.match(/^selskapsquiz\/v1\/([^/]+)\/status$/);
-    if (!match) return;
-    const code = match[1];
-    try {
-      const text = payload.toString().trim();
-      if (!text) {
-        onStatus(code, false);
-        return;
+    const client = mqtt.connect(brokerUrl, {
+      clientId: makeClientId('sq-watch'),
+      clean: true,
+      keepalive: 25,
+      reconnectPeriod: 3000,
+      connectTimeout: CONNECT_TIMEOUT_MS,
+    });
+
+    client.on('connect', () => {
+      if (destroyed) return;
+      for (const code of uniqueCodes) {
+        client.subscribe(`${TOPIC_PREFIX}${code}/status`, { qos: 1 });
       }
-      const parsed = JSON.parse(text) as { open?: boolean };
-      onStatus(code, Boolean(parsed.open));
-    } catch {
-      onStatus(code, false);
-    }
+    });
+
+    client.on('message', (topic, payload) => {
+      if (destroyed) return;
+      const match = topic.match(/^selskapsquiz\/v1\/([^/]+)\/status$/);
+      if (!match) return;
+      const code = match[1];
+      let open = false;
+      try {
+        const text = payload.toString().trim();
+        if (text) {
+          const parsed = JSON.parse(text) as { open?: boolean };
+          open = Boolean(parsed.open);
+        }
+      } catch {
+        open = false;
+      }
+      brokerStatus.set(code, open);
+      const anyOpen = Array.from(statusByBroker.values()).some((m) => m.get(code) === true);
+      onStatus(code, anyOpen);
+    });
+
+    client.on('error', () => {
+      // Ignore individual broker watch errors; other brokers remain active.
+    });
+
+    return client;
   });
 
   return () => {
     destroyed = true;
-    client.end(true);
+    for (const client of clients) {
+      client.end(true);
+    }
   };
 }
